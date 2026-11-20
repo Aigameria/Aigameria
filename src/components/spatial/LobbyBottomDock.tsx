@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Camera, Film, Menu, Mic, PlayCircle, ShieldCheck, Sparkles, Trophy, Users, X } from 'lucide-react';
 
 interface LobbyBottomDockProps {
@@ -26,12 +27,13 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
   onOpenIdentityProfile,
   onToggleBackdropMode,
 }) => {
+  const { t } = useTranslation();
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <footer
-      aria-label="نوار ارسال صحنه بازی"
+      aria-label={t('dock.uploadMedia')}
       data-testid="lobby-bottom-dock"
       className="relative w-full shrink-0 pt-1"
     >
@@ -68,7 +70,7 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
             className="w-full min-h-[40px] px-3 rounded-xl text-right text-[13px] font-bold text-white hover:bg-emerald-500/20 hover:text-emerald-200 transition flex items-center gap-2.5 cursor-pointer"
           >
             <PlayCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>شروع سریع تحلیل مربی</span>
+            <span>{t('dock.quickDemo')}</span>
           </button>
 
           <button
@@ -78,10 +80,10 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
               setMenuOpen(false);
               onOpenTournamentHub();
             }}
-            className="w-full min-h-[40px] px-3 rounded-xl text-right text-[13px] font-bold text-white hover:bg-amber-500/20 hover:text-amber-200 transition flex items-center gap-2.5 cursor-pointer"
+            className="w-full min-h-[40px] px-3 rounded-xl text-left rtl:text-right text-[13px] font-bold text-white hover:bg-amber-500/20 hover:text-amber-200 transition flex items-center gap-2.5 cursor-pointer"
           >
             <Trophy className="w-4 h-4 text-amber-400 shrink-0" />
-            <span>هاب تورنمنت ۳بعدی</span>
+            <span>{t('dock.tournaments')}</span>
           </button>
 
           <button
@@ -91,10 +93,10 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
               setMenuOpen(false);
               onOpenSocialClub();
             }}
-            className="w-full min-h-[40px] px-3 rounded-xl text-right text-[13px] font-bold text-white hover:bg-cyan-500/20 hover:text-cyan-200 transition flex items-center gap-2.5 cursor-pointer"
+            className="w-full min-h-[40px] px-3 rounded-xl text-left rtl:text-right text-[13px] font-bold text-white hover:bg-cyan-500/20 hover:text-cyan-200 transition flex items-center gap-2.5 cursor-pointer"
           >
             <Users className="w-4 h-4 text-cyan-400 shrink-0" />
-            <span>ورود به سوشال کلاب</span>
+            <span>{t('dock.socialArena')}</span>
           </button>
 
           {onOpenIdentityProfile && (
@@ -105,10 +107,10 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
                 setMenuOpen(false);
                 onOpenIdentityProfile();
               }}
-              className="w-full min-h-[40px] px-3 rounded-xl text-right text-[13px] font-bold text-white hover:bg-sky-500/20 hover:text-sky-200 transition flex items-center gap-2.5 cursor-pointer"
+              className="w-full min-h-[40px] px-3 rounded-xl text-left rtl:text-right text-[13px] font-bold text-white hover:bg-sky-500/20 hover:text-sky-200 transition flex items-center gap-2.5 cursor-pointer"
             >
               <ShieldCheck className="w-4 h-4 text-sky-400 shrink-0" />
-              <span>پروفایل هویت (Spatial ID)</span>
+              <span>{t('dock.profileDna')}</span>
             </button>
           )}
 
@@ -120,14 +122,14 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
                 setMenuOpen(false);
                 onToggleBackdropMode();
               }}
-              className="w-full min-h-[40px] px-3 rounded-xl text-right text-[13px] font-bold text-white/90 hover:bg-white/10 transition flex items-center gap-2.5 cursor-pointer"
+              className="w-full min-h-[40px] px-3 rounded-xl text-left rtl:text-right text-[13px] font-bold text-white/90 hover:bg-white/10 transition flex items-center gap-2.5 cursor-pointer"
             >
               {useVideoBackdrop ? (
                 <Sparkles className="w-4 h-4 text-emerald-300 shrink-0" />
               ) : (
                 <Film className="w-4 h-4 text-emerald-300 shrink-0" />
               )}
-              <span>{useVideoBackdrop ? 'حالت صحنه UE 5.8' : 'حالت پس‌زمینه ویدیویی'}</span>
+              <span>{useVideoBackdrop ? 'Unreal Engine 5.8 3D' : t('dock.toggleBackdrop')}</span>
             </button>
           )}
         </div>
@@ -135,7 +137,6 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
 
       {/* Sleek Floating Dark-Glass Dock */}
       <div
-        dir="ltr"
         className="w-full rounded-full bg-slate-950/60 backdrop-blur-2xl border border-white/15 p-1.5 shadow-[0_12px_36px_rgba(2,6,23,0.65)] flex items-center gap-2"
       >
         {/* Clean Quick-Menu Button */}
@@ -143,7 +144,7 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
           type="button"
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-expanded={menuOpen}
-          aria-label="منوی سریع"
+          aria-label="Menu"
           data-testid="lobby-quick-menu-btn"
           className={`w-11 h-11 rounded-full flex items-center justify-center border transition cursor-pointer shrink-0 ${
             menuOpen
@@ -154,17 +155,16 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
           {menuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
         </button>
 
-        {/* Emerald-Rimmed Primary CTA Pill: ارسال صحنه بازی */}
+        {/* Emerald-Rimmed Primary CTA Pill: Upload Scene */}
         <button
           type="button"
           onClick={() => fileInputRef.current?.click()}
           data-testid="lobby-upload-scene-btn"
-          dir="rtl"
           className="flex-1 min-h-[44px] px-4 rounded-full bg-slate-950/75 border border-emerald-400/55 shadow-[0_0_20px_rgba(16,185,129,0.25)] hover:bg-emerald-500/15 hover:border-emerald-300/80 active:scale-[0.99] transition-all flex items-center justify-center gap-2 cursor-pointer"
         >
           <Camera className="w-4 h-4 text-emerald-400 shrink-0" />
           <span className="text-[13.5px] font-extrabold text-white whitespace-nowrap">
-            ارسال صحنه بازی
+            {t('dock.uploadMedia')}
           </span>
         </button>
 
@@ -172,7 +172,7 @@ export const LobbyBottomDock: React.FC<LobbyBottomDockProps> = ({
         <button
           type="button"
           onClick={onToggleVoice}
-          aria-label={isListeningVoice ? 'توقف میکروفون مربی' : 'سوال صوتی از مربی'}
+          aria-label={t('dock.voiceCoach')}
           data-testid="lobby-voice-btn"
           className={`w-11 h-11 rounded-full flex items-center justify-center border transition cursor-pointer shrink-0 ${
             isListeningVoice

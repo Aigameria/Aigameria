@@ -1,0 +1,45 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    function isValidImage() {
+      return request.resource.contentType.matches('image/.*')
+        && request.resource.size < 5 * 1024 * 1024; // 5MB max
+    }
+    function isValidMedia() {
+      return (request.resource.contentType.matches('image/.*')
+        || request.resource.contentType.matches('video/mp4')
+        || request.resource.contentType.matches('video/webm')
+        || request.resource.contentType.matches('model/gltf-binary'))
+        && request.resource.size < 25 * 1024 * 1024; // 25MB max
+    }
+
+    // User avatars
+    match /avatars/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isOwner(userId) && isValidImage();
+    }
+
+    // Match evidence and screenshots
+    match /evidence/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isOwner(userId) && isValidMedia();
+    }
+
+    // Community highlight clips
+    match /highlights/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isOwner(userId) && isValidMedia();
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

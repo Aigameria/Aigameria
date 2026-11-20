@@ -5,6 +5,8 @@ import { GameNativeTournamentHub } from './components/spatial/GameNativeTourname
 import { GameSwitcherBar } from './components/spatial/GameSwitcherBar';
 import { GtaSocialWorld } from './components/spatial/GtaSocialWorld';
 import { LobbyBottomDock } from './components/spatial/LobbyBottomDock';
+import { AuthModal } from './components/common/AuthModal';
+import { subscribeToAuth, type AuthUserProfile } from './services/firebase';
 import {
   RealClipCoachRoom,
   type UploadedCoachMedia,
@@ -95,6 +97,16 @@ interface SelectedCoachGame {
 }
 
 export function App() {
+  const [currentUser, setCurrentUser] = useState<AuthUserProfile | null>(null);
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+
+  useEffect(() => {
+    const unsub = subscribeToAuth((user) => {
+      setCurrentUser(user);
+    });
+    return () => unsub();
+  }, []);
+
   const [activeRealm, setActiveRealm] = useState<RealmId>(() => {
     try {
       const saved = window.localStorage.getItem(STORAGE_REALM_KEY) as RealmId | null;
@@ -1057,6 +1069,8 @@ export function App() {
                 }}
                 onOpenSocialClub={() => setIsGtaSocialOpen(true)}
                 onOpenIdentityProfile={() => setIsIdentityProfileOpen(true)}
+                currentUser={currentUser}
+                onOpenAuthModal={() => setIsAuthModalOpen(true)}
               />
 
               <SkillSearchHeader
@@ -1104,6 +1118,15 @@ export function App() {
           </div>
         </>
       )}
+
+      {/* Global Firebase Auth Modal */}
+      <AuthModal
+        isOpen={isAuthModalOpen}
+        onClose={() => setIsAuthModalOpen(false)}
+        onSuccess={(user) => {
+          setCurrentUser(user);
+        }}
+      />
     </div>
   );
 }

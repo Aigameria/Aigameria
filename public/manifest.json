@@ -1,0 +1,25 @@
+{
+  "name": "AIGAMERIA — Spatial Gaming Operating System",
+  "short_name": "AIGAMERIA",
+  "description": "Cross-Game Spatial AI Ecosystem, 3D Hologram Legend Coach, Chaos Tournament Hub, and Prediction Arena.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090B0E",
+  "theme_color": "#090B0E",
+  "icons": [
+    {
+      "src": "/assets/aistudio/image_3992a6be.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/aistudio/image_8a76837b.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "entertainment", "sports"]
+}
