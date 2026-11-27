@@ -1,0 +1,580 @@
+{
+ "ps5_presets": [
+  {
+   "id": "ps5-parry",
+   "shortLabel": "1. Parry & Counter",
+   "sequence": {
+    "title": "DualSense Precision Parry & Counter Combo",
+    "duration_ms": 3800,
+    "events": [
+     {
+      "id": "ps5-p1-e1",
+      "target_mesh": "BTN_L1",
+      "label": "Perfect Guard (L1)",
+      "description": "Tap the left bumper on impact to deflect incoming strikes",
+      "start_ms": 280,
+      "end_ms": 880,
+      "tilt": {
+       "x": 0.08,
+       "y": -0.05,
+       "z": 0.1
+      },
+      "color": "#38bdf8"
+     },
+     {
+      "id": "ps5-p1-e2",
+      "target_mesh": "BTN_TRIANGLE",
+      "label": "Heavy Counter (Triangle)",
+      "description": "Follow immediately with a heavy punish while posture is broken",
+      "start_ms": 1120,
+      "end_ms": 1720,
+      "tilt": {
+       "x": 0.1,
+       "y": 0.06,
+       "z": -0.1
+      },
+      "color": "#34d399"
+     },
+     {
+      "id": "ps5-p1-e3",
+      "target_mesh": "BTN_CROSS",
+      "label": "Evade Cancel (Cross)",
+      "description": "Cancel recovery frames with a crisp spacing dodge",
+      "start_ms": 1960,
+      "end_ms": 2480,
+      "tilt": {
+       "x": -0.08,
+       "y": 0.05,
+       "z": -0.09
+      },
+      "color": "#60a5fa"
+     },
+     {
+      "id": "ps5-p1-e4",
+      "target_mesh": "BTN_R2",
+      "label": "Adaptive Trigger Finisher (R2)",
+      "description": "Pull full right trigger through resistance for the finishing shot",
+      "start_ms": 2780,
+      "end_ms": 3560,
+      "tilt": {
+       "x": 0.1,
+       "y": 0.06,
+       "z": -0.1
+      },
+      "color": "#f472b6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ps5-triggers",
+   "shortLabel": "2. L2 & R2 Triggers",
+   "sequence": {
+    "title": "Two-Stage Adaptive Trigger Aim & Burst (L2 + R2)",
+    "duration_ms": 4500,
+    "events": [
+     {
+      "id": "ps5-p2-e1",
+      "target_mesh": "BTN_L2",
+      "label": "Hold Aim Down Sights (L2)",
+      "description": "Maintain steady left trigger tension to lock onto target",
+      "start_ms": 300,
+      "end_ms": 2480,
+      "tilt": {
+       "x": 0.08,
+       "y": -0.04,
+       "z": 0.08
+      },
+      "color": "#38bdf8"
+     },
+     {
+      "id": "ps5-p2-e2",
+      "target_mesh": "BTN_R2",
+      "label": "Primary Trigger Burst (R2)",
+      "description": "Controlled first burst while holding left trigger lock",
+      "start_ms": 940,
+      "end_ms": 1480,
+      "tilt": {
+       "x": 0.1,
+       "y": 0.05,
+       "z": -0.08
+      },
+      "color": "#fb923c"
+     },
+     {
+      "id": "ps5-p2-e3",
+      "target_mesh": "BTN_R2",
+      "label": "Follow-Up Shot (R2)",
+      "description": "Second adaptive trigger pull before releasing aim",
+      "start_ms": 1780,
+      "end_ms": 2360,
+      "tilt": {
+       "x": 0.11,
+       "y": 0.05,
+       "z": -0.09
+      },
+      "color": "#f97316"
+     },
+     {
+      "id": "ps5-p2-e4",
+      "target_mesh": "BTN_SQUARE",
+      "label": "Tactical Reload (Square)",
+      "description": "Snap back to face cluster for an instant magazine swap",
+      "start_ms": 2780,
+      "end_ms": 3380,
+      "tilt": {
+       "x": 0.06,
+       "y": 0.05,
+       "z": -0.08
+      },
+      "color": "#ec4899"
+     },
+     {
+      "id": "ps5-p2-e5",
+      "target_mesh": "BTN_CROSS",
+      "label": "Reposition Vault (Cross)",
+      "description": "Exit firing lane with a quick directional jump",
+      "start_ms": 3640,
+      "end_ms": 4240,
+      "tilt": {
+       "x": -0.08,
+       "y": 0.04,
+       "z": -0.08
+      },
+      "color": "#60a5fa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ps5-showcase",
+   "shortLabel": "3. Full Combo",
+   "sequence": {
+    "title": "Full DualSense Choreography (D-Pad, Shoulders & Face)",
+    "duration_ms": 5200,
+    "events": [
+     {
+      "id": "ps5-p3-e1",
+      "target_mesh": "BTN_DPAD_UP",
+      "label": "Quick Gadget Select (D-Pad Up)",
+      "description": "Activate tactical buff from the left directional cluster",
+      "start_ms": 220,
+      "end_ms": 760,
+      "tilt": {
+       "x": 0.06,
+       "y": -0.06,
+       "z": 0.08
+      },
+      "color": "#a78bfa"
+     },
+     {
+      "id": "ps5-p3-e2",
+      "target_mesh": "BTN_L1",
+      "label": "Left Shoulder Brace (L1)",
+      "description": "Engage defensive bumper stance on the left shoulder",
+      "start_ms": 1020,
+      "end_ms": 1680,
+      "tilt": {
+       "x": 0.07,
+       "y": -0.05,
+       "z": 0.09
+      },
+      "color": "#38bdf8"
+     },
+     {
+      "id": "ps5-p3-e3",
+      "target_mesh": "BTN_L2",
+      "label": "Charge Left Trigger (L2)",
+      "description": "Pull rear left trigger simultaneously to prime ability",
+      "start_ms": 1200,
+      "end_ms": 1840,
+      "tilt": {
+       "x": 0.09,
+       "y": -0.05,
+       "z": 0.09
+      },
+      "color": "#22d3ee"
+     },
+     {
+      "id": "ps5-p3-e4",
+      "target_mesh": "BTN_R1",
+      "label": "Right Bumper Strike (R1)",
+      "description": "Transition smoothly to right shoulder attack",
+      "start_ms": 2120,
+      "end_ms": 2760,
+      "tilt": {
+       "x": 0.07,
+       "y": 0.05,
+       "z": -0.09
+      },
+      "color": "#f472b6"
+     },
+     {
+      "id": "ps5-p3-e5",
+      "target_mesh": "BTN_R2",
+      "label": "Full Trigger Release (R2)",
+      "description": "Unleash charged burst via the rear right adaptive trigger",
+      "start_ms": 2300,
+      "end_ms": 2940,
+      "tilt": {
+       "x": 0.09,
+       "y": 0.05,
+       "z": -0.09
+      },
+      "color": "#fb923c"
+     },
+     {
+      "id": "ps5-p3-e6",
+      "target_mesh": "BTN_SQUARE",
+      "label": "Light Chain 1 (Square)",
+      "description": "Initiate rapid face-button strike chain",
+      "start_ms": 3260,
+      "end_ms": 3680,
+      "tilt": {
+       "x": 0.06,
+       "y": 0.05,
+       "z": -0.08
+      },
+      "color": "#ec4899"
+     },
+     {
+      "id": "ps5-p3-e7",
+      "target_mesh": "BTN_TRIANGLE",
+      "label": "Heavy Chain 2 (Triangle)",
+      "description": "Escalate combo with an overhead launcher",
+      "start_ms": 3780,
+      "end_ms": 4240,
+      "tilt": {
+       "x": 0.08,
+       "y": 0.06,
+       "z": -0.09
+      },
+      "color": "#34d399"
+     },
+     {
+      "id": "ps5-p3-e8",
+      "target_mesh": "BTN_CIRCLE",
+      "label": "Spinning Finisher (Circle)",
+      "description": "Close the sequence with an evasive flourish",
+      "start_ms": 4340,
+      "end_ms": 4980,
+      "tilt": {
+       "x": -0.07,
+       "y": 0.07,
+       "z": -0.1
+      },
+      "color": "#ef4444"
+     }
+    ]
+   }
+  }
+ ],
+ "default_sequences": {
+  "ps5": {
+   "title": "DualSense Precision Parry & Counter Combo",
+   "duration_ms": 3800,
+   "events": [
+    {
+     "id": "ps5-p1-e1",
+     "target_mesh": "BTN_L1",
+     "label": "Perfect Guard (L1)",
+     "description": "Tap the left bumper on impact to deflect incoming strikes",
+     "start_ms": 280,
+     "end_ms": 880,
+     "tilt": {
+      "x": 0.08,
+      "y": -0.05,
+      "z": 0.1
+     },
+     "color": "#38bdf8"
+    },
+    {
+     "id": "ps5-p1-e2",
+     "target_mesh": "BTN_TRIANGLE",
+     "label": "Heavy Counter (Triangle)",
+     "description": "Follow immediately with a heavy punish while posture is broken",
+     "start_ms": 1120,
+     "end_ms": 1720,
+     "tilt": {
+      "x": 0.1,
+      "y": 0.06,
+      "z": -0.1
+     },
+     "color": "#34d399"
+    },
+    {
+     "id": "ps5-p1-e3",
+     "target_mesh": "BTN_CROSS",
+     "label": "Evade Cancel (Cross)",
+     "description": "Cancel recovery frames with a crisp spacing dodge",
+     "start_ms": 1960,
+     "end_ms": 2480,
+     "tilt": {
+      "x": -0.08,
+      "y": 0.05,
+      "z": -0.09
+     },
+     "color": "#60a5fa"
+    },
+    {
+     "id": "ps5-p1-e4",
+     "target_mesh": "BTN_R2",
+     "label": "Adaptive Trigger Finisher (R2)",
+     "description": "Pull full right trigger through resistance for the finishing shot",
+     "start_ms": 2780,
+     "end_ms": 3560,
+     "tilt": {
+      "x": 0.1,
+      "y": 0.06,
+      "z": -0.1
+     },
+     "color": "#f472b6"
+    }
+   ]
+  },
+  "xbox": {
+   "title": "Tactical Aim Lock & Weapon Swap on Xbox Series X",
+   "duration_ms": 3600,
+   "events": [
+    {
+     "id": "xb-e1",
+     "target_mesh": "BTN_LT",
+     "label": "Aim Down Sights (LT)",
+     "description": "Hold left trigger to stabilize mid-range reticle alignment",
+     "start_ms": 260,
+     "end_ms": 1320,
+     "tilt": {
+      "x": 0.1,
+      "y": -0.05,
+      "z": 0.09
+     },
+     "color": "#4ade80"
+    },
+    {
+     "id": "xb-e2",
+     "target_mesh": "BTN_RT",
+     "label": "Controlled Burst (RT)",
+     "description": "Feather the right trigger while tracking lateral movement",
+     "start_ms": 740,
+     "end_ms": 1420,
+     "tilt": {
+      "x": 0.12,
+      "y": 0.06,
+      "z": -0.09
+     },
+     "color": "#facc15"
+    },
+    {
+     "id": "xb-e3",
+     "target_mesh": "BTN_Y",
+     "label": "Quick Swap Sidearm (Y)",
+     "description": "Switch immediately to secondary weapon without reloading",
+     "start_ms": 1740,
+     "end_ms": 2360,
+     "tilt": {
+      "x": 0.08,
+      "y": 0.06,
+      "z": -0.1
+     },
+     "color": "#fbbf24"
+    },
+    {
+     "id": "xb-e4",
+     "target_mesh": "BTN_B",
+     "label": "Defensive Slide (B)",
+     "description": "Drop hitbox profile and break line of sight behind cover",
+     "start_ms": 2640,
+     "end_ms": 3320,
+     "tilt": {
+      "x": -0.1,
+      "y": 0.05,
+      "z": -0.11
+     },
+     "color": "#f87171"
+    }
+   ]
+  },
+  "pc": {
+   "title": "Synchronized PC Entry: Sprint, Scope, Precision Shot & Reload",
+   "duration_ms": 4200,
+   "events": [
+    {
+     "id": "pc-e1",
+     "target_mesh": "KEY_SHIFT",
+     "label": "Sprint Boost (Shift)",
+     "description": "Hold left Shift with pinky to accelerate into angle entry",
+     "start_ms": 180,
+     "end_ms": 1120,
+     "tilt": {
+      "x": 0.05,
+      "y": -0.04,
+      "z": 0.08
+     },
+     "color": "#a78bfa"
+    },
+    {
+     "id": "pc-e2",
+     "target_mesh": "KEY_W",
+     "label": "Forward Push (W)",
+     "description": "Maintain forward momentum while clearing the corner",
+     "start_ms": 320,
+     "end_ms": 1260,
+     "tilt": {
+      "x": 0.08,
+      "y": -0.03,
+      "z": 0.05
+     },
+     "color": "#38bdf8"
+    },
+    {
+     "id": "pc-e3",
+     "target_mesh": "BTN_RMB",
+     "label": "Scope Lock (Right Click)",
+     "description": "Snap ADS open on the mouse immediately upon counter-strafe",
+     "start_ms": 1380,
+     "end_ms": 2380,
+     "tilt": {
+      "x": 0.07,
+      "y": 0.05,
+      "z": -0.08
+     },
+     "color": "#22d3ee"
+    },
+    {
+     "id": "pc-e4",
+     "target_mesh": "BTN_LMB",
+     "label": "Precision Shot (Left Click)",
+     "description": "Crisp single-tap fire once crosshair settles on target",
+     "start_ms": 1760,
+     "end_ms": 2320,
+     "tilt": {
+      "x": 0.1,
+      "y": 0.06,
+      "z": -0.09
+     },
+     "color": "#fb923c"
+    },
+    {
+     "id": "pc-e5",
+     "target_mesh": "KEY_SPACE",
+     "label": "Tactical Jump (Space)",
+     "description": "Disengage off-angle quickly to dodge return fire",
+     "start_ms": 2560,
+     "end_ms": 3060,
+     "tilt": {
+      "x": -0.08,
+      "y": -0.02,
+      "z": 0.04
+     },
+     "color": "#34d399"
+    },
+    {
+     "id": "pc-e6",
+     "target_mesh": "BTN_SIDE_1",
+     "label": "Utility Throw (Mouse Side 1)",
+     "description": "Deploy utility with thumb without lifting fingers off WASD",
+     "start_ms": 3200,
+     "end_ms": 3680,
+     "tilt": {
+      "x": 0.05,
+      "y": 0.07,
+      "z": -0.1
+     },
+     "color": "#f472b6"
+    },
+    {
+     "id": "pc-e7",
+     "target_mesh": "KEY_R",
+     "label": "Cover Reload (R)",
+     "description": "Reset magazine cleanly behind hard cover",
+     "start_ms": 3760,
+     "end_ms": 4120,
+     "tilt": {
+      "x": 0.06,
+      "y": -0.03,
+      "z": 0.05
+     },
+     "color": "#facc15"
+    }
+   ]
+  },
+  "ipad": {
+   "title": "Multi-Touch Claw Choreography on iOS / iPad Pro",
+   "duration_ms": 3600,
+   "events": [
+    {
+     "id": "ip-e1",
+     "target_mesh": "TOUCH_MOVE",
+     "label": "Left Thumb Strafe",
+     "description": "Sweep the left virtual joystick for smooth lateral strafing",
+     "start_ms": 220,
+     "end_ms": 1220,
+     "tilt": {
+      "x": 0.06,
+      "y": -0.08,
+      "z": 0.1
+     },
+     "color": "#38bdf8",
+     "touch": {
+      "x": 0.22,
+      "y": 0.68
+     }
+    },
+    {
+     "id": "ip-e2",
+     "target_mesh": "TOUCH_AIM",
+     "label": "Camera Track Drag",
+     "description": "Micro-adjust aim zone in the upper-right quadrant",
+     "start_ms": 920,
+     "end_ms": 1740,
+     "tilt": {
+      "x": -0.07,
+      "y": 0.08,
+      "z": -0.08
+     },
+     "color": "#a78bfa",
+     "touch": {
+      "x": 0.72,
+      "y": 0.36
+     }
+    },
+    {
+     "id": "ip-e3",
+     "target_mesh": "TOUCH_FIRE",
+     "label": "Rapid Touch Fire",
+     "description": "Tap the lower-right fire trigger while maintaining target lock",
+     "start_ms": 1920,
+     "end_ms": 2680,
+     "tilt": {
+      "x": 0.08,
+      "y": 0.1,
+      "z": -0.11
+     },
+     "color": "#fb923c",
+     "touch": {
+      "x": 0.82,
+      "y": 0.66
+     }
+    },
+    {
+     "id": "ip-e4",
+     "target_mesh": "TOUCH_ULT",
+     "label": "Ultimate Activation",
+     "description": "Trigger center-bottom ultimate pad to unleash energy wave",
+     "start_ms": 2860,
+     "end_ms": 3440,
+     "tilt": {
+      "x": 0.1,
+      "y": 0,
+      "z": 0
+     },
+     "color": "#22d3ee",
+     "touch": {
+      "x": 0.5,
+      "y": 0.76
+     }
+    }
+   ]
+  }
+ }
+}

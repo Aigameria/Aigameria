@@ -1,0 +1,7 @@
+# AIGAMERIA Robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dist/
+
+Sitemap: https://aigameria.com/sitemap.xml

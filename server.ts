@@ -2,6 +2,8 @@ import 'dotenv/config';
 import express from 'express';
 import fs from 'fs';
 import path from 'path';
+import http from 'http';
+import https from 'https';
 import {
   runCoachSymbioteAgent,
   runHighCourtProsecutorAgent,
@@ -116,6 +118,27 @@ function resolveImageToBuffer(imageInput: string): { mimeType: string; buffer: B
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '12mb' }));
+
+  // AIGAMERIA FastAPI backend (:8090) — API-driven frontend data proxy
+  const aigameriaUpstream = process.env.AIGAMERIA_API_UPSTREAM || 'http://127.0.0.1:8090';
+  app.use('/api/v1', (req, res, next) => {
+    if (!/^\/(games|coach|media\/stream|media\/analyze|stage|gamepad|ava|training|menu|health)(\/|$)/.test(req.path)) {
+      return next();
+    }
+    const target = new URL(req.originalUrl, aigameriaUpstream);
+    const client = target.protocol === 'https:' ? https : http;
+    const proxyReq = client.request(
+      target,
+      { method: req.method, headers: { ...req.headers, host: target.host } },
+      (proxyRes) => {
+        proxyRes.headers['cache-control'] = 'no-store, no-cache, must-revalidate';
+        res.writeHead(proxyRes.statusCode || 502, proxyRes.headers);
+        proxyRes.pipe(res);
+      }
+    );
+    proxyReq.on('error', () => res.status(502).json({ error: 'aigameria-api unreachable' }));
+    req.pipe(proxyReq);
+  });
 
   // Fast health probe route
   app.get('/api/health', (_req, res) => {
