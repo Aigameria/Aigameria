@@ -294,3 +294,32 @@ SEED_COMBOS: list[dict[str, Any]] = [
         "timing_ms": 250,
     },
 ]
+
+# ---- Dynamic Expansion from Canonical Ingest Catalogs ----
+import json
+from pathlib import Path
+
+_INGEST_DIR = Path(__file__).resolve().parent.parent / "ingest"
+_TOPICS_FILE = _INGEST_DIR / "canonical_topics_catalog.json"
+_COMBOS_FILE = _INGEST_DIR / "canonical_combos_catalog.json"
+
+if _TOPICS_FILE.exists():
+    try:
+        _extra_topics = json.loads(_TOPICS_FILE.read_text(encoding="utf-8"))
+        _existing_topic_keys = {f"{t['game_id']}::{t['topic_id']}" for t in SEED_TOPICS}
+        for _et in _extra_topics:
+            if f"{_et['game_id']}::{_et['topic_id']}" not in _existing_topic_keys:
+                SEED_TOPICS.append(_et)
+    except Exception:
+        pass
+
+if _COMBOS_FILE.exists():
+    try:
+        _extra_combos = json.loads(_COMBOS_FILE.read_text(encoding="utf-8"))
+        _existing_combo_keys = {f"{c['game_id']}::{c['skill_id']}" for c in SEED_COMBOS}
+        for _ec in _extra_combos:
+            if f"{_ec['game_id']}::{_ec['skill_id']}" not in _existing_combo_keys:
+                SEED_COMBOS.append(_ec)
+    except Exception:
+        pass
+

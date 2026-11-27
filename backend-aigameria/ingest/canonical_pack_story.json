@@ -1,0 +1,987 @@
+[
+  {
+    "game_id": "elden-ring",
+    "layer": "controls",
+    "title": "Parry Timing Windows and Guard Counters",
+    "body": "Parry small shields (Buckler) have the earliest active frames (frames 4-10). Press L2 as the enemy hand begins forward swinging. Guard Counters: Press R2 immediately after blocking an attack with a 100% physical shield.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "tactics",
+    "title": "Stance Break Poise Damage Multipliers",
+    "body": "Heavy jump attacks, charged R2s, and specific Ashes of War (Lion's Claw, Cragblade) deal massive stance poise damage (30-40 poise). Triggering a stance break allows a critical riposte.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "maps",
+    "title": "Sacred Tear and Golden Seed Early Route",
+    "body": "Sprint through Weeping Peninsula churches (Fourth Church, Church of Pilgrimage, Callu Baptismal Church) without fighting bosses to upgrade Flask healing potency to +4 within 20 minutes.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "glitch",
+    "title": "Zip Glitch and Physics Collision Clip",
+    "body": "Guarding while micro-tapping forward on specific framerates creates an accumulator overflow, teleporting player character miles forward across map gaps.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "qa",
+    "title": "What Vigor threshold is mandatory for late-game DLC zones?",
+    "body": "Soft caps for Vigor occur at 40 and 60. Leveling Vigor to 60 gives 1900 HP, which is necessary to survive combo hits from endgame and Shadow of the Erdtree bosses.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "puzzle",
+    "title": "Grand Lift of Dectus Medallion Halves",
+    "body": "Reconstruct the Dectus Medallion by retrieving the Left half from the chest at Fort Haight (East Limgrave) and the Right half from Fort Faroth (Dragonbarrow, Caelid). Raise medallion at lift base to access Altus Plateau.",
+    "chapter": "Limgrave and Caelid Fortresses",
+    "keywords": [
+      "dectus",
+      "lift",
+      "medallion",
+      "haight",
+      "faroth"
+    ],
+    "steps_en": [
+      "Travel to Fort Haight in East Limgrave and loot left half from tower chest",
+      "Ride through Caelid to Fort Faroth and sprint past bats to roof chest for right half",
+      "Stand on plinth at base of Grand Lift of Dectus and press interact to ascend"
+    ],
+    "buttons_en": [
+      "Interact: Triangle / Y / E"
+    ],
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "links",
+    "title": "Elden Ring Fextralife Wiki and Map",
+    "body": "Comprehensive item locations, NPC questlines, and interactive game maps.",
+    "url": "https://eldenring.wiki.fextralife.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "controls",
+    "title": "Air Dash and Double Jump Bunnyhop Chaining",
+    "body": "Equip Reinforced Tendons cyberware and unlock Air Dash perk in Reflexes tree. Input: Jump -> Air Dash -> Jump right as feet touch ground. Maintains 80mph travel speed through Night City.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "tactics",
+    "title": "Sandevistan vs Netrunner Quickhack Synergies",
+    "body": "Sandevistan (Apogee) slows time by 85% for crit katana/pistol builds. Netrunners pair Cyberware Malfunction with Short Circuit for massive burst stacks on bosses.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "maps",
+    "title": "Dogtown High-Tier Iconics and Air Drop Caches",
+    "body": "In Dogtown, watch for red smoke flares indicating supply crate drops. Eliminate Barghest guards to loot Tier 5++ weapons and permanent stat shards.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "glitch",
+    "title": "Infinite Carry Capacity Disassembly Trick",
+    "body": "Disassembling weapons into crafting components converts heavy inventory items into zero-weight crafting items, avoiding over-encumbrance while storing thousands of materials.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "qa",
+    "title": "How to unlock the secret Don't Fear the Reaper ending?",
+    "body": "During Chippin' In conversation at Johnny's grave, select: 'The Guy who saved my life' -> 'Nah, fucked that up too' -> 'What do you want from me?' -> 'As far as second chances go, this is your last'. Wait 5 minutes on the roof choice.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "puzzle",
+    "title": "Breach Protocol Buffer Solving Algorithm",
+    "body": "Align horizontal and vertical matrix rows to match target sequences (e.g. 55-BD-E9). Work backward from the final sequence target to find the starting entry point in the top row.",
+    "chapter": "Night City Access Points",
+    "keywords": [
+      "breach",
+      "protocol",
+      "buffer",
+      "matrix",
+      "quickhack"
+    ],
+    "steps_en": [
+      "Examine target hex sequence requirements on right pane",
+      "Identify intersection between top row and corresponding columns",
+      "Click matching hex codes within buffer capacity limit to solve all 3 sequences"
+    ],
+    "buttons_en": [
+      "Select: Cross / A / Left Click"
+    ],
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "links",
+    "title": "Cyberpunk 2077 Official Build Planner",
+    "body": "Official perk trees, relic attribute simulators, and patch notes from CD PROJEKT RED.",
+    "url": "https://www.cyberpunk.net/en/build-planner",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "controls",
+    "title": "Dead Eye Manual Tagging and Core Management",
+    "body": "Reach Dead Eye Level 4 to manually paint target tags with R1/RB. Always consume Big Game Meat seasoned with Thyme, Mint, or Oregano to fortify Dead Eye, Health, and Stamina cores to gold.",
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "tactics",
+    "title": "Clean Hunting Pelts and Weapon Requirements",
+    "body": "Use Bow with Small Game Arrows for rodents/snakes; Varmint Rifle for rabbits/beavers; Bolt Action Rifle or Springfield with headshots for deer, wolves, and bears to preserve 3-star perfect pelts.",
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "maps",
+    "title": "Legendary Animal Spawns and Trapper Outposts",
+    "body": "Track clues (droppings, fur, blood) using Eagle Eye (L3 + R3) inside Legendary territories. Bring pristine pelts to the Trapper near Saint Denis or West Elizabeth to craft unique gear.",
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "glitch",
+    "title": "Limpany Gold Bar Infinite Respawn Glitch",
+    "body": "Inspect the sheriff office lockbox in burned town Limpany. Grabbing gold bar and saving during pickup animation causes bar to respawn on reload.",
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "qa",
+    "title": "Where can you find the best free wild Arabian horse?",
+    "body": "The White Arabian spawns on the western shore of Lake Isabella in the snowy Ambarino mountains. Approach slowly while calming with Square/X, mount, and break the horse.",
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "puzzle",
+    "title": "Strange Statues Cave Riddle Solution",
+    "body": "Inside the cave near Window Rock, count the fingers on each of the 7 statues. Press the buttons on statues with prime-number fingers (2, 3, 5, 7 fingers) to open the center plinth containing 3 gold bars ($1500).",
+    "chapter": "Ambarino Window Rock Caverns",
+    "keywords": [
+      "statues",
+      "fingers",
+      "buttons",
+      "cave",
+      "gold"
+    ],
+    "steps_en": [
+      "Locate the hidden cave entrance north of Mysterious Hill house",
+      "Inspect the seven statues and count fingers (one statue has an arm on the floor)",
+      "Push buttons behind statues with 2, 3, 5, and 7 fingers only",
+      "Collect 3 gold bars from opened central pedestal"
+    ],
+    "buttons_en": [
+      "Interact: Square / X / E"
+    ],
+    "url": "https://rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "red-dead",
+    "layer": "links",
+    "title": "Red Dead Companion and Interactive Map",
+    "body": "Official Rockstar companion app data, dinosaur bone coordinates, and rock carving locations.",
+    "url": "https://www.rockstargames.com/reddeadredemption2",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "controls",
+    "title": "Special Ability Usage (Franklin, Michael, Trevor)",
+    "body": "Click L3 + R3 to activate character abilities: Franklin slows time while driving for sharp 100mph turns; Michael enters slow-motion bullet time; Trevor takes 50% reduced damage while dealing double.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "tactics",
+    "title": "Stock Market Lester Assassination Mission Guide",
+    "body": "Save Lester Assassination missions until after the Final Heist ($30M per character). Invest team funds into targeted stocks (Betta Pharmaceuticals, Debonaire, Fruit) before and after missions to reach $2.1B max cash.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "maps",
+    "title": "Military Base Fort Zancudo Jet Infiltration",
+    "body": "Approach Fort Zancudo from the northern mountain cliff in a fast sports car, leap over perimeter fence, sprint to open hangar, jump into P-996 Lazer jet, and fly low across ocean to evade homing missiles.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "glitch",
+    "title": "Character Switch Wanted Level Reset",
+    "body": "In Story Mode, when pursued by 5-star police, switch to an alternate character briefly, then switch back to clear police line of sight immediately.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "qa",
+    "title": "Which crew members provide the best value on heists?",
+    "body": "Select cheap crew members who gain stats without asking for higher cuts (e.g. Rickie Lukens hacker for 4%, Packie McReary gunman for 8%). Maximizes final payout.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "links",
+    "title": "Grand Theft Auto V Official Guide",
+    "body": "Rockstar Games official guide, Social Club leaderboards, and GTA Online patch logs.",
+    "url": "https://www.rockstargames.com/gta-v",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "controls",
+    "title": "Elemental Burst I-Frame Dodging and Animation Cancels",
+    "body": "Triggering Elemental Bursts (Q) gives complete invulnerability (i-frames) for 1-2 seconds, negating lethal boss attacks. Dash-canceling (Right Click / Shift) after normal attack combos resets attack strings.",
+    "url": "https://genshin.hoyoverse.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "tactics",
+    "title": "Elemental Reactions: Vaporize, Melt, Hyperbloom",
+    "body": "Apply Hydro and Dendro to produce Dendro Cores, then hit with Electro to trigger Hyperbloom (deals massive AoE damage scaling purely with Electro trigger's Elemental Mastery).",
+    "url": "https://genshin.hoyoverse.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "maps",
+    "title": "Spiral Abyss Floor 12 Chamber Positioning",
+    "body": "Group spread-out enemies using Anemo crowd control (Kazuha / Venti). Position yourself near room edges so ranged enemies naturally walk into your AoE burst fields.",
+    "url": "https://genshin.hoyoverse.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "qa",
+    "title": "What is the pity system count for character banners?",
+    "body": "Hard pity is at 90 wishes (soft pity begins at wish 74 with escalating 5-star rates). If the first 5-star is not the featured character, the next 5-star is 100% guaranteed featured.",
+    "url": "https://genshin.hoyoverse.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "puzzle",
+    "title": "Inazuma Cube Relay Puzzle Alignment",
+    "body": "Hit rotating mechanical cubes with normal attacks. Each hit rotates the targeted cube and adjacent linked cubes. Align all glowing petals on all cubes to face the same cardinal direction.",
+    "chapter": "Inazuma Island Mechanisms",
+    "keywords": [
+      "cube",
+      "relay",
+      "inazuma",
+      "petals",
+      "mechanism"
+    ],
+    "steps_en": [
+      "Observe which cubes rotate together when struck",
+      "Hit the outer unlinked cubes until their petal counts match",
+      "Hit central master cube to sync all faces simultaneously"
+    ],
+    "buttons_en": [
+      "Attack: Left Click / Circle / B"
+    ],
+    "url": "https://genshin.hoyoverse.com",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "genshin",
+    "layer": "links",
+    "title": "Genshin Impact Official Teyvat Interactive Map",
+    "body": "Official Hoyoverse interactive map with chest locations, Oculus coordinates, and material respawns.",
+    "url": "https://act.hoyolab.com/ys/app/interactive-map",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "controls",
+    "title": "Leviathan Axe Recall Stun and Combo Chaining",
+    "body": "Throw Leviathan Axe with L2 + R2 to freeze distant enemies. Fight bare-handed with R1 combos to rapidly fill enemy Stun meters, then press Triangle to recall axe through the target for back damage.",
+    "url": "https://playstation.com/games/god-of-war",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "tactics",
+    "title": "Valkyrie Sigrun Attack Counter Patterns",
+    "body": "When Sigrun jumps into the air to blind the arena, turn Kratos around instantly using Quick Turn (Down on D-Pad). When she flies with staff aloft, throw axe immediately to stagger her out of the attack.",
+    "url": "https://playstation.com/games/god-of-war",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "maps",
+    "title": "Niflheim Mist Realm Maze Farming Route",
+    "body": "Move in a continuous clockwise circle through Ivaldi's Workshop. Open every chest in perimeter rooms before returning to center to accumulate Anchor of Fog items.",
+    "url": "https://playstation.com/games/god-of-war",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "puzzle",
+    "title": "Nornir Rune Seal Chest Unlock Guide",
+    "body": "Locate 3 rune seals matching symbols on locked Nornir chest. Ring spinning bells quickly before timer resets, or shatter hidden rune jars with axe throws to earn Idunn Apples and Blood Mead Horns.",
+    "chapter": "Midgard Realm Exploration",
+    "keywords": [
+      "nornir",
+      "chest",
+      "runes",
+      "bells",
+      "idunn"
+    ],
+    "steps_en": [
+      "Find the golden Nornir chest and note its 3 rune letters (e.g. C, R, N)",
+      "Locate the 3 corresponding rune stones in surrounding cliff faces or bell posts",
+      "Hit or strike all three within the timed reset limit to open chest"
+    ],
+    "buttons_en": [
+      "Axe Throw: L2 + R1/R2",
+      "Axe Recall: Triangle"
+    ],
+    "url": "https://playstation.com/games/god-of-war",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "qa",
+    "title": "Which armor set offers highest cooldown and strength in endgame?",
+    "body": "The Valkyrie Armor Set (looted from defeating Valkyries) provides elite stats across Strength, Defense, Runic, and massive Cooldown reduction for runic attacks.",
+    "url": "https://playstation.com/games/god-of-war",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "god-of-war",
+    "layer": "links",
+    "title": "God of War Official PlayStation Guide",
+    "body": "PlayStation official trophy guide, runic ability lists, and Valkyrie strategies.",
+    "url": "https://www.playstation.com",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "controls",
+    "title": "Grapple Hook Aerial Takedowns and Blind Fire",
+    "body": "Press L1 at grapple anchor points to swing. While swinging over guards, press Square when crosshair highlights red to execute an instant aerial knockout. Use R2 without L2 for blind-fire from cover.",
+    "url": "https://playstation.com/games/uncharted-4-a-thiefs-end",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "tactics",
+    "title": "Crushing Difficulty Stealth Routes and Markings",
+    "body": "On Crushing difficulty, enemies spot Nathan quickly. Hide in tall grass, tag guards using L2 + L3, and eliminate patrols on perimeter flanks before advancing.",
+    "url": "https://playstation.com/games/uncharted-4-a-thiefs-end",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "puzzle",
+    "title": "Cathedral Orion Constellation Beam Puzzle",
+    "body": "In Chapter 8, rotate light dials behind church wall so light beams project onto corresponding star markings on wall to form the Orion constellation.",
+    "chapter": "Chapter 8 - The Grave of Henry Avery",
+    "keywords": [
+      "crosses",
+      "orion",
+      "beams",
+      "cathedral",
+      "avery"
+    ],
+    "steps_en": [
+      "Examine front three crosses, then ask Sam to light rear lamp",
+      "Manipulate light controls behind wall with analog sticks",
+      "Aim Dismas, Jesus, and Getas beams at wall stars to complete Orion pattern"
+    ],
+    "buttons_en": [
+      "Interact: Triangle",
+      "Rotate: Left/Right Stick"
+    ],
+    "url": "https://playstation.com/games/uncharted-4-a-thiefs-end",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "puzzle",
+    "title": "Founders Wheel Alignment Mechanism",
+    "body": "In Chapter 11, line up geometric symbols on rotating pirate founder panels to match the pirate sketches in Nathan Drake's journal.",
+    "chapter": "Chapter 11 - Hidden in Plain Sight",
+    "keywords": [
+      "founders",
+      "wheel",
+      "symbols",
+      "journal",
+      "clocktower"
+    ],
+    "steps_en": [
+      "Open Drake's journal (Touchpad) to view founder symbol sketches",
+      "Rotate inner and outer dials so symbols align with journal lines",
+      "Lock in each founder portrait in sequence"
+    ],
+    "buttons_en": [
+      "Journal: Touchpad",
+      "Rotate: Left Stick"
+    ],
+    "url": "https://playstation.com/games/uncharted-4-a-thiefs-end",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "qa",
+    "title": "How many treasures and journal entries exist in Uncharted 4?",
+    "body": "There are 109 collectible treasures, 25 journal entries, 23 journal notes, and 36 optional conversations across all chapters.",
+    "url": "https://playstation.com/games/uncharted-4-a-thiefs-end",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "uncharted-4",
+    "layer": "links",
+    "title": "Uncharted 4 Official Naughty Dog Archive",
+    "body": "Naughty Dog official production archives, patch history, and speedrun notes.",
+    "url": "https://www.naughtydog.com",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "controls",
+    "title": "Dodge Mechanics and Prone Grass Infiltration",
+    "body": "Tap L1 right as an enemy melee strike swings to perform a flawless evade, opening a 2-second stagger window. Hold Circle to drop into full prone in tall grass to break enemy line of sight.",
+    "url": "https://playstation.com/games/the-last-of-us-part-ii",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "tactics",
+    "title": "Clicker Stealth and Brick/Bottle Distractions",
+    "body": "Clickers are blind but possess lethal echolocation. Crouch-walk at minimum stick tilt; throw bricks to cluster infected together, then eliminate with Molotov cocktails or shotgun blasts.",
+    "url": "https://playstation.com/games/the-last-of-us-part-ii",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "maps",
+    "title": "Seattle Day 1 Downtown Exploration Hub",
+    "body": "Use the map to visit the Courthouse, Bank of Downtown (looting Shotgun from vault), and Music Store to gather weapon parts and supplements early.",
+    "url": "https://playstation.com/games/the-last-of-us-part-ii",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "puzzle",
+    "title": "Safe Combination Audio Clues and Notes",
+    "body": "Safe combinations are hidden in nearby environmental notes, calendars, or audio tumblers. Listening closely to dial rotations reveals a louder click sound at the correct number.",
+    "chapter": "Seattle Safes and Vaults",
+    "keywords": [
+      "safe",
+      "combination",
+      "code",
+      "dial",
+      "vault"
+    ],
+    "steps_en": [
+      "Locate environmental note with clue (e.g. wedding date or apartment number)",
+      "Approach safe and turn tumbler dial",
+      "Listen for distinct metallic click or input verified 3-digit combination"
+    ],
+    "buttons_en": [
+      "Interact: Triangle",
+      "Turn Dial: D-Pad / Stick"
+    ],
+    "url": "https://playstation.com/games/the-last-of-us-part-ii",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "qa",
+    "title": "What player upgrades should you unlock first on Grounded difficulty?",
+    "body": "Prioritize Endure (survive lethal hits with 1 HP), Craft Silencers, and Listen Mode Movement Speed (when listen mode is available).",
+    "url": "https://playstation.com/games/the-last-of-us-part-ii",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "layer": "links",
+    "title": "The Last of Us Part II Official Guide",
+    "body": "Official Naughty Dog collectible trackers, Grounded mode walkthroughs, and accessibility settings.",
+    "url": "https://www.naughtydog.com",
+    "genre": "story",
+    "platforms": [
+      "ps5",
+      "ps4",
+      "pc"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "controls",
+    "title": "Combat Knife Parry and Melee Kick Follow-Ups",
+    "body": "Tap L1 the instant an enemy weapon swing or thrown axe approaches to perform a knife parry. Shooting enemy knees staggers them into prompt-based Roundhouse or Suplex kicks (Square/X).",
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "tactics",
+    "title": "Attache Case Inventory Space Management",
+    "body": "Organize weapons, ammo boxes, and herbs horizontally/vertically. Combine Green + Red + Yellow herbs for maximum health boost and full healing. Sell completed treasures with matching gemstone colors.",
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "maps",
+    "title": "Village Center and Castle Catapult Navigation",
+    "body": "In the opening Village fight, barricade the two-story house, push cabinet in front of window, grab W-870 Shotgun from upstairs wall, and survive until church bells toll.",
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "puzzle",
+    "title": "Church Stained Glass Dial Puzzle",
+    "body": "Rotate the three colored stained glass dials (Red, Green, Blue) so colored shards fit seamlessly around the central Los Illuminados insignia without overlap.",
+    "chapter": "Chapter 4 - The Church",
+    "keywords": [
+      "stained glass",
+      "church",
+      "dials",
+      "colors",
+      "insignia"
+    ],
+    "steps_en": [
+      "Pick up missing blue dial from church hallway shelf",
+      "Insert dial into altar console alongside red and green dials",
+      "Rotate each color dial until pattern locks into the central emblem"
+    ],
+    "buttons_en": [
+      "Rotate: Left Stick",
+      "Switch Dial: D-Pad"
+    ],
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "qa",
+    "title": "How to defeat the Garrador without taking damage?",
+    "body": "Garradors are blind and rely entirely on sound. Walk slowly, throw bells or shoot distant walls with silenced weapons to make noise, then shoot the exposed Plaga parasite on their back with a high-powered rifle.",
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "links",
+    "title": "Resident Evil 4 Official Capcom Guide",
+    "body": "Official Capcom patch details, Professional S+ rank requirements, and merchant spinels guide.",
+    "url": "https://www.residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "controls",
+    "title": "Parkour Up/Down Flow and Leap of Faith",
+    "body": "Hold Parkour High Profile button (RT / R2) while moving toward ledges. Press Jump to ascend vertical grips or Drop to descend safely without fall damage. Synchronize at high viewpoints and Leap of Faith into haystacks.",
+    "url": "https://ubisoft.com/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "tactics",
+    "title": "Social Stealth Blending and Whistle Lures",
+    "body": "Blend with groups of monks or civilians in crowded plazas to bypass guarded gates. Crouch behind low walls and press Whistle to lure solitary guards into hidden blade assassinations.",
+    "url": "https://ubisoft.com/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "maps",
+    "title": "Viewpoint Synchronization and Fast Travel Nodes",
+    "body": "Climb high towers marked with eagle emblems to synchronize map sectors. This reveals all local side contracts, bureau locations, and fast-travel points across historical cities.",
+    "url": "https://ubisoft.com/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "puzzle",
+    "title": "Isu Ancient Vault Door Mechanisms",
+    "body": "Solve optical light beam alignments or astronomical stone wheels inside First Civilization Isu temples to unlock Pieces of Eden and precursor lore recordings.",
+    "chapter": "Precursor Vaults and Crypts",
+    "keywords": [
+      "isu",
+      "vault",
+      "precursor",
+      "light",
+      "temple"
+    ],
+    "steps_en": [
+      "Locate energy light emitters in temple chamber",
+      "Rotate mirrored pillars to redirect light beams toward receiver sockets",
+      "Interact with unlocked central pedestal to collect ancient relics"
+    ],
+    "buttons_en": [
+      "Interact: Triangle / Y / E"
+    ],
+    "url": "https://ubisoft.com/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "qa",
+    "title": "What tools are most effective for clearing fortress captains?",
+    "body": "Smoke Bombs provide an instant 5-second cloud allowing 2-3 guaranteed assassinations, while Sleep Darts neutralize lookout snipers from range without triggering base alarms.",
+    "url": "https://ubisoft.com/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "assassins-creed",
+    "layer": "links",
+    "title": "Assassin's Creed Official Ubisoft Hub",
+    "body": "Official franchise lore archives, patch notes, and Animus synchronization data.",
+    "url": "https://www.ubisoft.com/en-us/game/assassins-creed",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  }
+]

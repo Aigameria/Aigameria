@@ -1,0 +1,464 @@
+[
+  {
+    "game_id": "cs2",
+    "skill_id": "counter-strafe-burst",
+    "steps_en": [
+      "Release D",
+      "Tap A",
+      "Fire 3-bullet burst"
+    ],
+    "steps_fa": [
+      "رها کردن D",
+      "تپ A",
+      "شلیک ۳ گلوله‌ای"
+    ],
+    "timing_ms": 180
+  },
+  {
+    "game_id": "valorant",
+    "skill_id": "jett-dash-glide",
+    "steps_en": [
+      "Jump (Space)",
+      "Tailwind Dash (E)",
+      "Hold Drift (Space)"
+    ],
+    "steps_fa": [
+      "پرش",
+      "دش سریع",
+      "نگه‌داشتن پرواز"
+    ],
+    "timing_ms": 220
+  },
+  {
+    "game_id": "warzone",
+    "skill_id": "slide-cancel-reset",
+    "steps_en": [
+      "Crouch (Slide)",
+      "Crouch (Cancel)",
+      "Jump (Reset Sprint)"
+    ],
+    "steps_fa": [
+      "نشستن (اسلاید)",
+      "نشستن (کنسل)",
+      "پرش (ریست دویدن)"
+    ],
+    "timing_ms": 200
+  },
+  {
+    "game_id": "cod",
+    "skill_id": "dropshot-spray",
+    "steps_en": [
+      "Aim Down Sight (L2)",
+      "Hold Prone (R3)",
+      "Fire (R2)"
+    ],
+    "steps_fa": [
+      "نشانه‌گیری (L2)",
+      "نگه‌داشتن درازکش (R3)",
+      "شلیک (R2)"
+    ],
+    "timing_ms": 210
+  },
+  {
+    "game_id": "cod-mobile",
+    "skill_id": "slide-jump-peek",
+    "steps_en": [
+      "Slide Swipe",
+      "Jump Tap",
+      "ADS Drag"
+    ],
+    "steps_fa": [
+      "اسلاید لمسی",
+      "تپ پرش",
+      "نشانه‌گیری"
+    ],
+    "timing_ms": 230
+  },
+  {
+    "game_id": "wz-mobile",
+    "skill_id": "gyro-recoil-pull",
+    "steps_en": [
+      "Tap Fire",
+      "Tilt Device Down 15deg",
+      "Strafe Left"
+    ],
+    "steps_fa": [
+      "تپ شلیک",
+      "شیب ۱۵ درجه به پایین",
+      "حرکت به چپ"
+    ],
+    "timing_ms": 250
+  },
+  {
+    "game_id": "pubg",
+    "skill_id": "crouch-spray-beryl",
+    "steps_en": [
+      "Crouch (C)",
+      "ADS (Right Click)",
+      "Pull Down Mouse 15cm"
+    ],
+    "steps_fa": [
+      "نشستن (C)",
+      "نشانه‌گیری راست‌کلیک",
+      "پایین کشیدن موس"
+    ],
+    "timing_ms": 240
+  },
+  {
+    "game_id": "pubg-mobile",
+    "skill_id": "jiggle-hipfire",
+    "steps_en": [
+      "Rapid Left-Right Joystick",
+      "Hold Fire Button",
+      "Tilt Gyro Down"
+    ],
+    "steps_fa": [
+      "حرکت سریع چپ و راست",
+      "نگه‌داشتن شلیک",
+      "کج کردن ژیروسکوپ"
+    ],
+    "timing_ms": 220
+  },
+  {
+    "game_id": "apex",
+    "skill_id": "superglide-launch",
+    "steps_en": [
+      "Mantle Edge",
+      "Jump + Crouch simultaneously",
+      "Air Strafe D"
+    ],
+    "steps_fa": [
+      "بالا رفتن از لبه",
+      "پرش و نشستن همزمان",
+      "استراف هوایی"
+    ],
+    "timing_ms": 160
+  },
+  {
+    "game_id": "fortnite",
+    "skill_id": "mongraal-classic",
+    "steps_en": [
+      "Claim Wall",
+      "Edit Window",
+      "Place Cone inside box",
+      "Pump Shotgun"
+    ],
+    "steps_fa": [
+      "گرفتن دیوار",
+      "ادیت پنجره",
+      "کاشت هرم داخل باکس",
+      "شلیک شات‌گان"
+    ],
+    "timing_ms": 280
+  },
+  {
+    "game_id": "free-fire",
+    "skill_id": "drag-gloo-combo",
+    "steps_en": [
+      "Swipe Fire Upward",
+      "Tap Gloo Wall",
+      "Tap Crouch",
+      "Deploy Wall"
+    ],
+    "steps_fa": [
+      "کشیدن شلیک به بالا",
+      "تپ دیوار گلو",
+      "تپ نشستن",
+      "کاشت دیوار"
+    ],
+    "timing_ms": 190
+  },
+  {
+    "game_id": "fc27",
+    "skill_id": "trivela-far-post",
+    "steps_en": [
+      "Hold L2/LT",
+      "Angle Left Stick 45deg",
+      "Shoot 3 bars",
+      "Time Green"
+    ],
+    "steps_fa": [
+      "نگه‌داشتن L2",
+      "زاویه ۴۵ درجه استیک",
+      "شلیک ۳ خط",
+      "تایم گرین"
+    ],
+    "timing_ms": 250
+  },
+  {
+    "game_id": "efootball",
+    "skill_id": "stunning-knuckle",
+    "steps_en": [
+      "Right Trigger (Sprint)",
+      "Charge Shoot 75%",
+      "Release directional stick"
+    ],
+    "steps_fa": [
+      "نگه‌داشتن اسپرینت",
+      "شارژ ۷۵٪ شوت",
+      "رها کردن استیک جهت"
+    ],
+    "timing_ms": 260
+  },
+  {
+    "game_id": "fifa",
+    "skill_id": "low-driven-finish",
+    "steps_en": [
+      "Power Shot (Square)",
+      "Tap L1 + R1 bumpers",
+      "Aim Bottom Corner"
+    ],
+    "steps_fa": [
+      "قدرت شوت (مربع)",
+      "تپ L1 + R1 همزمان",
+      "نشانه‌گیری گوشه پایین"
+    ],
+    "timing_ms": 240
+  },
+  {
+    "game_id": "nba2k",
+    "skill_id": "momentum-crossover",
+    "steps_en": [
+      "Hold R2/RT",
+      "Flick Right Stick to off-hand",
+      "Burst forward with Left Stick"
+    ],
+    "steps_fa": [
+      "نگه‌داشتن R2",
+      "فلیک استیک به دست دیگر",
+      "فرار به جلو با استیک چپ"
+    ],
+    "timing_ms": 210
+  },
+  {
+    "game_id": "rocket-league",
+    "skill_id": "half-flip-recovery",
+    "steps_en": [
+      "Backflip (Down + Double Jump)",
+      "Push Stick Up (Cancel)",
+      "Hold Air Roll Left"
+    ],
+    "steps_fa": [
+      "بک‌فلیپ",
+      "هل دادن استیک به بالا",
+      "نگه‌داشتن ایر رول"
+    ],
+    "timing_ms": 190
+  },
+  {
+    "game_id": "dota2",
+    "skill_id": "manta-projectile-dodge",
+    "steps_en": [
+      "Track incoming projectile",
+      "Activate Manta Style (0.1s window)",
+      "A-Click target"
+    ],
+    "steps_fa": [
+      "ردگیری پرتابه حریف",
+      "فعال‌سازی مانتا استایل",
+      "حمله به حریف"
+    ],
+    "timing_ms": 170
+  },
+  {
+    "game_id": "lol",
+    "skill_id": "flash-charm-buffer",
+    "steps_en": [
+      "Cast Charm (E)",
+      "Flash during windup",
+      "Auto Attack + Ignite"
+    ],
+    "steps_fa": [
+      "زدن ابیلیتی چارم",
+      "فلش زدن در حین انیمیشن",
+      "شلیک خودکار و اگنایت"
+    ],
+    "timing_ms": 180
+  },
+  {
+    "game_id": "mlbb",
+    "skill_id": "flicker-kick-turret",
+    "steps_en": [
+      "Ultimate Kick",
+      "Instant Flicker toward turret",
+      "Basic Attack combo"
+    ],
+    "steps_fa": [
+      "زدن التیمیت کیک",
+      "فلیکر فوری به سمت تاور",
+      "اتک‌های بیسیک"
+    ],
+    "timing_ms": 200
+  },
+  {
+    "game_id": "starcraft",
+    "skill_id": "rapidfire-bile-snipe",
+    "steps_en": [
+      "Select Spellcasters",
+      "Hold Rapid-Fire Keybind",
+      "Sweep Cursor across target army"
+    ],
+    "steps_fa": [
+      "انتخاب اسپل‌کسترها",
+      "نگه‌داشتن کلید رپیدفایر",
+      "چرخش موس روی ارتش حریف"
+    ],
+    "timing_ms": 150
+  },
+  {
+    "game_id": "elden-ring",
+    "skill_id": "buckler-parry-riposte",
+    "steps_en": [
+      "Wait for enemy swing arc",
+      "Press L2 (Parry)",
+      "Press R1 at stance-broken target"
+    ],
+    "steps_fa": [
+      "صبر برای شروع حرکت ضربه",
+      "زدن L2 (پری)",
+      "زدن R1 برای ضربه بحرانی"
+    ],
+    "timing_ms": 190
+  },
+  {
+    "game_id": "cyberpunk",
+    "skill_id": "sandevistan-katana-leap",
+    "steps_en": [
+      "Activate Sandevistan (E)",
+      "Air Dash forward",
+      "Heavy Katana Slash (Hold R2)"
+    ],
+    "steps_fa": [
+      "فعال‌سازی ساندویستان",
+      "ایردش به جلو",
+      "برش سنگین کاتانا"
+    ],
+    "timing_ms": 210
+  },
+  {
+    "game_id": "red-dead",
+    "skill_id": "deadeye-draw-triple-tag",
+    "steps_en": [
+      "Hold L2 (Draw)",
+      "Click R3 (Dead Eye)",
+      "Tag R1 on heads",
+      "Fire R2"
+    ],
+    "steps_fa": [
+      "کشیدن اسلحه با L2",
+      "ورود به ددآی با R3",
+      "تگ سرها با R1",
+      "شلیک با R2"
+    ],
+    "timing_ms": 250
+  },
+  {
+    "game_id": "gta-v",
+    "skill_id": "franklin-180-drift",
+    "steps_en": [
+      "Accelerate to top speed",
+      "Click L3 + R3 (Slow Time)",
+      "Pull Handbrake + Turn",
+      "Release Ability"
+    ],
+    "steps_fa": [
+      "سرعت حداکثر",
+      "فعال‌سازی توانایی با L3+R3",
+      "دستی کشیدن و چرخش",
+      "خروج از توانایی"
+    ],
+    "timing_ms": 230
+  },
+  {
+    "game_id": "genshin",
+    "skill_id": "burst-iframe-dodge",
+    "steps_en": [
+      "Wait for lethal boss shockwave",
+      "Cast Burst (Q)",
+      "Dash cancel into normal string"
+    ],
+    "steps_fa": [
+      "صبر برای ضربه مرگبار باس",
+      "زدن التیمیت (Q)",
+      "کنسل دش به اتک معمولی"
+    ],
+    "timing_ms": 220
+  },
+  {
+    "game_id": "god-of-war",
+    "skill_id": "axe-recall-heavy-cleave",
+    "steps_en": [
+      "Throw Axe (L2 + R2)",
+      "Bare-hand R1 stun combo",
+      "Recall Axe (Triangle) through enemy back"
+    ],
+    "steps_fa": [
+      "پرتاب تبر",
+      "اتک مشت برای گیجی",
+      "بازخوانی تبر (مثلث) از پشت حریف"
+    ],
+    "timing_ms": 240
+  },
+  {
+    "game_id": "uncharted-4",
+    "skill_id": "grapple-aerial-strike",
+    "steps_en": [
+      "Grapple Jump (L1)",
+      "Swing toward guard",
+      "Press Square at red indicator"
+    ],
+    "steps_fa": [
+      "پرش با طناب L1",
+      "تاب خوردن به سمت نگهبان",
+      "زدن مربع با قرمز شدن نشانگر"
+    ],
+    "timing_ms": 210
+  },
+  {
+    "game_id": "the-last-of-us-2",
+    "skill_id": "evade-counter-strike",
+    "steps_en": [
+      "Dodge attack (L1)",
+      "Step forward",
+      "Melee counter (Square)",
+      "Fire Shotgun (R2)"
+    ],
+    "steps_fa": [
+      "جاخالی با L1",
+      "یک گام به جلو",
+      "ضدحمله با مربع",
+      "شلیک شات‌گان با R2"
+    ],
+    "timing_ms": 200
+  },
+  {
+    "game_id": "resident-evil-4",
+    "skill_id": "knife-parry-roundhouse",
+    "steps_en": [
+      "Parry strike (Tap L1)",
+      "Shoot knee (R2)",
+      "Prompt Melee Kick (Square)"
+    ],
+    "steps_fa": [
+      "پری با L1",
+      "شلیک به زانو با R2",
+      "لگد چرخشی با مربع"
+    ],
+    "timing_ms": 220
+  },
+  {
+    "game_id": "assassins-creed",
+    "skill_id": "smoke-chain-assassinate",
+    "steps_en": [
+      "Drop Smoke Bomb",
+      "Assassinate target 1 (Square)",
+      "Chain Blade throw to target 2"
+    ],
+    "steps_fa": [
+      "پرتاب بمب دودزا",
+      "ترور هدف اول با مربع",
+      "پرتاب خنجر به هدف دوم"
+    ],
+    "timing_ms": 230
+  }
+]

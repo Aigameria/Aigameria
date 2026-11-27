@@ -1,0 +1,338 @@
+[
+  {
+    "game_id": "dota2",
+    "layer": "controls",
+    "title": "Creep Aggro Pull and Animation Canceling",
+    "body": "Issue an attack command (Right-click or A-click) on an enemy hero anywhere on the map while within 500 units of enemy lane creeps. The creeps immediately re-target onto your hero, pulling them to your high ground.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "controls",
+    "title": "Quickcast and Directional Move Keybindings",
+    "body": "Enable Quickcast on key spells (Blink Dagger, Hex, Eul's). Bind Directional Move to bypass pathfinding algorithms for precise Slark Pounces, Shadow Fiend Razes, and Force Staff angles.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "tactics",
+    "title": "Smoke of Deceit and Roshan Timing Windows",
+    "body": "Pop Smoke of Deceit on night cycles or immediately after enemy core shows on opposite side lane. Ward opponent jungle choke points, eliminate support pick-offs, and convert into Aegis of the Immortal.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "tactics",
+    "title": "Lane Equilibrium and Neutral Camp Stacking",
+    "body": "Stack neutral camps at :53-:55 second marks of every minute. Support pulling small neutral camp at :15/:45 seconds denies entire allied creep wave experience from opposing offlaner.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "maps",
+    "title": "Tormentor and Outpost Map Vision Priorities",
+    "body": "Capture Outposts before contesting Tormentors at the 20-minute mark. Vision over river runes at 6, 8, and 10 minutes dictates mid tempo and gank vulnerability.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "glitch",
+    "title": "Manta Style Projectile Evasion Invulnerability",
+    "body": "Activating Manta Style grants 0.1 seconds of invulnerability (disjoint window). Time activation the instant targeted projectile spells (Stun, Finger of Death) hit to disjoint damage entirely.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "qa",
+    "title": "How does Buyback cooldown and gold penalty work?",
+    "body": "Buyback costs scale with net worth and game time: 200 + (NetWorth / 13). Buyback incurs an 8-minute cooldown and adds 25 seconds to your next death timer. Never buyback without objective urgency.",
+    "url": "https://dota2.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "dota2",
+    "layer": "links",
+    "title": "Dota 2 Official Patch Notes and Liquipedia",
+    "body": "Valve official hero balance notes, item change logs, and The International brackets.",
+    "url": "https://www.dota2.com/patches",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "controls",
+    "title": "Attack Move Click and Orb-Walking Technique",
+    "body": "Bind Attack Move Click to Left Click or A key. Click ground to move, press Attack Move to target closest enemy unit within attack range, and click to move again as soon as projectile launches.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "controls",
+    "title": "Flash Animation Buffering on Crowd Control Spells",
+    "body": "Input spell first, then press Flash during the wind-up animation (e.g. Ahri Charm, Lee Sin Kick, Cassiopeia Ult). Spells fire from the post-Flash destination with zero opponent reaction window.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "tactics",
+    "title": "Wave Freezing and Slow Push Crash Sequences",
+    "body": "Keep 3-4 extra enemy ranged minions outside your turret attack perimeter to maintain an indefinite lane freeze. Build a 3-wave slow push before crashing into turret to execute dives with jungler.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "tactics",
+    "title": "Dragon Soul and Baron Nashor Setup Routines",
+    "body": "Clear vision around Baron pit 60 seconds prior to spawn using Control Wards and Sweeper lens. Force enemy face-checks through unwarded jungle corridors.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "maps",
+    "title": "Summoner's Rift River Choke Points and Warding Hexes",
+    "body": "Deep ward enemy blue/red buff intersections at 3:15 to track initial jungler gank pathing. Control river scuttle crabs to provide free movement speed for laner rotations.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "glitch",
+    "title": "Wall Flash Thickness Navigation",
+    "body": "Flash distance is 400 units, but if the cursor reaches more than 51% through thick terrain walls, the game engine automatically displaces your champion to the opposite side.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "qa",
+    "title": "When should you prioritize Rift Herald vs Dragon?",
+    "body": "Early Rift Herald secures local turret plating gold (worth 125g per plate) to accelerate carry item spikes, whereas early Dragons build toward permanent game-ending Dragon Soul buffs.",
+    "url": "https://leagueoflegends.com",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "lol",
+    "layer": "links",
+    "title": "League of Legends Official Patch Portal",
+    "body": "Official Riot balance logs, champion rework updates, and LoL Esports schedule.",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates",
+    "genre": "moba",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "controls",
+    "title": "Hero Lock Mode and Advanced Targeting Setup",
+    "body": "Enable Advanced Aim (separating Minion and Turret attack buttons) and Hero Lock mode. This prevents tapping nearby tanks or creeps during high-priority marksman or mage assassinations.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "controls",
+    "title": "Flicker Combo Cancels (Chou, Franco, Tigreal)",
+    "body": "Trigger CC ultimate, then immediately tap Flicker towards your teammates to drag caught opponents under friendly turrets before CC duration expires.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "tactics",
+    "title": "Turtle Rotation and Retribution Spell Timing",
+    "body": "Mid laner and Roamer must rotate to Turtle lane at 2:00 mark. Jungler holds Retribution until Turtle health bar aligns with the Retribution true damage indicator badge.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "maps",
+    "title": "Land of Dawn Bush Camping and Lord Pushes",
+    "body": "Enhanced Lord spawns at 12:00. Clear all three lanes before capturing Lord so enhanced minion waves crash simultaneously across all three lanes.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "qa",
+    "title": "What emblem talents give junglers fastest camp clears?",
+    "body": "Custom Assassin Emblem with Thrill (adaptive attack), Seasoned Hunter (monster damage), and War Cry (consecutive attack bonus) delivers peak clear speed.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "mlbb",
+    "layer": "links",
+    "title": "Mobile Legends Official Esports Hub",
+    "body": "Official MPL championship schedules, hero tier rankings, and balance patches.",
+    "url": "https://m.mobilelegends.com",
+    "genre": "moba",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "controls",
+    "title": "Camera Hotkeys and Control Group Setup",
+    "body": "Assign base camera hotkeys (F1-F4) to mineral lines for instant worker injections and defense. Group main production facilities on Hotkey 4/5 and primary army on 1-3.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "controls",
+    "title": "Rapid Fire Keybinding Configuration",
+    "body": "Configure secondary keybinding for Target Choose in hotkeys file to duplicate skill hotkey (e.g. Creep Tumor C, Ravager Bile C, Snipe R). Hold key down to fire abilities instantly.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "tactics",
+    "title": "Supply Deposition Pacing and Macro Mechanics",
+    "body": "Never get supply blocked. Terran builds Supply Depot at 14 and continuous depoting; Protoss keeps Pylon chronoboost active; Zerg times Overlords per Queen injection cycle.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "tactics",
+    "title": "Timing Attacks and Expansion Defenses",
+    "body": "Hit opponent base precisely when key combat upgrade finishes (+1 Attack, Stimpack, Warp Gate). Expanding behind a timing attack guarantees economic advantage.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "maps",
+    "title": "Ramp Choke Points and High-Ground Vision",
+    "body": "Wall off natural ramps with Supply Depots and Barracks or Pylon and Gateways to block early Zergling or Reaper rushes. High ground gives 100% fog-of-war vision advantage.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "glitch",
+    "title": "Worker Mineral Walk Pathing Clipper",
+    "body": "Issuing a harvest command on a visible mineral patch causes workers to ignore unit collision entirely, allowing them to phase through enemy army blockades.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "qa",
+    "title": "What is the optimal worker count per base?",
+    "body": "Ideal saturation is 16 workers on minerals (2 per patch across 8 patches) plus 6 workers on geysers (3 per gas refinery), totaling 22 workers per base.",
+    "url": "https://starcraft2.com",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "starcraft",
+    "layer": "links",
+    "title": "TeamLiquid SC2 Strategy and Match Hub",
+    "body": "Comprehensive build orders, Liquipedia tournament archives, and pro replay databases.",
+    "url": "https://tl.net",
+    "genre": "strategy",
+    "platforms": [
+      "pc"
+    ]
+  }
+]

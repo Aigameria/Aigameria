@@ -1,0 +1,497 @@
+[
+  {
+    "game_id": "fc27",
+    "layer": "controls",
+    "title": "Precision Timed Finishing and Trivela Shots",
+    "body": "Activate Timed Finishing in controller settings. Tap Shoot once to charge power bar (2.5 - 3 bars), then tap Shoot a second time right as player foot makes contact with the ball for green-timing speed boost.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "controls",
+    "title": "Controlled Sprint (R1/RB) and Ball Roll Chaining",
+    "body": "Hold R1/RB while jogging with high-dribble agility players. Chain Right Stick sideways for 0.5s to ball-roll around outstretched center-back challenges before slipping through balls.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "tactics",
+    "title": "4-2-3-1 Compact Mid-Block with Double CDM Cover",
+    "body": "Set both defensive midfielders to 'Cut Passing Lanes' and 'Cover Center'. Fullbacks set to 'Stay Back While Attacking'. This shields against counter-attacks while letting CAM orchestrate attacks.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "tactics",
+    "title": "Half-Space Overload and Cutback Execution",
+    "body": "Advance down the flank, hold Controlled Sprint into the penalty box byline, and execute a driven cutback pass to an oncoming midfielder on the edge of the box.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "maps",
+    "title": "Pitch Geometry: Channel Runs and Half-Spaces",
+    "body": "Divide attacking third into 5 vertical lanes. In 4-3-3 systems, underlapping central midfielders occupy the half-spaces between opposing fullbacks and center-backs to create 3v2 box overloads.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "glitch",
+    "title": "Driven German Cross Overload Routine",
+    "body": "Trigger an L1 run on your central midfielder, hold the ball near midfield sideline, then perform an L1 + Cross lob toward the far post for an unmarkable running header over the opposing fullback.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "qa",
+    "title": "What PlayStyles+ grant the highest meta advantage?",
+    "body": "Anticipate+ on defenders guarantees clean standing tackles without fouls. Quick Step+ and Finesse Shot+ remain premier meta perks for wide attackers and central playmakers.",
+    "url": "https://ea.com/games/ea-sports-fc",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fc27",
+    "layer": "links",
+    "title": "EA SPORTS FC Official Pitch Notes",
+    "body": "Official live tuning updates, gameplay patch notes, and esports championship guidelines.",
+    "url": "https://www.ea.com/games/ea-sports-fc/pitch-notes",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "efootball",
+    "layer": "controls",
+    "title": "Stunning Pass and Stunning Shot Execution",
+    "body": "Simultaneously press Right Trigger (Sprint) and Pass/Shot button to trigger the Stunning animation. While the wind-up is longer, Stunning Shots travel with 30% higher velocity and dip sharply.",
+    "url": "https://konami.com/efootball",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "efootball",
+    "layer": "controls",
+    "title": "Match-Up Defending and Shoulder Charge",
+    "body": "Hold L2/LT (Match-up) to jockey and automatically intercept passing lanes. Double tap X/Square when side-by-side with ball carrier to execute a legal shoulder barge to dispossess.",
+    "url": "https://konami.com/efootball",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "efootball",
+    "layer": "tactics",
+    "title": "Quick Counter vs Possession Game Tactical Styles",
+    "body": "Quick Counter provides aggressive forward runs immediately upon turnover with high defensive line. Pair with Anchor Man CDM to prevent central counters.",
+    "url": "https://konami.com/efootball",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "efootball",
+    "layer": "qa",
+    "title": "How to optimize Player Progression points for eFootball cards?",
+    "body": "Prioritize Speed, Acceleration, and Tight Possession first. Defensive stats should be raised to thresholds of 85+ for Center Backs.",
+    "url": "https://konami.com/efootball",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "efootball",
+    "layer": "links",
+    "title": "eFootball Official Konami Portal",
+    "body": "Official live updates, maintenance schedules, and Dream Team event calendars.",
+    "url": "https://www.konami.com/efootball",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "controls",
+    "title": "Low Driven Shot and Skill Move Cancels",
+    "body": "Charge shot power to 2.5 bars, then tap both bumpers (L1 + R1 / LB + RB) right before strike to drill the ball along the turf past diving goalkeepers.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "tactics",
+    "title": "4-4-2 Flat Balance and High Press Traps",
+    "body": "Set team instructions to 'Press After Possession Loss' with 71 Depth. The 71 Depth setting automatically triggers offside traps when opponent plays backward passes.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "qa",
+    "title": "What camera angle offers the best tactical view of the entire pitch?",
+    "body": "Tele Broadcast with Camera Height set to 17-20 and Camera Zoom set to 0-3 provides maximum vision of wide wing runs and defensive transitions.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "links",
+    "title": "FIFA Ultimate Team Official Database",
+    "body": "Comprehensive player stats, squad builder tools, and historical price trackers.",
+    "url": "https://www.ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "controls",
+    "title": "Pro Stick Rhythm Shooting Mechanics",
+    "body": "Pull down Right Stick to start shot timing, then push up Right Stick matching the player release point at the top of the jump for green window boosts. Eliminates button timing latency.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "controls",
+    "title": "Size-Up Escape and Crossover Input Chaining",
+    "body": "Hold R2/RT and flick Right Stick diagonally down towards non-ball hand to trigger momentum size-up escapes. Immediately burst forward with Left Stick to blow past perimeter defenders.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "tactics",
+    "title": "Horns Set and Pick-and-Roll Spacing",
+    "body": "Position big men at both high elbows with shooters in both corners. Call screen from center. If drop coverage holds, take open pull-up jumper; if hedge defender steps up, bounce pass to diving roll-man.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "tactics",
+    "title": "2-3 Zone Defense and Corner Rotation Pacing",
+    "body": "Guards cover top of key and wings while big men protect paint and rotate to baseline corner threes on skipped passes. Forces opponents into contested low-percentage midrange jumpers.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "maps",
+    "title": "Court Dimensions: Elbow, Dunker Spot, Corner 3s",
+    "body": "Corner 3-pointers are 22 feet away compared to 23.75 feet at the top of the key. Always position spot-up shooters in the corners to create maximum floor spacing for rim attacks.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "glitch",
+    "title": "Quick Stop Speed-Boost Animation Cancel",
+    "body": "While sprinting horizontally across the three-point arc, tap L2/LT once to instantly kill forward momentum, allowing an immediate stationary green-window jumper before contest arrives.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "qa",
+    "title": "What badges provide the highest green window increase for shooters?",
+    "body": "Deadeye reduces contest penalty on closing defenders, while Limitless Range and Set Shot Specialist expand green windows from beyond 28 feet.",
+    "url": "https://nba.2k.com",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "nba2k",
+    "layer": "links",
+    "title": "NBA 2K Official Gameplay Tuning Hub",
+    "body": "Official patch notes, badge threshold requirements, and 2K League tournament data.",
+    "url": "https://nba.2k.com/news",
+    "genre": "sports_court",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch",
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "controls",
+    "title": "Half-Flip 180-Degree Directional Recovery",
+    "body": "Execute backflip (Pull back + double jump), immediately cancel the flip by pushing Left Stick directly forward, then hold Directional Air Roll (Left or Right) to land wheels facing backward.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "controls",
+    "title": "Fast Aerial and Double Jump Launch Technique",
+    "body": "Hold jump and tilt car back 45 degrees, release jump while boosting, then tap jump second time while boosting to reach ceiling heights in half the time of standard single-jump aerials.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "tactics",
+    "title": "3v3 Rotational Back-Post Positioning",
+    "body": "When rotating defensively, enter goal via the back post (post furthest from the ball). This provides a 180-degree view of incoming shots and clears without awkward reverse saves.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "tactics",
+    "title": "Boost Pad Management and Shadow Defense",
+    "body": "Do not chase 100-boost corner orbs when under pressure. Path along small boost pad lanes (each pad grants 12 boost; 3 pads = 36 boost, enough for any aerial ceiling save). Match attacker speed.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "maps",
+    "title": "Arena Geometry: Wall Curves and Backboard Clears",
+    "body": "The transition curve between floor and wall creates awkward bounces. Challenge balls before they hit the curve or wait on the backboard to clear rebounds away from front-net danger.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "glitch",
+    "title": "Flip Reset Underneath Ball Physics",
+    "body": "Make contact with all 4 wheels simultaneously on the bottom surface of the airborne ball. The game engine treats this as landing on a flat surface, granting an infinite-duration second flip.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "qa",
+    "title": "Octane vs Fennec: What are the differences?",
+    "body": "Both cars share the identical Octane hitbox. The Fennec model matches the rectangular visual bounds of the hitbox more closely, making corner touches feel more visually intuitive for many pros.",
+    "url": "https://rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  },
+  {
+    "game_id": "rocket-league",
+    "layer": "links",
+    "title": "Rocket League RLCS Esports Hub",
+    "body": "Official tournament broadcasts, competitive rank distribution tables, and patch logs.",
+    "url": "https://esports.rocketleague.com",
+    "genre": "racing",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch"
+    ]
+  }
+]
