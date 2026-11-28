@@ -7,7 +7,7 @@ from typing import Any
 import httpx
 from fastapi import APIRouter, File, HTTPException, Query, UploadFile
 
-from . import avatars, cache, config, gamepad_sequences, isolation, menu_api, puzzles, screen_analyze, training_ingest
+from . import avatars, cache, config, gamepad_sequences, isolation, menu_api, puzzles, screen_analyze, search_engine, training_ingest
 from .db import get_db
 
 router = APIRouter(prefix="/api/v1")
@@ -563,30 +563,61 @@ def gamepad_buttons(
     }
 
 
+@router.get("/search/suggest")
+def search_suggest(
+    q: str = Query(default=""),
+    game_id: str = Query(default=""),
+    preferred_games: str = Query(default=""),
+    platform: str = Query(default=""),
+    realm: str = Query(default=""),
+    lang: str = Query(default="en"),
+    limit: int = Query(default=8),
+) -> dict[str, Any]:
+    """Instant progressive autocomplete & narrowing with synonym intent normalization,
+    behavior-aware personalized ranking, and zero dead-end guarantee."""
+    lang = _lang(lang)
+    data = search_engine.suggest_search_candidates(
+        q=q,
+        game_id=game_id,
+        preferred_games_raw=preferred_games,
+        platform=platform,
+        realm=realm,
+        lang=lang,
+        limit=min(limit, 25),
+    )
+    return {"success": True, "data": data}
+
+
 @router.get("/search")
 def search(
     q: str = Query(default=""),
     game_id: str = Query(default=""),
+    preferred_games: str = Query(default=""),
+    platform: str = Query(default=""),
     layer: str = Query(default=""),
     realm: str = Query(default=""),
     lang: str = Query(default="en"),
     limit: int = Query(default=30),
 ) -> dict[str, Any]:
     """Universal search across games, training records (tricks, maps, controls, qa),
-    topics, and gamepad button trial actions — strict isolation honored."""
+    topics, and gamepad button trial actions — behavior-ranked with zero dead-ends."""
     lang = _lang(lang)
     q_clean = (q or "").strip()
+    preferred_list = [g.strip().lower() for g in preferred_games.split(",") if g.strip()]
+
     if not q_clean:
         return {
             "success": True,
             "data": {
                 "query": "", "counts": {"games": 0, "records": 0, "topics": 0, "buttons": 0, "total": 0},
-                "games": [], "records": [], "topics": [], "buttons": []
+                "games": [], "records": [], "topics": [], "buttons": [], "match_type": "none"
             }
         }
 
     canonical_game_id = resolve_game_id(game_id) if game_id else ""
+    norm_query, query_tokens = search_engine.normalize_query_text(q_clean)
     like = f"%{q_clean}%"
+    norm_like = f"%{norm_query}%"
 
     # 1. Matching Games
     games_sql = "SELECT * FROM games WHERE 1=1"
@@ -602,13 +633,18 @@ def search(
     for g in games_rows:
         matched_alias = False
         for alias, target in GAME_ALIASES.items():
-            if q_clean.lower() in alias and target == g["game_id"]:
+            if (q_clean.lower() in alias or norm_query in alias) and target == g["game_id"]:
+                matched_alias = True
+                break
+        for alias, target in search_engine.GAME_ALIAS_MAP.items():
+            if (q_clean.lower() in alias or norm_query in alias) and target == g["game_id"]:
                 matched_alias = True
                 break
         if (
             q_clean.lower() in g["game_id"].lower()
             or q_clean.lower() in g["name_en"].lower()
             or q_clean.lower() in g["name_fa"].lower()
+            or norm_query in g["name_en"].lower()
             or q_clean.lower() in g.get("genre", "").lower()
             or q_clean.lower() in g.get("realm", "").lower()
             or matched_alias
@@ -622,8 +658,11 @@ def search(
             })
 
     # 2. Matching Training Records (Tricks, maps, controls, qa, links, etc.)
-    rec_sql = "SELECT game_id, layer, title, body, source, url FROM training_records WHERE (title LIKE ? OR body LIKE ?)"
-    rec_params: list[Any] = [like, like]
+    rec_sql = (
+        "SELECT game_id, layer, title, body, source, url FROM training_records "
+        "WHERE (title LIKE ? OR body LIKE ? OR title LIKE ? OR body LIKE ?)"
+    )
+    rec_params: list[Any] = [like, like, norm_like, norm_like]
     if canonical_game_id:
         rec_sql += " AND game_id = ?"
         rec_params.append(canonical_game_id)
@@ -633,7 +672,6 @@ def search(
     rec_sql += " ORDER BY updated_at DESC LIMIT ?"
     rec_params.append(limit)
     raw_rec = [dict(r) for r in get_db().execute(rec_sql, rec_params).fetchall()]
-    # Apply isolation per game
     matched_records = []
     for it in raw_rec:
         isolated = isolation.assert_isolated(it["game_id"], [it])
@@ -645,7 +683,10 @@ def search(
             matched_records.append(rec)
 
     # 3. Matching Topics
-    top_sql = "SELECT game_id, topic_id, label_en, label_fa, headline_en, headline_fa, stage_mode, stage_title FROM topics WHERE (headline_en LIKE ? OR headline_fa LIKE ? OR label_en LIKE ? OR label_fa LIKE ? OR tips_en LIKE ?)"
+    top_sql = (
+        "SELECT game_id, topic_id, label_en, label_fa, headline_en, headline_fa, stage_mode, stage_title "
+        "FROM topics WHERE (headline_en LIKE ? OR headline_fa LIKE ? OR label_en LIKE ? OR label_fa LIKE ? OR tips_en LIKE ?)"
+    )
     top_params: list[Any] = [like, like, like, like, like]
     if canonical_game_id:
         top_sql += " AND game_id = ?"
@@ -668,11 +709,18 @@ def search(
             })
 
     # 4. Matching Button Actions
-    btn_sql = "SELECT game_id, button_id, platform, label_en, label_fa, normal_action_en, normal_action_fa, trial_behavior_en, trial_behavior_fa, combo_context_en, combo_context_fa, timing_ms FROM button_actions WHERE (label_en LIKE ? OR normal_action_en LIKE ? OR trial_behavior_en LIKE ? OR combo_context_en LIKE ?)"
+    btn_sql = (
+        "SELECT game_id, button_id, platform, label_en, label_fa, normal_action_en, normal_action_fa, "
+        "trial_behavior_en, trial_behavior_fa, combo_context_en, combo_context_fa, timing_ms "
+        "FROM button_actions WHERE (label_en LIKE ? OR normal_action_en LIKE ? OR trial_behavior_en LIKE ? OR combo_context_en LIKE ?)"
+    )
     btn_params: list[Any] = [like, like, like, like]
     if canonical_game_id:
         btn_sql += " AND game_id = ?"
         btn_params.append(canonical_game_id)
+    if platform:
+        btn_sql += " AND platform = ?"
+        btn_params.append(platform.lower().strip())
     btn_sql += " LIMIT ?"
     btn_params.append(limit)
     raw_btns = [dict(r) for r in get_db().execute(btn_sql, btn_params).fetchall()]
@@ -692,14 +740,77 @@ def search(
                 "timing_ms": item["timing_ms"],
             })
 
+    # Affinity sorting if preferred_games provided
+    if preferred_list:
+        def _affinity_rank(item_gid: str) -> int:
+            gid = str(item_gid).lower().strip()
+            if gid in preferred_list:
+                return preferred_list.index(gid)
+            return 999
+
+        matched_games.sort(key=lambda g: _affinity_rank(g["game_id"]))
+        matched_records.sort(key=lambda r: _affinity_rank(r["game_id"]))
+        matched_buttons.sort(key=lambda b: _affinity_rank(b["game_id"]))
+
     total_hits = len(matched_games) + len(matched_records) + len(matched_topics) + len(matched_buttons)
-    if total_hits < 3:
+    match_type = "direct"
+
+    # ZERO DEAD-END FALLBACK (Tier 4 Closest Match)
+    if total_hits == 0:
+        match_type = "closest"
+        # Gather closest suggestions from search_engine
+        suggest_data = search_engine.suggest_search_candidates(
+            q=q_clean,
+            game_id=canonical_game_id,
+            preferred_games_raw=preferred_games,
+            platform=platform,
+            realm=realm,
+            lang=lang,
+            limit=limit,
+        )
+        for s in suggest_data.get("suggestions", []):
+            stype = s.get("type")
+            if stype == "game":
+                matched_games.append({
+                    "game_id": s["game_id"],
+                    "name": s["game_name"],
+                    "realm": realm or "general",
+                    "genre": "closest_match",
+                    "platforms": [platform or "pc"],
+                    "match_type": "closest",
+                })
+            elif stype in ("tactics", "maps", "qa", "controls"):
+                matched_records.append({
+                    "game_id": s["game_id"],
+                    "layer": stype,
+                    "title": s["title"],
+                    "body": s.get("subtitle", ""),
+                    "source": "closest_match",
+                    "url": s.get("action_url", ""),
+                    "match_type": "closest",
+                })
+            elif stype == "button":
+                matched_buttons.append({
+                    "game_id": s["game_id"],
+                    "button_id": s["id"].split("::")[-1],
+                    "platform": platform or "ps5",
+                    "label": s["title"],
+                    "normal_action": s.get("subtitle", ""),
+                    "trial_behavior": "Adaptive trainer fallback",
+                    "combo_context": "",
+                    "timing_ms": 120,
+                    "match_type": "closest",
+                })
+        total_hits = len(matched_games) + len(matched_records) + len(matched_topics) + len(matched_buttons)
+
+    if total_hits < 3 and match_type != "closest":
         record_search_gap(q_clean, category="search", game_id_requested=canonical_game_id, hit_count=total_hits)
 
     return {
         "success": True,
         "data": {
             "query": q_clean,
+            "match_type": match_type,
             "counts": {
                 "games": len(matched_games),
                 "records": len(matched_records),

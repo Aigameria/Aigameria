@@ -46,6 +46,34 @@ def ingest_game_json(data: Dict[str, Any], now: str) -> Dict[str, int]:
     db = get_db()
     is_football = isolation.is_football_game(game_id)
 
+    # 0. Ingest / Upsert into games table
+    is_football_flag = 1 if is_football else 0
+    platforms_json = json.dumps(data.get("platforms", ["pc", "ps5", "xbox"]))
+    try:
+        db.execute("""
+            INSERT INTO games (game_id, name_en, name_fa, realm, is_football, rating_label_en,
+                               rating_value, stat_one_label_en, stat_one_value, stat_two_label_en,
+                               stat_two_value, accent_color, genre, platforms)
+            VALUES (?, ?, ?, ?, ?, 'Skill Ceiling', 9, 'Active Meta', 1, 'Pro Guides', 1,
+                    '#00F2FE', ?, ?)
+            ON CONFLICT(game_id) DO UPDATE SET
+                name_en = excluded.name_en,
+                realm = excluded.realm,
+                genre = excluded.genre,
+                is_football = excluded.is_football,
+                platforms = excluded.platforms
+        """, (
+            game_id,
+            data.get("game_name", game_id),
+            data.get("game_name", game_id),
+            data.get("realm", "story"),
+            is_football_flag,
+            data.get("genre", "action"),
+            platforms_json,
+        ))
+    except Exception as e:
+        print(f"Warning: could not upsert game {game_id} into games table: {e}", file=sys.stderr)
+
     # 1. Ingest Button Actions
     for b in data.get("buttons", []):
         btn_item = {
