@@ -19,7 +19,7 @@ export interface LobbyCategoryChip {
 export interface LobbySkillCardItem {
   id: string;
   num: string;
-  gameId: LobbyGameId;
+  gameId: LobbyGameId | string;
   topicId: string;
   titleFa: string;
   categoryId: string;
@@ -27,6 +27,9 @@ export interface LobbySkillCardItem {
   combos: string[];
   keywords: string[];
   problemQuery: string;
+  badge?: string;
+  matchType?: string;
+  source?: string;
 }
 
 export const LOBBY_GAME_TABS: LobbyGameTab[] = [
@@ -346,8 +349,11 @@ export function resolveLobbyGameFromAppState(
   return 'fc27';
 }
 
-export function getLobbyGameTab(gameId: LobbyGameId): LobbyGameTab {
-  return LOBBY_GAME_TABS.find((tab) => tab.id === gameId) ?? LOBBY_GAME_TABS[0];
+export function getLobbyGameTab(gameId: LobbyGameId | string): LobbyGameTab {
+  return (
+    LOBBY_GAME_TABS.find((tab) => tab.id === gameId || tab.catalogGameId === gameId) ??
+    LOBBY_GAME_TABS[0]
+  );
 }
 
 export function filterLobbySkills(

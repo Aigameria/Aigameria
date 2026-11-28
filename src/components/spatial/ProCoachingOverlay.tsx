@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
@@ -10,6 +10,7 @@ import {
   Play,
   RefreshCw,
   Search,
+  Sparkles,
   Upload,
   Users,
   Volume2,
@@ -17,6 +18,7 @@ import {
 } from 'lucide-react';
 import {
   COACH_REALM_ORDER,
+  PC_GAME_CATALOG,
   REALM_LABELS_FA,
   getGamesByRealm,
 } from '../../services/gameMediaCatalog';
@@ -26,6 +28,7 @@ import {
   toPersianDigits,
 } from '../../services/liveMetaSyncService';
 import type { RealmId } from '../../types/spatial';
+import { getUserSearchPreferences } from '../../utils/userSearchBehavior';
 
 interface ProCoachingOverlayProps {
   activeRealm: RealmId;
@@ -92,7 +95,36 @@ export function ProCoachingOverlay({
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const realmGames = getGamesByRealm(activeRealm);
+  const userPrefs = getUserSearchPreferences();
+  const realmGames = useMemo(() => {
+    const games = getGamesByRealm(activeRealm);
+    const query = searchQuery.trim().toLowerCase();
+    return [...games].sort((a, b) => {
+      if (a.id === meta.gameId) return -1;
+      if (b.id === meta.gameId) return 1;
+
+      if (query) {
+        const aMatch =
+          a.id.toLowerCase().includes(query) ||
+          a.name.toLowerCase().includes(query) ||
+          a.shortLabel.toLowerCase().includes(query);
+        const bMatch =
+          b.id.toLowerCase().includes(query) ||
+          b.name.toLowerCase().includes(query) ||
+          b.shortLabel.toLowerCase().includes(query);
+        if (aMatch && !bMatch) return -1;
+        if (bMatch && !aMatch) return 1;
+      }
+
+      const aPref = userPrefs.preferredGames.indexOf(a.id);
+      const bPref = userPrefs.preferredGames.indexOf(b.id);
+      if (aPref !== -1 && bPref === -1) return -1;
+      if (bPref !== -1 && aPref === -1) return 1;
+      if (aPref !== -1 && bPref !== -1) return aPref - bPref;
+
+      return 0;
+    });
+  }, [activeRealm, meta.gameId, searchQuery, userPrefs.preferredGames]);
 
   // Live search across ALL PC Games (4-genre catalog + Steam 100,000+ games) when Library modal is open
   useEffect(() => {
@@ -447,8 +479,33 @@ export function ProCoachingOverlay({
                   در حال جستجو در دیتابیس بازی‌های PC...
                 </div>
               ) : searchResults.length === 0 ? (
-                <div className="col-span-2 py-5 text-center text-[11px] font-bold text-white/60">
-                  بازی پیدا نشد؛ نام انگلیسی بازی را امتحان کنید.
+                <div className="col-span-2 py-3 px-2 flex flex-col items-center gap-2 text-center rounded-xl bg-amber-500/10 border border-amber-500/20">
+                  <div className="flex items-center gap-1 text-[11px] font-bold text-amber-300">
+                    <Sparkles className="w-3.5 h-3.5 animate-pulse" />
+                    <span>پیشنهادهای نزدیک (Closest Recommended Games)</span>
+                  </div>
+                  <div className="grid grid-cols-2 gap-1.5 w-full">
+                    {PC_GAME_CATALOG.slice(0, 4).map((item) => (
+                      <button
+                        key={`rec-${item.id}`}
+                        type="button"
+                        onClick={() => {
+                          onSelectGame({
+                            id: item.id,
+                            name: item.name,
+                            realm: item.realm,
+                            steamAppId: item.steamAppId,
+                          });
+                          setIsLibraryOpen(false);
+                        }}
+                        className="flex items-center gap-1.5 rounded-xl border border-white/12 bg-white/6 p-1.5 text-right hover:border-emerald-400/60 hover:bg-white/12 transition cursor-pointer"
+                      >
+                        <span className="truncate text-[10px] font-bold text-white">
+                          {item.name}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
                 </div>
               ) : (
                 searchResults.map((item) => (

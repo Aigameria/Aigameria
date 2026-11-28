@@ -31,6 +31,7 @@ interface SkillSearchHeaderProps {
   isListeningVoice: boolean;
   onToggleVoiceSearch: () => void;
   onSelectSuggestion?: (item: SearchSuggestionItem) => void;
+  onMatchedGamesChange?: (matchedGameIds: string[]) => void;
 }
 
 export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
@@ -42,6 +43,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
   isListeningVoice,
   onToggleVoiceSearch,
   onSelectSuggestion,
+  onMatchedGamesChange,
 }) => {
   const { languageCode, isRtl, copy } = useLanguage();
   const [suggestions, setSuggestions] = useState<SearchSuggestionItem[]>([]);
@@ -51,15 +53,19 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
   const containerRef = useRef<HTMLDivElement>(null);
   const debounceTimerRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Close dropdown on click outside
+  // Close dropdown on click/touch outside (mobile-safe)
   useEffect(() => {
-    const handleClickOutside = (e: MouseEvent) => {
+    const handlePointerOutside = (e: MouseEvent | TouchEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
         setIsDropdownOpen(false);
       }
     };
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    document.addEventListener('mousedown', handlePointerOutside);
+    document.addEventListener('touchstart', handlePointerOutside, { passive: true });
+    return () => {
+      document.removeEventListener('mousedown', handlePointerOutside);
+      document.removeEventListener('touchstart', handlePointerOutside);
+    };
   }, []);
 
   // Fetch instant progressive suggestions with ~100ms debounce
@@ -68,6 +74,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
       if (!query.trim()) {
         setSuggestions([]);
         setIsDropdownOpen(false);
+        onMatchedGamesChange?.([]);
         return;
       }
 
@@ -77,7 +84,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
         preferred_games: prefs.preferredGames.join(','),
         platform: prefs.preferredPlatform,
         lang: languageCode,
-        limit: '7',
+        limit: '8',
       });
 
       fetch(`/api/v1/search/suggest?${params.toString()}`)
@@ -89,6 +96,17 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
             setNarrowingStage(payload.data.funnel?.narrowing_stage || 'broad');
             setMatchType(payload.data.match_type || 'exact');
             setIsDropdownOpen(true);
+
+            // Progressive game chip narrowing
+            const matchedGames: string[] = payload.data.active_filters?.matched_games || [];
+            if (matchedGames.length > 0) {
+              onMatchedGamesChange?.(matchedGames);
+            } else if (list.length > 0) {
+              const gameIdsFromSuggestions = Array.from(
+                new Set(list.map((s: SearchSuggestionItem) => s.game_id).filter(Boolean))
+              ) as string[];
+              onMatchedGamesChange?.(gameIdsFromSuggestions);
+            }
 
             // Progressive category filter auto-sync
             const topCategory = payload.data.active_filters?.suggested_layer;
@@ -106,7 +124,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
           // Keep UI resilient on network hiccups
         });
     },
-    [languageCode, categories, activeCategoryId, onSelectCategory]
+    [languageCode, categories, activeCategoryId, onSelectCategory, onMatchedGamesChange]
   );
 
   const handleInputChange = (val: string) => {
@@ -148,7 +166,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
     if (t.includes('game')) return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
     if (t.includes('tactics') || t.includes('tactic'))
       return 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40';
-    if (t.includes('input') || t.includes('btn'))
+    if (t.includes('input') || t.includes('btn') || t.includes('button'))
       return 'bg-purple-500/20 text-purple-300 border-purple-500/40';
     if (t.includes('map')) return 'bg-blue-500/20 text-blue-300 border-blue-500/40';
     return 'bg-white/10 text-white/80 border-white/20';
@@ -159,7 +177,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
       ref={containerRef}
       aria-label={copy.searchSkillsPlaceholder}
       data-testid="skill-search-header"
-      className="relative w-full shrink-0 flex flex-col gap-2.5 z-40"
+      className="relative w-full shrink-0 flex flex-col gap-2.5 z-50"
     >
       {/* Frosted-Glass Instant Skill Search Input */}
       <div
@@ -172,7 +190,15 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
           value={searchQuery}
           onChange={(e) => handleInputChange(e.target.value)}
           onFocus={() => {
-            if (searchQuery.trim()) fetchSuggestions(searchQuery);
+            if (searchQuery.trim()) {
+              fetchSuggestions(searchQuery);
+              setIsDropdownOpen(true);
+            }
+          }}
+          onClick={() => {
+            if (searchQuery.trim() && suggestions.length > 0) {
+              setIsDropdownOpen(true);
+            }
           }}
           onKeyDown={handleKeyDown}
           placeholder={copy.searchSkillsPlaceholder}
@@ -188,6 +214,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
               onSearchChange('');
               setSuggestions([]);
               setIsDropdownOpen(false);
+              onMatchedGamesChange?.([]);
             }}
             aria-label={copy.showAllSkills}
             data-testid="skill-search-clear-btn"
@@ -217,7 +244,9 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
         <div
           data-testid="search-suggestions-dropdown"
           dir={isRtl ? 'rtl' : 'ltr'}
-          className="absolute top-[50px] left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-3xl border border-white/20 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.85)] p-2 max-h-80 overflow-y-auto space-y-1 animate-in fade-in zoom-in-95 duration-150"
+          onMouseDown={(e) => e.preventDefault()}
+          onTouchStart={(e) => e.stopPropagation()}
+          className="absolute top-[52px] left-0 right-0 z-[100] bg-slate-950/98 backdrop-blur-3xl border border-white/20 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.95)] p-2 max-h-[50vh] sm:max-h-80 overflow-y-auto overscroll-contain space-y-1 animate-in fade-in zoom-in-95 duration-150"
         >
           {/* Funnel Status Pill */}
           <div
@@ -249,8 +278,15 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
                 key={item.id}
                 type="button"
                 data-testid={`suggestion-row-${item.id}`}
-                onClick={() => handleSuggestionClick(item)}
-                className="w-full flex items-center justify-between p-2.5 rounded-xl hover:bg-white/10 text-left transition-colors cursor-pointer group border border-transparent hover:border-white/15"
+                onPointerDown={(e) => {
+                  e.preventDefault();
+                  handleSuggestionClick(item);
+                }}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleSuggestionClick(item);
+                }}
+                className="w-full flex items-center justify-between p-2.5 rounded-xl hover:bg-white/10 text-left transition-colors cursor-pointer group border border-transparent hover:border-white/15 active:bg-white/15"
               >
                 <div className="flex flex-col gap-0.5 min-w-0 pr-2">
                   <div className="flex items-center gap-2">

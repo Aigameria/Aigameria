@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { CoachStage3D } from './components/spatial/CoachStage3D';
 import { CrossGameSpatialProfilePage } from './components/identity/CrossGameSpatialProfilePage';
 import { GameNativeTournamentHub } from './components/spatial/GameNativeTournamentHub';
-import { GameSwitcherBar } from './components/spatial/GameSwitcherBar';
+import { GameSwitcherBar, type MatchingGameChip } from './components/spatial/GameSwitcherBar';
 import { GtaSocialWorld } from './components/spatial/GtaSocialWorld';
 import { LobbyBottomDock } from './components/spatial/LobbyBottomDock';
 import { AuthModal } from './components/common/AuthModal';
@@ -68,12 +68,18 @@ import {
 } from './utils/gtaSocialRules';
 import {
   LOBBY_CATEGORIES_BY_GAME,
+  LOBBY_SKILLS_BY_GAME,
   type LobbyGameId,
   type LobbySkillCardItem,
   filterLobbySkills,
   getLobbyGameTab,
   resolveLobbyGameFromAppState,
 } from './utils/lobbySkillCatalog';
+import {
+  getUserSearchPreferences,
+  trackRecentGame,
+  trackRecentQuery,
+} from './utils/userSearchBehavior';
 
 const STORAGE_REALM_KEY = 'aigameria-coach-realm-v5';
 const STORAGE_SOCIAL_KEY = 'aigameria-gta-social-v5';
@@ -229,10 +235,174 @@ export function App() {
   const realmTopics = REALM_CONSULTATION_TOPICS[activeRealm];
 
   const lobbyCategories = LOBBY_CATEGORIES_BY_GAME[lobbyGameId];
-  const filteredLobbySkills = useMemo(
-    () => filterLobbySkills(lobbyGameId, lobbyCategoryId, lobbySearchQuery),
-    [lobbyGameId, lobbyCategoryId, lobbySearchQuery]
-  );
+
+  const [liveSearchResults, setLiveSearchResults] = useState<LobbySkillCardItem[]>([]);
+  const [liveSearchStats, setLiveSearchStats] = useState<{ total: number; matchType: string } | null>(null);
+  const [isSearchingLive, setIsSearchingLive] = useState(false);
+  const [matchedGameChips, setMatchedGameChips] = useState<MatchingGameChip[]>([]);
+
+  // Wire search to live /api/v1/search endpoint with zero dead-end guarantee
+  useEffect(() => {
+    const q = lobbySearchQuery.trim();
+    if (!q) {
+      setLiveSearchResults([]);
+      setLiveSearchStats(null);
+      setIsSearchingLive(false);
+      setMatchedGameChips([]);
+      return;
+    }
+
+    let active = true;
+    setIsSearchingLive(true);
+    const timer = setTimeout(() => {
+      const prefs = getUserSearchPreferences();
+      const params = new URLSearchParams({
+        q,
+        preferred_games: prefs.preferredGames.join(','),
+        platform: prefs.preferredPlatform,
+        limit: '24',
+      });
+
+      fetch(`/api/v1/search?${params.toString()}`)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((payload) => {
+          if (!active || !payload?.success || !payload.data) return;
+          const data = payload.data;
+          const records = data.records || [];
+          const buttons = data.buttons || [];
+          const topics = data.topics || [];
+          const games = data.games || [];
+          const matchType = data.match_type || 'direct';
+
+          const items: LobbySkillCardItem[] = [];
+
+          // 1. Training Records (Tricks, maps, controls, qa)
+          records.forEach((rec: any, idx: number) => {
+            const isClosest = matchType === 'closest' || rec.match_type === 'closest';
+            items.push({
+              id: `rec-${rec.game_id}-${rec.layer}-${idx}`,
+              num: `#${String(items.length + 1).padStart(2, '0')}`,
+              gameId: rec.game_id,
+              topicId: rec.layer || 'tactics',
+              titleFa: rec.title,
+              categoryId: rec.layer || 'tactics',
+              categoryLabelFa: (rec.layer || 'GUIDE').toUpperCase(),
+              combos: rec.body ? [rec.body.slice(0, 45)] : [],
+              keywords: [rec.game_id, rec.title],
+              problemQuery: rec.title,
+              badge: isClosest ? 'Recommended' : (rec.layer?.toUpperCase() || 'LIVE'),
+              matchType: isClosest ? 'closest' : 'direct',
+            });
+          });
+
+          // 2. Button Trial Actions
+          buttons.forEach((btn: any, idx: number) => {
+            const title = btn.label_en || btn.normal_action_en || `${btn.button_id} Action`;
+            items.push({
+              id: `btn-${btn.game_id}-${btn.button_id}-${idx}`,
+              num: `#${String(items.length + 1).padStart(2, '0')}`,
+              gameId: btn.game_id,
+              topicId: 'controls',
+              titleFa: `${btn.button_id}: ${title}`,
+              categoryId: 'controls',
+              categoryLabelFa: 'BUTTON',
+              combos: btn.trial_behavior_en ? [btn.trial_behavior_en.slice(0, 45)] : [],
+              keywords: [btn.game_id, btn.button_id, title],
+              problemQuery: title,
+              badge: 'CONTROLS',
+              matchType,
+            });
+          });
+
+          // 3. Topics
+          topics.forEach((top: any, idx: number) => {
+            items.push({
+              id: `top-${top.game_id}-${top.topic_id}-${idx}`,
+              num: `#${String(items.length + 1).padStart(2, '0')}`,
+              gameId: top.game_id,
+              topicId: top.topic_id,
+              titleFa: top.headline || top.label,
+              categoryId: 'tactics',
+              categoryLabelFa: 'TOPIC',
+              combos: [top.stage_title || 'Dynamic Drill'],
+              keywords: [top.game_id, top.headline || top.label],
+              problemQuery: top.headline || top.label,
+              badge: 'DRILL',
+              matchType,
+            });
+          });
+
+          // 4. Games
+          games.forEach((g: any, idx: number) => {
+            items.push({
+              id: `game-${g.game_id}-${idx}`,
+              num: `#${String(items.length + 1).padStart(2, '0')}`,
+              gameId: g.game_id,
+              topicId: 'tactics',
+              titleFa: `${g.name} Tactical Guide`,
+              categoryId: 'tactics',
+              categoryLabelFa: 'GAME',
+              combos: [`${g.realm || 'all'} · ${g.genre || 'catalog'}`],
+              keywords: [g.game_id, g.name],
+              problemQuery: g.name,
+              badge: 'GAME',
+              matchType,
+            });
+          });
+
+          setLiveSearchResults(items);
+          setLiveSearchStats({
+            total: data.counts?.total || items.length,
+            matchType,
+          });
+
+          if (games.length > 0) {
+            setMatchedGameChips(
+              games.slice(0, 5).map((g: any) => ({
+                id: g.game_id,
+                label: g.name.length > 12 ? `${g.name.slice(0, 11)}…` : g.name,
+                realm: g.realm,
+              }))
+            );
+          }
+        })
+        .catch(() => undefined)
+        .finally(() => {
+          if (active) setIsSearchingLive(false);
+        });
+    }, 120);
+
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [lobbySearchQuery]);
+
+  // Zero Dead-End Guarantee: If local filtering returns 0 (e.g. 0/31), use live backend items
+  const filteredLobbySkills = useMemo(() => {
+    if (!lobbySearchQuery.trim()) {
+      return filterLobbySkills(lobbyGameId, lobbyCategoryId, '');
+    }
+
+    const localMatches = filterLobbySkills(lobbyGameId, lobbyCategoryId, lobbySearchQuery);
+    if (localMatches.length > 0) {
+      const seen = new Set(localMatches.map((m) => m.titleFa.toLowerCase()));
+      const extra = liveSearchResults.filter((l) => !seen.has(l.titleFa.toLowerCase()));
+      return [...localMatches, ...extra];
+    }
+
+    if (liveSearchResults.length > 0) {
+      return liveSearchResults;
+    }
+
+    // Fallback recommendation so user NEVER faces an empty 0-hit wall
+    return LOBBY_SKILLS_BY_GAME.fc27.map((item, idx) => ({
+      ...item,
+      badge: 'Recommended',
+      matchType: 'closest',
+      num: `#0${idx + 1}`,
+    }));
+  }, [lobbyGameId, lobbyCategoryId, lobbySearchQuery, liveSearchResults]);
 
   const activeMotionPayload: MotionCoachPayload =
     motionPayloadMap[selectedGame.id] ??
@@ -558,19 +728,24 @@ export function App() {
   const handleSelectLobbySkill = useCallback(
     (skill: LobbySkillCardItem) => {
       setIsGtaSocialOpen(false);
+      trackRecentGame(skill.gameId);
+      trackRecentQuery(skill.problemQuery || skill.titleFa);
+
       const tab = getLobbyGameTab(skill.gameId);
-      const catalogHit = findCatalogGameById(tab.catalogGameId);
-      setActiveRealm(tab.realm);
+      const catalogHit = findCatalogGameById(skill.gameId) ?? findCatalogGameById(tab.catalogGameId);
+      const targetRealm = catalogHit?.realm ?? tab.realm;
+
+      setActiveRealm(targetRealm);
       setSelectedGame({
-        id: tab.catalogGameId,
+        id: catalogHit?.id ?? tab.catalogGameId,
         name: catalogHit?.name ?? tab.catalogGameName,
-        realm: tab.realm,
+        realm: targetRealm,
         steamAppId: catalogHit?.steamAppId,
       });
       setClipProblemQuery(skill.problemQuery);
       setUploadedMedia(null);
 
-      const baseTopic = resolveCoachTopic(tab.realm, skill.topicId);
+      const baseTopic = resolveCoachTopic(targetRealm, skill.topicId);
       const resolvedTopic: CoachConsultationTopic = {
         ...baseTopic,
         titleFa: skill.titleFa,
@@ -579,7 +754,7 @@ export function App() {
       triggerCoachSpeech(resolvedTopic.coachVoiceEn);
 
       fetch(
-        `/api/coach/search?realm=${encodeURIComponent(tab.realm)}&q=${encodeURIComponent(
+        `/api/coach/search?realm=${encodeURIComponent(targetRealm)}&q=${encodeURIComponent(
           skill.problemQuery
         )}`
       )
@@ -1071,6 +1246,7 @@ export function App() {
                 onOpenIdentityProfile={() => setIsIdentityProfileOpen(true)}
                 currentUser={currentUser}
                 onOpenAuthModal={() => setIsAuthModalOpen(true)}
+                matchingGames={matchedGameChips}
               />
 
               <SkillSearchHeader
@@ -1081,6 +1257,23 @@ export function App() {
                 onSelectCategory={setLobbyCategoryId}
                 isListeningVoice={isListeningSearchVoice}
                 onToggleVoiceSearch={handleToggleLobbyVoiceSearch}
+                onMatchedGamesChange={(gameIds) => {
+                  if (gameIds.length > 0) {
+                    const chips: MatchingGameChip[] = gameIds.slice(0, 5).map((gid) => {
+                      const found = findCatalogGameById(gid);
+                      return {
+                        id: gid,
+                        label: found
+                          ? found.name.length > 12
+                            ? `${found.name.slice(0, 11)}…`
+                            : found.name
+                          : gid.toUpperCase().slice(0, 10),
+                        realm: found?.realm,
+                      };
+                    });
+                    setMatchedGameChips(chips);
+                  }
+                }}
               />
             </div>
 
@@ -1091,6 +1284,9 @@ export function App() {
                 setLobbyCategoryId('all');
                 setLobbySearchQuery('');
               }}
+              totalHits={liveSearchStats?.total}
+              matchType={liveSearchStats?.matchType}
+              isLiveSearch={Boolean(lobbySearchQuery.trim())}
             />
 
             <LobbyBottomDock
