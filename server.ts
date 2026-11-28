@@ -122,7 +122,7 @@ async function startServer() {
   // AIGAMERIA FastAPI backend (:8090) — API-driven frontend data proxy
   const aigameriaUpstream = process.env.AIGAMERIA_API_UPSTREAM || 'http://127.0.0.1:8090';
   app.use('/api/v1', (req, res, next) => {
-    if (!/^\/(games|coach|media\/stream|media\/analyze|stage|gamepad|ava|training|menu|health)(\/|$)/.test(req.path)) {
+    if (!/^\/(games|coach|media\/stream|media\/analyze|stage|gamepad|ava|training|menu|health|search)(\/|$)/.test(req.path)) {
       return next();
     }
     const target = new URL(req.originalUrl, aigameriaUpstream);
@@ -142,7 +142,15 @@ async function startServer() {
 
   // Fast health probe route
   app.get('/api/health', (_req, res) => {
-    res.json({ ok: true });
+    res.json({ ok: true, version: '1.0.0', service: 'AIGAMERIA Spatial Engine' });
+  });
+
+  app.get('/api/v1/health', (_req, res) => {
+    res.json({ ok: true, version: '1.0.0', service: 'AIGAMERIA Spatial Engine v1' });
+  });
+
+  app.get('/api/v1/state', (_req, res) => {
+    res.json({ ok: true, activeRealms: ['shooter', 'sports', 'strategy', 'story'] });
   });
 
   // Serve generated assets and user-dropped /media (.mp4 / .glb) cleanly

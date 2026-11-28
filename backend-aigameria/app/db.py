@@ -93,8 +93,44 @@ CREATE TABLE IF NOT EXISTS combo_moves (
   timing_ms INTEGER NOT NULL,
   updated_at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS button_actions (
+  dedupe_key TEXT PRIMARY KEY,
+  game_id TEXT NOT NULL REFERENCES games(game_id),
+  button_id TEXT NOT NULL,         -- cross, circle, square, triangle, l1, r1, l2, r2, dpad_up, r3, l3
+  platform TEXT NOT NULL DEFAULT 'ps5', -- ps5, xbox, pc, mobile
+  label_en TEXT NOT NULL,          -- button label/name
+  label_fa TEXT NOT NULL DEFAULT '',
+  normal_action_en TEXT NOT NULL,  -- Standard in-game action
+  normal_action_fa TEXT NOT NULL DEFAULT '',
+  trial_behavior_en TEXT NOT NULL, -- Trainer/Trial mode reaction
+  trial_behavior_fa TEXT NOT NULL DEFAULT '',
+  combo_context_en TEXT NOT NULL DEFAULT '', -- Combo or advanced move context
+  combo_context_fa TEXT NOT NULL DEFAULT '',
+  timing_ms INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS game_aliases (
+  alias TEXT PRIMARY KEY,
+  game_id TEXT NOT NULL REFERENCES games(game_id)
+);
+CREATE TABLE IF NOT EXISTS raw_ingest_archive (
+  archive_id TEXT PRIMARY KEY,
+  source TEXT NOT NULL,
+  source_type TEXT NOT NULL DEFAULT 'pack',
+  game_id TEXT,
+  payload_json TEXT NOT NULL,
+  checksum TEXT NOT NULL,
+  record_count INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL,
+  processed_at TEXT,
+  status TEXT NOT NULL DEFAULT 'archived'
+);
 CREATE INDEX IF NOT EXISTS idx_topics_game ON topics(game_id);
 CREATE INDEX IF NOT EXISTS idx_combo_game ON combo_moves(game_id);
+CREATE INDEX IF NOT EXISTS idx_button_game ON button_actions(game_id, platform);
+CREATE INDEX IF NOT EXISTS idx_alias_game ON game_aliases(game_id);
+CREATE INDEX IF NOT EXISTS idx_raw_source ON raw_ingest_archive(source, status);
+CREATE INDEX IF NOT EXISTS idx_raw_checksum ON raw_ingest_archive(checksum);
 CREATE INDEX IF NOT EXISTS idx_stream_game ON stream_cache(game_id);
 CREATE INDEX IF NOT EXISTS idx_games_genre ON games(genre);
 CREATE INDEX IF NOT EXISTS idx_games_realm ON games(realm);
@@ -109,6 +145,46 @@ def init_db() -> None:
 
 def migrate_schema() -> None:
     """Additive column migrations for already-deployed databases."""
+    # Ensure new tables
+    get_db().executescript("""
+    CREATE TABLE IF NOT EXISTS button_actions (
+      dedupe_key TEXT PRIMARY KEY,
+      game_id TEXT NOT NULL REFERENCES games(game_id),
+      button_id TEXT NOT NULL,
+      platform TEXT NOT NULL DEFAULT 'ps5',
+      label_en TEXT NOT NULL,
+      label_fa TEXT NOT NULL DEFAULT '',
+      normal_action_en TEXT NOT NULL,
+      normal_action_fa TEXT NOT NULL DEFAULT '',
+      trial_behavior_en TEXT NOT NULL,
+      trial_behavior_fa TEXT NOT NULL DEFAULT '',
+      combo_context_en TEXT NOT NULL DEFAULT '',
+      combo_context_fa TEXT NOT NULL DEFAULT '',
+      timing_ms INTEGER NOT NULL DEFAULT 0,
+      updated_at TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS game_aliases (
+      alias TEXT PRIMARY KEY,
+      game_id TEXT NOT NULL REFERENCES games(game_id)
+    );
+    CREATE TABLE IF NOT EXISTS raw_ingest_archive (
+      archive_id TEXT PRIMARY KEY,
+      source TEXT NOT NULL,
+      source_type TEXT NOT NULL DEFAULT 'pack',
+      game_id TEXT,
+      payload_json TEXT NOT NULL,
+      checksum TEXT NOT NULL,
+      record_count INTEGER NOT NULL DEFAULT 0,
+      created_at TEXT NOT NULL,
+      processed_at TEXT,
+      status TEXT NOT NULL DEFAULT 'archived'
+    );
+    CREATE INDEX IF NOT EXISTS idx_button_game ON button_actions(game_id, platform);
+    CREATE INDEX IF NOT EXISTS idx_alias_game ON game_aliases(game_id);
+    CREATE INDEX IF NOT EXISTS idx_raw_source ON raw_ingest_archive(source, status);
+    CREATE INDEX IF NOT EXISTS idx_raw_checksum ON raw_ingest_archive(checksum);
+    """)
+
     cols = {r[1] for r in get_db().execute("PRAGMA table_info(games)").fetchall()}
     migrations = {
         "genre": "ALTER TABLE games ADD COLUMN genre TEXT NOT NULL DEFAULT 'unknown'",

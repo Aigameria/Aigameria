@@ -25,8 +25,80 @@ def _lang(value: str) -> str:
     return lang
 
 
+GAME_ALIASES: dict[str, str] = {
+    "gta": "gta-v",
+    "gta5": "gta-v",
+    "gtav": "gta-v",
+    "grand-theft-auto": "gta-v",
+    "grand-theft-auto-v": "gta-v",
+    "fifa": "fifa",
+    "fifa24": "fifa",
+    "fifa-24": "fifa",
+    "fifa23": "fifa",
+    "ea-sports-fifa": "fifa",
+    "fc": "fc27",
+    "fc27": "fc27",
+    "ea-fc": "fc27",
+    "ea-sports-fc": "fc27",
+    "ea-sports-fc-27": "fc27",
+    "ea-sports-fc-26": "fc27",
+    "apex-legends": "apex",
+    "cyberpunk-2077": "cyberpunk",
+    "league-of-legends": "lol",
+    "league": "lol",
+    "pubg-battlegrounds": "pubg",
+    "red-dead-redemption-2": "red-dead",
+    "rdr2": "red-dead",
+    "genshin-impact": "genshin",
+    "warzone-hq": "warzone",
+    "cod-warzone": "warzone",
+    "call-of-duty-warzone": "warzone",
+    "call-of-duty": "cod",
+    "modern-warfare": "cod",
+    "re4": "resident-evil-4",
+    "tlou2": "the-last-of-us-2",
+    "gow": "god-of-war",
+    "cs": "cs2",
+    "csgo": "cs2",
+    "counter-strike": "cs2",
+    "rl": "rocket-league",
+    "sc2": "starcraft",
+    "nba": "nba2k",
+    "nba-2k": "nba2k",
+}
+
+
+def resolve_game_id(raw_id: str) -> str:
+    gid = (raw_id or "").lower().strip()
+    if not gid:
+        return ""
+    # 1. Exact match in games
+    row = get_db().execute("SELECT game_id FROM games WHERE game_id = ?", (gid,)).fetchone()
+    if row:
+        return row["game_id"]
+    # 2. Check alias table if exists
+    try:
+        alias_row = get_db().execute("SELECT game_id FROM game_aliases WHERE alias = ?", (gid,)).fetchone()
+        if alias_row:
+            return alias_row["game_id"]
+    except Exception:
+        pass
+    # 3. Static alias mapping
+    if gid in GAME_ALIASES:
+        return GAME_ALIASES[gid]
+    # 4. Canonical name match
+    name_row = get_db().execute(
+        "SELECT game_id FROM games WHERE LOWER(name_en) = ? OR LOWER(name_fa) = ?",
+        (gid, gid)
+    ).fetchone()
+    if name_row:
+        return name_row["game_id"]
+    return gid
+
+
 def _game_row(game_id: str) -> Any:
-    row = get_db().execute("SELECT * FROM games WHERE game_id = ?", (game_id.lower().strip(),)).fetchone()
+    canonical_id = resolve_game_id(game_id)
+    row = get_db().execute("SELECT * FROM games WHERE game_id = ?", (canonical_id,)).fetchone()
     if not row:
         # Unknown game → isolated 404, never another game's data.
         raise HTTPException(status_code=404, detail=f"unknown game '{game_id}'")
@@ -34,12 +106,13 @@ def _game_row(game_id: str) -> Any:
 
 
 def _topic_rows(game_id: str) -> list[dict[str, Any]]:
+    canonical_id = resolve_game_id(game_id)
     rows = get_db().execute(
-        "SELECT * FROM topics WHERE game_id = ? ORDER BY topic_id", (game_id,)
+        "SELECT * FROM topics WHERE game_id = ? ORDER BY topic_id", (canonical_id,)
     ).fetchall()
     items = [dict(r) for r in rows]
     # Final isolation gate — defensive (data is already WHERE-scoped).
-    return isolation.assert_isolated(game_id, items)
+    return isolation.assert_isolated(canonical_id, items)
 
 
 def _localize(item: dict[str, Any], lang: str, fields: list[tuple[str, str]]) -> dict[str, Any]:
@@ -70,9 +143,11 @@ def list_games(
     lang: str = Query(default="en"),
     genre: str = Query(default=""),
     platform: str = Query(default=""),
+    q: str = Query(default=""),
 ) -> dict[str, Any]:
-    """Catalog with genre/platform filters — scales to 500+ games (indexed)."""
+    """Catalog with genre/platform filters and search — scales to 500+ games (indexed)."""
     lang = _lang(lang)
+    q_norm = q.lower().strip()
     rows = get_db().execute("SELECT * FROM games ORDER BY game_id").fetchall()
     items = []
     for row in rows:
@@ -83,6 +158,21 @@ def list_games(
         if platform and platform.lower() not in platforms:
             continue
         name = d["name_en"] if lang == "en" else d["name_fa"]
+        if q_norm:
+            matched_alias = False
+            for alias, target in GAME_ALIASES.items():
+                if q_norm in alias and target == d["game_id"]:
+                    matched_alias = True
+                    break
+            if not (
+                q_norm in d["game_id"].lower()
+                or q_norm in d["name_en"].lower()
+                or q_norm in d["name_fa"].lower()
+                or q_norm in d.get("genre", "").lower()
+                or q_norm in d.get("realm", "").lower()
+                or matched_alias
+            ):
+                continue
         items.append({
             "game_id": d["game_id"],
             "name": name,
@@ -353,10 +443,16 @@ def training(game_id: str, layer: str = Query(default=""), q: str = Query(defaul
 
 
 @router.get("/gamepad/{game_id}")
-def gamepad(game_id: str, lang: str = Query(default="en")) -> dict[str, Any]:
-    """Button/combos data for Petros-gamepad (strictly per gameId)."""
+def gamepad(
+    game_id: str,
+    platform: str = Query(default=""),
+    lang: str = Query(default="en")
+) -> dict[str, Any]:
+    """Button mappings, trial actions and combos data for Controller Trainer (strictly per gameId)."""
     lang = _lang(lang)
     game = dict(_game_row(game_id))
+    
+    # Combos
     rows = get_db().execute(
         "SELECT * FROM combo_moves WHERE game_id = ? ORDER BY skill_id", (game["game_id"],)
     ).fetchall()
@@ -368,13 +464,209 @@ def gamepad(game_id: str, lang: str = Query(default="en")) -> dict[str, Any]:
         if lang == "en":
             steps = [isolation.sanitize_en_text(s) for s in steps]
         out.append({"skill_id": it["skill_id"], "steps": steps, "timing_ms": it["timing_ms"]})
+
+    # Granular button mappings & trial/trainer actions
+    button_sql = (
+        "SELECT game_id, button_id, platform, label_en, label_fa, normal_action_en, normal_action_fa, "
+        "trial_behavior_en, trial_behavior_fa, combo_context_en, combo_context_fa, timing_ms "
+        "FROM button_actions WHERE game_id = ?"
+    )
+    b_params: list[Any] = [game["game_id"]]
+    if platform:
+        button_sql += " AND platform = ?"
+        b_params.append(platform.lower().strip())
+    button_sql += " ORDER BY platform, button_id"
+    b_rows = [dict(r) for r in get_db().execute(button_sql, b_params).fetchall()]
+    b_items = isolation.assert_isolated(game["game_id"], b_rows)
+    buttons = []
+    for b in b_items:
+        buttons.append({
+            "button_id": b["button_id"],
+            "platform": b["platform"],
+            "label": b["label_en"] if lang == "en" else (b["label_fa"] or b["label_en"]),
+            "normal_action": b["normal_action_en"] if lang == "en" else (b["normal_action_fa"] or b["normal_action_en"]),
+            "trial_behavior": b["trial_behavior_en"] if lang == "en" else (b["trial_behavior_fa"] or b["trial_behavior_en"]),
+            "combo_context": b["combo_context_en"] if lang == "en" else (b["combo_context_fa"] or b["combo_context_en"]),
+            "timing_ms": b["timing_ms"],
+        })
+
     return {
         "success": True,
         "data": {
             "game_id": game["game_id"],
             "combos": out,
+            "buttons": buttons,
+            "button_count": len(buttons),
             "sequences": gamepad_sequences.sequences_for(game["game_id"], lang),
         },
+    }
+
+
+@router.get("/gamepad/{game_id}/buttons")
+def gamepad_buttons(
+    game_id: str,
+    platform: str = Query(default=""),
+    lang: str = Query(default="en")
+) -> dict[str, Any]:
+    """Granular button-to-action trial mapping for one game and platform."""
+    data = gamepad(game_id=game_id, platform=platform, lang=lang)["data"]
+    return {
+        "success": True,
+        "data": {
+            "game_id": data["game_id"],
+            "platform": platform or "all",
+            "buttons": data["buttons"],
+            "count": data["button_count"],
+        }
+    }
+
+
+@router.get("/search")
+def search(
+    q: str = Query(default=""),
+    game_id: str = Query(default=""),
+    layer: str = Query(default=""),
+    realm: str = Query(default=""),
+    lang: str = Query(default="en"),
+    limit: int = Query(default=30),
+) -> dict[str, Any]:
+    """Universal search across games, training records (tricks, maps, controls, qa),
+    topics, and gamepad button trial actions — strict isolation honored."""
+    lang = _lang(lang)
+    q_clean = (q or "").strip()
+    if not q_clean:
+        return {
+            "success": True,
+            "data": {
+                "query": "", "counts": {"games": 0, "records": 0, "topics": 0, "buttons": 0, "total": 0},
+                "games": [], "records": [], "topics": [], "buttons": []
+            }
+        }
+
+    canonical_game_id = resolve_game_id(game_id) if game_id else ""
+    like = f"%{q_clean}%"
+
+    # 1. Matching Games
+    games_sql = "SELECT * FROM games WHERE 1=1"
+    games_params: list[Any] = []
+    if canonical_game_id:
+        games_sql += " AND game_id = ?"
+        games_params.append(canonical_game_id)
+    if realm:
+        games_sql += " AND realm = ?"
+        games_params.append(realm.lower().strip())
+    games_rows = [dict(r) for r in get_db().execute(games_sql, games_params).fetchall()]
+    matched_games = []
+    for g in games_rows:
+        matched_alias = False
+        for alias, target in GAME_ALIASES.items():
+            if q_clean.lower() in alias and target == g["game_id"]:
+                matched_alias = True
+                break
+        if (
+            q_clean.lower() in g["game_id"].lower()
+            or q_clean.lower() in g["name_en"].lower()
+            or q_clean.lower() in g["name_fa"].lower()
+            or q_clean.lower() in g.get("genre", "").lower()
+            or q_clean.lower() in g.get("realm", "").lower()
+            or matched_alias
+        ):
+            matched_games.append({
+                "game_id": g["game_id"],
+                "name": g["name_en"] if lang == "en" else g["name_fa"],
+                "realm": g["realm"],
+                "genre": g.get("genre", "unknown"),
+                "platforms": json.loads(g.get("platforms") or '["pc"]') if isinstance(g.get("platforms"), str) else (g.get("platforms") or ["pc"]),
+            })
+
+    # 2. Matching Training Records (Tricks, maps, controls, qa, links, etc.)
+    rec_sql = "SELECT game_id, layer, title, body, source, url FROM training_records WHERE (title LIKE ? OR body LIKE ?)"
+    rec_params: list[Any] = [like, like]
+    if canonical_game_id:
+        rec_sql += " AND game_id = ?"
+        rec_params.append(canonical_game_id)
+    if layer:
+        rec_sql += " AND layer = ?"
+        rec_params.append(layer.lower().strip())
+    rec_sql += " ORDER BY updated_at DESC LIMIT ?"
+    rec_params.append(limit)
+    raw_rec = [dict(r) for r in get_db().execute(rec_sql, rec_params).fetchall()]
+    # Apply isolation per game
+    matched_records = []
+    for it in raw_rec:
+        isolated = isolation.assert_isolated(it["game_id"], [it])
+        if isolated:
+            rec = isolated[0]
+            if lang == "en":
+                rec["title"] = isolation.sanitize_en_text(rec["title"])
+                rec["body"] = isolation.sanitize_en_text(rec["body"])
+            matched_records.append(rec)
+
+    # 3. Matching Topics
+    top_sql = "SELECT game_id, topic_id, label_en, label_fa, headline_en, headline_fa, stage_mode, stage_title FROM topics WHERE (headline_en LIKE ? OR headline_fa LIKE ? OR label_en LIKE ? OR label_fa LIKE ? OR tips_en LIKE ?)"
+    top_params: list[Any] = [like, like, like, like, like]
+    if canonical_game_id:
+        top_sql += " AND game_id = ?"
+        top_params.append(canonical_game_id)
+    top_sql += " LIMIT ?"
+    top_params.append(limit)
+    raw_topics = [dict(r) for r in get_db().execute(top_sql, top_params).fetchall()]
+    matched_topics = []
+    for t in raw_topics:
+        isolated = isolation.assert_isolated(t["game_id"], [t])
+        if isolated:
+            item = isolated[0]
+            matched_topics.append({
+                "game_id": item["game_id"],
+                "topic_id": item["topic_id"],
+                "label": item["label_en"] if lang == "en" else (item["label_fa"] or item["label_en"]),
+                "headline": item["headline_en"] if lang == "en" else (item["headline_fa"] or item["headline_en"]),
+                "stage_mode": item["stage_mode"],
+                "stage_title": item["stage_title"],
+            })
+
+    # 4. Matching Button Actions
+    btn_sql = "SELECT game_id, button_id, platform, label_en, label_fa, normal_action_en, normal_action_fa, trial_behavior_en, trial_behavior_fa, combo_context_en, combo_context_fa, timing_ms FROM button_actions WHERE (label_en LIKE ? OR normal_action_en LIKE ? OR trial_behavior_en LIKE ? OR combo_context_en LIKE ?)"
+    btn_params: list[Any] = [like, like, like, like]
+    if canonical_game_id:
+        btn_sql += " AND game_id = ?"
+        btn_params.append(canonical_game_id)
+    btn_sql += " LIMIT ?"
+    btn_params.append(limit)
+    raw_btns = [dict(r) for r in get_db().execute(btn_sql, btn_params).fetchall()]
+    matched_buttons = []
+    for b in raw_btns:
+        isolated = isolation.assert_isolated(b["game_id"], [b])
+        if isolated:
+            item = isolated[0]
+            matched_buttons.append({
+                "game_id": item["game_id"],
+                "button_id": item["button_id"],
+                "platform": item["platform"],
+                "label": item["label_en"] if lang == "en" else (item["label_fa"] or item["label_en"]),
+                "normal_action": item["normal_action_en"] if lang == "en" else (item["normal_action_fa"] or item["normal_action_en"]),
+                "trial_behavior": item["trial_behavior_en"] if lang == "en" else (item["trial_behavior_fa"] or item["trial_behavior_en"]),
+                "combo_context": item["combo_context_en"] if lang == "en" else (item["combo_context_fa"] or item["combo_context_en"]),
+                "timing_ms": item["timing_ms"],
+            })
+
+    total_hits = len(matched_games) + len(matched_records) + len(matched_topics) + len(matched_buttons)
+    return {
+        "success": True,
+        "data": {
+            "query": q_clean,
+            "counts": {
+                "games": len(matched_games),
+                "records": len(matched_records),
+                "topics": len(matched_topics),
+                "buttons": len(matched_buttons),
+                "total": total_hits,
+            },
+            "games": matched_games,
+            "records": matched_records,
+            "topics": matched_topics,
+            "buttons": matched_buttons,
+        }
     }
 
 

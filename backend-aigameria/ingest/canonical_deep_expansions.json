@@ -1,0 +1,384 @@
+[
+  {
+    "game_id": "fifa",
+    "layer": "tactics",
+    "title": "4-2-2-2 Box Overload Attack Formation",
+    "body": "The 4-2-2-2 setup provides dual defensive pivots and twin CAMs. Set CAMs to 'Free Roam' and fullbacks to 'Stay Back While Attacking'. Creates dynamic 4v3 counter-attacking overloads in the attacking third.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "tactics",
+    "title": "Corner Kick Near-Post Header Routine",
+    "body": "Select corner taker with high curve stat. Call second man to drag one defender out of the six-yard box, charge cross to 3.2 bars aiming at front edge of the penalty box, and jump for a driving near-post header.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "tactics",
+    "title": "Manual Goalkeeper Movement (R3) against Finesse",
+    "body": "Click and hold R3 (Right Stick) to manually move the goalkeeper toward the far post when an opponent winds up for a curler outside the box. Shuts down 90% of long-range finesse shots.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "maps",
+    "title": "Six-Yard Box and Cutback Delivery Angles",
+    "body": "The space between the six-yard box line and penalty spot is the prime scoring zone. Driven ground crosses (R1 + Ground Pass) delivered from within 10 yards of the byline bypass goalkeeper reach automatically.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "maps",
+    "title": "Midfield Third Pocket Navigation (Zone 14)",
+    "body": "Zone 14 is the central area right outside the opponent penalty arc. Stationing a playmaker here allows instant through balls to wide wingers or low driven strikes past rushing center-backs.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "glitch",
+    "title": "Elastico and Reverse Elastico Animation Cancel",
+    "body": "Perform an Elastico (Right stick rotate 180 degrees clockwise), then tap L2 + R2 halfway through the skill to cancel into an immediate standing sprint burst, freezing opposing defenders in place.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "glitch",
+    "title": "Speed-Boost Step-Over Acceleration",
+    "body": "Flick Right Stick forward and then 45 degrees left or right to perform a step-over, then immediately hold R2 Sprint. The player accelerates 25% faster than a normal sprint start from standstill.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "qa",
+    "title": "What are the best individual instructions for central midfielders?",
+    "body": "For defensive midfielders, set Defensive Support to 'Stay Back While Attacking' and Defensive Position to 'Cover Center'. For box-to-box midfielders, set Support on Crosses to 'Get Into The Box'.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "qa",
+    "title": "How does chemistry affect Ultimate Team player attribute boosts?",
+    "body": "3 Chemistry points maximize chemistry style stat increases (e.g. Hunter style grants +8 Pace and +6 Shooting). Players on 0 chemistry play with base face stats with zero penalties.",
+    "url": "https://ea.com/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "fifa",
+    "layer": "links",
+    "title": "EA FIFA Official Pitch Notes Archive",
+    "body": "Historical and competitive tuning updates, gameplay patch notes, and esports rules from EA SPORTS.",
+    "url": "https://www.ea.com/games/fifa",
+    "genre": "sports",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "tactics",
+    "title": "Cayo Perico Solo Infiltration Drainage Pipe Route",
+    "body": "Choose Kosatka submarine approach and Drainage Tunnel infiltration point. Equip Cutting Torch and Conspirators weapon loadout. Infiltrate El Rubio compound, loot primary objective, and swim south off the cliff to escape in under 11 minutes for Elite Challenge.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "tactics",
+    "title": "Lester Stock Market Assassination Portfolio Schedule",
+    "body": "Hotel Assassination: Betta Pharmaceuticals (sell at +80%). Multi-Target: Debonaire (sell at +80%, then invest in Redwood and sell at +300%). Vice: Fruit (sell at +50%). Bus: Vapid (buy after drop, sell at +100%). Invest all $30M from final heist to hit $2.1B max cash.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "tactics",
+    "title": "CEO Vehicle Cargo Top Range Sourcing Trick",
+    "body": "Store 10 standard range and 10 mid range vehicles in your vehicle warehouse without selling them. The game algorithm will then guarantee 100% top range sports car sourcing missions (T20, Osiris, Reaper) for maximum $80K export profit per car.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "maps",
+    "title": "Fort Zancudo Military Airbase Layout & Jet Hangars",
+    "body": "Fort Zancudo is located on the western coast of San Andreas. Enter via the northern cliff jump or south gate. The P-996 Lazer jet sits inside the primary open hangar adjacent to the runway control tower.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "maps",
+    "title": "Diamond Casino and Resort Vault Floorplan",
+    "body": "Located off Vinewood Park Drive. Access points include Staff Lobby, Waste Disposal, and Roof Helipad. Maintenance staff disguise allows zero-heat transit to the lower security vault level.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "maps",
+    "title": "Mount Chiliad Mural & Peak Cable Car Station",
+    "body": "The tallest peak in San Andreas. The cable car station at the summit houses the famous Chiliad UFO mural. At 3:00 AM during stormy weather, a holographic UFO appears directly above the wooden viewing platform.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "maps",
+    "title": "Cayo Perico Island Compound & Airfield Loot Sheds",
+    "body": "Secondary loot targets (cocaine, gold, paintings) spawn across the North Dock, Main Dock, and Airport hangars. Scope the airfield lockup cameras during prep to plan optimal solo bag filling.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "glitch",
+    "title": "Combat Roll Reticle Reset Cancel",
+    "body": "While aiming down sights, tapping jump + direction rolls your character and breaks enemy auto-aim locks on controller. Tapping swap weapon immediately at roll conclusion resets first-shot accuracy.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "glitch",
+    "title": "Subway Tunnel 5-Star Police Evasion Route",
+    "body": "Drive directly into the subterranean subway tunnel entrance near the Los Santos Storm Drain. Police AI cannot path underground, allowing a 5-star wanted level to dissipate safely within 60 seconds.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "qa",
+    "title": "What is the fastest land vehicle in GTA Online?",
+    "body": "The BF Weevil Custom with HSW (Hao's Special Works) performance upgrades reaches a top speed of 137.5 mph, making it the fastest land car in straight-line acceleration.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "qa",
+    "title": "How to unlock the Packie McReary gunman for heists in GTA V?",
+    "body": "Encounter the random event outside the Dollar Pills pharmacy in Strawberry. Help Packie and his accomplice escape police in a getaway car to recruit him as a high-skill, low-cut heist crew member.",
+    "url": "https://rockstargames.com/V",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "gta-v",
+    "layer": "links",
+    "title": "Rockstar Games Social Club & Heist Hub",
+    "body": "Official Rockstar Games community tracker, crew leaderboards, and weekly GTA Online bonuses.",
+    "url": "https://socialclub.rockstargames.com",
+    "genre": "sandbox",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cs2",
+    "layer": "maps",
+    "title": "Anubis B-Site Canal & Connector Control",
+    "body": "Water control on Anubis is vital. Terrorists must smoke Palace and Canal crossfire, then flash over the temple arch to isolate the solo B-site anchor.",
+    "url": "https://counter-strike.net",
+    "genre": "shooter",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "cs2",
+    "layer": "tactics",
+    "title": "Overpass Long A Toilet & Fountain Execute",
+    "body": "Take Fountain with molotov on Playground, push Toilets with two rifles, and throw monster smokes from T-spawn to split defense across both bomb sites.",
+    "url": "https://counter-strike.net",
+    "genre": "shooter",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "valorant",
+    "layer": "maps",
+    "title": "Bind Teleporter Usage & Hookah Choke Points",
+    "body": "The B-Short to A-Lamps teleporter can be baited by throwing decoy utility or satchels through the portal to force defenders into turning around.",
+    "url": "https://playvalorant.com",
+    "genre": "shooter",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "valorant",
+    "layer": "tactics",
+    "title": "Lotus 3-Site Defensive Rotation Pacing",
+    "body": "On 3-site maps like Lotus, leave 1 player anchor on C, 1 in A-Rubble, and rotate 3 mid defenders via the rotating doors to contest Tree room control.",
+    "url": "https://playvalorant.com",
+    "genre": "shooter",
+    "platforms": [
+      "pc"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "maps",
+    "title": "Leyndell Royal Capital Subterranean Shunning Grounds",
+    "body": "Descend the deep well near Avenue Balcony to access the subterranean sewer maze leading to Mohg the Omen and the Frenzied Flame proscription.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "elden-ring",
+    "layer": "tactics",
+    "title": "Malenia Waterfowl Dance Dodge Spacing",
+    "body": "When Malenia hovers for Waterfowl Dance: sprint away for the first flurry, roll forward into the second flurry at 0.5s, then walk forward and roll backward for the third flurry.",
+    "url": "https://bandainamcoent.com/games/elden-ring",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "cyberpunk",
+    "layer": "maps",
+    "title": "Arasaka Tower Executive Penthouse Infiltration",
+    "body": "During the finale, ascend the exterior mag-lev elevator to Arasaka penthouse. High-tier Netrunner decks can shut down Smasher's ICE remotely from security rooms.",
+    "url": "https://cyberpunk.net",
+    "genre": "rpg",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  },
+  {
+    "game_id": "resident-evil-4",
+    "layer": "maps",
+    "title": "Castle Water Room Two-Tier Defense Strategy",
+    "body": "In the Water Room (Hall of Water), snipe crossbow zealots on the upper balcony first with the rifle before turning crank handles with Ashley.",
+    "url": "https://residentevil.com/re4",
+    "genre": "story",
+    "platforms": [
+      "pc",
+      "ps5",
+      "xbox"
+    ]
+  }
+]

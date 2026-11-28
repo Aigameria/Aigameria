@@ -22,11 +22,11 @@ if __name__ == "__main__":
     if ingest_dir.exists():
         for pack in sorted(ingest_dir.glob("*.json")):
             try:
-                from app.training_ingest import ingest_catalog_pack
+                from app.ingest_pipeline import ingest_and_normalize_pack
 
-                pack_report = ingest_catalog_pack(str(pack))
-                logging.getLogger("aigameria.ingest").info("pack %s: %s", pack.name, pack_report)
-            except Exception as exc:  # rate-limit/broken pack must not kill the run
+                pack_report = ingest_and_normalize_pack(str(pack))
+                logging.getLogger("aigameria.ingest").info("archived & normalized %s: %s", pack.name, pack_report.get("status"))
+            except Exception as exc:
                 logging.getLogger("aigameria.ingest").warning("pack %s failed: %s", pack.name, exc)
     rotate_logs()
     print(changed, "| training:", {k: training[k] for k in ("seen", "added", "skipped", "cursor")})

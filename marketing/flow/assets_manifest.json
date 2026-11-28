@@ -1,8 +1,264 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-27T12:46:56.501Z",
-  "totalAssets": 16,
+  "lastUpdated": "2026-11-27T14:48:31.497Z",
+  "totalAssets": 28,
   "assets": [
+    {
+      "id": "flow-v2-story-fd1fe54f",
+      "realmId": "story",
+      "title": "[v2 Real App UI] RDR2 High-Honor Frontier Dusk Cinematography",
+      "hookAngle": "Rockstar hid this lighting transition in Chapter 6—tied directly to your honor score.",
+      "targetFeature": "AIGAMERIA Narrative Chronicle Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16) [v2 Real App UI]. Cover with Nano Banana Pro (9:16) [v2 Real App UI].",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v2_story/aigameria_reel_v2_story_fd1fe54f.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v2_story/aigameria_cover_v2_story_522b7a72.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "story",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-2-v2",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:48:31.496Z",
+      "updatedAt": "2026-11-27T14:48:31.496Z"
+    },
+    {
+      "id": "flow-v2-strategy-ac18c98b",
+      "realmId": "strategy",
+      "title": "[v2 Real App UI] Dota 2 Roshan Smoke Timing & Wave Equilibrium",
+      "hookAngle": "Your blunder happened 4 seconds before the fight started. Watch the wave timing.",
+      "targetFeature": "AIGAMERIA Macro Equilibrium Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16) [v2 Real App UI]. Cover with Nano Banana Pro (9:16) [v2 Real App UI].",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v2_strategy/aigameria_reel_v2_strategy_ac18c98b.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v2_strategy/aigameria_cover_v2_strategy_e414231f.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "strategy",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-2-v2",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:48:31.496Z",
+      "updatedAt": "2026-11-27T14:48:31.496Z"
+    },
+    {
+      "id": "flow-v2-sports-d904daa4",
+      "realmId": "sports",
+      "title": "[v2 Real App UI] EA FC 25 4-2-3-1 Half-Space Through-Ball Timing",
+      "hookAngle": "Why your 4-2-3-1 collapses under high press—and the 1 pass that beats it.",
+      "targetFeature": "AIGAMERIA Pitch Lane Vector Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16) [v2 Real App UI]. Cover with Nano Banana Pro (9:16) [v2 Real App UI].",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v2_sports/aigameria_reel_v2_sports_d904daa4.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v2_sports/aigameria_cover_v2_sports_5913376a.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "sports",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-2-v2",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:48:31.496Z",
+      "updatedAt": "2026-11-27T14:48:31.496Z"
+    },
+    {
+      "id": "flow-v2-shooter-94bbc30b",
+      "realmId": "shooter",
+      "title": "[v2 Real App UI] CS2 Mirage A-Ramp Pre-Aim & Crosshair Drift",
+      "hookAngle": "Your crosshair is 14 pixels too low on this peek. Here is the frame breakdown.",
+      "targetFeature": "AIGAMERIA Sub-Tick Crosshair Telestrator",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16) [v2 Real App UI]. Cover with Nano Banana Pro (9:16) [v2 Real App UI].",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v2_shooter/aigameria_reel_v2_shooter_94bbc30b.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v2_shooter/aigameria_cover_v2_shooter_39d78f80.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "shooter",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-2-v2",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:48:31.496Z",
+      "updatedAt": "2026-11-27T14:48:31.496Z"
+    },
+    {
+      "id": "flow-v2-story",
+      "realmId": "story",
+      "title": "[v2 Real UI] RDR2 High-Honor Frontier Dusk Cinematography",
+      "hookAngle": "Rockstar hid this lighting transition in Chapter 6—tied directly to your honor score.",
+      "targetFeature": "AIGAMERIA Narrative Chronicle Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Authentic screen capture of AIGAMERIA web application analyzing Red Dead Redemption 2 cinematic cutscene. Dark obsidian editorial chronicle UI (#0E0907). Visible real web components: timeline audio waveform, \"+8 High Honor\" telemetry card, and crimson (#DC2626) story branch node graph. Subtle rack focus across the responsive web app interface. Genuine creative analytics software showcase, clean UI typography.",
+      "status": "queued_for_render",
+      "durationSeconds": 8,
+      "tags": [
+        "story",
+        "9:16",
+        "v2-real-ui",
+        "app-grounded"
+      ],
+      "createdAt": "2026-11-27T14:24:29.622Z",
+      "updatedAt": "2026-11-27T14:24:29.622Z"
+    },
+    {
+      "id": "flow-v2-strategy",
+      "realmId": "strategy",
+      "title": "[v2 Real UI] Dota 2 Roshan Smoke Timing & Wave Equilibrium",
+      "hookAngle": "Your blunder happened 4 seconds before the fight started. Watch the wave timing.",
+      "targetFeature": "AIGAMERIA Macro Equilibrium Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Authentic screen capture of AIGAMERIA web application running macro strategy engine. Dark slate interface (#050811) displaying Dota 2 mini-map telemetry and chess legal engine. Real software elements: \"Depth-28 Eval: +2.40\", Roshan 4-second smoke countdown window, and lane equilibrium graphs in clean cyan (#38BDF8). Smooth camera pan over the tactical web UI. Professional esports analytics software demonstration, crisp typography, clean browser frame.",
+      "status": "queued_for_render",
+      "durationSeconds": 8,
+      "tags": [
+        "strategy",
+        "9:16",
+        "v2-real-ui",
+        "app-grounded"
+      ],
+      "createdAt": "2026-11-27T14:24:29.622Z",
+      "updatedAt": "2026-11-27T14:24:29.622Z"
+    },
+    {
+      "id": "flow-v2-sports",
+      "realmId": "sports",
+      "title": "[v2 Real UI] EA FC 25 4-2-3-1 Half-Space Through-Ball Timing",
+      "hookAngle": "Why your 4-2-3-1 collapses under high press—and the 1 pass that beats it.",
+      "targetFeature": "AIGAMERIA Pitch Lane Vector Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Authentic screen capture of AIGAMERIA web application displaying EA FC 25 tactical pitch analysis. Clean dark broadcast stadium dashboard (#07130E). Real software interface shows pitch radar, passing lane vectors in volt green (#CCFF00), \"+18% Progression\" metric card, and player coordinate tracking. Smooth camera pan across the web app cards and match timeline scrubber. Realistic UI demonstration, sharp fonts, modern web app UI, genuine product tutorial.",
+      "status": "queued_for_render",
+      "durationSeconds": 8,
+      "tags": [
+        "sports",
+        "9:16",
+        "v2-real-ui",
+        "app-grounded"
+      ],
+      "createdAt": "2026-11-27T14:24:29.622Z",
+      "updatedAt": "2026-11-27T14:24:29.622Z"
+    },
+    {
+      "id": "flow-v2-shooter",
+      "realmId": "shooter",
+      "title": "[v2 Real UI] CS2 Mirage A-Ramp Pre-Aim & Crosshair Drift",
+      "hookAngle": "Your crosshair is 14 pixels too low on this peek. Here is the frame breakdown.",
+      "targetFeature": "AIGAMERIA Sub-Tick Crosshair Telestrator",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Authentic screen capture of AIGAMERIA web application running on a modern monitor in clean studio lighting. The desktop screen displays the real dark UI (#090B0E) analyzing Counter-Strike 2 Mirage A-ramp replay. Visible UI elements: navigation dock, sub-tick input graph, \"+68ms Delay\" metric card, and sharp orange vector lines tracking crosshair pre-aim directly over gameplay footage. Natural camera dolly in toward the tactical card. Professional gaming software demo, crisp interface typography, no fantasy CGI, clean product showcase.",
+      "status": "queued_for_render",
+      "durationSeconds": 8,
+      "tags": [
+        "shooter",
+        "9:16",
+        "v2-real-ui",
+        "app-grounded"
+      ],
+      "createdAt": "2026-11-27T14:24:29.622Z",
+      "updatedAt": "2026-11-27T14:24:29.622Z"
+    },
+    {
+      "id": "flow-rendered-story-60fbc914",
+      "realmId": "story",
+      "title": "RDR2 High-Honor Frontier Dusk Cinematography",
+      "hookAngle": "Subtle dialogue shifts & cinematography lore secrets",
+      "targetFeature": "AIGAMERIA Story Realm Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro (9:16).",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/aigameria_reel_story_60fbc914.mp4",
+      "thumbnailPath": "marketing/flow/outputs/aigameria_cover_story_84a9ab38.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "story",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-1",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:05:43.835Z",
+      "updatedAt": "2026-11-27T14:05:43.835Z"
+    },
+    {
+      "id": "flow-rendered-strategy-ccf34137",
+      "realmId": "strategy",
+      "title": "Dota 2 Roshan Smoke Timing & Wave Equilibrium",
+      "hookAngle": "Blunders occurring 3 moves earlier & macro wave equilibrium",
+      "targetFeature": "AIGAMERIA Strategy Realm Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro (9:16).",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/aigameria_reel_strategy_ccf34137.mp4",
+      "thumbnailPath": "marketing/flow/outputs/aigameria_cover_strategy_753c31c8.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "strategy",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-1",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:05:43.835Z",
+      "updatedAt": "2026-11-27T14:05:43.835Z"
+    },
+    {
+      "id": "flow-rendered-sports-320d9678",
+      "realmId": "sports",
+      "title": "EA FC 25 4-2-3-1 Half-Space Through-Ball Timing",
+      "hookAngle": "Half-space overload lanes & beating 4-2-3-1 constant press",
+      "targetFeature": "AIGAMERIA Sports Realm Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro (9:16).",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/aigameria_reel_sports_320d9678.mp4",
+      "thumbnailPath": "marketing/flow/outputs/aigameria_cover_sports_7be21835.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "sports",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-1",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:05:43.835Z",
+      "updatedAt": "2026-11-27T14:05:43.835Z"
+    },
+    {
+      "id": "flow-rendered-shooter-5fb1ea43",
+      "realmId": "shooter",
+      "title": "CS2 Mirage A-Ramp Pre-Aim & Crosshair Drift",
+      "hookAngle": "Micro-peeking errors & sub-tick counter-strafe delays",
+      "targetFeature": "AIGAMERIA Shooter Realm Engine",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro (9:16).",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/aigameria_reel_shooter_5fb1ea43.mp4",
+      "thumbnailPath": "marketing/flow/outputs/aigameria_cover_shooter_2be72636.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "shooter",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-1",
+        "rendered"
+      ],
+      "createdAt": "2026-11-27T14:05:43.835Z",
+      "updatedAt": "2026-11-27T14:05:43.835Z"
+    },
     {
       "id": "flow-shooter-1-9x16",
       "realmId": "shooter",
@@ -19,7 +275,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-shooter-2-9x16",
@@ -37,7 +293,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-shooter-3-9x16",
@@ -55,7 +311,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-shooter-4-9x16",
@@ -73,7 +329,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-sports-1-9x16",
@@ -91,7 +347,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-sports-2-9x16",
@@ -109,7 +365,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-sports-3-9x16",
@@ -127,7 +383,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-sports-4-9x16",
@@ -145,7 +401,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-strategy-1-9x16",
@@ -163,7 +419,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-strategy-2-9x16",
@@ -181,7 +437,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-strategy-3-9x16",
@@ -199,7 +455,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-strategy-4-9x16",
@@ -217,7 +473,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-story-1-9x16",
@@ -235,7 +491,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-story-2-9x16",
@@ -253,7 +509,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-story-3-9x16",
@@ -271,7 +527,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     },
     {
       "id": "flow-story-4-9x16",
@@ -289,7 +545,7 @@
         "aigameria-ui"
       ],
       "createdAt": "2026-11-27T12:46:56.501Z",
-      "updatedAt": "2026-11-27T12:46:56.501Z"
+      "updatedAt": "2026-11-27T14:24:46.275Z"
     }
   ]
 }
