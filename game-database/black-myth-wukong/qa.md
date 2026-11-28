@@ -1,0 +1,19 @@
+# Black Myth: Wukong — Q&A & Troubleshooting
+
+Common competitive questions, gameplay dilemmas, and verified answers for **Black Myth: Wukong** (`black-myth-wukong`).
+
+| Question | Answer |
+| :--- | :--- |
+| **How do I unlock the secret area in Chapter 1?** | Locate and ring all three secret bells in Black Wind Mountain (found after defeating Guangzhi, Guangmou, and Whiteclad Noble). Ringing the third bell teleports you to the Secret Ancient Guanyin Temple to fight Elder Jinchi and obtain the Fireproof Mantle. |
+| **How do I access the secret Loong boss fights?** | Obtain the Loong Scales item behind the sand waterfall in Chapter 2 (requires breaking the relief wall with First Prince of Flowing Sands or Wandering Wight spirit). The scales unlock interaction with frozen Loong statues in Chapters 1, 2, 3, and 4. |
+| **Which staff stance is best for beginner players?** | Smash Stance is recommended for beginners due to its versatile light-to-heavy combo transitions, mobility while charging heavy attacks, and access to the Resolute Strike see-through parry mechanic. |
+| **How do I beat Yellow Wind Sage's second phase sandstorm?** | Obtain the Wind Tamer Vessel by completing the Kingdom of Sahāli secret questline in Chapter 2. Activating the Wind Tamer during the sandstorm phase calms the wind instantly and stuns the boss. |
+| **Can you respec sparks and attribute points?** | Yes, respecs are free and unlimited. Interact with any Keeper's Shrine, open the Self-Refinement menu, and select Reclaim Sparks to redistribute all skill points at any time without penalty. |
+| **How do Mind Cores work and where do I spend them?** | Mind Cores are rare upgrade materials dropped by major bosses or found in chests. Unlock Xu Dog in Chapter 2 to craft Celestial Medicine, permanently boosting base stats like Health, Mana, Stamina, and Elemental Resistances. |
+| **How do I counter poison build-up in Chapter 4?** | Equip Antimiasma Powder on your quick item slot, slot poison resistance curios, or craft Gourd drinks with anti-poison Soaks. Also, upgrading defense attributes under Self-Refinement increases overall resistance. |
+| **What does the Weaver's Needle vessel do in combat?** | When activated, the Weaver's Needle autonomously seeks out targets, dealing continuous physical damage and interrupting boss casting animations. It also forces the Hundred-Eyed Daoist Master out of his gold-realm phase in Chapter 4. |
+| **How do I reach the True Ending in Black Myth: Wukong?** | Unlock and clear the secret areas in Chapters 1, 2, 4, and 5, and complete the Treasure Hunter quest line in Chapter 3. Before completing the final boss of Chapter 6, visit The Great Pagoda in Chapter 3 to access Mount Mei and defeat Erlang Shen. |
+| **What is the difference between Spirits and Transformations?** | Spirits deliver a swift, single skill execution or brief burst attack (consuming Spirit Meter) while granting passive stat boosts. Transformations temporarily replace your character model, move set, and health bar entirely with that of a defeated boss. |
+| **How do I unlock Somersault Cloud for free flight?** | Somersault Cloud is unlocked automatically during Chapter 6 story progression upon entering Mount Huaguo, allowing open exploration across the mountain's open sky terrain. |
+| **How do I cure frostbite during Chapter 3 Pagoda Realm?** | Use Body-Warming Powder items to instantly cleanse frostbite buildup and boost cold resistance, or equip flame-infused spirits and soak curio traits that grant passive status recovery. |
+| **What are the best controller sensitivity settings for Black Myth: Wukong?** | For competitive play in Black Myth: Wukong, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed. |

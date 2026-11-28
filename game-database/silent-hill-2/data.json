@@ -1,0 +1,356 @@
+{
+  "game_id": "silent-hill-2",
+  "game_name": "Silent Hill 2 Remake",
+  "realm": "story",
+  "genre": "survival_horror",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Silent Hill 2 Remake.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Silent Hill 2 Remake.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square ([])",
+      "normal_action_en": "Primary attack, reload, or secondary interact.",
+      "trial_behavior_en": "Monitors tap vs hold activation state and trigger registration.",
+      "combo_context_en": "Combo link into heavy attack or immediate follow-up stance.",
+      "timing_ms": 115
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle (/\\)",
+      "normal_action_en": "Heavy strike, weapon swap, or special ability activation.",
+      "trial_behavior_en": "Tests reaction windows during high-intensity tactical engagements.",
+      "combo_context_en": "Chains into stance shifts or ultimate finisher sequences.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Aim down sights, tactical block, or ability slot 1.",
+      "trial_behavior_en": "Sustained hold latency check with quick-release tracking.",
+      "combo_context_en": "Buffered during movement transitions for instant activation.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Light attack, fire mode swap, or grenade throw.",
+      "trial_behavior_en": "Verifies quick tap actuation and trigger return response.",
+      "combo_context_en": "Interleaved with primary attacks for maximum damage per second.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Precision aiming, parry timing, or secondary fire.",
+      "trial_behavior_en": "Analog trigger depth profiling from initial pull to bottom-out.",
+      "combo_context_en": "Synchronized with R2 for recoil control and pre-aiming corners.",
+      "timing_ms": 125
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Primary fire, heavy slash, or throttle acceleration.",
+      "trial_behavior_en": "Dynamic trigger pull latency and rapid-tap burst verification.",
+      "combo_context_en": "Lead-in for primary offensive chains and sustained bursts.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "L3 Click",
+      "normal_action_en": "Tactical sprint, boost, or camera reset.",
+      "trial_behavior_en": "Verifies stick deflection combined with click threshold.",
+      "combo_context_en": "Initiates slide-cancels and high-velocity positional rotations.",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "R3 Click",
+      "normal_action_en": "Melee strike, target lock-on, or zoom toggle.",
+      "trial_behavior_en": "Thumbstick click responsiveness under directional pressure.",
+      "combo_context_en": "Crucial for panic-melee encounters and rapid target snapping.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Jump, vault, or primary accept in Silent Hill 2 Remake.",
+      "trial_behavior_en": "Measures Xbox tactile face button actuation latency.",
+      "combo_context_en": "Chained into bunny-hops and traversal momentum preservation.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Dodge roll, slide, or tactical drop.",
+      "trial_behavior_en": "Evaluates evasion release timing under pressure.",
+      "combo_context_en": "Cancels active animation windups into immediate safe recovery.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Reload, primary action, or quick strike.",
+      "trial_behavior_en": "Evaluates tap consistency and input queueing.",
+      "combo_context_en": "Buffered during weapon transitions for zero downtime.",
+      "timing_ms": 115
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Weapon switch, weapon holstering, or ultimate charge.",
+      "trial_behavior_en": "High-speed toggle registration and double-tap detection.",
+      "combo_context_en": "Fast-swap technique to eliminate weapon draw recovery frames.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "LT Trigger",
+      "normal_action_en": "Precision ADS, shield raise, or defensive posture.",
+      "trial_behavior_en": "Evaluates impulse trigger travel and snap-to-aim threshold.",
+      "combo_context_en": "Pre-aiming key angles and anchoring team defensive lines.",
+      "timing_ms": 125
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "RT Trigger",
+      "normal_action_en": "Primary fire, power attack, or acceleration.",
+      "trial_behavior_en": "Hair-trigger reaction time and sustained trigger cycling.",
+      "combo_context_en": "Primary damage output across standard engagements.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "mouse_left",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Primary fire or light attack.",
+      "trial_behavior_en": "Zero-latency optical switch response verification.",
+      "combo_context_en": "Flick-aim clicking and sustained tracking consistency.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "mouse_right",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "ADS, alt-fire, or parry.",
+      "trial_behavior_en": "Precision right-hand stability under high-DPI tracking.",
+      "combo_context_en": "Instant zoom and target acquisition for pinpoint accuracy.",
+      "timing_ms": 85
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Silent Hill 2 Remake",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Silent Hill 2 Remake."
+    },
+    {
+      "title": "Animation Canceling & Recovery Optimization",
+      "layer": "tactics",
+      "body": "Canceling back-swing weapon animations or slide recoveries via weapon swap or crouch toggling shaves off crucial recovery frames."
+    },
+    {
+      "title": "Corner Peeking & Angle Advantage Protocol",
+      "layer": "tactics",
+      "body": "Utilizing perspective advantage when clearing corners: positioning further away from cover widens your field of view relative to opposing sightlines."
+    },
+    {
+      "title": "Optimal Ability & Cooldown Economy",
+      "layer": "tactics",
+      "body": "Synchronize cooldown expenditures with team pushes or objective timers rather than isolated panic casts to maximize value per engagement cycle."
+    },
+    {
+      "title": "High-Ground Control & Positional Anchoring",
+      "layer": "tactics",
+      "body": "Controlling elevated geography forces opponents into predictable approach angles while providing superior cover egress options."
+    },
+    {
+      "title": "Resource Management & Inventory Optimization",
+      "layer": "tactics",
+      "body": "Prioritizing high-tier consumables and ammo reserves tailored to the endgame phase prevents resource starvation during pivotal moments."
+    },
+    {
+      "title": "Frame-Perfect Input Queuing",
+      "layer": "tactics",
+      "body": "Buffering inputs during active animations ensures immediate next-action execution on the exact first available active frame."
+    },
+    {
+      "title": "Crosshair Placement & Pre-Aiming Fundamentals",
+      "layer": "tactics",
+      "body": "Maintain crosshair alignment strictly at opponent head/critical level at all times, pre-aiming common contact corners before exposing your character."
+    },
+    {
+      "title": "Bait-and-Switch Team Positioning",
+      "layer": "tactics",
+      "body": "Creating misdirection by showing presence on one flank while teammates rotate to the vulnerable weak-side flank."
+    },
+    {
+      "title": "Audio Cue Recognition & Sound Trapping",
+      "layer": "tactics",
+      "body": "Leveraging sound cues (footsteps, weapon reloads, ability activations) to pinpoint exact enemy coordinates through obstacles without visual confirmation."
+    },
+    {
+      "title": "Stamina / Energy Regeneration Pacing",
+      "layer": "tactics",
+      "body": "Managing the final segment of stamina/energy bars to avoid exhaustion states that incur heavy recovery penalty multipliers."
+    },
+    {
+      "title": "Camera Shake & FOV Tuning for Target Tracking",
+      "layer": "tactics",
+      "body": "Adjusting field of view and disabling camera shake improves visual clarity during chaotic multi-target firefights."
+    },
+    {
+      "title": "Defensive Reset & Disengagement Routing",
+      "layer": "tactics",
+      "body": "Establishing designated retreat routes before initiating combat ensures survival when engagements turn disadvantageous."
+    },
+    {
+      "title": "Clutch Execution & Endgame Decision Making",
+      "layer": "tactics",
+      "body": "Staying disciplined under low-health or isolated conditions: isolate 1v1 fights sequentially rather than contesting multiple enemies simultaneously."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Primary Competitive Arena Alpha in Silent Hill 2 Remake",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Silent Hill 2 Remake, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    },
+    {
+      "title": "Tactical Territory Beta",
+      "layer": "maps",
+      "body": "An asymmetric battle zone with dense interior corridors, multiple flanking bypasses, and hazardous open transition zones."
+    },
+    {
+      "title": "Strategic Zone Gamma",
+      "layer": "maps",
+      "body": "Open perimeter landscape designed for long-range engagements, vehicle rotations, and wide macro-maneuvers."
+    },
+    {
+      "title": "Central Choke & Objective Plaza",
+      "layer": "maps",
+      "body": "The most contested focal point on the map where objective capture requires smoke utility and coordinated multi-angle crossfires."
+    },
+    {
+      "title": "Lower Underground Corridor & Flank Route",
+      "layer": "maps",
+      "body": "A high-risk subterranean transit route bypassing main sniper sightlines, optimal for stealth infiltrations."
+    },
+    {
+      "title": "Elevated Sniper Perch & Overlook",
+      "layer": "maps",
+      "body": "A commanding vantage point providing comprehensive coverage over primary entry portals and bomb sites."
+    },
+    {
+      "title": "Outer Perimeter Defense Perimeter",
+      "layer": "maps",
+      "body": "Flanking territory with natural cover and extraction access, crucial for late-game rotations and rotations under fire."
+    },
+    {
+      "title": "Industrial Warehouse Sector",
+      "layer": "maps",
+      "body": "Close-quarters industrial complex filled with vertical catwalks, destructible barriers, and ambush alcoves."
+    },
+    {
+      "title": "High-Value Resource Cache Point",
+      "layer": "maps",
+      "body": "A recurring spawn location for top-tier weapons, health packs, and tactical upgrade drops."
+    },
+    {
+      "title": "Extraction & Evacuation Sanctuary",
+      "layer": "maps",
+      "body": "The designated endgame evacuation and safety zone where defensive fortification tactics decide victory."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What are the best controller sensitivity settings for Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "For competitive play in Silent Hill 2 Remake, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    },
+    {
+      "title": "How do I minimize input lag and display latency in Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "Enable Reflex Low Latency or Anti-Lag, run in Exclusive Fullscreen mode, lock framerate just below your monitor refresh ceiling, and ensure controller polling is optimized via wired connection."
+    },
+    {
+      "title": "What is the most effective strategy to rank up quickly in Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "Focus on high-percentage positioning, clear communication with teammates, disciplined trade-fragging, and consistent daily aim trainer routines before queuing into ranked matches."
+    },
+    {
+      "title": "How does the audio cue system work for locating opponents?",
+      "layer": "qa",
+      "body": "Use high-fidelity stereo headphones with spatial audio configured. Distinct audio layers (materials underfoot, weapon actions, ambient acoustics) accurately signal elevation and vector distance."
+    },
+    {
+      "title": "What are the current meta weapons and abilities in Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "The competitive meta favors loadouts offering high burst potential, reliable recoil patterns, and utility that provides team-wide mobility or zoning control."
+    },
+    {
+      "title": "How do I counter aggressive rush tactics from opposing teams?",
+      "layer": "qa",
+      "body": "Anchor on tight defensive angles with defensive utility ready to deploy. Forcing rushers through narrow choke points neutralizes their numerical and mobility advantage."
+    },
+    {
+      "title": "Can I play Silent Hill 2 Remake cross-platform with friends across PS5, Xbox, and PC?",
+      "layer": "qa",
+      "body": "Yes, cross-platform matchmaking and unified party systems allow seamless multiplayer across console and PC ecosystems, with optional input-based matchmaking filters."
+    },
+    {
+      "title": "How do I recover momentum when falling behind in a match?",
+      "layer": "qa",
+      "body": "Slow down the pace of engagements, group up for collective picks, avoid ego-challenging entrenched defenders, and capitalize on opponent overextensions."
+    },
+    {
+      "title": "What is the best way to practice mechanical combos and execution?",
+      "layer": "qa",
+      "body": "Spend 15-20 minutes in the training range or custom lobbies practicing isolated motion inputs, slide-cancels, and flick transitions until execution becomes automatic muscle memory."
+    },
+    {
+      "title": "How do I optimize graphics settings for maximum competitive visibility?",
+      "layer": "qa",
+      "body": "Lower shadows, volumetric lighting, and motion blur to minimum settings while keeping textures and view distance at high/ultra to maintain crisp edge detection."
+    },
+    {
+      "title": "What should I do if I experience packet loss or stuttering in Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "Switch to a wired Ethernet connection, verify port forwarding rules for your router, verify background downloads are paused, and select the lowest ping server cluster manually."
+    },
+    {
+      "title": "How does the matchmaking rating (MMR) calculate skill in Silent Hill 2 Remake?",
+      "layer": "qa",
+      "body": "MMR evaluates individual combat efficiency, round win contributions, and opposition strength, adjusting tier progression dynamically based on continuous performance consistency."
+    }
+  ]
+}

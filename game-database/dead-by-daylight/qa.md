@@ -1,0 +1,19 @@
+# Dead by Daylight — Q&A & Troubleshooting
+
+Common competitive questions, gameplay dilemmas, and verified answers for **Dead by Daylight** (`dead-by-daylight`).
+
+| Question | Answer |
+| :--- | :--- |
+| **How do Skill Checks work and how do I hit Great Skill Checks?** | Skill Checks trigger randomly during interactions like repair and heal. A needle rotates clockwise around a circle. Press the Skill Check button when the needle is in the white zone for a Great Skill Check (+1% bonus progress) or the transparent zone for a Good Skill Check. |
+| **What is the Terror Radius and Red Stain?** | The Terror Radius is an auditory heart-beat cue indicating the Killer's proximity. The Red Stain is a red light cone projected on the ground directly in front of the Killer, revealing their exact facing direction. |
+| **How does the Hook Stage system work?** | Survivors have 3 hook stages: Stage 1 allows self-unhook attempts (4% base chance); Stage 2 triggers Skill Checks to resist entity sacrifice; Stage 3 results in immediate death. Re-hooking advances the stage by 1 level instantly. |
+| **What are Totems and what is the difference between Hex, Dull, and Boon?** | Totems are 5 skull structures on the map. Dull Totems are unlit and inert; Hex Totems glow orange and grant strong Killer perks until cleansed; Boon Totems glow blue and are blessed by Survivors to grant area-of-effect buffs. |
+| **How does the Hatch spawn and how do I open or close it?** | The Hatch spawns randomly when only 1 Survivor remains alive in the trial. It opens automatically with a loud hum. The Killer can stomp it shut to trigger Endgame Collapse, but the last Survivor can reopen it using a Dull or Skeleton Key. |
+| **What are Scratch Marks and how long do they last?** | Scratch Marks are bright red glowing trails left on walls and ground when Survivors sprint. They remain visible to the Killer for 7 seconds by default before fading. |
+| **What is the Obsession mechanic?** | One Survivor per match is designated as the Obsession, marked by tentacles surrounding their status icon. Specific Killer and Survivor perks trigger special effects when interacting with or affecting the Obsession. |
+| **What do status effects like Exposed, Deep Wound, and Exhaustion do?** | Exposed allows basic Killer attacks to down healthy Survivors in 1 hit. Deep Wound forces Survivors to mend within a time limit or bleed out into the dying state. Exhaustion prevents re-using sprint-based Survivor perks until cooled down. |
+| **What triggers the Endgame Collapse (EGC)?** | Endgame Collapse triggers when an exit gate is opened or when the Killer closes the Hatch. A 2-minute timer begins; any Survivor failing to escape before the timer runs out is consumed by the Entity. |
+| **How does the Bloodweb and Prestige system work?** | Players spend Bloodpoints in the Bloodweb to unlock perks, items, add-ons, and offerings. Reaching Level 50 lets you Prestige a character, resetting their Bloodweb level while unlocking tier-1 versions of their unique perks globally for all other characters. |
+| **What is the difference between M1 (Basic Attack) and M2 (Special Power)?** | M1 is the universal basic melee attack or repair/heal action. M2 activates individual character special powers (such as Hillbilly's Chainsaw, Huntress's Hatchets, or Survivor flashlight/medkit utility). |
+| **What is the Undetectable status effect on Killers?** | Undetectable suppresses the Killer's Terror Radius heartbeat, hides their Red Stain light, and prevents their aura from being revealed to Survivors via perks. |
+| **What are the best controller sensitivity settings for Dead by Daylight?** | For competitive play in Dead by Daylight, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed. |

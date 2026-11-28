@@ -1,0 +1,371 @@
+{
+  "game_id": "fall-guys",
+  "game_name": "Fall Guys",
+  "realm": "sports_court",
+  "genre": "party_royale",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Executes a standard jump to gain vertical elevation or leap over obstacles.",
+      "trial_behavior_en": "Registers jump input immediately upon press. Continuous holding does not extend air time.",
+      "combo_context_en": "Press Cross at the peak of momentum, followed immediately by Square to perform a long-distance Jump-Dive.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Launches the bean forward into a horizontal stomach dive.",
+      "trial_behavior_en": "Triggers horizontal forward momentum; causes bean to ragdoll momentarily upon contact with terrain.",
+      "combo_context_en": "Chain after a jump (Cross -> Square) to cross wide gaps or break through fragile finish lines.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Extends arms forward to grab ledges, opponents, pegwins, or objects like Blast Balls.",
+      "trial_behavior_en": "Active hold engages grab hitboxes in front of the bean. Releasing disengages grip.",
+      "combo_context_en": "Hold R2 near a high ledge while jumping (Cross) to latch on and pull up automatically.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1 Shoulder",
+      "normal_action_en": "Opens the equipped cosmetic emote selection wheel or triggers primary emote.",
+      "trial_behavior_en": "Opens emote wheel overlay; locks movement input slightly during active emote animation start.",
+      "combo_context_en": "Can be tapped during victory screens or static waiting periods on stable platforms.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "r_stick",
+      "platform": "ps5",
+      "label_en": "Right Analog Stick",
+      "normal_action_en": "Rotates the orbital camera 360 degrees around the bean.",
+      "trial_behavior_en": "Provides smooth directional pan to survey obstacle paths, incoming hazards, or adjacent players.",
+      "combo_context_en": "Use while navigating rotating sweepers or tilt platforms to maintain optimal spatial perspective.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "l_stick",
+      "platform": "ps5",
+      "label_en": "Left Analog Stick",
+      "normal_action_en": "Controls omnidirectional movement vector of the bean.",
+      "trial_behavior_en": "Applies directional vector force to bean physics body with acceleration curve.",
+      "combo_context_en": "Feather input backward on slick slime slopes to maintain downhill speed control.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Triggers vertical jump impulse.",
+      "trial_behavior_en": "Executes immediate jump trajectory off grounded surface.",
+      "combo_context_en": "Tap rhythmically on Hex-A-Gone tiles to stall landing time on single hexes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Executes a forward stomach dive.",
+      "trial_behavior_en": "Pushes player forward in air horizontally, forcing ground glide phase.",
+      "combo_context_en": "Press X right before landing on Lily Leapers to convert downward momentum into forward bounce distance.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Right Trigger",
+      "normal_action_en": "Grabs nearby walls, players, or stage items.",
+      "trial_behavior_en": "Holds out hands to grab hitboxes until released.",
+      "combo_context_en": "Hold RT at apex of jump on Fall Mountain to grab and secure the winning Crown.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Left Bumper",
+      "normal_action_en": "Triggers equipped emote or opens emote selection overlay.",
+      "trial_behavior_en": "Invokes emote state; cancels active velocity state unless sliding.",
+      "combo_context_en": "Used primarily for player expression during down time.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "r_thumb",
+      "platform": "xbox",
+      "label_en": "Right Thumbstick",
+      "normal_action_en": "Pans the visual perspective angle.",
+      "trial_behavior_en": "Adjusts camera yaw and pitch angles smoothly around the player model.",
+      "combo_context_en": "Rotate camera upwards to track high-altitude hazards like incoming boulders or falling balls.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Standard jump command.",
+      "trial_behavior_en": "Instant vertical jump impulse input.",
+      "combo_context_en": "Combine with Ctrl/Shift for precise gap jumps across conveyer belts.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "ctrl",
+      "platform": "pc",
+      "label_en": "Left Control / Right Click",
+      "normal_action_en": "Executes forward stomach dive.",
+      "trial_behavior_en": "Forces bean into horizontal dive state with ground slide decay.",
+      "combo_context_en": "Use after Spacebar jump to extend mid-air distance during hurdle clearing.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "shift",
+      "platform": "pc",
+      "label_en": "Shift / Mouse Button 1",
+      "normal_action_en": "Engages grab mechanic.",
+      "trial_behavior_en": "Extends reach hitboxes to latch onto objects or opponents.",
+      "combo_context_en": "Tap Shift briefly while aligned behind an opponent on dynamic jumps to disrupt their trajectory.",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "mouse1",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Alternative binding for grab/action.",
+      "trial_behavior_en": "Triggers front-facing grab state while depressed.",
+      "combo_context_en": "Hold to catch and hold Blast Balls before throwing.",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "mouse_move",
+      "platform": "pc",
+      "label_en": "Mouse Movement",
+      "normal_action_en": "Controls mouse-look camera perspective.",
+      "trial_behavior_en": "High-precision real-time camera tracking vector.",
+      "combo_context_en": "Allows rapid 180-degree camera whips to monitor trailing opponents in survival rounds.",
+      "timing_ms": 8
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle (/\\)",
+      "normal_action_en": "Heavy strike, weapon swap, or special ability activation.",
+      "trial_behavior_en": "Tests reaction windows during high-intensity tactical engagements.",
+      "combo_context_en": "Chains into stance shifts or ultimate finisher sequences.",
+      "timing_ms": 140
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Jump-Dive Gap Extension",
+      "layer": "tactics",
+      "body": "Chain a jump followed by a dive at the exact peak of vertical jump trajectory. This extends horizontal flight range by approximately 30%, allowing beans to cross otherwise impossible chasms on maps like See Saw or The Whirligig."
+    },
+    {
+      "title": "Hex-A-Gone Slow Hopping",
+      "layer": "tactics",
+      "body": "Instead of running across tiles on Hex-A-Gone or Hex-A-Terrestrial, jump once per tile and delay each jump until right before falling through. This maximizes airtime and tile longevity, stalling out opponents below."
+    },
+    {
+      "title": "Ledge Auto-Climb Recovery",
+      "layer": "tactics",
+      "body": "If a jump falls short of a high platform lip, hold the Grab button continuously while airborne toward the wall. The bean will latch onto the edge and pull itself up, turning a failed jump into a successful mantle."
+    },
+    {
+      "title": "Lily Leaper Center Dive Boosting",
+      "layer": "tactics",
+      "body": "Aim for the glowing target center of lily pads and execute a stomach dive right before impact. Diving flattens the bean hit box, multiplying vertical and horizontal bounce velocity for rapid map traversal."
+    },
+    {
+      "title": "Big Yeetus Hammer Vectoring",
+      "layer": "tactics",
+      "body": "Position your bean directly in front of a rotating Big Yeetus hammer on maps like Slime Climb or Hit Parade. Align with the bottom corner of the head to launch straight forward over entire map sections."
+    },
+    {
+      "title": "Grief-Grabbing Edge Disruption",
+      "layer": "tactics",
+      "body": "Briefly tap Grab on an opponent running toward a gap jump or edge launch pad. Tapping grab for less than a second interrupts their input velocity without stopping your own forward motion, causing them to plummet."
+    },
+    {
+      "title": "Conveyor Counter-Surfing",
+      "layer": "tactics",
+      "body": "When running against fast conveyor belts, alternate rapid micro-jumps instead of sprinting continuously. Reducing foot-to-ground contact time minimizes backward friction forces acting on your bean."
+    },
+    {
+      "title": "Blast Ball Cooking & Rocket Launching",
+      "layer": "tactics",
+      "body": "Hold a Blast Ball for 2-3 seconds until the flash frequency accelerates. Throwing or holding it near your bean during detonation launches you across huge voids when angled opposite your desired vector."
+    },
+    {
+      "title": "Door Dash Bottleneck Crowd Surfing",
+      "layer": "tactics",
+      "body": "When a large group jams inside a broken door bottleneck, jump and dive directly onto the pile of beans. Player physics allow your character to bounce on top of heads, bypassing ground collisions."
+    },
+    {
+      "title": "Body-Block Impact Cushioning",
+      "layer": "tactics",
+      "body": "When landing from extreme heights (such as falling from upper levels in Drop or Slime Climb), aim to land directly on top of another player. Landing on a bean absorbs fall momentum, preventing ragdoll stuns."
+    },
+    {
+      "title": "Slime Climb Bumper Jump Skip",
+      "layer": "tactics",
+      "body": "At the start of Slime Climb, jump onto the yellow inflatable bumper pad on the left wall to bounce directly up to the second floor tier, bypassing the entire first ramp section."
+    },
+    {
+      "title": "Crown Grab Precision Latch",
+      "layer": "tactics",
+      "body": "On final race stages like Fall Mountain or Lost Temple, grab inputs must be held—never dive into the Crown. Diving results in a body collision rebound, whereas holding Grab at jump apex secures instant victory."
+    },
+    {
+      "title": "Tip Toe Shimmer Verification",
+      "layer": "tactics",
+      "body": "Fake tiles on Tip Toe occasionally shake or shimmer when stepped near. Stand on a verified safe tile and observe the adjacent row; tiles that perform a subtle wobble animation are guaranteed fake."
+    },
+    {
+      "title": "Roll Off Sweeper Edge Transitioning",
+      "layer": "tactics",
+      "body": "In Roll Off, step between adjacent counter-rotating rings right at the seam while executing small hops. Staying near the middle line minimizes distance needed to run when high walls roll into your lane."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Fall Guys",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Fall Guys."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Hex-A-Gone",
+      "layer": "maps",
+      "body": "A multi-layered survival arena consisting of hexagonal floor tiles that disappear shortly after contact. Players must balance slow-hopping tile management with vertical drop positioning to outlast opponents."
+    },
+    {
+      "title": "Slime Climb",
+      "layer": "maps",
+      "body": "A vertical obstacle course race where players navigate pushers, sweepers, and slick slime ramps while staying ahead of an ascending pool of pink slime that instantly eliminates anyone it touches."
+    },
+    {
+      "title": "Door Dash",
+      "layer": "maps",
+      "body": "A straightforward sprint race featuring rows of identical doors. Some doors break open easily upon impact while others are solid fakes, creating heavy crowd bottlenecks at genuine passages."
+    },
+    {
+      "title": "The Whirligig",
+      "layer": "maps",
+      "body": "A mid-tier obstacle race filled with rotating turnstiles, spinning beams, and launch pads. Features a high-risk center path with a fast-spinning fan blade that requires precise dive timing to pass."
+    },
+    {
+      "title": "Fall Mountain",
+      "layer": "maps",
+      "body": "A fast-paced finale race up a steep hill guarded by rolling giant balls and spinning turnstiles. The final goal features a moving Crown floating over a pit that must be grabbed at its lowest elevation."
+    },
+    {
+      "title": "Lily Leapers",
+      "layer": "maps",
+      "body": "A rhythm-based course composed entirely of elastic drum surfaces and bounce pads. Success requires chaining continuous jump-dives in the center of pads to scale vertical cliffs."
+    },
+    {
+      "title": "Jump Showdown",
+      "layer": "maps",
+      "body": "A survival final platform with two concentric rotating sweeper arms—one high and slow, one low and fast. Dynamic floor tiles collapse into slime periodically, restricting remaining maneuverable space."
+    },
+    {
+      "title": "Tip Toe",
+      "layer": "maps",
+      "body": "A grid-based pathfinding course where players must discover a single hidden connected safe path across a field of disintegrating fake tiles to reach the finish line platform."
+    },
+    {
+      "title": "Blast Ball",
+      "layer": "maps",
+      "body": "A final survival arena on a collapsing circular platform. Players pick up, cook, and hurl ticking explosive Blast Balls at rivals to knock them off ring perimeters into the surrounding slime."
+    },
+    {
+      "title": "Roll Off",
+      "layer": "maps",
+      "body": "A high-speed survival final featuring two side-by-side cylindrical rings rotating in opposite directions with dynamic wall obstacles. Rising slime below steadily shrinks the safe standing areas."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Fall Guys",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Fall Guys, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I grab the Crown on Fall Mountain or Lost Temple?",
+      "layer": "qa",
+      "body": "Wait until the crown lowers within reachable height, jump straight up toward it, and hold the Grab button (R2 / RT / Shift). Never dive into the crown, as diving causes a physics bounce without grabbing."
+    },
+    {
+      "title": "Why does my bean ragdoll and fall down after landing high jumps?",
+      "layer": "qa",
+      "body": "Beans ragdoll when downward velocity exceeds the impact threshold or when landing on uneven terrain. Perform a dive (Square / X / Ctrl) right before hitting the ground to land flat and recover faster."
+    },
+    {
+      "title": "What is the best jumping strategy on Hex-A-Gone?",
+      "layer": "qa",
+      "body": "Jump once per tile, waiting approximately 0.8 seconds between jumps until the tile flickers. This slow-hopping method preserves tile area and extends your airtime far longer than running continuously."
+    },
+    {
+      "title": "How do I clear the fast middle fan on The Whirligig?",
+      "layer": "qa",
+      "body": "Time your approach so you reach the ledge right after a blade sweeps past, then jump and dive immediately through the central gap. Alternatively, take the safer left or right ramp paths to avoid heavy knockbacks."
+    },
+    {
+      "title": "How do Blast Balls work in survival rounds?",
+      "layer": "qa",
+      "body": "Blast Balls explode approximately 5 seconds after pick-up. Pick them up with Grab, hold them briefly to 'cook' the fuse, then throw them near opponents. Avoid holding them when the flashing red indicator accelerates."
+    },
+    {
+      "title": "How can I counter griefers grabbing me on Jump Showdown?",
+      "layer": "qa",
+      "body": "Keep distance from edge dwellers and watch for beans walking directly toward you without jumping. If grabbed, rapidly tap Jump to force your character out of the grab stance before the low beam hits."
+    },
+    {
+      "title": "How do I identify safe tiles in Tip Toe without falling?",
+      "layer": "qa",
+      "body": "Observe unrevealed tiles from a distance. Fake tiles occasionally perform a quick wobble or shake animation. Additionally, gently push opponents onto unknown tiles to let them test paths for you."
+    },
+    {
+      "title": "Why do I get knocked backward in Door Dash bottlenecks?",
+      "layer": "qa",
+      "body": "When dozens of beans crowd through a single door, physics collisions compress player models. Jump and dive over the top of the crowd to ride on top of other beans' heads instead of pushing through the base."
+    },
+    {
+      "title": "How do I consistently climb ledges in obstacle courses?",
+      "layer": "qa",
+      "body": "Jump toward a platform edge that is slightly above head height and hold the Grab button. As long as your hands touch the ledge lip during forward momentum, your bean will perform a mantle animation."
+    },
+    {
+      "title": "How do conveyor belts affect my bean's movement speed?",
+      "layer": "qa",
+      "body": "Conveyors add or subtract vector velocity depending on direction. Running with the conveyor increases jump distance significantly; running against it requires short hopping to reduce surface friction drag."
+    },
+    {
+      "title": "How do I recover faster after being hit by a spinning sweeper?",
+      "layer": "qa",
+      "body": "Avoid pressing directional inputs while tumbling in ragdoll state. Wait until your bean touches the surface, then press Jump repeatedly to trigger the standing recovery animation as soon as possible."
+    },
+    {
+      "title": "Does player collision mass differ between cosmetic costumes?",
+      "layer": "qa",
+      "body": "No, all bean hitboxes and physics masses are identical regardless of costume, size appearance, or cosmetics. Any perceived weight difference is purely visual framing."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Fall Guys?",
+      "layer": "qa",
+      "body": "For competitive play in Fall Guys, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

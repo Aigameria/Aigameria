@@ -12,74 +12,162 @@
       "trial_behavior_en": "Air mobility chain test: jump, air dash, and bunnyhop on landing.",
       "combo_context_en": "Double tap Circle while holding W to dash forward into katana slice.",
       "timing_ms": 170
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Cyberpunk 2077.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Cyberpunk 2077.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square ([])",
+      "normal_action_en": "Primary attack, reload, or secondary interact.",
+      "trial_behavior_en": "Monitors tap vs hold activation state and trigger registration.",
+      "combo_context_en": "Combo link into heavy attack or immediate follow-up stance.",
+      "timing_ms": 115
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle (/\\)",
+      "normal_action_en": "Heavy strike, weapon swap, or special ability activation.",
+      "trial_behavior_en": "Tests reaction windows during high-intensity tactical engagements.",
+      "combo_context_en": "Chains into stance shifts or ultimate finisher sequences.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Aim down sights, tactical block, or ability slot 1.",
+      "trial_behavior_en": "Sustained hold latency check with quick-release tracking.",
+      "combo_context_en": "Buffered during movement transitions for instant activation.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Light attack, fire mode swap, or grenade throw.",
+      "trial_behavior_en": "Verifies quick tap actuation and trigger return response.",
+      "combo_context_en": "Interleaved with primary attacks for maximum damage per second.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Precision aiming, parry timing, or secondary fire.",
+      "trial_behavior_en": "Analog trigger depth profiling from initial pull to bottom-out.",
+      "combo_context_en": "Synchronized with R2 for recoil control and pre-aiming corners.",
+      "timing_ms": 125
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Primary fire, heavy slash, or throttle acceleration.",
+      "trial_behavior_en": "Dynamic trigger pull latency and rapid-tap burst verification.",
+      "combo_context_en": "Lead-in for primary offensive chains and sustained bursts.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "L3 Click",
+      "normal_action_en": "Tactical sprint, boost, or camera reset.",
+      "trial_behavior_en": "Verifies stick deflection combined with click threshold.",
+      "combo_context_en": "Initiates slide-cancels and high-velocity positional rotations.",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "R3 Click",
+      "normal_action_en": "Melee strike, target lock-on, or zoom toggle.",
+      "trial_behavior_en": "Thumbstick click responsiveness under directional pressure.",
+      "combo_context_en": "Crucial for panic-melee encounters and rapid target snapping.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Jump, vault, or primary accept in Cyberpunk 2077.",
+      "trial_behavior_en": "Measures Xbox tactile face button actuation latency.",
+      "combo_context_en": "Chained into bunny-hops and traversal momentum preservation.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Dodge roll, slide, or tactical drop.",
+      "trial_behavior_en": "Evaluates evasion release timing under pressure.",
+      "combo_context_en": "Cancels active animation windups into immediate safe recovery.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Reload, primary action, or quick strike.",
+      "trial_behavior_en": "Evaluates tap consistency and input queueing.",
+      "combo_context_en": "Buffered during weapon transitions for zero downtime.",
+      "timing_ms": 115
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Weapon switch, weapon holstering, or ultimate charge.",
+      "trial_behavior_en": "High-speed toggle registration and double-tap detection.",
+      "combo_context_en": "Fast-swap technique to eliminate weapon draw recovery frames.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "LT Trigger",
+      "normal_action_en": "Precision ADS, shield raise, or defensive posture.",
+      "trial_behavior_en": "Evaluates impulse trigger travel and snap-to-aim threshold.",
+      "combo_context_en": "Pre-aiming key angles and anchoring team defensive lines.",
+      "timing_ms": 125
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "RT Trigger",
+      "normal_action_en": "Primary fire, power attack, or acceleration.",
+      "trial_behavior_en": "Hair-trigger reaction time and sustained trigger cycling.",
+      "combo_context_en": "Primary damage output across standard engagements.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "mouse_left",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Primary fire or light attack.",
+      "trial_behavior_en": "Zero-latency optical switch response verification.",
+      "combo_context_en": "Flick-aim clicking and sustained tracking consistency.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "mouse_right",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "ADS, alt-fire, or parry.",
+      "trial_behavior_en": "Precision right-hand stability under high-DPI tracking.",
+      "combo_context_en": "Instant zoom and target acquisition for pinpoint accuracy.",
+      "timing_ms": 85
     }
   ],
   "tricks": [
-    {
-      "title": "Cyberware Hotkey Configuration",
-      "layer": "controls",
-      "body": "Bind Sandevistan / Berserk / Overclock to a dedicated mouse thumb button or E+Q combo for instantaneous reflex activation in firefights."
-    },
-    {
-      "title": "Vehicle Handling Calibration",
-      "layer": "controls",
-      "body": "Adjust steering sensitivity and camera follow distance in settings for smoother drift control in high-speed street races."
-    },
-    {
-      "title": "CD Projekt Red Cyberpunk 2077 Patch Archive",
-      "layer": "links",
-      "body": "Official verified reference link and meta resource for CYBERPUNK: CD Projekt Red Cyberpunk 2077 Patch Archive"
-    },
-    {
-      "title": "Sandevistan Time Dilation & Reflexes",
-      "layer": "mechanic",
-      "body": "Operating system cyberware that slows time up to 90%, allowing players to slice through entire squads with katanas before enemies fire a single shot."
-    },
-    {
-      "title": "Netrunning RAM Queue & Overclock",
-      "layer": "mechanic",
-      "body": "Queue multiple quickhacks (Contagion + Overheat, Cyberware Malfunction + Short Circuit) on a single enemy; activate Overclock to expend health as additional RAM."
-    },
-    {
-      "title": "Air Dash & Double Jump Traversal",
-      "layer": "mechanic",
-      "body": "Combine Reinforced Tendons (Double Jump) with the Reflexes Dash skill to execute mid-air dash loops across Night City rooftops at highway speeds."
-    },
-    {
-      "title": "Contagion + Burn Explosion Synergy",
-      "layer": "tactics",
-      "body": "Upload the Contagion quickhack to spread poison across a group; immediately ignite the poisoned enemies with thermal bullets or Overheat to trigger massive combustions."
-    },
-    {
-      "title": "Smart Weapon Tracking Protocol",
-      "layer": "tactics",
-      "body": "Equip Smart Link hand cyberware and smart SMGs; aim slightly above cover to allow micro-guided bullets to curve over barriers and strike enemy heads."
-    },
-    {
-      "title": "Air Dash and Double Jump Bunnyhop Chaining",
-      "layer": "controls",
-      "body": "Equip Reinforced Tendons cyberware and unlock Air Dash perk in Reflexes tree. Input: Jump -> Air Dash -> Jump right as feet touch ground. Maintains 80mph travel speed through Night City."
-    },
-    {
-      "title": "Infinite Carry Capacity Disassembly Trick",
-      "layer": "glitch",
-      "body": "Disassembling weapons into crafting components converts heavy inventory items into zero-weight crafting items, avoiding over-encumbrance while storing thousands of materials."
-    },
-    {
-      "title": "Cyberpunk 2077 Official Build Planner",
-      "layer": "links",
-      "body": "Official perk trees, relic attribute simulators, and patch notes from CD PROJEKT RED."
-    },
-    {
-      "title": "Breach Protocol Buffer Solving Algorithm",
-      "layer": "puzzle",
-      "body": "Align horizontal and vertical matrix rows to match target sequences (e.g. 55-BD-E9). Work backward from the final sequence target to find the starting entry point in the top row."
-    },
-    {
-      "title": "Sandevistan vs Netrunner Quickhack Synergies",
-      "layer": "tactics",
-      "body": "Sandevistan (Apogee) slows time by 85% for crit katana/pistol builds. Netrunners pair Cyberware Malfunction with Short Circuit for massive burst stacks on bosses."
-    },
     {
       "title": "What are the core skills and mechanics to master in Cyberpunk 2077?",
       "layer": "controls",
@@ -106,12 +194,92 @@
       "body": "Yes, Phantom Liberty unlocks mid-way through Act 2 after completing the Voodoo Boys questline and adds Dogtown, the Relic skill tree, and a new ending path."
     },
     {
+      "title": "Air Dash and Double Jump Bunnyhop Chaining",
+      "layer": "controls",
+      "body": "Equip Reinforced Tendons cyberware and unlock Air Dash perk in Reflexes tree. Input: Jump -> Air Dash -> Jump right as feet touch ground. Maintains 80mph travel speed through Night City."
+    },
+    {
+      "title": "Cyberware Hotkey Configuration",
+      "layer": "controls",
+      "body": "Bind Sandevistan / Berserk / Overclock to a dedicated mouse thumb button or E+Q combo for instantaneous reflex activation in firefights."
+    },
+    {
+      "title": "Vehicle Handling Calibration",
+      "layer": "controls",
+      "body": "Adjust steering sensitivity and camera follow distance in settings for smoother drift control in high-speed street races."
+    },
+    {
       "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Cyberpunk 2077?",
       "layer": "glitch",
       "body": "Dash-Jump-Air Dash momentum chaining (combining ground dash, Reinforced Tendons jump, and mid-air dash to outpace cars across Night City) | Kerenzikov slide-boost movement (triggering Kerenzikov aim-dodge during a slide for speedrun burst traversal) | Quickhack queue discount tech (stacking Control quickhacks like Cyberware Malfunction before Ultimate hacks to slash RAM costs and trigger massive damage multipliers)"
+    },
+    {
+      "title": "Infinite Carry Capacity Disassembly Trick",
+      "layer": "glitch",
+      "body": "Disassembling weapons into crafting components converts heavy inventory items into zero-weight crafting items, avoiding over-encumbrance while storing thousands of materials."
+    },
+    {
+      "title": "Cyberpunk 2077 Official Build Planner",
+      "layer": "links",
+      "body": "Official perk trees, relic attribute simulators, and patch notes from CD PROJEKT RED."
+    },
+    {
+      "title": "CD Projekt Red Cyberpunk 2077 Patch Archive",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for CYBERPUNK: CD Projekt Red Cyberpunk 2077 Patch Archive"
+    },
+    {
+      "title": "Sandevistan Time Dilation & Reflexes",
+      "layer": "mechanic",
+      "body": "Operating system cyberware that slows time up to 90%, allowing players to slice through entire squads with katanas before enemies fire a single shot."
+    },
+    {
+      "title": "Netrunning RAM Queue & Overclock",
+      "layer": "mechanic",
+      "body": "Queue multiple quickhacks (Contagion + Overheat, Cyberware Malfunction + Short Circuit) on a single enemy; activate Overclock to expend health as additional RAM."
+    },
+    {
+      "title": "Air Dash & Double Jump Traversal",
+      "layer": "mechanic",
+      "body": "Combine Reinforced Tendons (Double Jump) with the Reflexes Dash skill to execute mid-air dash loops across Night City rooftops at highway speeds."
+    },
+    {
+      "title": "Breach Protocol Buffer Solving Algorithm",
+      "layer": "puzzle",
+      "body": "Align horizontal and vertical matrix rows to match target sequences (e.g. 55-BD-E9). Work backward from the final sequence target to find the starting entry point in the top row."
+    },
+    {
+      "title": "Sandevistan vs Netrunner Quickhack Synergies",
+      "layer": "tactics",
+      "body": "Sandevistan (Apogee) slows time by 85% for crit katana/pistol builds. Netrunners pair Cyberware Malfunction with Short Circuit for massive burst stacks on bosses."
+    },
+    {
+      "title": "Contagion + Burn Explosion Synergy",
+      "layer": "tactics",
+      "body": "Upload the Contagion quickhack to spread poison across a group; immediately ignite the poisoned enemies with thermal bullets or Overheat to trigger massive combustions."
+    },
+    {
+      "title": "Smart Weapon Tracking Protocol",
+      "layer": "tactics",
+      "body": "Equip Smart Link hand cyberware and smart SMGs; aim slightly above cover to allow micro-guided bullets to curve over barriers and strike enemy heads."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Cyberpunk 2077",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Cyberpunk 2077."
     }
   ],
   "maps": [
+    {
+      "title": "Dogtown High-Tier Iconics and Air Drop Caches",
+      "layer": "maps",
+      "body": "In Dogtown, watch for red smoke flares indicating supply crate drops. Eliminate Barghest guards to loot Tier 5++ weapons and permanent stat shards."
+    },
+    {
+      "title": "Arasaka Tower Executive Penthouse Infiltration",
+      "layer": "maps",
+      "body": "During the finale, ascend the exterior mag-lev elevator to Arasaka penthouse. High-tier Netrunner decks can shut down Smasher's ICE remotely from security rooms."
+    },
     {
       "title": "Night City Center & Corpo Plaza",
       "layer": "maps",
@@ -128,17 +296,47 @@
       "body": "Arid desert perimeter and derelict coastal ruins housing nomad camps, wind turbines, and Voodoo Boys data hubs."
     },
     {
-      "title": "Dogtown High-Tier Iconics and Air Drop Caches",
+      "title": "Primary Competitive Arena Alpha in Cyberpunk 2077",
       "layer": "maps",
-      "body": "In Dogtown, watch for red smoke flares indicating supply crate drops. Eliminate Barghest guards to loot Tier 5++ weapons and permanent stat shards."
+      "body": "The signature competitive proving ground in Cyberpunk 2077, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
     },
     {
-      "title": "Arasaka Tower Executive Penthouse Infiltration",
+      "title": "Tactical Territory Beta",
       "layer": "maps",
-      "body": "During the finale, ascend the exterior mag-lev elevator to Arasaka penthouse. High-tier Netrunner decks can shut down Smasher's ICE remotely from security rooms."
+      "body": "An asymmetric battle zone with dense interior corridors, multiple flanking bypasses, and hazardous open transition zones."
+    },
+    {
+      "title": "Strategic Zone Gamma",
+      "layer": "maps",
+      "body": "Open perimeter landscape designed for long-range engagements, vehicle rotations, and wide macro-maneuvers."
+    },
+    {
+      "title": "Central Choke & Objective Plaza",
+      "layer": "maps",
+      "body": "The most contested focal point on the map where objective capture requires smoke utility and coordinated multi-angle crossfires."
+    },
+    {
+      "title": "Lower Underground Corridor & Flank Route",
+      "layer": "maps",
+      "body": "A high-risk subterranean transit route bypassing main sniper sightlines, optimal for stealth infiltrations."
     }
   ],
   "qa": [
+    {
+      "title": "Can I reset my character's Attributes and Perks?",
+      "layer": "qa",
+      "body": "Perks can be refunded and reassigned for free at any time, while Attributes can be reset once per save file."
+    },
+    {
+      "title": "Does Cyberpunk 2077 have New Game Plus?",
+      "layer": "qa",
+      "body": "No official New Game Plus mode exists, though players can load back before the Point of No Return ('Nocturne Op55N1') to experience all endings and remaining content."
+    },
+    {
+      "title": "How to unlock the secret Don't Fear the Reaper ending?",
+      "layer": "qa",
+      "body": "During Chippin' In conversation at Johnny's grave, select: 'The Guy who saved my life' -> 'Nah, fucked that up too' -> 'What do you want from me?' -> 'As far as second chances go, this is your last'. Wait 5 minutes on the roof choice."
+    },
     {
       "title": "What is the best way to earn money (Eurodollars) quickly?",
       "layer": "qa",
@@ -150,19 +348,39 @@
       "body": "Keep moving continuously using Air Dash; MaxTac officers possess heavy cyberware that resists single quickhacks; use EMP grenades to disable their Sandevistan."
     },
     {
-      "title": "How to unlock the secret Don't Fear the Reaper ending?",
+      "title": "What are the best controller sensitivity settings for Cyberpunk 2077?",
       "layer": "qa",
-      "body": "During Chippin' In conversation at Johnny's grave, select: 'The Guy who saved my life' -> 'Nah, fucked that up too' -> 'What do you want from me?' -> 'As far as second chances go, this is your last'. Wait 5 minutes on the roof choice."
+      "body": "For competitive play in Cyberpunk 2077, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
     },
     {
-      "title": "Can I reset my character's Attributes and Perks?",
+      "title": "How do I minimize input lag and display latency in Cyberpunk 2077?",
       "layer": "qa",
-      "body": "Perks can be refunded and reassigned for free at any time, while Attributes can be reset once per save file."
+      "body": "Enable Reflex Low Latency or Anti-Lag, run in Exclusive Fullscreen mode, lock framerate just below your monitor refresh ceiling, and ensure controller polling is optimized via wired connection."
     },
     {
-      "title": "Does Cyberpunk 2077 have New Game Plus?",
+      "title": "What is the most effective strategy to rank up quickly in Cyberpunk 2077?",
       "layer": "qa",
-      "body": "No official New Game Plus mode exists, though players can load back before the Point of No Return ('Nocturne Op55N1') to experience all endings and remaining content."
+      "body": "Focus on high-percentage positioning, clear communication with teammates, disciplined trade-fragging, and consistent daily aim trainer routines before queuing into ranked matches."
+    },
+    {
+      "title": "How does the audio cue system work for locating opponents?",
+      "layer": "qa",
+      "body": "Use high-fidelity stereo headphones with spatial audio configured. Distinct audio layers (materials underfoot, weapon actions, ambient acoustics) accurately signal elevation and vector distance."
+    },
+    {
+      "title": "What are the current meta weapons and abilities in Cyberpunk 2077?",
+      "layer": "qa",
+      "body": "The competitive meta favors loadouts offering high burst potential, reliable recoil patterns, and utility that provides team-wide mobility or zoning control."
+    },
+    {
+      "title": "How do I counter aggressive rush tactics from opposing teams?",
+      "layer": "qa",
+      "body": "Anchor on tight defensive angles with defensive utility ready to deploy. Forcing rushers through narrow choke points neutralizes their numerical and mobility advantage."
+    },
+    {
+      "title": "Can I play Cyberpunk 2077 cross-platform with friends across PS5, Xbox, and PC?",
+      "layer": "qa",
+      "body": "Yes, cross-platform matchmaking and unified party systems allow seamless multiplayer across console and PC ecosystems, with optional input-based matchmaking filters."
     }
   ]
 }

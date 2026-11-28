@@ -1,0 +1,371 @@
+{
+  "game_id": "ghost-of-tsushima",
+  "game_name": "Ghost of Tsushima",
+  "realm": "story",
+  "genre": "action_adventure",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jump or climb ledges.",
+      "trial_behavior_en": "Jin leaps vertically; timing is verified by air-time duration.",
+      "combo_context_en": "Used in Jump Attacks or to initiate a Horse Leap strike.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Dodge or roll when double-tapped.",
+      "trial_behavior_en": "Jin sidesteps incoming unblockable (red) attacks.",
+      "combo_context_en": "Essential for Perfect Dodge into a counter-slash.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Quick Attack with the Sakai Katana.",
+      "trial_behavior_en": "Standard light strike; verified by hit registration on enemy armor.",
+      "combo_context_en": "Primary chain starter for all stance-based combos.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Heavy Attack or Stance-specific special move.",
+      "trial_behavior_en": "Deals high stagger damage to break enemy guards.",
+      "combo_context_en": "Hold for Piercing Strikes in Stone Stance or Flurry in Water Stance.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Block or Parry.",
+      "trial_behavior_en": "Deflects incoming standard attacks; timing window determines Parry vs Perfect Parry.",
+      "combo_context_en": "Tap just before impact to trigger a counter-attack window.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Use Quick Fire Weapon (Kunai, Smoke Bomb, etc.).",
+      "trial_behavior_en": "Deploys the currently selected Ghost tool instantly.",
+      "combo_context_en": "Used mid-combat to stagger multiple enemies or vanish.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Aim Ranged Weapon.",
+      "trial_behavior_en": "Enters over-the-shoulder aiming mode for bows or blowgun.",
+      "combo_context_en": "Hold to slow down time if the Concentration skill is active.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Fire Ranged Weapon or Open Stance Menu.",
+      "trial_behavior_en": "Releases arrow or opens the quick-select for combat stances.",
+      "combo_context_en": "Hold R2 + Face Buttons to switch between Stone, Water, Wind, and Moon stances.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_touchpad_swipe_up",
+      "platform": "ps5",
+      "label_en": "Touchpad Swipe Up",
+      "normal_action_en": "Call Guiding Wind.",
+      "trial_behavior_en": "Visual wind trails appear to guide the player to the tracked objective.",
+      "combo_context_en": "Non-combat navigation tool.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "pc_w",
+      "platform": "pc",
+      "label_en": "W",
+      "normal_action_en": "Move Forward.",
+      "trial_behavior_en": "Jin moves toward the camera's focal point.",
+      "combo_context_en": "Combined with Shift for sprinting or Space for parkour.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_left_click",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Light Attack.",
+      "trial_behavior_en": "Standard katana swing.",
+      "combo_context_en": "Spammed for basic DPS or timed for rhythmic strikes.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "pc_right_click",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Heavy Attack.",
+      "trial_behavior_en": "Stronger strike meant to deplete the stagger bar.",
+      "combo_context_en": "Essential for breaking shield-men guards.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q",
+      "normal_action_en": "Parry / Block.",
+      "trial_behavior_en": "Jin raises his sword to deflect steel.",
+      "combo_context_en": "Key for the 'Perfect Parry' mechanic on PC.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E",
+      "normal_action_en": "Interact / Assassinate.",
+      "trial_behavior_en": "Context-sensitive action for looting or stealth kills.",
+      "combo_context_en": "Used for Chain Assassinations when prompted.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_shift",
+      "platform": "pc",
+      "label_en": "Left Shift",
+      "normal_action_en": "Sprint.",
+      "trial_behavior_en": "Increases movement speed.",
+      "combo_context_en": "Required for the Sprint Strike combat skill.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_ctrl",
+      "platform": "pc",
+      "label_en": "Left Ctrl",
+      "normal_action_en": "Crouch / Stealth.",
+      "trial_behavior_en": "Jin lowers his profile to hide in pampas grass.",
+      "combo_context_en": "Used to enter crawlspaces or initiate stealth takedowns.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Ghost of Tsushima.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Ghost of Tsushima.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Perfect Parry Counter",
+      "layer": "tactics",
+      "body": "Tap L1/Q at the very last millisecond before an attack lands to trigger a slow-motion window for a lethal counter-strike."
+    },
+    {
+      "title": "Water Stance Shield Breaker",
+      "layer": "tactics",
+      "body": "Hold Triangle/Right-Click in Water Stance to unleash a flurry of strikes that rapidly depletes a shieldman's stagger bar."
+    },
+    {
+      "title": "Heavenly Strike Animation Cancel",
+      "layer": "glitches",
+      "body": "By triggering Heavenly Strike immediately after a jump, you can occasionally bypass the startup frames for a faster hit."
+    },
+    {
+      "title": "Ghost Stance Activation",
+      "layer": "tactics",
+      "body": "Kill 7 enemies without taking damage (or fewer with Ghost Armor) to press L3+R3 and enter an unblockable, terrifying state."
+    },
+    {
+      "title": "Kunai Stagger Chain",
+      "layer": "combos",
+      "body": "Throw Kunai (R1) to stagger three enemies simultaneously, then follow up with Square strikes for instant kills on weakened foes."
+    },
+    {
+      "title": "Wind Stance Typhoon Kick",
+      "layer": "tactics",
+      "body": "Use the Wind Stance heavy attack (Triangle) to kick spearmen away, creating space and dealing massive stagger damage."
+    },
+    {
+      "title": "Smoke Bomb Vanish",
+      "layer": "tactics",
+      "body": "Drop a smoke bomb mid-combat to force enemies into a 'searching' state, allowing for immediate Chain Assassinations."
+    },
+    {
+      "title": "Moon Stance Spinning Strike",
+      "layer": "combos",
+      "body": "Hold and release Triangle in Moon Stance to perform a 360-degree spin, ideal for clearing out Brute-class enemies."
+    },
+    {
+      "title": "Longbow Zoom Concentration",
+      "layer": "tactics",
+      "body": "While aiming the Longbow, click the Right Stick to slow down time, making headshots on moving Mongol cavalry much easier."
+    },
+    {
+      "title": "Way of the Flame Buff",
+      "layer": "tactics",
+      "body": "Ignite your katana using Incendiary Oil to make your attacks unblockable and apply burn damage to all hit enemies."
+    },
+    {
+      "title": "Chain Assassination Master",
+      "layer": "tactics",
+      "body": "Upgrade the Ghost skill tree to kill up to three enemies in a single stealth sequence by tapping Square/Left-Click in succession."
+    },
+    {
+      "title": "Black Powder Bomb Crowd Control",
+      "layer": "tactics",
+      "body": "Throw a Black Powder bomb into a cluster of enemies to knock them prone, then use the 'Execute Downed Foe' mechanic."
+    },
+    {
+      "title": "Stone Stance Piercing Strike",
+      "layer": "combos",
+      "body": "In Stone Stance, hold Triangle to deliver a thrust that deals bonus damage to swordsmen and interrupts their heavy attacks."
+    },
+    {
+      "title": "Horse Leap Dismount",
+      "layer": "tactics",
+      "body": "While riding at full speed, press Jump then Square to perform a high-damage leaping strike onto an unsuspecting patrol."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Ghost of Tsushima",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Ghost of Tsushima."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Izuhara",
+      "layer": "maps",
+      "body": "The southern region of Tsushima, characterized by golden forests and the starting point of Jin's journey."
+    },
+    {
+      "title": "Toyotama",
+      "layer": "maps",
+      "body": "The central region featuring marshlands, rice paddies, and the heavily fortified Castle Shimura."
+    },
+    {
+      "title": "Kamiagata",
+      "layer": "maps",
+      "body": "The frozen northern region where the final confrontation with Khotun Khan takes place."
+    },
+    {
+      "title": "Golden Temple",
+      "layer": "maps",
+      "body": "A major civilian hub in Izuhara where players can upgrade gear and interact with the Armorer."
+    },
+    {
+      "title": "Castle Kaneda",
+      "layer": "maps",
+      "body": "The fortress separating Izuhara and Toyotama; the site of the Act 1 finale."
+    },
+    {
+      "title": "Yarikawa Stronghold",
+      "layer": "maps",
+      "body": "A defiant city in Toyotama known for its archers and the 'Ghost of Yarikawa' siege mission."
+    },
+    {
+      "title": "Hiyoshi Springs",
+      "layer": "maps",
+      "body": "A scenic village built around hot springs, serving as an early-game quest hub."
+    },
+    {
+      "title": "Azamo Bay",
+      "layer": "maps",
+      "body": "A coastal town in the south that must be liberated from Mongol control in Act 1."
+    },
+    {
+      "title": "Iki Island",
+      "layer": "maps",
+      "body": "The expansion map featuring a new storyline, Eagle Tribe enemies, and purple-hued landscapes."
+    },
+    {
+      "title": "Mount Jogaku",
+      "layer": "maps",
+      "body": "The highest peak in Kamiagata, home to the Mythic Tale for the Way of the Flame."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Ghost of Tsushima",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Ghost of Tsushima, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock new combat stances?",
+      "layer": "qa",
+      "body": "Observe or kill Mongol Leaders in occupied camps. Observing them (holding R2 while hidden) grants double progress."
+    },
+    {
+      "title": "What is the benefit of Fox Dens?",
+      "layer": "qa",
+      "body": "Following foxes to Inari Shrines unlocks additional Charm slots and eventually upgrades the power of Inari Charms."
+    },
+    {
+      "title": "How do I get the Ghost Armor?",
+      "layer": "qa",
+      "body": "The Ghost Armor is automatically awarded during the main story mission 'From the Darkness' at the end of Act 2."
+    },
+    {
+      "title": "How does the Guiding Wind work?",
+      "layer": "qa",
+      "body": "Swipe up on the touchpad to make the wind blow toward your current map marker or tracked collectible."
+    },
+    {
+      "title": "How can I increase my maximum health?",
+      "layer": "qa",
+      "body": "Locate and use Hot Springs scattered across the island. Each spring provides a permanent small boost to Jin's HP."
+    },
+    {
+      "title": "What is Resolve and how do I gain it?",
+      "layer": "qa",
+      "body": "Resolve is the yellow circle meter used for healing and special moves. Gain it by parrying, killing enemies, and performing strikes."
+    },
+    {
+      "title": "Which stance is best against Spearmen?",
+      "layer": "qa",
+      "body": "Wind Stance is specifically designed to counter spearmen. Its heavy attacks automatically parry incoming spear thrusts."
+    },
+    {
+      "title": "How do I upgrade my Katana?",
+      "layer": "qa",
+      "body": "Visit a Swordsmith in towns like the Golden Temple and provide them with Iron, Steel, and Gold."
+    },
+    {
+      "title": "How do I perform a Perfect Dodge?",
+      "layer": "qa",
+      "body": "You must first unlock the skill in the 'Deflection' tree, then press Circle just before an attack hits you."
+    },
+    {
+      "title": "What are Bamboo Strikes for?",
+      "layer": "qa",
+      "body": "Completing the button-sequence mini-game at Bamboo Strikes permanently increases your maximum Resolve."
+    },
+    {
+      "title": "How do I find Haiku locations?",
+      "layer": "qa",
+      "body": "Look for birds or use the 'Wind of Vanity' exploration skill to be guided to spots where Jin can compose poetry for headbands."
+    },
+    {
+      "title": "Can I change the time of day?",
+      "layer": "qa",
+      "body": "Yes, by playing the 'Sun's Warmth' melody on Jin's flute, you can change the weather and time of day."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Ghost of Tsushima?",
+      "layer": "qa",
+      "body": "For competitive play in Ghost of Tsushima, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

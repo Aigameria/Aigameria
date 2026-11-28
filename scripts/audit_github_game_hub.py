@@ -35,7 +35,7 @@ except ImportError:
 
 REQUIRED_FILES = ["buttons.md", "tricks.md", "maps.md", "qa.md", "data.json", "README.md"]
 
-FOOTBALL_GAMES = {"fc27", "fc26", "fc25", "fifa", "efootball"}
+FOOTBALL_GAMES = {"fc27", "fc26", "fc25", "fifa", "efootball", "ea-fc-25", "ea-fc-26"}
 
 FOOTBALL_MARKER_RX = re.compile(
     r"\b(4-3-3|4-2-3-1|real madrid|mbapp[eé]|vinicius|bellingham|haaland|haland|"

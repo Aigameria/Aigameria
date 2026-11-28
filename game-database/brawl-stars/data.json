@@ -1,0 +1,371 @@
+{
+  "game_id": "brawl-stars",
+  "game_name": "Brawl Stars",
+  "realm": "shooter",
+  "genre": "mobile_action",
+  "buttons": [
+    {
+      "button_id": "ps5_left_stick",
+      "platform": "ps5",
+      "label_en": "Left Stick",
+      "normal_action_en": "Move Brawler in any direction.",
+      "trial_behavior_en": "Verify movement responsiveness and deadzone calibration.",
+      "combo_context_en": "Essential for strafing while aiming with the Right Stick.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "ps5_right_stick",
+      "platform": "ps5",
+      "label_en": "Right Stick",
+      "normal_action_en": "Aim primary attack; release to fire.",
+      "trial_behavior_en": "Check drag-and-release accuracy for projectile Brawlers.",
+      "combo_context_en": "Used to lead shots ahead of moving targets.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Quick-fire primary attack at the nearest target.",
+      "trial_behavior_en": "Test auto-aim logic on stationary vs moving targets.",
+      "combo_context_en": "Spamming in close-quarters combat for maximum DPS.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Activate Super ability (when charged).",
+      "trial_behavior_en": "Verify Super deployment delay and area-of-effect indicators.",
+      "combo_context_en": "Chain with primary attacks to finish off high-health enemies.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Activate Gadget.",
+      "trial_behavior_en": "Confirm gadget charges decrement correctly upon use.",
+      "combo_context_en": "Use defensively to knock back enemies or offensively to close gaps.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Activate Hypercharge (when fully charged).",
+      "trial_behavior_en": "Monitor stat boosts and visual aura duration.",
+      "combo_context_en": "Activate before using Super for massive damage amplification.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "xbox_ls",
+      "platform": "xbox",
+      "label_en": "Left Stick",
+      "normal_action_en": "Character movement and navigation.",
+      "trial_behavior_en": "Ensure 360-degree input registration.",
+      "combo_context_en": "Used for 'juking' or dodging incoming projectiles.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "xbox_rs",
+      "platform": "xbox",
+      "label_en": "Right Stick",
+      "normal_action_en": "Manual aim for primary weapon.",
+      "trial_behavior_en": "Test sensitivity curves for long-range snipers like Piper.",
+      "combo_context_en": "Hold to aim, release to execute precision shots.",
+      "timing_ms": 45
+    },
+    {
+      "button_id": "xbox_rt",
+      "platform": "xbox",
+      "label_en": "Right Trigger",
+      "normal_action_en": "Quick-fire primary attack.",
+      "trial_behavior_en": "Verify auto-target priority (closest enemy vs objective).",
+      "combo_context_en": "Rapid fire for burst damage Brawlers like Colt.",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "xbox_lt",
+      "platform": "xbox",
+      "label_en": "Left Trigger",
+      "normal_action_en": "Deploy Super ability.",
+      "trial_behavior_en": "Check for input lag during high-particle Super effects.",
+      "combo_context_en": "Often used as an escape tool or crowd control.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "xbox_rb",
+      "platform": "xbox",
+      "label_en": "Right Bumper",
+      "normal_action_en": "Trigger active Gadget.",
+      "trial_behavior_en": "Verify cooldown timer UI updates.",
+      "combo_context_en": "Pairs with movement to surprise enemies.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "xbox_lb",
+      "platform": "xbox",
+      "label_en": "Left Bumper",
+      "normal_action_en": "Trigger Hypercharge state.",
+      "trial_behavior_en": "Verify interaction with Super charge meter.",
+      "combo_context_en": "Best used when multiple enemies are grouped.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_wasd",
+      "platform": "pc",
+      "label_en": "WASD Keys",
+      "normal_action_en": "Directional movement.",
+      "trial_behavior_en": "Check 8-way movement fluidity.",
+      "combo_context_en": "Standard navigation for emulator-based play.",
+      "timing_ms": 10
+    },
+    {
+      "button_id": "pc_mouse_left",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Aim and fire primary attack.",
+      "trial_behavior_en": "Test click-to-fire latency.",
+      "combo_context_en": "Precision aiming for throwers like Barley.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Activate Gadget.",
+      "trial_behavior_en": "Ensure keybind doesn't conflict with movement.",
+      "combo_context_en": "Quick reaction for defensive gadgets.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_f",
+      "platform": "pc",
+      "label_en": "F Key",
+      "normal_action_en": "Activate Super ability.",
+      "trial_behavior_en": "Verify Super targeting reticle appears on key press.",
+      "combo_context_en": "Used for rapid Super deployment.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Brawl Stars.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Brawl Stars.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Wall Peeking",
+      "layer": "tactics",
+      "body": "Utilize the Brawler's hitbox to fire around corners while keeping most of your body behind cover, minimizing damage taken."
+    },
+    {
+      "title": "Super Stacking",
+      "layer": "mechanics",
+      "body": "Hit multiple enemies with a single Super to instantly recharge a significant portion of your next Super meter."
+    },
+    {
+      "title": "Lane Management",
+      "layer": "tactics",
+      "body": "Divide the map into three lanes (Left, Mid, Right). Each teammate holds one lane to prevent enemies from flanking."
+    },
+    {
+      "title": "Baiting Gadgets",
+      "layer": "tactics",
+      "body": "Feint an aggressive push to force an opponent to waste their limited Gadget charges before committing to a real engagement."
+    },
+    {
+      "title": "Animation Canceling",
+      "layer": "mechanics",
+      "body": "Use a Super or Gadget immediately after a primary attack to cancel the recovery frames and increase burst speed."
+    },
+    {
+      "title": "Bush Checking",
+      "layer": "tactics",
+      "body": "Always fire a single shot into tall grass before entering to reveal hidden enemies and avoid ambushes."
+    },
+    {
+      "title": "Spawn Trapping",
+      "layer": "tactics",
+      "body": "In Gem Grab or Heist, push the enemy back to their spawn point and maintain area control to prevent them from reaching the objective."
+    },
+    {
+      "title": "Gem Carrying Priority",
+      "layer": "tactics",
+      "body": "Designate one high-survivability Brawler (like Gene or Pam) to collect all gems while others provide cover."
+    },
+    {
+      "title": "Area Denial",
+      "layer": "tactics",
+      "body": "Use Brawlers like Tick or Barley to create zones of damage, forcing enemies into predictable paths or away from objectives."
+    },
+    {
+      "title": "Pinching",
+      "layer": "tactics",
+      "body": "Coordinate with a teammate to attack a single enemy from two different angles, leaving them with no safe retreat path."
+    },
+    {
+      "title": "Focus Fire",
+      "layer": "tactics",
+      "body": "Communicate with your team to target the same enemy Brawler simultaneously to secure a quick elimination."
+    },
+    {
+      "title": "Healing Retreat",
+      "layer": "tactics",
+      "body": "Stop attacking for 3 seconds to trigger natural health regeneration. Retreat behind cover to ensure the process isn't interrupted."
+    },
+    {
+      "title": "Ultimate Cycling",
+      "layer": "mechanics",
+      "body": "For Brawlers like Stu or Shelly, prioritize hitting shots that guarantee a Super reset to maintain constant pressure."
+    },
+    {
+      "title": "Gadget Dodging",
+      "layer": "mechanics",
+      "body": "Use dash-based gadgets (like Max's or Shelly's) specifically to phase through high-damage projectiles or Supers."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Brawl Stars",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Brawl Stars."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Hard Rock Mine",
+      "layer": "maps",
+      "body": "A classic Gem Grab map with central cover and side bushes, favoring mid-range control Brawlers."
+    },
+    {
+      "title": "Shooting Star",
+      "layer": "maps",
+      "body": "An open Bounty map that is a haven for snipers like Piper and Brock due to long sightlines."
+    },
+    {
+      "title": "Snake Prairie",
+      "layer": "maps",
+      "body": "A Bounty map almost entirely covered in grass, making Bo's vision Star Power or close-range tanks essential."
+    },
+    {
+      "title": "Safe Zone",
+      "layer": "maps",
+      "body": "A Heist map featuring a narrow choke point in the middle, requiring strong area denial to protect the safe."
+    },
+    {
+      "title": "Hot Potato",
+      "layer": "maps",
+      "body": "A fast-paced Heist map with multiple paths to the safe, favoring high-DPS Brawlers like Spike."
+    },
+    {
+      "title": "Split",
+      "layer": "maps",
+      "body": "A Hot Zone map divided by a central wall, requiring teams to split effectively to capture both zones."
+    },
+    {
+      "title": "Dueling Beetles",
+      "layer": "maps",
+      "body": "A Hot Zone map with a single central zone surrounded by walls, favoring throwers and tanks."
+    },
+    {
+      "title": "Double Swoosh",
+      "layer": "maps",
+      "body": "A Gem Grab map with two large S-shaped bushes on the sides, perfect for ambush tactics."
+    },
+    {
+      "title": "Layer Cake",
+      "layer": "maps",
+      "body": "A Bounty map with tiered cover that allows Brawlers to peek-fire effectively while moving toward the center."
+    },
+    {
+      "title": "Out in the Open",
+      "layer": "maps",
+      "body": "A Knockout map with very little cover, forcing high-precision long-range engagements."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Brawl Stars",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Brawl Stars, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock new Brawlers?",
+      "layer": "qa",
+      "body": "Brawlers are unlocked via the Starr Road using Credits, or through Starr Drops and special shop offers."
+    },
+    {
+      "title": "What are Hypercharges?",
+      "layer": "qa",
+      "body": "Hypercharges are powerful temporary buffs unlocked at Power Level 11 that enhance a Brawler's stats and Super."
+    },
+    {
+      "title": "How do I earn Mastery points?",
+      "layer": "qa",
+      "body": "Win matches with a specific Brawler to earn Mastery points, which unlock exclusive rewards like Gold and Titles."
+    },
+    {
+      "title": "What is the best way to use Gadgets?",
+      "layer": "qa",
+      "body": "Save Gadgets for critical moments, such as escaping a tank or securing a kill, as you only have 3 charges per match."
+    },
+    {
+      "title": "How do Gears work?",
+      "layer": "qa",
+      "body": "Gears are passive equipment unlocked at Power Level 8 and 10 that provide boosts like extra speed in bushes or faster healing."
+    },
+    {
+      "title": "What is the Brawl Pass?",
+      "layer": "qa",
+      "body": "A seasonal progression system where players complete quests to earn XP and unlock Brawlers, skins, and resources."
+    },
+    {
+      "title": "How to counter high-burst assassins?",
+      "layer": "qa",
+      "body": "Keep your distance, use knockback Gadgets, and stay near teammates to focus fire when they jump in."
+    },
+    {
+      "title": "What are Star Powers?",
+      "layer": "qa",
+      "body": "Passive abilities unlocked at Power Level 9 that significantly change or enhance a Brawler's playstyle."
+    },
+    {
+      "title": "How to play Gem Grab effectively?",
+      "layer": "qa",
+      "body": "Control the center mine, protect your gem carrier, and retreat to your side of the map once you have 10 gems."
+    },
+    {
+      "title": "What is the Trophy Road?",
+      "layer": "qa",
+      "body": "A long-term progression track that rewards players with Power Points, Coins, and Starr Drops as they gain total Trophies."
+    },
+    {
+      "title": "How do I join a Club?",
+      "layer": "qa",
+      "body": "Access the Club tab from the main menu to search for a group, allowing you to participate in Mega Pig events."
+    },
+    {
+      "title": "How do I earn Bling?",
+      "layer": "qa",
+      "body": "Bling is earned through Power League resets, Trophy resets, and the Brawl Pass, used to purchase cosmetic skins."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Brawl Stars?",
+      "layer": "qa",
+      "body": "For competitive play in Brawl Stars, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

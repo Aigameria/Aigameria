@@ -1,0 +1,371 @@
+{
+  "game_id": "hearthstone",
+  "game_name": "Hearthstone",
+  "realm": "strategy",
+  "genre": "card_game",
+  "buttons": [
+    {
+      "button_id": "pc_left_click",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Selects a card in hand, targets an enemy, or interacts with board elements.",
+      "trial_behavior_en": "Verify selection highlight appears within 50ms of click registration.",
+      "combo_context_en": "Used rapidly for APM-heavy decks like Miracle Rogue or Battlegrounds transitions.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_right_click",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "Cancels a selected card or closes the card inspection view.",
+      "trial_behavior_en": "Ensure card returns to hand position without being played.",
+      "combo_context_en": "Essential for quickly resetting a mis-targeted spell before the rope burns out.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Opens a card pack in the pack opening screen.",
+      "trial_behavior_en": "Triggers the pack burst animation and reveals card backs.",
+      "combo_context_en": "Used for rapid pack opening sessions during new expansion launches.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_esc",
+      "platform": "pc",
+      "label_en": "Escape",
+      "normal_action_en": "Opens the options menu or concedes the current match.",
+      "trial_behavior_en": "Menu overlay should appear instantly, pausing background animations.",
+      "combo_context_en": "Used to quickly exit games when lethal is inevitable to save time.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "mobile_tap",
+      "platform": "mobile",
+      "label_en": "Tap",
+      "normal_action_en": "Selects a card or confirms a choice in a Discover mechanic.",
+      "trial_behavior_en": "Touch registration must align with card hitboxes in the hand.",
+      "combo_context_en": "Primary interaction for all mobile gameplay sequences.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "mobile_drag",
+      "platform": "mobile",
+      "label_en": "Drag",
+      "normal_action_en": "Moves a card from the hand to the battlefield to play it.",
+      "trial_behavior_en": "Card must follow finger path with minimal latency to prevent misplays.",
+      "combo_context_en": "Used to drag minions into specific positions for 'adjacent' buffs.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "mobile_long_press",
+      "platform": "mobile",
+      "label_en": "Long Press",
+      "normal_action_en": "Enlarges a card to read its text, keywords, and flavor text.",
+      "trial_behavior_en": "Tooltip should appear after 500ms of sustained contact.",
+      "combo_context_en": "Critical for checking generated cards or unfamiliar mechanics.",
+      "timing_ms": 500
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Confirms card selection or targets an enemy minion.",
+      "trial_behavior_en": "Haptic feedback should trigger upon successful card placement.",
+      "combo_context_en": "Standard confirmation for menu navigation and gameplay.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Cancels the current action or backs out of a sub-menu.",
+      "trial_behavior_en": "Returns the cursor to the hand or previous menu layer.",
+      "combo_context_en": "Used to deselect a spell if the board state changes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Ends the current turn.",
+      "trial_behavior_en": "Button color on screen changes from green to yellow/red.",
+      "combo_context_en": "Used after all mana is spent and actions are completed.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Activates the Hero Power.",
+      "trial_behavior_en": "Triggers the unique animation for the specific class power.",
+      "combo_context_en": "Often the final action in a turn sequence (e.g., Life Tap).",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Cycles left through the card collection or hand.",
+      "trial_behavior_en": "Smooth scrolling between pages in the collection manager.",
+      "combo_context_en": "Used for rapid deck building and card searching.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Cycles right through the card collection or hand.",
+      "trial_behavior_en": "Smooth scrolling between pages in the collection manager.",
+      "combo_context_en": "Used for rapid deck building and card searching.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Selects and plays cards or interacts with the UI.",
+      "trial_behavior_en": "Visual feedback on the card border when pressed.",
+      "combo_context_en": "Primary interaction button for Xbox controller users.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Cancels the current selection or closes menus.",
+      "trial_behavior_en": "Ensures no mana is spent if the action is cancelled.",
+      "combo_context_en": "Safety button to prevent accidental card plays.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Triggers the Hero Power.",
+      "trial_behavior_en": "Mana cost is deducted and effect is applied to the board.",
+      "combo_context_en": "Used to weave in hero abilities between card plays.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Hearthstone.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Hearthstone.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "The Mulligan Strategy",
+      "layer": "tactics",
+      "body": "Always look for low-cost cards (1-3 mana) to ensure a smooth early game. In aggro matchups, prioritize board clears or cheap taunts; in control matchups, look for card draw or win conditions."
+    },
+    {
+      "title": "Tempo vs. Value",
+      "layer": "tactics",
+      "body": "Tempo is about board presence and pressure, while Value is about resource efficiency. Learn when to 'dump' your hand to win quickly versus holding cards to outlast the opponent."
+    },
+    {
+      "title": "Card Advantage",
+      "layer": "tactics",
+      "body": "Maintaining more cards in hand than your opponent gives you more options. Use '2-for-1' trades where one of your cards removes two of theirs to build an advantage."
+    },
+    {
+      "title": "Optimal Board Positioning",
+      "layer": "tactics",
+      "body": "Place high-value minions in the center or edges to play around cards like Meteor, Explosive Shot, or Crushing Walls which target adjacent units."
+    },
+    {
+      "title": "Playing Around Secrets",
+      "layer": "tactics",
+      "body": "Test for secrets in a specific order: attack with the least important minion first (Noble Sacrifice), play a cheap spell (Counterspell), then play a cheap minion (Mirror Entity)."
+    },
+    {
+      "title": "The Coin Usage",
+      "layer": "tactics",
+      "body": "Don't waste the Coin on turn 1 unless it enables a follow-up play on turn 2. Use it to 'smooth out' your mana curve, such as playing two 3-cost cards on turns 2 and 3."
+    },
+    {
+      "title": "Fatigue Management",
+      "layer": "tactics",
+      "body": "In slow control mirrors, avoid drawing cards if you are ahead on board. The game is often decided by who takes the first tick of fatigue damage."
+    },
+    {
+      "title": "Discover Mechanics",
+      "layer": "tactics",
+      "body": "When using Discover, look for cards that solve your immediate problem (removal) rather than the 'best' card in a vacuum. Class cards are more likely to appear than neutrals."
+    },
+    {
+      "title": "Overdraw Prevention",
+      "layer": "tactics",
+      "body": "Always count your cards before playing draw effects. If you have 10 cards, the next card drawn will be destroyed. Burned cards do not trigger Deathrattles."
+    },
+    {
+      "title": "Lethal Calculation",
+      "layer": "tactics",
+      "body": "Always check for lethal at the start of your turn. Factor in spell damage, hero powers, and board buffs before committing to a trade."
+    },
+    {
+      "title": "Resource Trading",
+      "layer": "tactics",
+      "body": "Use your Hero's health as a resource. It is often better to take damage with a weapon to preserve your minions' health for future trades."
+    },
+    {
+      "title": "Deck Tracking",
+      "layer": "tactics",
+      "body": "Use a deck tracker or mental notes to remember which cards are left in your deck. This informs your probability of drawing an answer next turn."
+    },
+    {
+      "title": "Baiting Removal",
+      "layer": "tactics",
+      "body": "Play a 'threatening' but non-essential minion to force your opponent to use their Hex or Polymorph before you play your actual win condition."
+    },
+    {
+      "title": "Mana Efficiency",
+      "layer": "tactics",
+      "body": "Try to spend all your mana every turn. A turn where you leave 2 mana unspent is a turn where you have effectively lost a small amount of power."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Hearthstone",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Hearthstone."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Stormwind",
+      "layer": "maps",
+      "body": "The classic Alliance-themed board featuring a clickable clock tower, a griffin, and a shop with breakable windows."
+    },
+    {
+      "title": "Orgrimmar",
+      "layer": "maps",
+      "body": "The Horde capital board with a catapult that can fire rocks and a blacksmith forge that glows when clicked."
+    },
+    {
+      "title": "Pandaria",
+      "layer": "maps",
+      "body": "A serene board where players can grow and harvest vegetables in a small garden plot in the bottom right corner."
+    },
+    {
+      "title": "Stranglethorn",
+      "layer": "maps",
+      "body": "A jungle-themed board featuring a tiger in a cave and a clickable waterfall that changes flow."
+    },
+    {
+      "title": "Naxxramas",
+      "layer": "maps",
+      "body": "A spooky necropolis board with slime vats and spider webs that react to player interaction."
+    },
+    {
+      "title": "Goblins vs Gnomes",
+      "layer": "maps",
+      "body": "A mechanical board filled with teleporters, rockets, and experimental inventions that often malfunction."
+    },
+    {
+      "title": "Blackrock Mountain",
+      "layer": "maps",
+      "body": "A volcanic board featuring a pool of lava and a hammer that strikes an anvil to create sparks."
+    },
+    {
+      "title": "The Grand Tournament",
+      "layer": "maps",
+      "body": "A festive board with a target dummy for archery and a refreshment stand for the spectators."
+    },
+    {
+      "title": "League of Explorers",
+      "layer": "maps",
+      "body": "An archaeological site board with hidden artifacts, a sarcophagus, and a map that reveals secrets."
+    },
+    {
+      "title": "Whispers of the Old Gods",
+      "layer": "maps",
+      "body": "A corrupted version of the Stormwind board with tentacles, eyeballs, and dark energy pulsing from the buildings."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Hearthstone",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Hearthstone, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What is the Pity Timer?",
+      "layer": "qa",
+      "body": "The Pity Timer is a hidden mechanic that guarantees a Legendary card at least once every 40 packs of the same expansion set."
+    },
+    {
+      "title": "Standard vs. Wild Format?",
+      "layer": "qa",
+      "body": "Standard uses only the most recent two years of card expansions. Wild allows cards from every set ever released in Hearthstone."
+    },
+    {
+      "title": "How do I earn Gold?",
+      "layer": "qa",
+      "body": "Gold is earned by completing daily and weekly quests, progressing through the Rewards Track, and winning matches in Arena or Heroic Duels."
+    },
+    {
+      "title": "What is Arcane Dust?",
+      "layer": "qa",
+      "body": "Dust is the currency used to craft specific cards. You obtain it by 'disenchanting' cards you no longer need or have duplicates of."
+    },
+    {
+      "title": "How do I get Legendary cards?",
+      "layer": "qa",
+      "body": "Legendaries can be found in packs, crafted with 1600 Dust, or earned as rewards from the Tavern Pass or specific solo adventures."
+    },
+    {
+      "title": "What is the Tavern Brawl?",
+      "layer": "qa",
+      "body": "A weekly game mode with unique, rotating rules. Winning your first match of the week usually awards a free Standard card pack."
+    },
+    {
+      "title": "How does Battlegrounds work?",
+      "layer": "qa",
+      "body": "Battlegrounds is an 8-player auto-battler mode where you recruit minions and upgrade your tavern rather than using a pre-built deck."
+    },
+    {
+      "title": "What is the Arena?",
+      "layer": "qa",
+      "body": "A mode where you draft a deck of 30 cards from random choices and play until you reach 12 wins or 3 losses."
+    },
+    {
+      "title": "How to unlock Hero Portraits?",
+      "layer": "qa",
+      "body": "Portraits are unlocked via 500/1000 win milestones, the in-game shop, seasonal events, or the Rewards Track."
+    },
+    {
+      "title": "What are Keywords?",
+      "layer": "qa",
+      "body": "Keywords are bolded terms like Taunt, Battlecry, or Deathrattle that represent specific, recurring mechanics on cards."
+    },
+    {
+      "title": "How to use the Collection Manager?",
+      "layer": "qa",
+      "body": "Use the search bar to filter by mana cost, set, or keyword. You can also type 'extra' to find cards you have more than two copies of."
+    },
+    {
+      "title": "What is the Rewards Track?",
+      "layer": "qa",
+      "body": "The main progression system where earning XP from playing games unlocks gold, packs, skins, and legendary cards."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Hearthstone?",
+      "layer": "qa",
+      "body": "For competitive play in Hearthstone, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

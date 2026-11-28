@@ -1,0 +1,371 @@
+{
+  "game_id": "valorant-mobile",
+  "game_name": "Valorant Mobile",
+  "realm": "shooter",
+  "genre": "mobile_tactical",
+  "buttons": [
+    {
+      "button_id": "touch_fire",
+      "platform": "mobile",
+      "label_en": "Right Fire Icon",
+      "normal_action_en": "Fires the equipped weapon continuously or in single taps.",
+      "trial_behavior_en": "Registers immediate touch press down event to trigger gun muzzle flash and recoil bloom.",
+      "combo_context_en": "Hold down while dragging thumb down to execute active recoil compensation.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "touch_ads",
+      "platform": "mobile",
+      "label_en": "ADS / Focus Icon",
+      "normal_action_en": "Toggles or holds Aim Down Sights for improved zoom and tighter spread.",
+      "trial_behavior_en": "Triggers scope transition animation and adjusts camera sensitivity multiplier.",
+      "combo_context_en": "Tap immediately prior to firing continuous bursts with Vandal or Phantom.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "touch_crouch",
+      "platform": "mobile",
+      "label_en": "Crouch Icon",
+      "normal_action_en": "Lowers agent stance to minimize crosshair inaccuracy and reduce hit box profile.",
+      "trial_behavior_en": "Transitions player camera vertically while altering movement speed multipliers.",
+      "combo_context_en": "Combine with forward sprint joystick to trigger a low-profile slide-peek.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "touch_jump",
+      "platform": "mobile",
+      "label_en": "Jump Icon",
+      "normal_action_en": "Causes agent to hop vertically off ground level.",
+      "trial_behavior_en": "Applies vertical impulse to character model and increases air inaccuracy.",
+      "combo_context_en": "Tap at the exact instant of landing to perform smooth bunny-hopping momentum maintenance.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "touch_ability_1",
+      "platform": "mobile",
+      "label_en": "Ability 1 Icon",
+      "normal_action_en": "Equips or instantly casts the agent's primary tactical utility.",
+      "trial_behavior_en": "Displays trajectory indicator arc or immediately triggers skill activation sound.",
+      "combo_context_en": "Chain with quick-swap weapon buttons to immediately swing after flash detonation.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "touch_ability_2",
+      "platform": "mobile",
+      "label_en": "Ability 2 Icon",
+      "normal_action_en": "Equips or deploys secondary utility like smoke, wall, or trap.",
+      "trial_behavior_en": "Renders placement grid on ground terrain or shows casting animation.",
+      "combo_context_en": "Tap while holding jump button for elevated utility placement over obstacles.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "touch_ability_3",
+      "platform": "mobile",
+      "label_en": "Ability 3 (Signature)",
+      "normal_action_en": "Casts agent signature ability which recharges via kills or cooldown.",
+      "trial_behavior_en": "Activates core signature skill HUD prompt and play sound effect.",
+      "combo_context_en": "Cast during peeking turn to clear chokepoints safe from sniper angles.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "touch_ultimate",
+      "platform": "mobile",
+      "label_en": "Ultimate Icon",
+      "normal_action_en": "Unleashes high-impact ultimate ability when full ultimate points are gathered.",
+      "trial_behavior_en": "Plays map-wide agent voice line and triggers ultimate interface state.",
+      "combo_context_en": "Combine with initiator ping scan to target enemies through smoke structures.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "touch_plant_defuse",
+      "platform": "mobile",
+      "label_en": "Spike Action Icon",
+      "normal_action_en": "Plants Spike on site or defuses active opponent Spike.",
+      "trial_behavior_en": "Displays circular channel bar requiring uninterrupted interaction hold.",
+      "combo_context_en": "Tap once to trigger audio bait, then immediately swap back to primary weapon.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r2_fire",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Primary weapon discharge on connected gamepad configuration.",
+      "trial_behavior_en": "Analog trigger pull registers input dynamic from soft pull to bottom out.",
+      "combo_context_en": "Pull concurrently with gyro tilt for micro-recoil adjustment.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "l2_ads",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Focus mode weapon zoom and precision aim multiplier.",
+      "trial_behavior_en": "Engages adaptive trigger resistance and tightens spread parameters.",
+      "combo_context_en": "Hold L2 while pressing R2 for long-range single-tap headshots.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "cross_jump",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Executes character jump movement.",
+      "trial_behavior_en": "Triggers vertical velocity change on press down.",
+      "combo_context_en": "Press while airborne to jump-spot over high boxes at chokepoints.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "circle_crouch",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Toggles stance into crouch position.",
+      "trial_behavior_en": "Changes height hitbox down to lower level.",
+      "combo_context_en": "Press during movement to perform drop-crouch shot to evade enemy crosshair height.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "rt_fire",
+      "platform": "xbox",
+      "label_en": "Right Trigger (RT)",
+      "normal_action_en": "Fires active weapon.",
+      "trial_behavior_en": "Registers trigger depth for weapon auto-fire logic.",
+      "combo_context_en": "Tap rhythmically to maintain first-shot accuracy on long-range rifle engagements.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "lt_ads",
+      "platform": "xbox",
+      "label_en": "Left Trigger (LT)",
+      "normal_action_en": "Activates focus mode or secondary zoom interface.",
+      "trial_behavior_en": "Engages dynamic zoom transition on game display.",
+      "combo_context_en": "Release right before sprinting away to avoid sight-out speed penalty.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "a_jump",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Initiates jump mechanic.",
+      "trial_behavior_en": "Applies upward vector acceleration to model.",
+      "combo_context_en": "Time with crouch button in air to perform crouch-jump onto tall crates.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Valorant Mobile.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Valorant Mobile.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Gyroscope Micro-Aim Adjustment",
+      "layer": "tactics",
+      "body": "Set mobile gyroscope sensitivity to moderate levels (30%-50%) for pitch and yaw. Use thumb controls for macro target acquisition, then physically tilt the mobile device slightly for surgical headshot micro-adjustments."
+    },
+    {
+      "title": "Virtual Joystick Counter-Strafing",
+      "layer": "tactics",
+      "body": "To achieve 100% first-shot accuracy instantly, flick the virtual joystick sharply in the opposite direction of movement right before pressing the fire button, neutralizing velocity vector to zero."
+    },
+    {
+      "title": "Mobile Slide-Peeking",
+      "layer": "tactics",
+      "body": "Sprint toward a doorway angle and tap Crouch to slide across the sightline. This lowers your head height quickly, making sniper crosshairs miss while giving full vision of enemy positions."
+    },
+    {
+      "title": "One-Way Smoke Setup via HUD Mini-Map",
+      "layer": "tactics",
+      "body": "Use the touch screen target marker on your HUD mini-map to align smokes high on ambient doorframes or ledges. Enemies inside the smoke are illuminated at foot level while your vision remains unobstructed."
+    },
+    {
+      "title": "Jump-Spotting Touch Rhythm",
+      "layer": "tactics",
+      "body": "Approach a high barrier, tap Jump, tap Crouch mid-air to peer over without exposing your main torso hitbox, and air-strafe back into safety before landing to gain free intel on site defenders."
+    },
+    {
+      "title": "Spike Tap Audio Baiting",
+      "layer": "tactics",
+      "body": "Briefly tap the Spike defuse icon to generate the distinct audible defuse chime. Immediately swap back to your rifle, holding the narrow choke point for impatient enemies rushing to stop the defuse."
+    },
+    {
+      "title": "Pre-Aim Node Lineups for Mobile HUD",
+      "layer": "tactics",
+      "body": "Position your reticle at head level using static environmental wall markings (boxes, paint lines, door frames) on map corners before rounding angles so you only need to tap fire upon sight acquisition."
+    },
+    {
+      "title": "Crosshair Placement Recoil Drag",
+      "layer": "tactics",
+      "body": "When spray-firing automatic rifles like the Vandal or Phantom, swipe your right thumb downward in a controlled linear path matching the recoil curve to group shots inside head and upper-chest zones."
+    },
+    {
+      "title": "Ability Animation Cancel",
+      "layer": "tactics",
+      "body": "Cancel utility recovery frames by immediately tapping the primary weapon swap button right after initiating utility deployment, allowing you to swing behind flashing abilities faster."
+    },
+    {
+      "title": "Custom Claw HUD Layout Optimization",
+      "layer": "tactics",
+      "body": "Configure a 4-finger claw HUD with index finger buttons assigned to Fire and Jump/Crouch at top screen corners, keeping thumbs dedicated purely to joystick movement and aim tracking."
+    },
+    {
+      "title": "Double-Tap Focus Bursting",
+      "layer": "tactics",
+      "body": "Tap ADS/Focus quickly for 2-shot bursts on long angles like Breeze or Haven A Long. Tap focus off immediately after firing to prevent field-of-view tunnel vision."
+    },
+    {
+      "title": "Retake Utility Stacking Execution",
+      "layer": "tactics",
+      "body": "Coordinate initiator scan abilities simultaneously with entry flashes by pinging site locations on the team HUD prior to entering, guaranteeing blinded targets are highlighted through smoke."
+    },
+    {
+      "title": "Wall-Banging High-Traffic Angles",
+      "layer": "tactics",
+      "body": "Equip high-penetration weapons (Odin, Ares, Vandal) and fire through thin wooden or cardboard surfaces marked on key chokepoints when radar red dots reveal pushing opponents."
+    },
+    {
+      "title": "Post-Plant Distance Lineups",
+      "layer": "tactics",
+      "body": "Memorize landing coordinates using HUD ability icon borders matched to skybox geometry. Fire delayed damaging utility (molotovs, shock darts) safely from outside spike defuse audio range."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Valorant Mobile",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Valorant Mobile."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Ascent",
+      "layer": "maps",
+      "body": "Italian-themed floating city featuring an open Mid area controlling rotation speed. Strategic locations include A Main, A Garden, B Main, B Boathouse, Mid Courtyard, Catwalk, and Pizza."
+    },
+    {
+      "title": "Bind",
+      "layer": "maps",
+      "body": "Desert map without a traditional center lane, utilizing one-way teleporters for instant rotations. Key callouts include A Short, A Showers (Lamps), B Long, B Hookah, Teleporter Exit, and Elbow."
+    },
+    {
+      "title": "Haven",
+      "layer": "maps",
+      "body": "Three-site tactical layout demanding strong rotation communication. Key areas include A Long, A Sewer, B Site Center, C Long, C Cubby, Garage, and Courtyard."
+    },
+    {
+      "title": "Split",
+      "layer": "maps",
+      "body": "Verticality-driven urban landscape with mechanical ziplines. Crucial callouts comprise A Main, A Ramp, A Heaven, Mid Vents, Mid Mailbox, B Sewer, and B Tower."
+    },
+    {
+      "title": "Breeze",
+      "layer": "maps",
+      "body": "Expansive tropical island map emphasizing long-range duel engagements and scope control. Key zones include A Hall, A Cave, Mid Nest, Mid Cannon, B Elbow, and B Tunnel."
+    },
+    {
+      "title": "Icebox",
+      "layer": "maps",
+      "body": "Arctic shipping harbor featuring multi-tiered vertical structures and zip lines. Vital areas include A Belt, A Pipes, Mid Boiler, Kitchen, B Green, B Snowman, and Tube."
+    },
+    {
+      "title": "Fracture",
+      "layer": "maps",
+      "body": "H-shaped facility split by a canyon with attackers spawning on dual sides connected by zip ropes. Callouts include A Dish, A Drop, B Main, B Arcade, B Cantilever, and Generator."
+    },
+    {
+      "title": "Pearl",
+      "layer": "maps",
+      "body": "Underwater dome environment with a classic three-lane, zero-gimmick layout. Key callouts include A Art, A Restaurant, Mid Doors, Mid Plaza, B Long, B Hall, and Screen."
+    },
+    {
+      "title": "Lotus",
+      "layer": "maps",
+      "body": "Architectural ruins map featuring three sites, dynamic rotating doors, and destructible walls. Key zones include A Door, A Rubble, B Upper, C Mound, C Waterfall, and Tree."
+    },
+    {
+      "title": "Sunset",
+      "layer": "maps",
+      "body": "Los Angeles-inspired suburban map focusing on mid-control dominance. Strategic positions include A Elbow, A Alley, Mid Courtyard, Market, B Main, and Tiles."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Valorant Mobile",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Valorant Mobile, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I optimize control settings for 4-finger claw grip?",
+      "layer": "qa",
+      "body": "Go to Settings > Control Layout. Move Fire and Jump buttons to the top left and top right screen corners. Increase button size to 120-150% and opacity to 40%. Assign top triggers to index fingers while controlling movement joystick and aim with thumbs."
+    },
+    {
+      "title": "Does Valorant Mobile support Gyroscope aim?",
+      "layer": "qa",
+      "body": "Yes, full Gyroscope support is available in settings. You can set it to 'Always On' or 'Scope Only'. Adjust sensitivity for pitch and yaw independently to enable fine precision aim without dragging thumbs."
+    },
+    {
+      "title": "What is the recommended weapon purchasing strategy on eco rounds?",
+      "layer": "qa",
+      "body": "On low-credit rounds under 2,000 credits, buy a Ghost or Sheriff along with light armor or basic utility. Save remaining credits to ensure a full Vandal/Phantom buy with Heavy Armor and full skills in the subsequent round."
+    },
+    {
+      "title": "How does recoil control work on mobile compared to PC?",
+      "layer": "qa",
+      "body": "Recoil patterns follow predictable vertical climb followed by horizontal sway. On mobile, continuously swipe down on the screen (or tilt device using gyro) during continuous automatic fire to compensate for vertical rise."
+    },
+    {
+      "title": "What are the optimal graphics settings for competitive performance?",
+      "layer": "qa",
+      "body": "Set Graphics Quality to Low or Medium, Frame Rate setting to Max/120 FPS, turn Off Motion Blur and V-Sync, and enable High Performance mode in your mobile OS settings to reduce touch latency."
+    },
+    {
+      "title": "How do you execute a fake Spike defuse on touch controls?",
+      "layer": "qa",
+      "body": "Tap the Spike action icon briefly to initiate the defuse audio chime for opponents, then tap your primary weapon button immediately to cancel and hold the angle against rushing attackers."
+    },
+    {
+      "title": "Is auto-fire available in competitive Valorant Mobile matches?",
+      "layer": "qa",
+      "body": "No, casual aim-assist or auto-fire modes are disabled in ranked competitive play. Players must manually tap or hold the fire button to register weapon shots."
+    },
+    {
+      "title": "What is the primary role of Duelist agents on mobile?",
+      "layer": "qa",
+      "body": "Duelists like Jett or Reyna are entry fraggers tasked with creating initial space on sites by taking aggressive engagements, utilizing movement and self-sufficient survival utility."
+    },
+    {
+      "title": "How do you counter-strafe accurately using a virtual joystick?",
+      "layer": "qa",
+      "body": "While running sideways with the joystick, quickly snap the virtual stick to the exact opposite side right before tapping the fire button to eliminate velocity accuracy penalties."
+    },
+    {
+      "title": "How do one-way smokes work in tactical mobile setups?",
+      "layer": "qa",
+      "body": "By placing utility high on environmental ledges, the base of the smoke hovers above ground level, revealing enemy feet to you while obscuring their view of your body."
+    },
+    {
+      "title": "What hardware specs are recommended for high frame rates?",
+      "layer": "qa",
+      "body": "Devices equipped with Snapdragon 8 Gen 1 / Apple A15 Bionic or higher with at least 6GB RAM and a 120Hz display refresh rate are recommended for fluid performance."
+    },
+    {
+      "title": "How does game sound aid target tracking in mobile matches?",
+      "layer": "qa",
+      "body": "Enable Spatial Audio in audio options and use stereo headphones. Footsteps and weapon reloads emit direction-specific audio cues visible on the mini-map sound radius rings."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Valorant Mobile?",
+      "layer": "qa",
+      "body": "For competitive play in Valorant Mobile, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

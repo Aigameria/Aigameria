@@ -1,0 +1,21 @@
+# Dead by Daylight — Tricks, Tactics & Mechanics
+
+Master tactics, mechanical exploits, and execution combos for **Dead by Daylight** (`dead-by-daylight`).
+
+| Title | Layer | Details |
+| :--- | :--- | :--- |
+| **Moonwalking Red Stain Mindgame** | `tactics` | As Killer, walk backward while navigating high-wall loops. Because the Red Stain shines forward, walking backward conceals your directional line of sight from the Survivor, tricking them into vaulting or running directly into your path. |
+| **360 Spin Tech** | `tactics` | As Survivor, when a Killer is right behind you initiating a lunge, rapidly rotate your movement direction (WASD or Left Stick circle) while swinging the camera in the opposite direction. This distorts your hurtbox and forces the Killer's attack camera lock to whiff. |
+| **Fast Vault vs Medium Vault Angle** | `tactics` | To achieve a Fast Vault (0.5s animation instead of 0.9s Medium Vault), you must be sprinting at full speed for at least 2.5 meters in a straight 90-degree vector perpendicular to the window before hitting the vault key. |
+| **CJ Tech** | `tactics` | When a Survivor is downed directly inside a dropped pallet footprint, pull down or stand by the pallet. When the Killer attempts to break the pallet, vault over it. This forces the Killer to pick up the downed survivor instead of breaking the pallet, opening a instantaneous flashlight save window. |
+| **Window Fake and Double-Back** | `tactics` | Run directly toward a vault window during a loop, triggering the Killer to commit to an attack swing or predict a vault. Stop right before the window threshold and step back, causing the Killer's lunge to hit the frame while you transition to another loop. |
+| **Killer Shack Loop Optimization** | `tactics` | Loop the Killer Shack keeping the outer wall close to your inside shoulder. Run counter-clockwise to force the Killer to take wider corners, allowing 3 full loops before needing to drop the extremely valuable Shack Pallet. |
+| **Blight Hugtech and Slide Glides** | `tactics` | As The Blight, look straight down or at precise collision geometry during a rush to slide off environment collisions without triggering a bump fatigue animation, allowing extended curved rushes around corner loops. |
+| **Pallet Stun Baiting** | `tactics` | Run past a pallet edge into the open, then immediately step back into the pallet center. Killers expecting you to keep running will swing into the pallet drop zone, landing you a secure pallet stun. |
+| **Slugging for Map Pressure** | `tactics` | Instead of hooking a downed Survivor immediately when multiple Survivors are nearby, leave them on the ground (slugging) to apply immediate pressure on surrounding survivors and disrupt generator progression. |
+| **3-Gen Setup Defense** | `tactics` | Early in the match, identify three generators situated closest to each other. Ignore distant generators and focus patrolling and damaging this cluster to create an unbreachable defensive perimeter in the late game. |
+| **Flashlight Save Timing** | `tactics` | Begin aiming the flashlight beam directly at the Killer's eyes exactly 1 second into their Survivor pickup animation. If timed correctly, the blinding effect triggers precisely as the pickup animation completes, forcing an instant drop. |
+| **Crouch-Dodging Ranged Attacks** | `tactics` | When running from ranged Killers like Huntress, Deathslinger, or Trickster, tap crouch right as you hear the throw audio cue or notice the aim lock. Ducking lowers your hurtbox below low-wall obstructions and hatchet collision planes. |
+| **Bodyblocking with Endurance** | `tactics` | After unhooking, use your baseline 10-second Endurance status effect and haste to physically block narrow choke points or doorways, taking a hit for the unhooker without taking damage. |
+| **99ing Exit Gates and Recovery** | `tactics` | Power the exit gate switch to 99% progress and stop. Opening the gate starts the Endgame Collapse timer; leaving it at 99% allows your team time to rescue hooked teammates without an active countdown. |
+| **Advanced Movement & Trajectory Optimization in Dead by Daylight** | `tactics` | Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Dead by Daylight. |

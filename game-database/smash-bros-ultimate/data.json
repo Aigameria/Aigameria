@@ -1,0 +1,371 @@
+{
+  "game_id": "smash-bros-ultimate",
+  "game_name": "Super Smash Bros. Ultimate",
+  "realm": "sports_court",
+  "genre": "platform_fighter",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Press to leave the ground; height depends on duration held.",
+      "combo_context_en": "Essential for initiating aerial strings or performing a Short Hop.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Special Move",
+      "trial_behavior_en": "Triggers character-specific special abilities (Neutral, Side, Up, Down).",
+      "combo_context_en": "Used for recovery (Up-B) or finishing combos with high-knockback specials.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Standard Attack",
+      "trial_behavior_en": "Performs jabs, tilts, or aerial attacks depending on directional input.",
+      "combo_context_en": "The primary tool for building damage and starting low-percent combos.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Secondary jump button for easier access to aerial maneuvers.",
+      "combo_context_en": "Often used in conjunction with Square for instant short-hop aerials.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Grab",
+      "trial_behavior_en": "Reaches out to grab an opponent, bypassing their shield.",
+      "combo_context_en": "Follow up with a throw (Forward, Back, Up, Down) to start a combo.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Shield",
+      "trial_behavior_en": "Deploys a protective bubble that shrinks over time or when hit.",
+      "combo_context_en": "Release just before an impact to perform a Perfect Shield (Parry).",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Shield",
+      "trial_behavior_en": "Alternative shield trigger for defensive playstyles.",
+      "combo_context_en": "Hold while moving the stick to roll or spot-dodge.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Grab",
+      "trial_behavior_en": "Alternative grab trigger for easier access during movement.",
+      "combo_context_en": "Essential for 'Shield Grabbing' after blocking an opponent's unsafe attack.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "a_button",
+      "platform": "xbox",
+      "label_en": "A",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Standard jump input for platform navigation.",
+      "combo_context_en": "Used for double jumping to extend off-stage chases.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "b_button",
+      "platform": "xbox",
+      "label_en": "B",
+      "normal_action_en": "Special Move",
+      "trial_behavior_en": "Executes unique character specials like projectiles or counters.",
+      "combo_context_en": "Critical for B-Reversing to shift momentum mid-air.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "x_button",
+      "platform": "xbox",
+      "label_en": "X",
+      "normal_action_en": "Standard Attack",
+      "trial_behavior_en": "Basic strikes and tilts used for neutral game pressure.",
+      "combo_context_en": "Inputting with a direction results in powerful Tilt attacks.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "y_button",
+      "platform": "xbox",
+      "label_en": "Y",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Alternative jump button for ergonomic comfort.",
+      "combo_context_en": "Used for 'Attack Canceling' by jumping immediately after a tilt.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Keyboard jump mapping for emulator or PC-style play.",
+      "combo_context_en": "Allows for precise thumb-based jump timing.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "j_key",
+      "platform": "pc",
+      "label_en": "J",
+      "normal_action_en": "Attack",
+      "trial_behavior_en": "Primary attack key for keyboard users.",
+      "combo_context_en": "Rapidly tap for neutral jab combos.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "k_key",
+      "platform": "pc",
+      "label_en": "K",
+      "normal_action_en": "Special",
+      "trial_behavior_en": "Primary special move key for keyboard users.",
+      "combo_context_en": "Used for recovery moves when combined with 'W' or Up Arrow.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l_key",
+      "platform": "pc",
+      "label_en": "L",
+      "normal_action_en": "Shield",
+      "trial_behavior_en": "Primary defensive key for keyboard users.",
+      "combo_context_en": "Hold to block; tap with direction to tech a fall.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "L3 Click",
+      "normal_action_en": "Tactical sprint, boost, or camera reset.",
+      "trial_behavior_en": "Verifies stick deflection combined with click threshold.",
+      "combo_context_en": "Initiates slide-cancels and high-velocity positional rotations.",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "R3 Click",
+      "normal_action_en": "Melee strike, target lock-on, or zoom toggle.",
+      "trial_behavior_en": "Thumbstick click responsiveness under directional pressure.",
+      "combo_context_en": "Crucial for panic-melee encounters and rapid target snapping.",
+      "timing_ms": 90
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Short Hopping",
+      "layer": "tactics",
+      "body": "Briefly tapping the jump button or pressing two jump buttons simultaneously to perform a low-altitude jump, allowing for immediate aerial attacks on grounded opponents."
+    },
+    {
+      "title": "Fast Falling",
+      "layer": "tactics",
+      "body": "Tapping down on the analog stick at the apex of a jump to increase falling speed, accelerating the pace of play and making aerials safer."
+    },
+    {
+      "title": "Teching",
+      "layer": "tactics",
+      "body": "Pressing the shield button within 20 frames of hitting a surface (floor, wall, or ceiling) while in tumble to immediately recover and prevent bouncing."
+    },
+    {
+      "title": "Directional Influence (DI)",
+      "layer": "tactics",
+      "body": "Holding the analog stick in a specific direction after being hit to alter the trajectory of your launch, essential for surviving high-knockback moves."
+    },
+    {
+      "title": "Ledge Trumping",
+      "layer": "tactics",
+      "body": "Grabbing a ledge that is already occupied by an opponent to force them off, creating an opening for a follow-up aerial attack."
+    },
+    {
+      "title": "B-Reversing",
+      "layer": "tactics",
+      "body": "Inputting a special move and immediately flicking the stick in the opposite direction to reverse both the move's direction and the character's momentum."
+    },
+    {
+      "title": "Wavebouncing",
+      "layer": "tactics",
+      "body": "A complex movement tech combining a turnaround-B and a B-reverse to drastically shift horizontal momentum while using a special move."
+    },
+    {
+      "title": "Dash Dancing",
+      "layer": "tactics",
+      "body": "Rapidly flicking the analog stick left and right to dance in place, making your movement unpredictable and baiting out opponent attacks."
+    },
+    {
+      "title": "Parrying (Perfect Shield)",
+      "layer": "tactics",
+      "body": "Releasing the shield button exactly as an attack hits. This results in zero shield stun and allows for an immediate counter-attack."
+    },
+    {
+      "title": "Footstooling",
+      "layer": "tactics",
+      "body": "Jumping while directly above an opponent's head to bounce off them, putting them into a brief, untechable tumble state."
+    },
+    {
+      "title": "Jab Locking",
+      "layer": "tactics",
+      "body": "Using a low-knockback move (like a neutral jab) on an opponent who missed a tech and is lying on the ground, forcing them into a 'get-up' animation."
+    },
+    {
+      "title": "Reverse Aerial Rush (RAR)",
+      "layer": "tactics",
+      "body": "Dashing forward, quickly flicking the stick back and jumping to maintain forward momentum while facing backward, enabling forward-moving Back-Aerials."
+    },
+    {
+      "title": "Attack Canceling",
+      "layer": "tactics",
+      "body": "Inputting a tilt attack and immediately jumping to cancel the startup frames, allowing for instant-momentum aerials from a standing position."
+    },
+    {
+      "title": "Instant Double Jump (IDJ)",
+      "layer": "tactics",
+      "body": "Performing a double jump immediately after a ground jump to reach a specific height for combos that require very low-to-the-ground aerials."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Super Smash Bros. Ultimate",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Super Smash Bros. Ultimate."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Battlefield",
+      "layer": "maps",
+      "body": "The standard competitive layout featuring a flat main platform and three smaller platforms arranged in a triangular formation."
+    },
+    {
+      "title": "Final Destination",
+      "layer": "maps",
+      "body": "A completely flat stage with no platforms, emphasizing pure ground-based combat and projectile management."
+    },
+    {
+      "title": "Pokémon Stadium 2",
+      "layer": "maps",
+      "body": "A wide stage with two platforms. It is a favorite in competitive play due to its neutral layout and ample space for movement."
+    },
+    {
+      "title": "Smashville",
+      "layer": "maps",
+      "body": "A smaller stage featuring a single moving platform that travels across the center, based on the Animal Crossing series."
+    },
+    {
+      "title": "Town and City",
+      "layer": "maps",
+      "body": "A stage with shifting platform configurations and low blast zones, often leading to very early KOs off the top."
+    },
+    {
+      "title": "Kalos Pokémon League",
+      "layer": "maps",
+      "body": "A large stage with two platforms positioned near the edges, providing unique recovery opportunities and wall-jump spots."
+    },
+    {
+      "title": "Hollow Bastion",
+      "layer": "maps",
+      "body": "A Kingdom Hearts themed stage with a single central platform, similar to Smashville but with a static platform."
+    },
+    {
+      "title": "Small Battlefield",
+      "layer": "maps",
+      "body": "A variation of Battlefield with only two platforms, designed to encourage more frequent interactions between players."
+    },
+    {
+      "title": "Yoshi's Story",
+      "layer": "maps",
+      "body": "A small stage with sloped edges and three platforms. The close blast zones make it a very high-volatility map."
+    },
+    {
+      "title": "Lylat Cruise",
+      "layer": "maps",
+      "body": "A tilted spaceship stage with three platforms. Its unique geometry can disrupt certain projectiles and recovery paths."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Super Smash Bros. Ultimate",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Super Smash Bros. Ultimate, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock all characters quickly?",
+      "layer": "qa",
+      "body": "Play 'Classic Mode' repeatedly or participate in 'World of Light'. Alternatively, play VS matches and restart the game after every 'New Challenger' to bypass the internal cooldown timer."
+    },
+    {
+      "title": "What is GSP in Elite Smash?",
+      "layer": "qa",
+      "body": "Global Smash Power (GSP) represents how many players you are statistically better than. Reaching a high enough GSP with a character unlocks Elite Smash mode."
+    },
+    {
+      "title": "How do I perform a Meteor Smash?",
+      "layer": "qa",
+      "body": "Use an aerial attack that has a downward-facing hitbox (usually Down-Aerial) while the opponent is off-stage to launch them directly into the bottom blast zone."
+    },
+    {
+      "title": "What is the difference between a Tilt and a Smash attack?",
+      "layer": "qa",
+      "body": "Tilts are performed by gently tilting the stick and pressing attack; they are fast and used for combos. Smashes are performed by flicking the stick and attack simultaneously; they are slow but powerful finishers."
+    },
+    {
+      "title": "How do I recover back to the stage?",
+      "layer": "qa",
+      "body": "Use your double jump and your Up-Special move. Some characters can also use Side-Specials or tether grabs (Z-air) to reach the ledge."
+    },
+    {
+      "title": "What is 'Teching'?",
+      "layer": "qa",
+      "body": "Teching is pressing the shield button right before hitting a surface while in hitstun. This prevents you from bouncing and allows for a quick recovery or roll."
+    },
+    {
+      "title": "How do I perform a Short Hop consistently?",
+      "layer": "qa",
+      "body": "Either tap the jump button very quickly (releasing within 3 frames) or press two jump buttons at the same time for a guaranteed short hop."
+    },
+    {
+      "title": "What is Directional Influence (DI)?",
+      "layer": "qa",
+      "body": "DI is the ability to change your launch angle after being hit by holding the analog stick perpendicular to the trajectory, helping you avoid blast zones."
+    },
+    {
+      "title": "How does the 'Stale Moves' mechanic work?",
+      "layer": "qa",
+      "body": "Repeatedly using the same move reduces its damage and knockback. Using other moves will 'refresh' the stale moves back to their full strength."
+    },
+    {
+      "title": "What is a 'True Combo'?",
+      "layer": "qa",
+      "body": "A true combo is a sequence of attacks where the opponent is in hitstun the entire time, meaning they cannot air-dodge, jump, or shield out of it."
+    },
+    {
+      "title": "How do I Parry an attack?",
+      "layer": "qa",
+      "body": "Hold the shield button to block, then release it exactly as the opponent's attack connects. Your character will flash, and you will gain a frame advantage."
+    },
+    {
+      "title": "What is 'Ledge Trumping'?",
+      "layer": "qa",
+      "body": "If you grab the ledge while an opponent is already holding it, they will be forced off. You can then immediately jump and attack them while they are vulnerable."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Super Smash Bros. Ultimate?",
+      "layer": "qa",
+      "body": "For competitive play in Super Smash Bros. Ultimate, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

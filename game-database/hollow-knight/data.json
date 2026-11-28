@@ -1,0 +1,371 @@
+{
+  "game_id": "hollow-knight",
+  "game_name": "Hollow Knight",
+  "realm": "story",
+  "genre": "metroidvania",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jump and double jump (with Monarch Wings).",
+      "trial_behavior_en": "Verify jump height based on press duration and air-time control.",
+      "combo_context_en": "Essential for pogoing off enemies or spikes by combining with a downward Nail strike.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Standard Nail strike in the direction held.",
+      "trial_behavior_en": "Check for attack speed and hitbox activation frames.",
+      "combo_context_en": "Chain with directional inputs for upward or downward strikes (pogoing).",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Focus Soul to heal or Cast Spells (Vengeful Spirit).",
+      "trial_behavior_en": "Measure Soul consumption and healing completion window.",
+      "combo_context_en": "Used after a knockback to safely recover health or mid-air for spell-based damage.",
+      "timing_ms": 800
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Dream Nail strike to collect Soul or enter dreams.",
+      "trial_behavior_en": "Verify wind-up animation frames before the strike connects.",
+      "combo_context_en": "Used on staggered bosses to refill Soul without dealing damage.",
+      "timing_ms": 600
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Dash forward (Mothwing Cloak).",
+      "trial_behavior_en": "Verify dash distance and cooldown reset upon touching ground.",
+      "combo_context_en": "Combine with Shade Cloak for invulnerability frames through enemies.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Super Dash (Crystal Heart).",
+      "trial_behavior_en": "Check charge-up time and horizontal flight velocity.",
+      "combo_context_en": "Cancel mid-flight with jump or dash to reach specific platforms.",
+      "timing_ms": 1200
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A",
+      "normal_action_en": "Jump and double jump.",
+      "trial_behavior_en": "Verify input latency for precise platforming in White Palace.",
+      "combo_context_en": "Hold for maximum height; tap for short hops over projectiles.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X",
+      "normal_action_en": "Nail attack.",
+      "trial_behavior_en": "Test rapid-fire Nail strikes with Quick Slash charm equipped.",
+      "combo_context_en": "Primary source of Soul generation upon hitting enemies.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B",
+      "normal_action_en": "Focus/Cast.",
+      "trial_behavior_en": "Verify spell release timing for Vengeful Spirit.",
+      "combo_context_en": "Can be modified by Shaman Stone for increased damage and size.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y",
+      "normal_action_en": "Dream Nail.",
+      "trial_behavior_en": "Check interaction with NPCs and environmental dream objects.",
+      "combo_context_en": "Hold to teleport to a set Dream Gate location.",
+      "timing_ms": 600
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Space",
+      "normal_action_en": "Jump.",
+      "trial_behavior_en": "Standard jump height verification.",
+      "combo_context_en": "Used in conjunction with WASD for directional movement.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_x",
+      "platform": "pc",
+      "label_en": "X",
+      "normal_action_en": "Attack.",
+      "trial_behavior_en": "Check keyboard polling rate for frame-perfect pogoing.",
+      "combo_context_en": "Hold for Nail Arts (Great Slash) if bound to charge.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_z",
+      "platform": "pc",
+      "label_en": "Z",
+      "normal_action_en": "Focus/Cast.",
+      "trial_behavior_en": "Verify Soul consumption per spell cast.",
+      "combo_context_en": "Essential for Descending Dark i-frame abuse.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "pc_c",
+      "platform": "pc",
+      "label_en": "C",
+      "normal_action_en": "Dash.",
+      "trial_behavior_en": "Verify horizontal displacement.",
+      "combo_context_en": "Used to reset movement momentum in mid-air.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "pc_tab",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Open Map.",
+      "trial_behavior_en": "Check UI overlay transition speed.",
+      "combo_context_en": "Quickly check current room location in sprawling zones.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q",
+      "normal_action_en": "Quick Cast.",
+      "trial_behavior_en": "Verify spell fires on button press rather than release.",
+      "combo_context_en": "Optimal for DPS as it bypasses the Focus wind-up.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Hollow Knight.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Hollow Knight.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Nail Pogoing",
+      "layer": "tactics",
+      "body": "Striking downward with the Nail while in mid-air allows the Knight to bounce off enemies, spikes, and certain environmental hazards. This is vital for crossing long spike pits and staying above bosses."
+    },
+    {
+      "title": "Fireball Skip",
+      "layer": "tactics",
+      "body": "Using the recoil from the Vengeful Spirit spell to push the Knight backward in mid-air. This allows players to reach platforms that normally require the Mothwing Cloak or Mantis Claw."
+    },
+    {
+      "title": "Descending Dark I-Frames",
+      "layer": "tactics",
+      "body": "The Descending Dark spell provides a significant window of invulnerability (i-frames) upon impact. Skilled players use this to dodge unavoidable screen-wide attacks from bosses like Nightmare King Grimm."
+    },
+    {
+      "title": "Shade Skipping",
+      "layer": "tactics",
+      "body": "Intentionally dying in a specific spot so your Shade spawns in a high location. You can then pogo off your own Shade to reach areas early, such as Salubra's shop without the dash."
+    },
+    {
+      "title": "Quick Cast DPS",
+      "layer": "tactics",
+      "body": "Using the 'Quick Cast' button instead of the 'Focus/Cast' button. Quick Cast fires the spell immediately on the down-press, whereas Focus/Cast waits for a release, saving several frames of animation."
+    },
+    {
+      "title": "Great Slash Extension",
+      "layer": "tactics",
+      "body": "Nail Arts like Great Slash have a much larger hitbox than standard strikes. They can be used to hit enemies through thin walls or floors."
+    },
+    {
+      "title": "Crystal Dash Cancel",
+      "layer": "tactics",
+      "body": "Interrupting a Crystal Heart dash by pressing the jump or dash button. This is used to drop precisely onto small platforms or avoid flying into hazards at the end of a long corridor."
+    },
+    {
+      "title": "Overcharming",
+      "layer": "tactics",
+      "body": "Attempting to equip a charm that exceeds your remaining notches five times will force it to fit. This 'Overcharmed' state allows extra power but causes the Knight to take double damage."
+    },
+    {
+      "title": "Dream Nail Soul Farming",
+      "layer": "tactics",
+      "body": "Using the Dream Nail on slow-moving or non-aggressive enemies to gain Soul without killing them, allowing for infinite healing before a difficult platforming section."
+    },
+    {
+      "title": "Wall Jump Reset",
+      "layer": "tactics",
+      "body": "Hitting an enemy or object with the Nail while airborne resets the ability to dash and double jump, effectively allowing the Knight to stay airborne indefinitely in combat."
+    },
+    {
+      "title": "Cyclone Slash Hover",
+      "layer": "tactics",
+      "body": "Repeatedly tapping the attack button during a Cyclone Slash extends the duration and slows the Knight's fall, which can be used to cross large gaps."
+    },
+    {
+      "title": "Acid Swimming",
+      "layer": "tactics",
+      "body": "Obtaining Isma's Tear allows the Knight to swim in acid pools found in Greenpath and Fog Canyon, opening up massive shortcuts and secret areas."
+    },
+    {
+      "title": "Dream Gate Teleportation",
+      "layer": "tactics",
+      "body": "Setting a Dream Gate (Hold Down + Dream Nail) allows for instant return to that spot from anywhere in the world at the cost of 1 Essence."
+    },
+    {
+      "title": "Fragile Charm Preservation",
+      "layer": "tactics",
+      "body": "Fragile charms (Strength, Heart, Greed) do not break if you die within a Dream (e.g., against Dream Bosses or in Godhome), making them top-tier for those challenges."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Hollow Knight",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Hollow Knight."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Forgotten Crossroads",
+      "layer": "maps",
+      "body": "The starting hub area connecting most of Hallownest. It later becomes the Infected Crossroads, featuring more dangerous enemies and blocked paths."
+    },
+    {
+      "title": "Greenpath",
+      "layer": "maps",
+      "body": "A lush, verdant area filled with acidic pools and foliage. Home to Hornet's first encounter and the entrance to the Queen's Gardens."
+    },
+    {
+      "title": "Fungal Wastes",
+      "layer": "maps",
+      "body": "A subterranean mushroom forest. Contains the Mantis Village, where the Mantis Claw is found, and the entrance to Deepnest."
+    },
+    {
+      "title": "City of Tears",
+      "layer": "maps",
+      "body": "The capital of Hallownest, where it eternally rains. Key locations include the Nailsmith, the Soul Sanctum, and the Watcher's Spire."
+    },
+    {
+      "title": "Crystal Peak",
+      "layer": "maps",
+      "body": "A dangerous mining area filled with pink crystals. Players find the Crystal Heart here, which is required for long-distance horizontal flight."
+    },
+    {
+      "title": "Deepnest",
+      "layer": "maps",
+      "body": "A dark, claustrophobic labyrinth filled with spiders and traps. It is widely considered the most atmospheric and dangerous early-game zone."
+    },
+    {
+      "title": "Ancient Basin",
+      "layer": "maps",
+      "body": "The lowest part of the kingdom, housing the Monarch Wings and the entrance to the Abyss."
+    },
+    {
+      "title": "Kingdom's Edge",
+      "layer": "maps",
+      "body": "The far eastern edge of the world where 'ash' (molted skin) falls. Contains the Colosseum of Fools and the Hive."
+    },
+    {
+      "title": "Queen's Gardens",
+      "layer": "maps",
+      "body": "A refined, thorn-filled area protected by the Mantis Traitors. Home to the White Lady and a piece of the Kingsoul charm."
+    },
+    {
+      "title": "The Abyss",
+      "layer": "maps",
+      "body": "The birthplace of the Vessels. A void-filled cavern where the Knight obtains the Shade Cloak and Abyss Shriek."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Hollow Knight",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Hollow Knight, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I heal in Hollow Knight?",
+      "layer": "qa",
+      "body": "Hold the Focus button (Circle/B/Z) while you have Soul (the white liquid in your vessel). You must remain stationary during the animation."
+    },
+    {
+      "title": "Where do I get the map for a new area?",
+      "layer": "qa",
+      "body": "Look for Cornifer the cartographer. You can usually find him by following the trail of paper scraps on the ground and listening for his humming."
+    },
+    {
+      "title": "What happens when I die?",
+      "layer": "qa",
+      "body": "You leave behind a Shade and lose all your Geo (currency). You must return to the spot of your death and defeat the Shade to recover your Geo and repair your Soul vessel."
+    },
+    {
+      "title": "How do I upgrade my weapon?",
+      "layer": "qa",
+      "body": "Visit the Nailsmith in the far left of the City of Tears. He will upgrade your Nail in exchange for Geo and eventually Pale Ore."
+    },
+    {
+      "title": "How do I get the double jump?",
+      "layer": "qa",
+      "body": "You must obtain the Monarch Wings, which are found in the Ancient Basin after defeating the Broken Vessel boss."
+    },
+    {
+      "title": "What are Charms and how do I use them?",
+      "layer": "qa",
+      "body": "Charms provide passive bonuses. You can only equip or change them while sitting at a bench. They require 'Notches' to be equipped."
+    },
+    {
+      "title": "How do I cross the black shadow gates?",
+      "layer": "qa",
+      "body": "You need the Shade Cloak, which is found in the Abyss. It allows your dash to pass through enemies and shadow barriers unharmed."
+    },
+    {
+      "title": "Where is the Bank?",
+      "layer": "qa",
+      "body": "Millibelle the Banker is located in Fog Canyon. Be careful, as she may disappear with your Geo if you deposit too much, requiring you to find her later."
+    },
+    {
+      "title": "How do I access the DLC content?",
+      "layer": "qa",
+      "body": "Most DLC is integrated. The Grimm Troupe is summoned in the Howling Cliffs, and Godhome is accessed via the Junk Pit in the Royal Waterways."
+    },
+    {
+      "title": "What is the Dream Nail used for?",
+      "layer": "qa",
+      "body": "It allows you to read the thoughts of NPCs, enter the dreams of fallen warriors (bosses), and collect Essence to power up the Nail."
+    },
+    {
+      "title": "How do I get the 'True' ending?",
+      "layer": "qa",
+      "body": "You must obtain the Void Heart charm (by combining the Kingsoul pieces and visiting the Abyss) and then use the Dream Nail on the Hollow Knight during the final battle."
+    },
+    {
+      "title": "What are Grubs for?",
+      "layer": "qa",
+      "body": "Rescuing Grubs trapped in jars throughout the world rewards you with Geo, Charms, and Pale Ore from the Grubfather in Forgotten Crossroads."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Hollow Knight?",
+      "layer": "qa",
+      "body": "For competitive play in Hollow Knight, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

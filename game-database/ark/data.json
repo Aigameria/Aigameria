@@ -1,0 +1,371 @@
+{
+  "game_id": "ark",
+  "game_name": "ARK: Survival Ascended",
+  "realm": "story",
+  "genre": "survival",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jumps on foot or ascends vertically while riding flying mounts like Pteranodons or Argentavis.",
+      "trial_behavior_en": "Triggers immediate jump velocity on press; holding allows swimming upward or airborne vertical climb.",
+      "combo_context_en": "Press Cross while sprinting to leap over obstacles or jump-dismount from tames to gain extra air.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Opens inventories of target structures, dinos, or your character. Reloads equipped ranged weapons.",
+      "trial_behavior_en": "Single tap opens target container inventory; hold opens multi-option radial action menu.",
+      "combo_context_en": "Tap Square near a knocked-out dino to open its inventory instantly and insert tranqs or food.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Mounts or dismounts creatures, opens doors, or uses special secondary tame abilities.",
+      "trial_behavior_en": "Immediate mount/dismount execution on press; hold to access tame behavior options.",
+      "combo_context_en": "Press Triangle while airborne over a flyer to land directly onto its saddle.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Toggles crouch stance. Holding down transitions character into full prone posture.",
+      "trial_behavior_en": "Short press drops lower torso to crouch; 500ms hold transitions into crawling stance.",
+      "combo_context_en": "Crouch or prone using Circle to reduce aggro distance when sneaking past alpha predators.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Executes secondary tame attack, opens wheel selection shortcuts, or toggles melee strike.",
+      "trial_behavior_en": "Triggers secondary creature attack profile like the Argentavis talon grab.",
+      "combo_context_en": "Hold R1 + D-Pad to open the whistle radial wheel to command tame groups mid-fight.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Primary attack, weapon fire, or resource gathering hit with handheld tools and tames.",
+      "trial_behavior_en": "Analog pressure registers attack frame launch immediately upon reaching threshold.",
+      "combo_context_en": "Hold R2 while equipped with a Hatchet or Pick to continuously harvest wood or metal nodes.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Aims down iron sights or scopes on weapons; triggers secondary move for specific mounts.",
+      "trial_behavior_en": "Enters precision targeting zoom state; holding maintains aim vector stabilization.",
+      "combo_context_en": "Hold L2 to zoom with a Longneck Rifle before pressing R2 to fire Tranq Darts.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Jumps on foot or climbs vertically when flying or swimming.",
+      "trial_behavior_en": "Initiates immediate jump check; holding maintains vertical pitch underwater.",
+      "combo_context_en": "Tap A repeatedly while sprinting to bunny-hop terrain obstacles without losing momentum.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Opens creature or container inventory directly; reloads equipped firearms.",
+      "trial_behavior_en": "Instant inventory HUD overlay trigger; long press activates interaction wheel.",
+      "combo_context_en": "Tap X on targeted storage boxes to instantly open item management grid.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Mounts/dismounts riding dinos or interacts with doors and placement nodes.",
+      "trial_behavior_en": "State change command executed on press; context dynamic depending on focus crosshair.",
+      "combo_context_en": "Press Y to quickly dismount a Rex to fight on foot while maintaining proximity.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Toggles crouch mode; hold to lay prone on the ground.",
+      "trial_behavior_en": "Toggles lower collision capsule height; holding shifts model to low-profile crawl.",
+      "combo_context_en": "Press B to drop under hostile projectile trajectories or sneak inside narrow cave gaps.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E Key",
+      "normal_action_en": "Interact key used to harvest hand resources, ride dinos, open doors, or access targeted objects.",
+      "trial_behavior_en": "Immediate input trigger for ambient harvest or target action. Hold triggers context radial.",
+      "combo_context_en": "Press E while targeted at wild bushes to quickly gather Berries and Fiber.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump command for player model, or vertical ascend/flight launch for aerial mounts.",
+      "trial_behavior_en": "Direct jump force application; holding activates swimming elevation upward.",
+      "combo_context_en": "Press Spacebar on a Pteranodon to take off instantly from ground level.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Mouse Button (LMB)",
+      "normal_action_en": "Primary swing for melee tools, primary bite/attack for mounts, or firing ranged weapons.",
+      "trial_behavior_en": "Frame-1 attack sequence trigger; continuous holding repeats basic attack cycle.",
+      "combo_context_en": "Click LMB with a Metal Pick on a rock node to extract Raw Metal and Flint.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Mouse Button (RMB)",
+      "normal_action_en": "Secondary attack or action for dinos (e.g., Pteranodon barrel roll, Rex roar), iron sight zoom for guns.",
+      "trial_behavior_en": "Triggers secondary attack mechanic or locks camera into targeted aiming reticle view.",
+      "combo_context_en": "Click RMB while flying a Pteranodon to perform high-damage forward spin attacks.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_t",
+      "platform": "pc",
+      "label_en": "T Key",
+      "normal_action_en": "Transfers individual item stacks under crosshair between player and container inventory.",
+      "trial_behavior_en": "Triggers direct inventory transfer protocol without manual click-and-drag.",
+      "combo_context_en": "Hover over raw meat in a container and press T to instantly pull it into tame inventory.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_o",
+      "platform": "pc",
+      "label_en": "O Key",
+      "normal_action_en": "Drops selected item stack from inventory directly onto the ground.",
+      "trial_behavior_en": "Instantly releases hovered inventory slot as a dropped cache item.",
+      "combo_context_en": "Hover over Stone while metal farming and press O to purge weight instantly.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in ARK: Survival Ascended.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in ARK: Survival Ascended.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Stone Doorframe Taming Trap Strategy",
+      "layer": "tactics",
+      "body": "Construct a 2x2 foundation layout enclosed with 2-high stone doorframes and ramp entry. Lead aggressive creatures like Rexes or Carnos up the ramp into the enclosure, then run out between the doorframes. The large creature remains stuck, allowing safe, uncontested tranquilizing."
+    },
+    {
+      "title": "Explorer Note Leveling Chain",
+      "layer": "tactics",
+      "body": "Combine double experience multipliers from Explorer Notes on The Island. Map a running path through low-risk note locations using a quick mount (or on foot with speed investments) to chain 2x and 4x XP buffs, soaring from Level 1 to 60 within 20 minutes."
+    },
+    {
+      "title": "Argentavis + Ankylo Metal Farming Duo",
+      "layer": "tactics",
+      "body": "Use an Argentavis to carry an Ankylosaurus directly alongside mountain metal nodes. A second player mounted on the Anky swings continuously to harvest high-density metal nodes. The Anky's 85% metal weight reduction allows gathering massive weight before returning to base."
+    },
+    {
+      "title": "Pteranodon Barrel Roll Egg Snatching",
+      "layer": "tactics",
+      "body": "Utilize a high-stamina Pteranodon to grab wild Wyvern or Magmasaur eggs. Execute the right-click Barrel Roll skill to instantly gain burst velocity away from hostile parent aggro, clearing dangerous chasms in seconds."
+    },
+    {
+      "title": "Clean Stat Mutation Stacking",
+      "layer": "tactics",
+      "body": "Isolate clean wild tames with zero mutations on baseline stats. Breed a single ideal male with multiple non-mutated females. When a desirable mutation (e.g., Health or Melee) occurs on a male baby, swap him in as the primary breeder to stack up to 20 mutations on that stat line."
+    },
+    {
+      "title": "Cryopod Tactical Deployment & Pocket Pocketing",
+      "layer": "tactics",
+      "body": "Deploy specialized battle dinos right before engagements to bypass long traversal risks. Keep Cryo-sick defense timers in mind, and store pocket tames like Yutyrannus or Daeodon in Cryopods until you breach boss arenas or tactical target areas."
+    },
+    {
+      "title": "Sanguine Elixir Imprint Boost",
+      "layer": "tactics",
+      "body": "Craft Sanguine Elixirs using Desmodus blood packs. Consuming an elixir near a baby tame grants an instant +30% imprint progress once per creature, shortening maturation maintenance and maximizing final stat bonuses."
+    },
+    {
+      "title": "Thylacoleo Tree Ambush Mechanics",
+      "layer": "tactics",
+      "body": "Scale high redwood trees using a Thylacoleo's vertical climbing ability. Latch onto trunks facing downwards and hit the jump key to pounce on passing flyers or enemy mounts, knocking riders off instantly while inflicting a persistent percent-health bleed."
+    },
+    {
+      "title": "Cactus Broth Alpha Stealth Farming",
+      "layer": "tactics",
+      "body": "Consume Cactus Broth prior to entering hazardous regions like Wyvern trenches or high-threat caves. The broth reduces wild creature vision aggro radius by 50%, letting players gather rare resources without initiating combat."
+    },
+    {
+      "title": "Kibble Hierarchy Taming Optimization",
+      "layer": "tactics",
+      "body": "Produce Superior and Exceptional Kibble early using Yutyrannus or Rex eggs. Feeding matching tier kibble maximizes Taming Effectiveness (+50% bonus levels) and reduces top-tier tame knockout timers by over 70% compared to raw mutton."
+    },
+    {
+      "title": "Heavy Turret Overlapping Defense Geometry",
+      "layer": "tactics",
+      "body": "Set up base defenses with alternating targeting ranges: set 30% of Heavy Turrets to 'Warning / Player Only' short range, while keeping the rest on 'High Target / Wild & Tamed Dinos' long range. This prevents rocket rushes and drain-soaking strategies."
+    },
+    {
+      "title": "Yutyrannus Courage Buff Stacking in Boss Runs",
+      "layer": "tactics",
+      "body": "Bring one player-driven Yutyrannus into boss encounters. Continuously cycle the Courage Roar (C / RMB) to grant your entire Rex or Therizinosaurus army a passive 25% damage boost and 20% incoming damage reduction."
+    },
+    {
+      "title": "Sweet Vegetable Cake Healing Loop for Therizinos",
+      "layer": "tactics",
+      "body": "Equip Therizinosaurus armies with 5-10 Sweet Vegetable Cakes per tame before fighting the Dragon boss. Cakes automatically trigger when health drops below 85%, healing 10% of maximum health (up to 2,100 HP) over 30 seconds."
+    },
+    {
+      "title": "Organic Polymer Duck Harvesting",
+      "layer": "tactics",
+      "body": "Tame a high-melee Wooden Club wielding survivor or a Pelagornis to harvest Kairuku (penguins) or Hesperornis. Using specialized melee tools maximizes Organic Polymer yield, replacing manufactured Polymer for high-tier crafting recipes."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in ARK: Survival Ascended",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in ARK: Survival Ascended."
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Island - The Volcano (Central Peak)",
+      "layer": "maps",
+      "body": "Located at central coordinates (43, 37). Features a massive dormant crater rich in high-grade Metal, Obsidian, and Crystal nodes. Primary hub for early-to-midgame resource extraction and home to the entrance of the Tek Cave."
+    },
+    {
+      "title": "The Island - Redwoods Biome",
+      "layer": "maps",
+      "body": "Dominates the center-south region (60, 45). Characterized by indestructible gigantic trees suitable for Redwood Tree Platforms. Danger zone populated by tree-climbing Thylacoleos, Dire Bears, and aggressive Megatheriums."
+    },
+    {
+      "title": "The Island - Carnivore Island (Northeast Isle)",
+      "layer": "maps",
+      "body": "Isolated island at the far northeast corner (15, 85). High concentration of aggressive predators including Rexes, Carnotaurus, Sabertooths, and Argies. Ideal hunting ground for XP grinding and top-tier combat tames."
+    },
+    {
+      "title": "The Island - Herbivore Island (South Haven)",
+      "layer": "maps",
+      "body": "Located off the southeastern coast (85, 85). A peaceful sanctuary containing zero aggressive predators. Features abundant early-game metal nodes, safe ocean access, and peaceful creatures like Ankylosaurus and Brontosaurus."
+    },
+    {
+      "title": "The Island - Tek Cave & Ascension Summit",
+      "layer": "maps",
+      "body": "Found inside the volcanic crater. High-level lava cavern requiring boss trophies (Broodmother, Megapithecus, Dragon artifacts) to unlock. Surpassing this extreme hazard leads to the Overseer boss arena for character level ascension."
+    },
+    {
+      "title": "The Island - Cavern of Lost Hope (Deep Sea Underwater Cave)",
+      "layer": "maps",
+      "body": "Submerged ocean cavern located at eastern deep-sea coordinates (45, 90). Extremely dangerous, packed with Alpha Mosasaurs, Plesiosaurs, and Cnidaria. Contains high-tier loot crates and dense Black Pearl nodes."
+    },
+    {
+      "title": "The Island - Southern Swamps",
+      "layer": "maps",
+      "body": "Damp wetlands extending across the central-south lowlands. Teeming with Kaprosuchus, Sarcos, Titanoboa, and Leeches. Essential zone for gathering Cementing Paste (via Beelzebufo), Rare Mushrooms, and Leech Blood."
+    },
+    {
+      "title": "The Island - Northern Snow Biome",
+      "layer": "maps",
+      "body": "Freezing tundra spanning the northwest region. Requires Fur Armor and high Hypothermic Insulation. Rich in Oil Icebergs, Silica Pearls, Yutyrannus spawns, and home to the Snow Cave artifact container."
+    },
+    {
+      "title": "Scorched Earth - The World Scar (Wyvern Trench)",
+      "layer": "maps",
+      "body": "Massive volcanic chasm running across the western desert terrain. Filled with lava pools, wild Fire, Lightning, and Poison Wyverns, alongside nested Wyvern Eggs required for hatching top-tier aerial mounts."
+    },
+    {
+      "title": "Scorched Earth - High Desert Oasis Ruins",
+      "layer": "maps",
+      "body": "Ancient stone structure remnants dotted around outer desert boundaries. Contains essential water veins, high-tier desert supply drops, and protection against severe Heat Wave weather events."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in ARK: Survival Ascended",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in ARK: Survival Ascended, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I quickly gain experience levels early in ARK: Survival Ascended?",
+      "layer": "qa",
+      "body": "Start by crafting basic tools and small structures, then run an 'Explorer Note Chain' across southern beaches on The Island. Finding notes gives temporary 2x-4x XP multipliers. Pair this with crafting narcotics at multiple Mortar and Pestles for rapid early-game level progression."
+    },
+    {
+      "title": "What is the best method to tame a Giganotosaurus or Carcharodontosaurus?",
+      "layer": "qa",
+      "body": "Build a heavy metal trap using 3-4 Metal Dinosaur Gateway frames arranged in a U-shape with a Large Bear Trap in the middle. Lure the creature inside, place a final gateway behind it, and knock it out with Tranq Darts (for Giga) or offer wild carcass sacrifices (for Carcha)."
+    },
+    {
+      "title": "How do breeding mutations work in ASA?",
+      "layer": "qa",
+      "body": "When two dinos mate, the offspring has a 2.5% chance to gain a stat mutation, granting +2 base level stats in a random attribute along with a color region shift. Keep clean wild females with 0 mutations and breed them with a mutated male to cleanly stack up to 20 mutations per stat."
+    },
+    {
+      "title": "What dino composition should I bring to beat the Alpha Dragon boss?",
+      "layer": "qa",
+      "body": "Bring 19 Therizinosaurus tames packed with Sweet Vegetable Cakes (for fire damage resistance and automatic self-healing) led by 1 player-controlled Yutyrannus for continuous Courage Roar buffs. Avoid Rexes as the Dragon's breath deals percentage-based damage that melts high-HP carnivores."
+    },
+    {
+      "title": "Where can I find Black Pearls for crafting Tek tier items?",
+      "layer": "qa",
+      "body": "Harvest Trilobites on shallow shores early on. For mass quantities, tame a Megalodon or Basilosaurus and enter the Cavern of Lost Hope (ocean cave) or hunt Eurypterids, Alpha Mosasaurs, and Alpha Tusoteuthis in deep sea zones."
+    },
+    {
+      "title": "How do I farm large amounts of Cementing Paste efficiently?",
+      "layer": "qa",
+      "body": "Raid Giant Beaver Dams located in river biomes (noting that wild Castoroides will aggro upon opening). Alternatively, tame a Beelzebufo frog and hunt Meganeura/Titanomyrma bugs in the swamp, which converts insect kills directly into Cementing Paste."
+    },
+    {
+      "title": "How do I stop wild creatures from spawning inside my base area?",
+      "layer": "qa",
+      "body": "Place foundations (Stone, Metal, or Tek) or key structures like Feeding Troughs and Claimed Flags around your territory. Foundations prevent wild resource and creature spawns within a roughly 15-foundation radius."
+    },
+    {
+      "title": "What console commands improve performance/FPS in ARK Ascended?",
+      "layer": "qa",
+      "body": "Open the developer console (tilde key ` ~ `) and input `r.VolumetricClouds 0` to disable heavy cloud rendering, followed by `r.Water.SingleLayer.Reflection 0` and `grass.sizescale 0.5`. This can increase framerates by 20-40% on mid-range hardware."
+    },
+    {
+      "title": "How does the Yutyrannus Courage Roar work?",
+      "layer": "qa",
+      "body": "Executing the Yutyrannus roar near allied dinos fills a courage ring above their heads. Once fully charged, affected tames gain a golden glow, dealing +25% outbound damage and taking 20% reduced incoming damage for the duration of the buff."
+    },
+    {
+      "title": "How do Cryopods work in ASA compared to ASE?",
+      "layer": "qa",
+      "body": "In ASA, Cryopods require a nearby powered Cryofridge within range to deploy tames in order to prevent pocket-deploying armies during open-world PvP raids. Dinos must also be out of combat for 30 seconds before being stored back into a pod."
+    },
+    {
+      "title": "How do I deal with extreme heat and Heat Stroke hazards?",
+      "layer": "qa",
+      "body": "Equip Cloth or Desert Cloth Armor, consume Water Jars or Calien Soup, and build structures out of Adobe or Wood instead of Metal. If affected by Heat Stroke, rest inside an air-conditioned building or stand near a tamed Otter."
+    },
+    {
+      "title": "What is the best way to gather massive amounts of Metal solo?",
+      "layer": "qa",
+      "body": "Tame a high-melee Ankylosaurus and transport it using an Argentavis set on follow, or use an Arthropluera/Dunkleosteus for underwater nodes. Dump Stone from the Anky's inventory periodically so it only retains weight-reduced Raw Metal."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for ARK: Survival Ascended?",
+      "layer": "qa",
+      "body": "For competitive play in ARK: Survival Ascended, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

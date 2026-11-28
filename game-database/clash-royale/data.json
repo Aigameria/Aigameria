@@ -1,0 +1,371 @@
+{
+  "game_id": "clash-royale",
+  "game_name": "Clash Royale",
+  "realm": "strategy",
+  "genre": "mobile_strategy",
+  "buttons": [
+    {
+      "button_id": "touch_tap_card",
+      "platform": "mobile",
+      "label_en": "Tap Card",
+      "normal_action_en": "Selects a card from the current hand of four available units or spells.",
+      "trial_behavior_en": "Detects immediate selection state change in the UI overlay.",
+      "combo_context_en": "Used to initiate a quick cycle or prepare a reactive defense against bridge spam.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "touch_drag_deploy",
+      "platform": "mobile",
+      "label_en": "Drag and Drop",
+      "normal_action_en": "Positions a unit or spell precisely on the arena grid for deployment.",
+      "trial_behavior_en": "Verifies coordinate accuracy and tile-snapping logic for unit placement.",
+      "combo_context_en": "Essential for precise kiting or pulling heavy hitters like the P.E.K.K.A.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "mouse_left_click",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Selects and deploys cards when playing via official PC emulators.",
+      "trial_behavior_en": "Measures click-to-deployment latency in the arena environment.",
+      "combo_context_en": "Allows for rapid-fire spell placement during high-intensity overtime.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "key_1",
+      "platform": "pc",
+      "label_en": "Key 1",
+      "normal_action_en": "Selects the leftmost card in the player's active hand.",
+      "trial_behavior_en": "Checks hotkey mapping responsiveness for competitive play.",
+      "combo_context_en": "Part of a 1-2-3-4 hotkey sequence for rapid cycle decks.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Confirms card selection or menu navigation in console-mapped versions.",
+      "trial_behavior_en": "Validates haptic feedback triggers upon successful card deployment.",
+      "combo_context_en": "Used in conjunction with the D-pad for lane selection.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Cancels the current card selection to prevent accidental elixir waste.",
+      "trial_behavior_en": "Ensures the selection highlight returns to the neutral state immediately.",
+      "combo_context_en": "Critical for baiting out opponent spells before committing to a push.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "Button A",
+      "normal_action_en": "Deploys the currently highlighted card to the arena.",
+      "trial_behavior_en": "Tests the input buffer for simultaneous unit spawns.",
+      "combo_context_en": "Primary action button for executing a 'Tank and Support' push.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "xbox_lb",
+      "platform": "xbox",
+      "label_en": "Left Bumper",
+      "normal_action_en": "Opens the Emote and Quick Chat menu during a match.",
+      "trial_behavior_en": "Verifies the UI overlay does not obstruct the elixir bar.",
+      "combo_context_en": "Used for psychological pressure or 'BMing' after a successful defense.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "touch_double_tap",
+      "platform": "mobile",
+      "label_en": "Double Tap",
+      "normal_action_en": "Quickly deploys a card at the default bridge position if selected.",
+      "trial_behavior_en": "Monitors for accidental double-deployments of high-cost units.",
+      "combo_context_en": "Useful for emergency defensive placements like a last-second Cannon.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "key_esc",
+      "platform": "pc",
+      "label_en": "Escape",
+      "normal_action_en": "Brings up the options menu or exits the current replay.",
+      "trial_behavior_en": "Checks for clean state transitions between the arena and the menu.",
+      "combo_context_en": "Used to quickly concede in a lost match to save time.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Cycles through the available emote pages.",
+      "trial_behavior_en": "Tests the scrolling speed of the emote carousel.",
+      "combo_context_en": "Allows quick access to specific reactions during gameplay lulls.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "xbox_dpad_up",
+      "platform": "xbox",
+      "label_en": "D-Pad Up",
+      "normal_action_en": "Moves the deployment cursor toward the opponent's King Tower.",
+      "trial_behavior_en": "Verifies the cursor movement speed across the arena grid.",
+      "combo_context_en": "Necessary for deep spell placements like Rocket or Fireball.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "touch_long_press",
+      "platform": "mobile",
+      "label_en": "Long Press",
+      "normal_action_en": "Displays detailed stats (HP, Damage, Targets) for a card in hand.",
+      "trial_behavior_en": "Ensures the tooltip pop-up is legible and accurate.",
+      "combo_context_en": "Used by beginners to check unit interactions mid-battle.",
+      "timing_ms": 500
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Toggles the visibility of unit health bars.",
+      "trial_behavior_en": "Checks the rendering toggle for performance drops.",
+      "combo_context_en": "Helps in identifying which unit is being targeted by the tower.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "key_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Activates the Hero Ability if a Champion is on the field.",
+      "trial_behavior_en": "Validates the cooldown timer sync between client and server.",
+      "combo_context_en": "Critical for timing the Archer Queen's Cloak or Skeleton King's Soul Summon.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "xbox_view_button",
+      "platform": "xbox",
+      "label_en": "View Button",
+      "normal_action_en": "Shows the current match stats and elixir lead (in replays).",
+      "trial_behavior_en": "Ensures the data overlay is updated in real-time.",
+      "combo_context_en": "Used for post-match analysis of elixir management.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Clash Royale.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Clash Royale.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Kiting with Ice Golem",
+      "layer": "tactics",
+      "body": "Place an Ice Golem in the center of the arena to pull high-damage melee units (like P.E.K.K.A or Prince) into the opposite lane, allowing both Princess Towers to fire on them."
+    },
+    {
+      "title": "King Tower Activation via Tornado",
+      "layer": "tactics",
+      "body": "Use the Tornado spell to pull an enemy Hog Rider or Miner toward your King Tower. Once the King Tower takes damage, it activates its cannon for the rest of the match."
+    },
+    {
+      "title": "Pig Pushing",
+      "layer": "tactics",
+      "body": "Deploy a Hog Rider at the extreme edge of the bridge alongside a small unit (like Skeletons) to bypass certain building placements that would otherwise pull the Hog."
+    },
+    {
+      "title": "Elixir Counting",
+      "layer": "tactics",
+      "body": "Track the cost of every card your opponent plays to calculate their current elixir. Attacking when you have a +2 or higher advantage is the key to winning."
+    },
+    {
+      "title": "Spell Baiting",
+      "layer": "tactics",
+      "body": "Use a 'bait' card like Goblin Barrel to force the opponent to use their Log or Zap, then immediately deploy a high-value swarm like Skeleton Army."
+    },
+    {
+      "title": "Pocket Placement",
+      "layer": "tactics",
+      "body": "After taking down one Princess Tower, place a Royal Giant or Musketeer in the 'pocket' (the center of the opponent's side) for immediate lock-on to the second tower."
+    },
+    {
+      "title": "Cycle Tracking",
+      "layer": "tactics",
+      "body": "Remember that cards return to the hand after four other cards are played. Use this to know exactly when your opponent's counter is out of rotation."
+    },
+    {
+      "title": "Predictive Spells",
+      "layer": "tactics",
+      "body": "Launch a Log or Fireball at the tower before the opponent even drops their defensive swarm, based on their previous defensive patterns."
+    },
+    {
+      "title": "Dual Lane Pressure",
+      "layer": "tactics",
+      "body": "Split a Three Musketeers or Royal Recruits card behind the King Tower to force the opponent to defend both lanes simultaneously, splitting their elixir."
+    },
+    {
+      "title": "Micro-Positioning vs Sparky",
+      "layer": "tactics",
+      "body": "Surround a Sparky with a swarm (like Guards or Skeletons) so that its area-of-effect blast only hits one or two units, leaving the others to destroy it."
+    },
+    {
+      "title": "The 'Anti-Fireball' Spread",
+      "layer": "tactics",
+      "body": "When defending, place your support units far enough apart so that a single Fireball or Poison cannot hit both the units and the Princess Tower."
+    },
+    {
+      "title": "Bridge Spam Pressure",
+      "layer": "tactics",
+      "body": "Drop high-threat, fast units like Bandit or Battle Ram at the bridge the moment the opponent spends high elixir (like a Golem) in the back."
+    },
+    {
+      "title": "Fisherman Pull",
+      "layer": "tactics",
+      "body": "Position the Fisherman to pull a Giant or Golem away from your tower and into the range of the King Tower for extra defensive DPS."
+    },
+    {
+      "title": "Evolution Timing",
+      "layer": "tactics",
+      "body": "Save your Card Evolution (e.g., Evolved Knight) for a double-elixir push to maximize the value of its enhanced stats and unique abilities."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Clash Royale",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Clash Royale."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Goblin Stadium",
+      "layer": "maps",
+      "body": "The starting arena featuring a lush jungle theme. Ideal for learning basic lane mechanics and unit pathing."
+    },
+    {
+      "title": "P.E.K.K.A's Playhouse",
+      "layer": "maps",
+      "body": "A lava-filled arena where players typically unlock heavy hitters. The central river is a key zone for building placements."
+    },
+    {
+      "title": "Spell Valley",
+      "layer": "maps",
+      "body": "A magical-themed arena that introduces many of the game's core spells. Focuses on teaching spell-radius management."
+    },
+    {
+      "title": "Royal Arena",
+      "layer": "maps",
+      "body": "A grand coliseum where the 'Mid-ladder' meta often begins. Features standard tile dimensions for competitive play."
+    },
+    {
+      "title": "Frozen Peak",
+      "layer": "maps",
+      "body": "An icy environment that introduces slowing mechanics. The visual clarity here is high for tracking fast-moving projectiles."
+    },
+    {
+      "title": "Jungle Arena",
+      "layer": "maps",
+      "body": "A dense, overgrown map. The bridge area is narrow, making splash damage units extremely effective."
+    },
+    {
+      "title": "Legendary Arena",
+      "layer": "maps",
+      "body": "The ultimate destination for trophy pushers. This map is used for all top-tier global tournament play."
+    },
+    {
+      "title": "Executioner's Kitchen",
+      "layer": "maps",
+      "body": "A seasonal arena with a culinary theme. Features unique aesthetic tiles that do not affect unit movement but aid in grid visualization."
+    },
+    {
+      "title": "Electro Valley",
+      "layer": "maps",
+      "body": "A high-tech arena where players learn to counter reset-mechanics (Zaps and Stuns). Key for mastering Sparky and Inferno Dragon play."
+    },
+    {
+      "title": "Barbarian Bowl",
+      "layer": "maps",
+      "body": "A rugged, dirt-filled arena. It is the first map where players must learn to deal with high-HP tanks like the Giant."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Clash Royale",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Clash Royale, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I counter the Mega Knight?",
+      "layer": "qa",
+      "body": "Use a high-HP mini-tank like the Knight or Valkyrie placed in the center of your side to pull him. Do not stack swarms, as his jump deals area damage."
+    },
+    {
+      "title": "What is a 'Win Condition'?",
+      "layer": "qa",
+      "body": "A card specifically designed to deal damage to towers, such as the Hog Rider, Giant, Balloon, or Goblin Barrel."
+    },
+    {
+      "title": "How does the Elixir system work?",
+      "layer": "qa",
+      "body": "Players generate 1 elixir every 2.8 seconds (1.4s in Double Elixir). Managing this resource is the most critical part of the strategy."
+    },
+    {
+      "title": "What are Card Evolutions?",
+      "layer": "qa",
+      "body": "Special versions of cards that become active after playing the base card a certain number of times. They feature improved stats and new abilities."
+    },
+    {
+      "title": "How do I stop a Sparky?",
+      "layer": "qa",
+      "body": "Use reset effects like Zap, Lightning, or Electro Wizard. Alternatively, surround it with cheap units so its blast only hits one target."
+    },
+    {
+      "title": "What is the 'Log Bait' deck?",
+      "layer": "qa",
+      "body": "A popular archetype that uses multiple cards vulnerable to The Log (Princess, Goblin Gang, Goblin Barrel) to overwhelm the opponent's defenses."
+    },
+    {
+      "title": "How do I join a Clan War?",
+      "layer": "qa",
+      "body": "Join a clan with at least 10 members. Participate in River Races by using four unique decks to earn medals for your clan."
+    },
+    {
+      "title": "What is 'Positive Elixir Trade'?",
+      "layer": "qa",
+      "body": "When you spend less elixir to defend an attack than the opponent spent to launch it (e.g., using a 2-elixir Log to kill a 3-elixir Goblin Barrel)."
+    },
+    {
+      "title": "How do I counter the Inferno Tower?",
+      "layer": "qa",
+      "body": "Use swarm units to distract it or reset its escalating damage with a Zap spell or Electro Spirit."
+    },
+    {
+      "title": "What is the difference between Ladder and Path of Legends?",
+      "layer": "qa",
+      "body": "Ladder is based on Trophies and card levels, while Path of Legends is a ranked mode with level caps and a seasonal reset."
+    },
+    {
+      "title": "How do I use the Tornado effectively?",
+      "layer": "qa",
+      "body": "Pull units toward the center to activate your King Tower or clump them together so your splash units (like Executioner) can hit everything at once."
+    },
+    {
+      "title": "What should I spend my Gems on?",
+      "layer": "qa",
+      "body": "The best value for Gems is typically the Global Tournament rewards (if you get 10+ wins) or Classic/Grand Challenges to improve your skill."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Clash Royale?",
+      "layer": "qa",
+      "body": "For competitive play in Clash Royale, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "game_id": "mortal-kombat-1",
+  "game_name": "Mortal Kombat 1",
+  "realm": "sports_court",
+  "genre": "fighting",
+  "buttons": [
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Front Punch (1). Standard quick jab used for checking opponents and starting basic strings.",
+      "trial_behavior_en": "Registers a high-priority hit detection; requires 133ms response for frame-perfect punishes.",
+      "combo_context_en": "Primary starter for high-low mixups and the foundation for the 1, 2, 4 string sequence.",
+      "timing_ms": 133
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Back Punch (2). Heavier punch with more reach, often leading to launchers or overheads.",
+      "trial_behavior_en": "Verifies hit-stun duration; essential for confirming into special move cancels.",
+      "combo_context_en": "Used in mid-air juggles to maintain height before a Kameo assist extension.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross",
+      "normal_action_en": "Front Kick (3). Low-profile or mid kick used for spacing and keeping opponents at bay.",
+      "trial_behavior_en": "Checks for low-hitbox registration and recovery frames on block.",
+      "combo_context_en": "Often used after a dash-cancel to reset pressure or initiate a low-starter combo.",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Back Kick (4). High-damage heavy kick, frequently used as a combo ender or sweep.",
+      "trial_behavior_en": "Measures the knockback distance and recovery window for follow-up projectiles.",
+      "combo_context_en": "Critical for hard knockdown setups and corner carry sequences.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Kameo Assist. Summons the selected secondary fighter to perform a specific assist move.",
+      "trial_behavior_en": "Tests the resource bar depletion and recharge rate of the Kameo meter.",
+      "combo_context_en": "Can be used as an 'Ambush' during active frames or a 'Summon' during neutral.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Block. Reduces incoming damage and prevents chip death from most special moves.",
+      "trial_behavior_en": "Validates 'Up-Block' timing against overhead jump-ins.",
+      "combo_context_en": "Combined with directional inputs for Flawless Blocks or Breakers.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X",
+      "normal_action_en": "Front Punch (1). Quickest attack option for interrupting enemy pressure.",
+      "trial_behavior_en": "Monitors frame data for 'Down 1' (D1) pokes to steal turns.",
+      "combo_context_en": "Essential for 'tick throws' when the opponent is conditioned to block.",
+      "timing_ms": 133
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y",
+      "normal_action_en": "Back Punch (2). Powerful strike used to punish whiffs at mid-range.",
+      "trial_behavior_en": "Calculates the optimal window for 'Cancel into Special' inputs.",
+      "combo_context_en": "Main component of the '2, 1, 2' string for many characters.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A",
+      "normal_action_en": "Front Kick (3). Versatile kick that can lead into overhead or low variations.",
+      "trial_behavior_en": "Ensures the player can hit-confirm into a Fatal Blow.",
+      "combo_context_en": "Used in the corner to relaunch opponents after a Kameo pop-up.",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B",
+      "normal_action_en": "Back Kick (4). Long-range heavy kick for punishing back-dashes.",
+      "trial_behavior_en": "Verifies the 'Crushing' properties or armor-breaking capabilities.",
+      "combo_context_en": "Standard ender for maximum damage in meterless combos.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "xbox_rb",
+      "platform": "xbox",
+      "label_en": "RB",
+      "normal_action_en": "Kameo Assist. Triggers the partner character's unique offensive or defensive utility.",
+      "trial_behavior_en": "Checks the synchronization between main fighter and Kameo animations.",
+      "combo_context_en": "Used to make unsafe special moves safe on block.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_rt",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Block / Meter Burn. Hold to block or tap with a special move to enhance it.",
+      "trial_behavior_en": "Measures the 1-bar Super Meter consumption for EX moves.",
+      "combo_context_en": "Required for 'Breakers' (Forward + Block) while being hit.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_j",
+      "platform": "pc",
+      "label_en": "J",
+      "normal_action_en": "Front Punch. Default keyboard mapping for the fastest light attack.",
+      "trial_behavior_en": "Validates input latency on high-refresh-rate monitors.",
+      "combo_context_en": "Used for rapid pokes to maintain frame advantage.",
+      "timing_ms": 133
+    },
+    {
+      "button_id": "pc_i",
+      "platform": "pc",
+      "label_en": "I",
+      "normal_action_en": "Back Punch. Default keyboard mapping for heavy punch attacks.",
+      "trial_behavior_en": "Tests the buffering system for complex directional inputs.",
+      "combo_context_en": "Key for air-to-air encounters and jumping attacks.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_k",
+      "platform": "pc",
+      "label_en": "K",
+      "normal_action_en": "Front Kick. Default keyboard mapping for light kick attacks.",
+      "trial_behavior_en": "Checks the transition from crouching to standing kick states.",
+      "combo_context_en": "Primary tool for 'shimmy' tactics to bait whiffs.",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "pc_l",
+      "platform": "pc",
+      "label_en": "L",
+      "normal_action_en": "Back Kick. Default keyboard mapping for heavy kick attacks.",
+      "trial_behavior_en": "Verifies the recovery frames of the 'Sweep' (Down + L) move.",
+      "combo_context_en": "Used to finish strings with a hard knockdown.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Mortal Kombat 1.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Mortal Kombat 1.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Up-Block Mechanic",
+      "layer": "tactics",
+      "body": "Press Up + Block to perform an Up-Block. This specifically counters overhead jump-in attacks, leaving the opponent in a massive recovery state for a full combo punish."
+    },
+    {
+      "title": "Kameo Ambush Canceling",
+      "layer": "tactics",
+      "body": "Use 'Ambush' type Kameos (like Kano's Knife or Goro's Stomp) during the recovery frames of your own unsafe moves to keep your turn or prevent being punished."
+    },
+    {
+      "title": "Fatal Blow Armor",
+      "layer": "tactics",
+      "body": "Fatal Blows (L2+R2 / LT+RT) have startup armor. Use them to absorb a single hit from an aggressive opponent and trigger the cinematic high-damage sequence."
+    },
+    {
+      "title": "Flawless Block",
+      "layer": "tactics",
+      "body": "Blocking within a 3-frame window of an attack landing reduces chip damage and allows for a 'Flawless Block Attack' (Up+2 or Up+3) to reverse pressure."
+    },
+    {
+      "title": "Air Combo Launchers",
+      "layer": "tactics",
+      "body": "Many characters have specific strings that launch opponents into the air. Once airborne, you can jump and perform a sequence of attacks before they hit the ground."
+    },
+    {
+      "title": "Breaker (Combo Escape)",
+      "layer": "tactics",
+      "body": "With 3 bars of Super Meter and a full Kameo meter, press Forward + Block while being hit to knock the opponent away and reset to neutral."
+    },
+    {
+      "title": "Enhanced Special Moves",
+      "layer": "tactics",
+      "body": "Press the Block button simultaneously with a special move input to spend 1 bar of meter, adding properties like armor, extra damage, or combo potential."
+    },
+    {
+      "title": "Wake-up Attacks",
+      "layer": "tactics",
+      "body": "While knocked down, input a special move or Up+3 to perform a wake-up attack. These often have invincibility frames to beat 'meatys' (timed attacks on your wakeup)."
+    },
+    {
+      "title": "Dash Canceling",
+      "layer": "tactics",
+      "body": "Double tap forward or back and immediately input a block or attack to cancel the dash animation, allowing for faster movement and tighter combo links."
+    },
+    {
+      "title": "Corner Pressure Loops",
+      "layer": "tactics",
+      "body": "Trap opponents in the corner where they cannot back-dash. Use Kameo assists to extend strings that would normally push the opponent too far away in mid-screen."
+    },
+    {
+      "title": "Brutality Requirements",
+      "layer": "tactics",
+      "body": "Brutalities are hidden finishers. They require the final hit of the match to be a specific move while meeting conditions like 'Hold Down' or 'Don't Block in Round 3'."
+    },
+    {
+      "title": "Fatalities Spacing",
+      "layer": "tactics",
+      "body": "Each Fatality has a specific distance requirement: Close (touching), Mid (two character lengths), or Far (full screen). Check the move list for exact positioning."
+    },
+    {
+      "title": "Meter Management",
+      "layer": "tactics",
+      "body": "Avoid spending meter on 'Enhanced' moves if it won't kill or lead to a significant advantage. Saving 3 bars for a Breaker is often more valuable than extra damage."
+    },
+    {
+      "title": "Kameo Recharge Optimization",
+      "layer": "tactics",
+      "body": "Kameo meters recharge slower if the Kameo was hit or interrupted. Protect your Kameo by using them during your own hit-stun or block-stun strings."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Mortal Kombat 1",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Mortal Kombat 1."
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Tea House",
+      "layer": "maps",
+      "body": "A cozy, traditional Earthrealm location featuring interactive background elements like chairs and tables that can be used for repositioning."
+    },
+    {
+      "title": "Cage Mansion",
+      "layer": "maps",
+      "body": "Johnny Cage's luxurious penthouse. It features a bright, modern aesthetic and various Hollywood memorabilia in the background."
+    },
+    {
+      "title": "Fire Temple",
+      "layer": "maps",
+      "body": "Liu Kang's base of operations. A serene, mountainous retreat with flowing water and ancient Shaolin architecture."
+    },
+    {
+      "title": "Sun Do",
+      "layer": "maps",
+      "body": "The capital city of Outworld. A vibrant, neon-lit marketplace filled with NPCs and festival decorations."
+    },
+    {
+      "title": "Living Forest",
+      "layer": "maps",
+      "body": "A classic MK arena reimagined. The trees have faces and souls, creating a dark, atmospheric jungle environment."
+    },
+    {
+      "title": "Flesh Pits",
+      "layer": "maps",
+      "body": "Shang Tsung's laboratory where biological experiments are conducted. Features vats of green liquid and grotesque anatomical displays."
+    },
+    {
+      "title": "Wu Shi Academy",
+      "layer": "maps",
+      "body": "The training grounds for Earthrealm's champions. A wide-open courtyard with statues of legendary masters."
+    },
+    {
+      "title": "The Hourglass",
+      "layer": "maps",
+      "body": "The center of time itself. A cosmic arena where the background shifts through different eras and timelines."
+    },
+    {
+      "title": "Corrupted Forest",
+      "layer": "maps",
+      "body": "A darker version of the Living Forest, showing the influence of dark magic on the environment."
+    },
+    {
+      "title": "Ying Fortress",
+      "layer": "maps",
+      "body": "A snowy, fortified castle in the mountains, serving as a strategic military outpost for Outworld forces."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Mortal Kombat 1",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Mortal Kombat 1, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock Havik?",
+      "layer": "qa",
+      "body": "Havik is unlocked by completing the main Story Mode campaign of Mortal Kombat 1."
+    },
+    {
+      "title": "What are Kameo Fighters?",
+      "layer": "qa",
+      "body": "Kameos are a secondary roster of characters that provide assists, throws, and breakers to help your main fighter during combat."
+    },
+    {
+      "title": "How do I perform a Fatality?",
+      "layer": "qa",
+      "body": "When 'Finish Him/Her' appears, stand at the correct distance and input the specific button sequence found in the 'Move List' menu."
+    },
+    {
+      "title": "How do I use a Fatal Blow?",
+      "layer": "qa",
+      "body": "When your health drops below 30%, press L2+R2 (PS5) or LT+RT (Xbox) simultaneously to trigger your ultimate attack."
+    },
+    {
+      "title": "What is Invasion Mode?",
+      "layer": "qa",
+      "body": "Invasion is a seasonal, board-game-style RPG mode where you traverse realms, level up characters, and earn exclusive skins."
+    },
+    {
+      "title": "How do I block overhead attacks?",
+      "layer": "qa",
+      "body": "Overhead attacks must be blocked while standing. If you are crouching (holding Down + Block), overheads will hit you."
+    },
+    {
+      "title": "How do I perform a Breaker?",
+      "layer": "qa",
+      "body": "While being hit by a combo, hold Forward and press the Block button. This requires 3 bars of Super Meter and a full Kameo gauge."
+    },
+    {
+      "title": "How do I unlock new skins and palettes?",
+      "layer": "qa",
+      "body": "Skins are earned through Character Mastery levels, the Shrine (using Koins), Invasion mode rewards, and the seasonal shop."
+    },
+    {
+      "title": "What is the difference between Ambush and Summon Kameos?",
+      "layer": "qa",
+      "body": "Summon Kameos require your character to stop moving to perform the move, while Ambush Kameos can be called during your own attacks."
+    },
+    {
+      "title": "How do I do a Brutality?",
+      "layer": "qa",
+      "body": "You must unlock the specific Brutality through Character Mastery and then finish the match with the required move and conditions."
+    },
+    {
+      "title": "How do I use the Forge in Invasion?",
+      "layer": "qa",
+      "body": "The Forge allows you to upgrade Talismans using components found during your journey to increase their damage or charges."
+    },
+    {
+      "title": "How do I increase Character Mastery quickly?",
+      "layer": "qa",
+      "body": "Playing Invasion mode, specifically winning matches with Flawless Victories or finishing with Brutalities, grants the most XP."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Mortal Kombat 1?",
+      "layer": "qa",
+      "body": "For competitive play in Mortal Kombat 1, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

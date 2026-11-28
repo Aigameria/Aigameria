@@ -1,0 +1,371 @@
+{
+  "game_id": "ea-fc-26",
+  "game_name": "EA Sports FC 26",
+  "realm": "sports",
+  "genre": "sports",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Executes a short ground pass to the nearest teammate in the direction of the left stick.",
+      "trial_behavior_en": "Trainer shows a blue directional line; timing bar appears for power regulation.",
+      "combo_context_en": "Hold L1 for a give-and-go; hold R1 for a driven ground pass.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Performs a standard shot on goal or a standing tackle when defending.",
+      "trial_behavior_en": "Shot meter fills; green flash occurs if Timed Finishing is successful.",
+      "combo_context_en": "L1+R1+Circle triggers a Power Shot; R1+Circle triggers a Finesse Shot.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Sends a lobbed pass or cross into the box; performs a sliding tackle on defense.",
+      "trial_behavior_en": "Height indicator appears; landing zone is highlighted in training mode.",
+      "combo_context_en": "Double tap for a low cross; L1+Square for a high-arcing lob.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Plays a through ball into open space for a teammate to run onto.",
+      "trial_behavior_en": "Pathing trajectory is shown; pass lead distance is calculated based on player speed.",
+      "combo_context_en": "R1+Triangle for a Precision Through Ball; L1+Triangle for a Lobbed Through Ball.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Triggers a manual teammate run or switches the active player on defense.",
+      "trial_behavior_en": "A white arrow appears under the triggered player indicating their run path.",
+      "combo_context_en": "Hold while dribbling for Strafe Dribbling; use with Right Stick for Creative Runs.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Activates Controlled Sprint or calls a second defender for support.",
+      "trial_behavior_en": "Player keeps the ball closer to their feet while maintaining high speed.",
+      "combo_context_en": "R1 + Left Stick for Technical Dribbling; R1 + Pass for Driven Pass.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Standard ground pass to a teammate.",
+      "trial_behavior_en": "Visual feedback on pass accuracy and power level.",
+      "combo_context_en": "Hold LB for 1-2 pass initiation; hold RB for high-velocity ground pass.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Standard shot or clearance; standing tackle when out of possession.",
+      "trial_behavior_en": "Timed finishing window opens; vibration feedback on impact.",
+      "combo_context_en": "LB+RB+B for Power Shot; RB+B for Finesse Shot.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Lobbed pass, cross, or sliding tackle.",
+      "trial_behavior_en": "Targeting reticle appears in set-piece scenarios.",
+      "combo_context_en": "Double tap for ground cross; LB+X for scooped lob.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Through ball into space; goalkeeper charge when defending.",
+      "trial_behavior_en": "Lead-pass indicator shows the intended destination of the ball.",
+      "combo_context_en": "RB+Y for Precision Pass; LB+Y for Over-the-top Through Ball.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Shoot or primary defensive tackle.",
+      "trial_behavior_en": "Cursor-based aiming feedback on the goal face.",
+      "combo_context_en": "Shift+LMB for Power Shot (default mapping).",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "Short pass or teammate contain.",
+      "trial_behavior_en": "Directional arrow follows mouse position.",
+      "combo_context_en": "Ctrl+RMB for Driven Pass.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Jockeying on defense or shielding the ball on offense.",
+      "trial_behavior_en": "Player lowers center of gravity; defensive stance widens.",
+      "combo_context_en": "L2+Circle for Flair Shot; L2+R2 for Fast Jockey.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Sprint; increases player movement speed to maximum.",
+      "trial_behavior_en": "Adaptive triggers provide resistance based on player fatigue.",
+      "combo_context_en": "R2 + Right Stick for Knock-on; R2 + L2 for manual positioning.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_w",
+      "platform": "pc",
+      "label_en": "W Key",
+      "normal_action_en": "Through ball into space.",
+      "trial_behavior_en": "Visual line indicates the passing lane.",
+      "combo_context_en": "Q+W for Lobbed Through Ball.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_shift",
+      "platform": "pc",
+      "label_en": "Left Shift",
+      "normal_action_en": "Sprint modifier.",
+      "trial_behavior_en": "Stamina bar depletes faster while held.",
+      "combo_context_en": "Shift + Directional keys for big touches.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in EA Sports FC 26.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in EA Sports FC 26.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Power Shot",
+      "layer": "tactics",
+      "body": "Hold L1+R1 (LB+RB) while shooting. This triggers a long wind-up animation resulting in a high-velocity shot. Manual aiming is required during the animation."
+    },
+    {
+      "title": "Precision Passing",
+      "layer": "tactics",
+      "body": "Hold R1+Triangle (RB+Y). Allows the player to manually aim the exact landing spot of a through ball, bypassing the semi-assisted logic for tighter gaps."
+    },
+    {
+      "title": "Controlled Sprint",
+      "layer": "tactics",
+      "body": "Hold R1 (RB) while moving. The player runs at a medium-fast pace while keeping the ball extremely close, ideal for weaving through tight midfields."
+    },
+    {
+      "title": "Stepover",
+      "layer": "tactics",
+      "body": "Rotate Right Stick from 12 o'clock to 3 o'clock (or 9 o'clock). Used to gain a burst of speed and confuse defenders regarding the exit direction."
+    },
+    {
+      "title": "The Elastico",
+      "layer": "tactics",
+      "body": "Rotate Right Stick from 3 o'clock to 9 o'clock in a half-circle. Requires a 5-star skill move rating. Extremely effective for beating defenders 1v1 in the box."
+    },
+    {
+      "title": "Trivela Shot",
+      "layer": "tactics",
+      "body": "Hold L2 (LT) while shooting with the player's dominant foot across the ball. Results in an outside-of-the-foot curve, useful for difficult angles."
+    },
+    {
+      "title": "German Cross",
+      "layer": "tactics",
+      "body": "Pass with L1 (LB) held to trigger a run, then wait for the player to reach the edge of the box before crossing. Exploits defensive AI tracking."
+    },
+    {
+      "title": "Ball Roll",
+      "layer": "tactics",
+      "body": "Hold Right Stick perpendicular to the direction of travel. Shifts the ball to the side, opening up a better passing lane or avoiding a keeper's dive."
+    },
+    {
+      "title": "McGeady Spin",
+      "layer": "tactics",
+      "body": "Flick Right Stick forward then 90 degrees left or right. A 4-star skill move that allows for a quick change of direction while maintaining momentum."
+    },
+    {
+      "title": "4-3-2-1 Meta Tactic",
+      "layer": "tactics",
+      "body": "Set the central CF to 'Stay Central' and one side CF to 'Get in Behind'. This creates a narrow attacking front that overwhelms back-four defenses."
+    },
+    {
+      "title": "High Press D-Pad",
+      "layer": "tactics",
+      "body": "Press Down then Down on the D-Pad to activate 'Team Press'. Use sparingly as it drains stamina rapidly but is vital for late-game recoveries."
+    },
+    {
+      "title": "Green Timed Finishing",
+      "layer": "tactics",
+      "body": "Tap the shoot button a second time exactly when the player's foot contacts the ball. Increases accuracy and power significantly."
+    },
+    {
+      "title": "Jockeying (L2/LT)",
+      "layer": "tactics",
+      "body": "Hold L2 to stay in front of the attacker. Essential for preventing dribblers from blowing past defenders without a tackle attempt."
+    },
+    {
+      "title": "Corner Near Post Glitch",
+      "layer": "tactics",
+      "body": "Aim for the near post with 3 bars of power while calling a player short to pull a defender away. High success rate for headers."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in EA Sports FC 26",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in EA Sports FC 26."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Santiago Bernabéu",
+      "layer": "maps",
+      "body": "Home of Real Madrid. Features unique lighting and a high-angle default camera that provides a wide view of the pitch."
+    },
+    {
+      "title": "Anfield",
+      "layer": "maps",
+      "body": "Liverpool FC's stadium. Known for the 'You'll Never Walk Alone' atmosphere which provides a slight home-team composure boost in Career Mode."
+    },
+    {
+      "title": "Etihad Stadium",
+      "layer": "maps",
+      "body": "Manchester City's ground. Features a very wide pitch layout, favoring teams that utilize wingers and high-width tactics."
+    },
+    {
+      "title": "Ultimate Team Hub",
+      "layer": "maps",
+      "body": "The central navigation menu for squad building, SBCs, and the Transfer Market. Key callouts: Store, Objectives, and Evolutions."
+    },
+    {
+      "title": "Training Center",
+      "layer": "maps",
+      "body": "A practice arena for testing skill moves and free kicks. Includes visual overlays for shot trajectories and timing."
+    },
+    {
+      "title": "Parc des Princes",
+      "layer": "maps",
+      "body": "PSG's stadium. Features a compact feel and vibrant crowd colors, often used in competitive regional finals."
+    },
+    {
+      "title": "San Siro",
+      "layer": "maps",
+      "body": "Shared by AC Milan and Inter. Iconic for its massive towers and steep stands, creating a sense of verticality in the background."
+    },
+    {
+      "title": "VOLTA Street Pitch",
+      "layer": "maps",
+      "body": "Small-sided concrete court in Brazil. Features walls that can be used for bounce-passes and specialized street skill moves."
+    },
+    {
+      "title": "Wembley Stadium",
+      "layer": "maps",
+      "body": "The neutral venue for cup finals. Features a massive pitch and unique shadow patterns during day matches."
+    },
+    {
+      "title": "Career Mode Office",
+      "layer": "maps",
+      "body": "The interactive hub for managers. Callouts: Transfer Hub, Youth Academy, and Tactical Setup board."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in EA Sports FC 26",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in EA Sports FC 26, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How to improve Squad Chemistry?",
+      "layer": "qa",
+      "body": "Link players from the same nation, league, or club. Managers also provide a +1 boost to their respective league or nation."
+    },
+    {
+      "title": "What are PlayStyles+?",
+      "layer": "qa",
+      "body": "Enhanced versions of standard PlayStyles that give elite players signature abilities, like the 'Whipped Pass+' for pinpoint crosses."
+    },
+    {
+      "title": "How to perform a Power Shot?",
+      "layer": "qa",
+      "body": "Hold L1+R1 (PS) or LB+RB (Xbox) and press Shoot. Ensure you have space, as the animation takes longer than a normal shot."
+    },
+    {
+      "title": "Best way to earn FC Coins?",
+      "layer": "qa",
+      "body": "Play Squad Battles and Division Rivals weekly for rewards, and complete high-value SBCs (Squad Building Challenges)."
+    },
+    {
+      "title": "How do Evolutions work?",
+      "layer": "qa",
+      "body": "Select a player meeting specific criteria and complete in-game objectives to permanently upgrade their stats and PlayStyles."
+    },
+    {
+      "title": "How to defend against pace?",
+      "layer": "qa",
+      "body": "Use 'L2 Jockeying' to stay goal-side and avoid lunging. Set your fullbacks to 'Stay Back While Attacking' in Custom Tactics."
+    },
+    {
+      "title": "What is the Meta formation?",
+      "layer": "qa",
+      "body": "Currently, the 4-3-2-1 and 4-2-3-1 are considered meta due to their defensive stability and quick counter-attacking transitions."
+    },
+    {
+      "title": "How to use Tactical Presets?",
+      "layer": "qa",
+      "body": "In the Team Management screen, use the D-pad to switch between Ultra Defensive, Defensive, Attacking, and Ultra Attacking setups mid-game."
+    },
+    {
+      "title": "How to trigger manual runs?",
+      "layer": "qa",
+      "body": "Tap L1 (LB) while looking at a teammate to make them run forward, or R1 (RB) to make them come short for the ball."
+    },
+    {
+      "title": "How to save penalties?",
+      "layer": "qa",
+      "body": "Watch the kicker's head; they often look in the direction they intend to shoot. Move the Right Stick to dive."
+    },
+    {
+      "title": "What is Rush mode?",
+      "layer": "qa",
+      "body": "A new 5v5 social mode featuring smaller pitches, blue cards for temporary ejections, and no fixed positions."
+    },
+    {
+      "title": "How to change camera settings?",
+      "layer": "qa",
+      "body": "Go to Settings > Game Settings > Camera. 'Tele Broadcast' with custom height (20) and zoom (0) is preferred by pros."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for EA Sports FC 26?",
+      "layer": "qa",
+      "body": "For competitive play in EA Sports FC 26, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

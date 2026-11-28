@@ -1,0 +1,371 @@
+{
+  "game_id": "spider-man-2",
+  "game_name": "Marvel's Spider-Man 2",
+  "realm": "story",
+  "genre": "action_adventure",
+  "buttons": [
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Standard Melee Attack",
+      "trial_behavior_en": "Press to strike enemies; hold for Air Launch.",
+      "combo_context_en": "Primary combo starter; can be followed by Triangle for Web Strike.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Web Strike / Zip to Point",
+      "trial_behavior_en": "Tap to pull yourself toward an enemy or zip to a perch.",
+      "combo_context_en": "Used to close distance instantly after a knockback.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Dodge",
+      "trial_behavior_en": "Evade incoming attacks; timing is critical for Perfect Dodge.",
+      "combo_context_en": "Press during a red Spidey-Sense flash to trigger a counter-shot.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jump / Web-Wing Deploy",
+      "trial_behavior_en": "Tap to jump; hold in mid-air to deploy Web Wings.",
+      "combo_context_en": "Essential for initiating aerial combat and maintaining momentum.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Ability Modifier / Parry",
+      "trial_behavior_en": "Hold to access Symbiote/Venom abilities; tap to Parry.",
+      "combo_context_en": "Combined with face buttons for high-damage special moves.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Gadget Modifier / Web Shooter",
+      "trial_behavior_en": "Tap for rapid web fire; hold for Gadget wheel.",
+      "combo_context_en": "Used to crowd control enemies or stick them to walls.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Aim / Slow Motion",
+      "trial_behavior_en": "Hold to aim web-lines or gadgets; slows time slightly in air.",
+      "combo_context_en": "Critical for precise stealth takedowns and web-line placement.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Swing / Parkour / Accelerate",
+      "trial_behavior_en": "Hold to swing from buildings or sprint on the ground.",
+      "combo_context_en": "Release at the peak of a swing for maximum height and speed.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "ps5_l3",
+      "platform": "ps5",
+      "label_en": "L3 (Left Stick Click)",
+      "normal_action_en": "Dive / Sprint",
+      "trial_behavior_en": "Click while swinging to dive and gain velocity.",
+      "combo_context_en": "Essential for building speed before deploying Web Wings.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_r3",
+      "platform": "ps5",
+      "label_en": "R3 (Right Stick Click)",
+      "normal_action_en": "Scan Environment",
+      "trial_behavior_en": "Highlights enemies, objectives, and collectible items.",
+      "combo_context_en": "Used to identify 'Safe' or 'Danger' status for stealth takedowns.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "ps5_touchpad",
+      "platform": "ps5",
+      "label_en": "Touchpad",
+      "normal_action_en": "Open Map / FNSM App",
+      "trial_behavior_en": "Access the city map, missions, and suit upgrades.",
+      "combo_context_en": "Used to quickly track side activities and crimes.",
+      "timing_ms": 400
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Attack",
+      "trial_behavior_en": "Standard click for melee; hold for heavy strike.",
+      "combo_context_en": "Primary interaction for ground and air combat chains.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump",
+      "trial_behavior_en": "Tap to jump; double tap for air recovery.",
+      "combo_context_en": "Used to initiate air combos or dodge ground-based shockwaves.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_shift",
+      "platform": "pc",
+      "label_en": "Left Shift",
+      "normal_action_en": "Swing / Sprint",
+      "trial_behavior_en": "Hold to initiate web-swinging or wall-running.",
+      "combo_context_en": "Main traversal modifier for high-speed movement.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q Key",
+      "normal_action_en": "Ability Menu",
+      "trial_behavior_en": "Hold to select Symbiote or Venom powers.",
+      "combo_context_en": "Allows for quick execution of area-of-effect attacks.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E Key",
+      "normal_action_en": "Gadget Menu",
+      "trial_behavior_en": "Hold to select gadgets like Web Grabber or Sonic Burst.",
+      "combo_context_en": "Used to disrupt enemy formations mid-combat.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Marvel's Spider-Man 2.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Marvel's Spider-Man 2.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Symbiote Surge",
+      "layer": "tactics",
+      "body": "Activate by pressing L3+R3 when the meter is full. This grants Peter Parker enhanced strength and unique finishers for a limited time."
+    },
+    {
+      "title": "Web-Line Stealth",
+      "layer": "tactics",
+      "body": "While perched, use L2+Triangle to create a custom web-line. This allows you to walk above enemies and perform takedowns in open areas."
+    },
+    {
+      "title": "Corner Tether",
+      "layer": "mechanics",
+      "body": "While swinging around a building corner, hold Circle to perform a sharp turn, maintaining momentum without losing altitude."
+    },
+    {
+      "title": "Slingshot Launch",
+      "layer": "mechanics",
+      "body": "On flat rooftops, hold L2+X to charge a slingshot launch. Release to propel yourself forward at extreme speeds."
+    },
+    {
+      "title": "Loop-de-loop",
+      "layer": "mechanics",
+      "body": "While diving from a great height, hold R2 to perform a full 360-degree loop, granting a massive speed boost upon completion."
+    },
+    {
+      "title": "Air Yank Combo",
+      "layer": "combos",
+      "body": "Hold Triangle in the air to pull an enemy up to your level, allowing for extended aerial juggling and safety from ground units."
+    },
+    {
+      "title": "Gadget Burst",
+      "layer": "tactics",
+      "body": "Use the Web Grabber gadget followed immediately by a Concussion Burst to group enemies and then knock them into walls for instant webbing."
+    },
+    {
+      "title": "Perfect Parry",
+      "layer": "mechanics",
+      "body": "Tap L1 just as an enemy attack turns red to parry. This is the only way to counter certain heavy attacks from bosses like Kraven."
+    },
+    {
+      "title": "Wall Run Transition",
+      "layer": "mechanics",
+      "body": "While wall running, tap X to jump off and immediately hold R2 to swing, preserving the horizontal speed gained from the run."
+    },
+    {
+      "title": "Web Wing Glide",
+      "layer": "mechanics",
+      "body": "Deploy Web Wings in wind tunnels (visible via R3) to travel across the East River between boroughs without losing speed."
+    },
+    {
+      "title": "Perch Takedown",
+      "layer": "tactics",
+      "body": "From a beam or web-line, press Square when an enemy is highlighted as 'Safe' to pull them up and web them to the structure."
+    },
+    {
+      "title": "Venom Dash",
+      "layer": "combos",
+      "body": "As Miles, use L1+Triangle to dash through enemies, breaking their guards and applying bio-electric stun."
+    },
+    {
+      "title": "Chain Lightning",
+      "layer": "combos",
+      "body": "Miles' L1+Square ability chains bio-electricity between multiple enemies, making it ideal for large groups of Kraven's hunters."
+    },
+    {
+      "title": "Reverse Flux",
+      "layer": "tactics",
+      "body": "A Miles ability that pulls nearby enemies toward him before exploding, perfect for setting up a follow-up gadget attack."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Marvel's Spider-Man 2",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Marvel's Spider-Man 2."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Financial District",
+      "layer": "maps",
+      "body": "The southernmost tip of Manhattan, featuring high-density skyscrapers ideal for vertical traversal and high-altitude swinging."
+    },
+    {
+      "title": "Midtown",
+      "layer": "maps",
+      "body": "Home to the Empire State Building and Oscorp. This central hub is dense with mission markers and tall structures."
+    },
+    {
+      "title": "Upper East Side",
+      "layer": "maps",
+      "body": "A wealthy residential area bordering Central Park, featuring many rooftops with water towers for stealth perches."
+    },
+    {
+      "title": "Harlem",
+      "layer": "maps",
+      "body": "The northernmost part of the Manhattan map, containing Miles Morales' home and several key story locations."
+    },
+    {
+      "title": "Hell's Kitchen",
+      "layer": "maps",
+      "body": "A gritty industrial area with mid-sized buildings, often the site of gang wars and random crimes."
+    },
+    {
+      "title": "Central Park",
+      "layer": "maps",
+      "body": "A massive open green space. Traversal here relies heavily on Web Wings and the few available trees."
+    },
+    {
+      "title": "Astoria",
+      "layer": "maps",
+      "body": "Located in Queens, this area features lower skylines and industrial zones, requiring more point-launching."
+    },
+    {
+      "title": "Downtown Brooklyn",
+      "layer": "maps",
+      "body": "A new playable area in the sequel, featuring the iconic Coney Island amusement park and the Brooklyn Bridge."
+    },
+    {
+      "title": "Little Coney Island",
+      "layer": "maps",
+      "body": "A specialized sub-district in Brooklyn with carnival rides that can be interacted with during specific missions."
+    },
+    {
+      "title": "Downtown Queens",
+      "layer": "maps",
+      "body": "A residential-heavy borough that offers a different traversal feel compared to the skyscraper-heavy Manhattan."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Marvel's Spider-Man 2",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Marvel's Spider-Man 2, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I switch between Peter and Miles?",
+      "layer": "qa",
+      "body": "Open the FNSM App by swiping left on the Touchpad (or designated PC key) and hold Square to switch characters when not in a mission."
+    },
+    {
+      "title": "How do I unlock Fast Travel?",
+      "layer": "qa",
+      "body": "Fast travel is unlocked per district by completing side activities and reaching District Progress Level 2."
+    },
+    {
+      "title": "What are Hero Tokens used for?",
+      "layer": "qa",
+      "body": "Hero Tokens are required for high-level Suit Tech upgrades and unlocking certain late-game suits."
+    },
+    {
+      "title": "How do I use the Web Wings?",
+      "layer": "qa",
+      "body": "Press Cross (X) while in mid-air to deploy the wings. Use the left stick to glide and look for wind tunnels to gain speed."
+    },
+    {
+      "title": "How do I parry yellow attacks?",
+      "layer": "qa",
+      "body": "Yellow attacks can be dodged or parried. Tap L1 just before the hit lands to parry and stagger the enemy."
+    },
+    {
+      "title": "What is the benefit of Stealth Takedowns?",
+      "layer": "qa",
+      "body": "Stealth takedowns remove enemies from the encounter without alerting others, which is vital for clearing Hunter Bases."
+    },
+    {
+      "title": "How do I get more Gadget refills?",
+      "layer": "qa",
+      "body": "Gadgets refill automatically over time during combat, but performing finishers speeds up the cooldown significantly."
+    },
+    {
+      "title": "Where can I find Prowler Stashes?",
+      "layer": "qa",
+      "body": "Prowler Stashes are marked on the map with a purple icon after you complete the initial 'Uncle Aaron' mission."
+    },
+    {
+      "title": "How do I perform a Finisher?",
+      "layer": "qa",
+      "body": "When your Focus bar is full, press Triangle + Circle near an enemy to perform an instant, cinematic takedown."
+    },
+    {
+      "title": "What are EMF Experiments?",
+      "layer": "qa",
+      "body": "These are Peter-specific mini-games and puzzles found throughout the city that reward City Tokens and XP."
+    },
+    {
+      "title": "How do I stop a car during a crime?",
+      "layer": "qa",
+      "body": "Chase the car, press Triangle to land on it, and then follow the QTE prompts to dodge gunfire and stop the vehicle."
+    },
+    {
+      "title": "How do I unlock new suits?",
+      "layer": "qa",
+      "body": "Suits are unlocked by leveling up and spending City Tokens, Hero Tokens, and Tech Parts in the Suits menu."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Marvel's Spider-Man 2?",
+      "layer": "qa",
+      "body": "For competitive play in Marvel's Spider-Man 2, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

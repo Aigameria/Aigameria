@@ -1,0 +1,398 @@
+{
+  "game_id": "palworld",
+  "game_name": "Palworld",
+  "realm": "story",
+  "genre": "survival_crafting",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jump / Open Paraglider / Ascend while swimming",
+      "trial_behavior_en": "Verifies jump height timing and immediate glider opening input response upon airborne state.",
+      "combo_context_en": "Used after slide-canceling to trigger high-speed horizontal glider momentum.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Crouch / Slide (while sprinting) / Dodge Roll",
+      "trial_behavior_en": "Checks invincibility frame (i-frame) activation and crouch state transition.",
+      "combo_context_en": "Initiate slide on downslopes before jumping into glider flight.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Interact / Reload weapon / Hold to open chests or build",
+      "trial_behavior_en": "Measures hold duration accuracy for crafting/building and quick tap for reloading.",
+      "combo_context_en": "Used to interact with workbenches, feed boxes, and downed Pals.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Mount Skill 3 / Open Mounted Pal Special Ability",
+      "trial_behavior_en": "Validates third skill slot activation while riding a Pal mount.",
+      "combo_context_en": "Chained after Mount Skill 1 and 2 for optimal cooldown burst rotation.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Primary Attack / Harvest (Mine/Chop) / Throw Pal Sphere (when aimed)",
+      "trial_behavior_en": "Tests weapon fire rates, pickaxe/axe swing cycles, and capture sphere release.",
+      "combo_context_en": "Hold to continuously swing melee tools or continuously fire automatic weapons.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Aim Down Sights (ADS) / Target Pal Sphere Aiming",
+      "trial_behavior_en": "Measures zoom response time and focus reticle stabilization.",
+      "combo_context_en": "Hold L2 to lock onto Pal weak points before pressing R2 to fire or throw sphere.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Use Active Partner Skill / Trigger Mounted Skill 1",
+      "trial_behavior_en": "Registers instant Partner Skill execution like Mossanda's Grenade Launcher.",
+      "combo_context_en": "Tap while mounted to fire primary mount attack.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Open Command Wheel / Trigger Mounted Skill 2",
+      "trial_behavior_en": "Tests quick radial menu popup for commanding Pals to attack or refrain.",
+      "combo_context_en": "Hold L1 to select direct Pal behaviors during active boss fights.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Jump / Glider Deployment",
+      "trial_behavior_en": "Verifies jump input and glider toggle mechanics.",
+      "combo_context_en": "Double-tap mid-air to immediately open paraglider.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Dodge Roll / Crouch / Slide",
+      "trial_behavior_en": "Evaluates combat roll i-frames against incoming boss attacks.",
+      "combo_context_en": "Press while sprinting down steep terrain to gain slide speed.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Interact / Reload Weapon",
+      "trial_behavior_en": "Tests prompt interaction speed and long-press mechanics.",
+      "combo_context_en": "Hold near structure blue-prints to accelerate manual crafting.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Mount Ability / Partner Skill Trigger",
+      "trial_behavior_en": "Validates Partner Skill activation on Xbox controller layout.",
+      "combo_context_en": "Used while riding flyers or land mounts for special skill release.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_rt",
+      "platform": "xbox",
+      "label_en": "Right Trigger (RT)",
+      "normal_action_en": "Attack / Mine / Throw Sphere",
+      "trial_behavior_en": "Measures trigger depth threshold for weapon firing and harvesting.",
+      "combo_context_en": "Combine with LT aim for precise headshot targeting.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_lt",
+      "platform": "xbox",
+      "label_en": "Left Trigger (LT)",
+      "normal_action_en": "Aim Down Sights / Pal Sphere Trajectory Line",
+      "trial_behavior_en": "Checks camera zoom level and arc indicator rendering.",
+      "combo_context_en": "Hold to adjust sphere distance before releasing RT.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump / Deploy Paraglider / Ascend Flight",
+      "trial_behavior_en": "Confirms instant double-tap activation for glider flight.",
+      "combo_context_en": "Key component in the slide-glider momentum extension bug.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_c",
+      "platform": "pc",
+      "label_en": "C Key",
+      "normal_action_en": "Crouch / Slide / Descend Flight",
+      "trial_behavior_en": "Measures speed transition from sprint into slope slide.",
+      "combo_context_en": "Sprint + C down a hill, then hit Space to launch forward.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E Key",
+      "normal_action_en": "Summon Pal / Recall Active Pal",
+      "trial_behavior_en": "Verifies immediate summon/recall delay to prevent Pal damage.",
+      "combo_context_en": "Recall Pal mid-attack animation of enemy boss to dodge fatal hits.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_f",
+      "platform": "pc",
+      "label_en": "F Key",
+      "normal_action_en": "Interact / Hold to Build / Mount Pal",
+      "trial_behavior_en": "Checks continuous hold input handling for base work and riding.",
+      "combo_context_en": "Hold F to ride Pal, then use left mouse button for mounted attacks.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q Key",
+      "normal_action_en": "Throw Selected Pal Sphere",
+      "trial_behavior_en": "Validates instant sphere throwing arc from hip or aim position.",
+      "combo_context_en": "Target back of status-effected Pal and press Q for high capture rates.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Mouse Button (RMB)",
+      "normal_action_en": "Aim Down Sights / Focus Pal Trajectory",
+      "trial_behavior_en": "Tests weapon aim toggle or hold responsiveness.",
+      "combo_context_en": "Hold RMB + Left Click to fire cross-bows and rifles with high accuracy.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Palworld.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Palworld.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Sliding Glider Speed Boost",
+      "layer": "tactics",
+      "body": "Sprint downhill, press crouch to enter a high-speed slide, then immediately tap jump to open your glider. The glider carries your extreme slide momentum across vast horizontal distances."
+    },
+    {
+      "title": "Grappling Gun Momentum Catapult",
+      "layer": "tactics",
+      "body": "Fire a Grappling Gun at high terrain or distant geometry. Right before reaching the destination, switch weapons or cancel the grapple and immediately deploy your glider to launch across the map."
+    },
+    {
+      "title": "Back Bonus Capture Stacking",
+      "layer": "tactics",
+      "body": "Throwing a Pal Sphere directly at a Pal's back awards a significant hidden capture modifier (Back Bonus). Apply status effects like Frozen, Electro-Stun, or Sleep first to multiply capture odds even further."
+    },
+    {
+      "title": "Pal Box Fast-Travel Mining Hub Network",
+      "layer": "tactics",
+      "body": "Place secondary Pal Boxes directly inside high-density node fields (Coal, Ore, Quartz, or Sulfur). These act as zero-cost teleporters for manual or fully automated infinite resource farming."
+    },
+    {
+      "title": "Emergency Pal Recall Invincibility",
+      "layer": "tactics",
+      "body": "When an enemy boss telegraphs a high-damage area-of-effect ultimate skill aimed at your out-of-ball Pal, hit the recall button instantly. Recalling your Pal completely negates incoming damage."
+    },
+    {
+      "title": "Ideal Passive Inheritance Breeding Line",
+      "layer": "tactics",
+      "body": "Pair parents that together contain only your four desired passive skills (e.g., Legend, Musclehead, Ferocious, Swift) with zero unwanted random skills to maximize the clean transfer rate onto offspring."
+    },
+    {
+      "title": "Temperature-Optimized Egg Incubation",
+      "layer": "tactics",
+      "body": "Place Egg Incubators in biomes matching the egg type or build nearby campfires/heaters for warm eggs and coolers for cold eggs. Reaching 100% ideal temperature reduces hatch incubation duration by half."
+    },
+    {
+      "title": "Elemental Type Advantage Stacking",
+      "layer": "tactics",
+      "body": "Exploit dual-element chart weaknesses (e.g., Fire beats Grass/Ice, Dragon beats Dark, Dark beats Neutral). Mount Pals that convert your personal weapon damage to the matching element type for massive player DPS."
+    },
+    {
+      "title": "SAN Level Maintenance via Salad and Hot Springs",
+      "layer": "tactics",
+      "body": "Prevent worker Pal fractures and slacking by feeding them Salad (+Work Speed and SAN recovery) alongside placing High Quality Hot Springs. Keep base workload on Normal to avoid medical ailments."
+    },
+    {
+      "title": "Defensive Chokepoint Base Traps",
+      "layer": "tactics",
+      "body": "Enclose base borders with stone or metal walls and funnel raiding syndicate/pal groups into a single tight choke point lined with hanging traps, bear traps, and mounted crossbows for effortless defense."
+    },
+    {
+      "title": "Automated Level 3+ Mining and Transport Bases",
+      "layer": "tactics",
+      "body": "Assign Pals with Level 3 or 4 Mining (e.g., Digtoise, Astegon, Blazamut) paired with fast Level 3 Transport Pals (e.g., Wumpo, Helzephyr) to automate thousands of ores per hour into chests."
+    },
+    {
+      "title": "Rocket Launcher Stun-Locking",
+      "layer": "tactics",
+      "body": "Alternate heavy Rocket Launcher direct hits with high-impact mounted Pal skills (like Jetragon's missile pods) to keep tough Legendary bosses continually knocked down and unable to execute attacks."
+    },
+    {
+      "title": "Butcher Cleaver Double-Drop Trick",
+      "layer": "tactics",
+      "body": "Capture an Alpha Boss Pal to gain initial defeat loot, then equip the Meat Cleaver and butcher the captured Pal. Butchering grants a second roll on rare drops, schematic blue-prints, and ancient materials."
+    },
+    {
+      "title": "Clip-Dismounting Secret Wall Traversal",
+      "layer": "tactics",
+      "body": "Dismounting certain large mounts (like Mammoreth) while hugging dungeon or mountain walls can push the player character through collision meshes into inner cavern spaces or fast paths."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Palworld",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Palworld."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Plateau of Beginnings",
+      "layer": "maps",
+      "body": "The primary starting zone. Low-level friendly biome filled with basic crafting materials, beginner Pals (Lamball, Cattiva, Chikipi), Lifmunk Effigies, and early tutorial milestones."
+    },
+    {
+      "title": "Windswept Hills",
+      "layer": "maps",
+      "body": "Central sprawling region featuring rolling green terrain, Rayne Syndicate Tower, basic Iron Ore nodes, low-tier dungeons, and essential early-game Alpha Bosses like Chillet."
+    },
+    {
+      "title": "Twilight Dunes",
+      "layer": "maps",
+      "body": "An arid central desert area requiring heat-resistant gear. Key region for farming High Quality Pal Oil, Digtoise, Dumud, and high concentrations of surface Coal nodes."
+    },
+    {
+      "title": "Mount Obsidian",
+      "layer": "maps",
+      "body": "Hazardous southwestern volcanic biome requiring top-tier heat protection. Rich in Sulfur deposits, Fire-type Pals (Blazamut, Jormuntide Ignis), Obsidian dungeons, and late-game loot."
+    },
+    {
+      "title": "Astral Mountains",
+      "layer": "maps",
+      "body": "Freezing northern mountain ranges demanding cold-resistant armor. Features Pure Quartz nodes, high-level Ice-type Pals, the Frostallion Legendary boss encounter, and top-tier dungeon runs."
+    },
+    {
+      "title": "Wildlife Sanctuary No. 1",
+      "layer": "maps",
+      "body": "Off-shore protected island located in the far southern ocean. Contains illegal rare Pals (e.g., Azurobe, Grizzbolt). Trespassing triggers PIDF police Wanted aggression levels."
+    },
+    {
+      "title": "Wildlife Sanctuary No. 2",
+      "layer": "maps",
+      "body": "Western off-shore sanctuary housing mid-to-late game rare species like Jormuntide Ignis and Incineram Noct. Strictly guarded by heavily armed PIDF officers."
+    },
+    {
+      "title": "Wildlife Sanctuary No. 3",
+      "layer": "maps",
+      "body": "Northeastern high-level sanctuary home to top-end endgame Pals such as Shadowbeak, Lyleen Noct, and Blazamut. Requires extreme stealth or high DPS combat capability."
+    },
+    {
+      "title": "Sakurajima",
+      "layer": "maps",
+      "body": "Cherry blossom themed island added in major expansions. Features Sakurajima Tower, Crude Oil extraction sites, high-level faction bases, and specialized new Pal species."
+    },
+    {
+      "title": "Forgotten Island",
+      "layer": "maps",
+      "body": "Isolated northwestern island offering tranquil base spots isolated from steep terrain. Features abundant early-to-mid resources, cold/warm sub-zones, and ancient ruins."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Palworld",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Palworld, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I stop Pals from getting stuck or starving in my base?",
+      "layer": "qa",
+      "body": "Ensure wide pathway clearances around buildings, place Feed Boxes in central open ground, avoid building multi-story structures without double-width staircases, and re-summon stuck Pals via the Pal Box pedestal."
+    },
+    {
+      "title": "What is the best way to farm Ore and Coal efficiently?",
+      "layer": "qa",
+      "body": "Build a secondary base location over node clusters at Twilight Dunes or peak mountain spots. Deploy Pals with Level 3+ Mining (Digtoise, Anubis, Dumud) along with high-speed Transporting Pals and Feed Boxes."
+    },
+    {
+      "title": "How does passive skill inheritance work during Pal breeding?",
+      "layer": "qa",
+      "body": "Bred offspring inherit passives directly from both parents. Combining two parents that possess exclusively the target desired passive skills yields the highest percentage chance for a perfect 4-passive Pal."
+    },
+    {
+      "title": "How can I dramatically raise capture success rates?",
+      "layer": "qa",
+      "body": "Collect Lifmunk Effigies to raise Capture Power at Statues of Power, craft higher-tier spheres (Hyper, Ultra, Legendary), apply status ailments (Freeze/Shock), hit low HP targets, and throw spheres from behind."
+    },
+    {
+      "title": "How do I restore Pal SAN and heal injuries like Fractures or Depressed status?",
+      "layer": "qa",
+      "body": "SAN is restored by placing High Quality Hot Springs and feeding high-SAN foods like Cooked Berries or Salad. Physical ailments require specific medicines crafted at the Medieval Medicine Workbench."
+    },
+    {
+      "title": "Which Pals are the fastest ground and flying mounts?",
+      "layer": "qa",
+      "body": "Jetragon is by far the fastest flying mount in the game. For land travel, Necromus, Fenglope, and Rayhound offer top-tier movement speed and sprint capabilities."
+    },
+    {
+      "title": "How do I defeat Legendary Pals like Frostallion and Jetragon solo?",
+      "layer": "qa",
+      "body": "Utilize elemental weakness advantage, equip high-tier armor with Heat/Cold Resistance rings, use Rocket Launchers for stuns, and alternate Pal summons to absorb heavy single-target attacks."
+    },
+    {
+      "title": "What is the fastest leveling method to reach max player level?",
+      "layer": "qa",
+      "body": "Complete the '12 Captured' bonus XP milestone for every single Pal entry in the Paldeck, clear high-tier Dungeons, and defeat Alpha Tower Bosses on daily respawn timers."
+    },
+    {
+      "title": "How does Crude Oil extraction work in the endgame?",
+      "layer": "qa",
+      "body": "Build Crude Oil Extractors on black oil seep nodes found in late-game regions like Sakurajima. Power the extractors using Large Power Generators fueled by high-workload Electric Pals (e.g., Orserk)."
+    },
+    {
+      "title": "How do I protect my wooden base structures from burning down during raids?",
+      "layer": "qa",
+      "body": "Replace all foundation, wall, and roof structures with Stone or Metal building materials as early as possible. Fire-type raiders and incendiary attacks easily destroy wooden structures."
+    },
+    {
+      "title": "What are Lifmunk Effigies and do they permanently improve stats?",
+      "layer": "qa",
+      "body": "Lifmunk Effigies are glowing green collectibles scattered around the world. Offer them at a Statue of Power to permanently raise your character's base Capture Power level."
+    },
+    {
+      "title": "How do I upgrade Pal Partner Skills to higher levels?",
+      "layer": "qa",
+      "body": "Build a Pal Condenser. Sacrifice duplicate copies of the exact same Pal species into the Condenser to increase your target Pal's star rank, boosting stats and upgrading Partner Skill potency up to Level 5."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Palworld?",
+      "layer": "qa",
+      "body": "For competitive play in Palworld, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

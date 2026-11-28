@@ -1,0 +1,380 @@
+{
+  "game_id": "the-witcher-3",
+  "game_name": "The Witcher 3: Wild Hunt",
+  "realm": "story",
+  "genre": "rpg",
+  "buttons": [
+    {
+      "button_id": "square_ps5",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Executes a Fast Attack with the currently equipped sword.",
+      "trial_behavior_en": "Registers immediate light attack swing; input holding triggers Whirl if skill is unlocked.",
+      "combo_context_en": "Chain after a successful parry or dodge to initiate a fast light combo sequence.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "triangle_ps5",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Executes a Heavy Attack dealing high damage and breaking guards.",
+      "trial_behavior_en": "Triggers heavy overhead or diagonal strike; holding initiates Rend if skill is equipped.",
+      "combo_context_en": "Use following an Axii stun or off a dodge behind an armored opponent.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "cross_ps5",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Dodge step during combat; Sprint or Vault when out of combat or moving.",
+      "trial_behavior_en": "Triggers short sidestep in combat context, preserving stamina recovery rate.",
+      "combo_context_en": "Sidestep around enemy thrusts to immediately open up backstab opportunities.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle_ps5",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Evasive Roll to create wide distance from large monsters.",
+      "trial_behavior_en": "Executes a full roll, consuming a small portion of stamina.",
+      "combo_context_en": "Escape area-of-effect elemental attacks or wide tail sweeps from boss enemies.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "l2_ps5",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Hold for Witcher Senses; hold during combat to Block/Parry human attacks.",
+      "trial_behavior_en": "Toggles sensory highlight mode or raises sword guard.",
+      "combo_context_en": "Tap right before enemy blade contact to trigger a high-damage counter-riposte.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r2_ps5",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Cast the currently selected Witcher Sign (Igni, Quen, Aard, Axii, Yrden).",
+      "trial_behavior_en": "Instantly casts magic sign, consuming full stamina bar.",
+      "combo_context_en": "Weave into fast attack chains to ignite or blast away staggering foes.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l1_ps5",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Opens Quick Access Selection Wheel to select Signs, Bombs, or Crossbow.",
+      "trial_behavior_en": "Slows game time significantly while selection wheel is visible.",
+      "combo_context_en": "Use mid-combat to switch Sign target mid-combo based on enemy stance.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "r1_ps5",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Fires equipped ranged item (Crossbow, Pocket Items, or Bombs).",
+      "trial_behavior_en": "Quick-fires equipped item at target; holding aims free-hand projectile.",
+      "combo_context_en": "Interrupt flying enemies or detonate Grapeshot bombs from medium range.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "x_xbox",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Executes Fast Attack using active steel or silver blade.",
+      "trial_behavior_en": "Triggers rapid light sword swing.",
+      "combo_context_en": "Standard combo opener for high agility human and monster targets.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "y_xbox",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Executes Heavy Attack with high poise damage.",
+      "trial_behavior_en": "Delivers heavy downward blow, ideal against shielded guards.",
+      "combo_context_en": "Follow-up hit after guard-breaking an enemy with counter-parry.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "a_xbox",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Short Dodge step while locked on; Sprint out of combat.",
+      "trial_behavior_en": "Quick directional dodge with minimal frame recovery penalty.",
+      "combo_context_en": "Flank enemy shields by dodging 45-degrees forward-right.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "b_xbox",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Evasive Roll away from target.",
+      "trial_behavior_en": "Performs long combat roll away from danger zone.",
+      "combo_context_en": "Disengage immediately when targeted by heavy golem slam attacks.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "lt_xbox",
+      "platform": "xbox",
+      "label_en": "LT",
+      "normal_action_en": "Hold for Witcher Senses or Parry incoming physical strikes.",
+      "trial_behavior_en": "Activates combat guard stance or world investigation vision.",
+      "combo_context_en": "Time press precisely upon incoming hit signal for counter-throw.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rt_xbox",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Casts active Sign ability.",
+      "trial_behavior_en": "Spends stamina pool to deploy selected Sign action.",
+      "combo_context_en": "Follow up Rend heavy strike with Igni cone for double status inflict.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lmb_pc",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Fast Attack.",
+      "trial_behavior_en": "Executes swift light sword swing toward cursor direction.",
+      "combo_context_en": "Primary damage dealer integrated between fast dodge steps.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "rmb_pc",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Hold for Block/Witcher Senses; Shift + RMB for Heavy Attack.",
+      "trial_behavior_en": "Engages defensive posture or enables sensory detection mode.",
+      "combo_context_en": "Deflect human arrows back at shooters when Arrow Deflection skill is active.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "space_pc",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Evasive combat Roll / Jump over terrain obstacle.",
+      "trial_behavior_en": "Initiates evasive roll covering large distance.",
+      "combo_context_en": "Clear broad lunges from Draconids or Fiends.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "alt_pc",
+      "platform": "pc",
+      "label_en": "Left Alt",
+      "normal_action_en": "Precision Dodge step.",
+      "trial_behavior_en": "Triggers localized sidestep without interrupting stamina regeneration.",
+      "combo_context_en": "Dodge inward to stay in melee range while avoiding light monster swings.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in The Witcher 3: Wild Hunt.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in The Witcher 3: Wild Hunt.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Quen Shield Stacking & Burst Shielding",
+      "layer": "tactics",
+      "body": "Maintain active Quen sign prior to entering combat encounters. If broken by an enemy hit, immediately roll backward to regenerate full stamina and cast Active Shield (Alternative Quen) to absorb incoming hits while converting sustained damage back into hit points."
+    },
+    {
+      "title": "Euphoria Mutation Alchemy Overdose Strategy",
+      "layer": "tactics",
+      "body": "Combine the Euphoria mutation from Blood and Wine with Heightened Tolerance and Acquired Tolerance skills. Drink 3 to 4 Decoctions simultaneously to raise Toxicity near maximum, boosting attack power and sign intensity by up to 200%+ dynamically."
+    },
+    {
+      "title": "Counterattack Riposte Timing on Human Bosses",
+      "layer": "tactics",
+      "body": "Hold block and tap L2/LT exact frames before a human weapon hits Geralt. This initiates a stunning counter-shove that leaves enemies open to immediate Heavy Attacks or unblockable Rend strikes without retaliatory block risk."
+    },
+    {
+      "title": "Igni Melt Armor and Burn Chain Reaction",
+      "layer": "tactics",
+      "body": "Invest in Melt Armor and Pyromaniac skills under the Sign Tree. High sign intensity guarantees 100% Burning status on non-immune enemies, dealing percentage-based damage over time and incapacitating targets while Geralt delivers critical fast attack follow-ups."
+    },
+    {
+      "title": "Yrden Magic Trap Specter Grounding",
+      "layer": "tactics",
+      "body": "Incorporeal monsters like Noonwraiths and Nightwraiths take minimal damage outside Yrden circles. Cast Magic Trap (Yrden alternate mode) to pull flying or ethereal specters into physical form while continuously dealing low shock ticks that interrupt enemy spell casts."
+    },
+    {
+      "title": "Crossbow Underwater One-Hit Kill Mechanics",
+      "layer": "tactics",
+      "body": "While swimming underwater near Drowners or Sirens, tap the quick-use button (R1/RB) without aiming. Geralt auto-targets nearby aquatic monsters and fires a single bolt that instantly slays them regardless of difficulty level."
+    },
+    {
+      "title": "Superior Tawny Owl Infinite Stamina at Night",
+      "layer": "tactics",
+      "body": "Superior Tawny Owl potion duration never expires while combat takes place between 6:00 PM and 6:00 AM in-game. This enables continuous casting of Signs and uninterrupted usage of combat stamina spenders like Whirl and Rend throughout night fights."
+    },
+    {
+      "title": "Archgriffin Decoction Heavy Strike Chunking",
+      "layer": "tactics",
+      "body": "Equip Archgriffin Decoction to ensure that if stamina is full, a Heavy Attack consumes all stamina and reduces the target's current vitality by 5% in addition to standard damage. Highly effective against massive high-health boss pools."
+    },
+    {
+      "title": "Whirl Skill Infinite Stamina Swarm Clearance",
+      "layer": "tactics",
+      "body": "Combine the Whirl Combat skill with Severance Runeword from Hearts of Stone (extending reach) and Maribor Forest potion. Holding Fast Attack produces a continuous continuous AoE blade storm that clears surrounding bandit camps or drowners instantly."
+    },
+    {
+      "title": "Rend Unblockable Overhead Guard Break",
+      "layer": "tactics",
+      "body": "Charge up Rend (Heavy Attack tree) from medium range against shield-bearers or heavily armored foes. Rend completely bypasses enemy defenses, ignores damage reduction shields, and scales critical strike chance proportionally to stamina consumed."
+    },
+    {
+      "title": "Northern Wind Freeze Lock Combo",
+      "layer": "tactics",
+      "body": "Throw a Superior Northern Wind bomb to instantly freeze high-tier monsters in ice. Follow up with continuous Rend strikes or Whirl hits; frozen targets take drastically multiplied damage and cannot execute defensive counters or dodges."
+    },
+    {
+      "title": "Fleet Footed Invincibility Frame Maximization",
+      "layer": "tactics",
+      "body": "Level up Fleet Footed skill under the Combat light attack tree to rank 5/5. This grants complete invulnerability to incoming hits during dodging maneuvers, converting basic sidesteps into zero-risk defensive maneuvers."
+    },
+    {
+      "title": "Axii Puppet Mind Control Aggro Redirection",
+      "layer": "tactics",
+      "body": "Cast Axii Puppet (alternate mode) on elite enemies or large monster mobs. The targeted enemy turns into an ally, drawing all enemy aggro away from Geralt while dealing increased damage to former allies before expiring."
+    },
+    {
+      "title": "Gourmet Skill Passive Regeneration Efficiency",
+      "layer": "tactics",
+      "body": "Equip the General skill Gourmet early in the game. Eating a single food item triggers continuous, long-term vitality regeneration for 20 real-time minutes, making potion consumption unnecessary during general exploration."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in The Witcher 3: Wild Hunt",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in The Witcher 3: Wild Hunt."
+    }
+  ],
+  "maps": [
+    {
+      "title": "White Orchard",
+      "layer": "maps",
+      "body": "The starting tutorial zone featuring 6 Places of Power, abandoned villages, and a Royal Griffin monster contract. Ideal zone for acquiring initial Witcher ability points and constructing Viper School steel/silver swords."
+    },
+    {
+      "title": "Crow's Perch (Velen)",
+      "layer": "maps",
+      "body": "Central fortress hub located in Velen ruled by the Bloody Baron. Houses Master Armorer questlines (Yoana and Fergus), main story objectives, and quick access to stash, blacksmiths, and quest bulletin boards."
+    },
+    {
+      "title": "Novigrad Free City",
+      "layer": "maps",
+      "body": "Massive urban port metropolis containing Hierarch Square, the Golden Sturgeon, and Passiflora. Major trade and quest zone featuring high-level craftsmen, Gwent tournaments, and underworld faction storylines."
+    },
+    {
+      "title": "Kaer Trolde (Ard Skellig)",
+      "layer": "maps",
+      "body": "The stronghold seat of Clan An Craite overlooking Skellige's harbors. Essential for acquiring the Bear (Ursine) School Witcher gear diagrams, completing main storyline quests, and joining the kingmaker line."
+    },
+    {
+      "title": "Kaer Morhen Stronghold",
+      "layer": "maps",
+      "body": "The isolated mountain fortress of the School of the Wolf. Features mountainous terrain, specialized wolf Witcher armor diagrams, and the set piece Battle of Kaer Morhen main quest point."
+    },
+    {
+      "title": "Beauclair City (Toussaint)",
+      "layer": "maps",
+      "body": "Capital of the fairytale realm from Blood and Wine. Houses Grandmaster Craftsman Lazare Lafargue, the Mutations laboratory questline, and Geralt's customizable vineyard domain, Corvo Bianco."
+    },
+    {
+      "title": "Crookback Bog",
+      "layer": "maps",
+      "body": "Misty wetland region in southern Velen controlled by the Crones of Crookback Bog. Populated by Water Hag, Downers, Foglets, and critical main story quests involving Ciri and the Whispering Hillock."
+    },
+    {
+      "title": "Fyke Isle",
+      "layer": "maps",
+      "body": "Cursed island located in Lake Wyndamer containing the ruined Tower of Mice. Key location for Keira Metz's questline, featuring heavy specter enemy spawns and cursed spirit lore."
+    },
+    {
+      "title": "Oxenfurt City",
+      "layer": "maps",
+      "body": "University town east of Novigrad defined by stone bridges and Redanian guards. Serves as the starting location for Hearts of Stone content, sewers monster contracts, and high-tier alchemy vendors."
+    },
+    {
+      "title": "Undvik Island",
+      "layer": "maps",
+      "body": "Desolate frozen Skellige island overrun by the Ice Giant. Exploration yields the Master Armorcrafting tools inside the Clan Tordarroch Forge and quest steps for Hjalmar an Craite."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in The Witcher 3: Wild Hunt",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in The Witcher 3: Wild Hunt, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I defeat the Royal Griffin in White Orchard?",
+      "layer": "qa",
+      "body": "Use the crossbow supplied by Vesemir to shoot the Griffin down whenever it takes to the air. Apply Hybrid Oil to silver blade, drop Aard signs to interrupt ground lunges, and dodge sideways rather than backward."
+    },
+    {
+      "title": "What is the best end-game combat build in The Witcher 3?",
+      "layer": "qa",
+      "body": "The Euphoria Alchemy-Combat Hybrid build. Maximize Heightened/Acquired Tolerance, Fast Attack skills (Whirl), and equip Manticore or Grandmaster Cat Gear to stack high toxicity, gaining over +200% attack damage."
+    },
+    {
+      "title": "How does Toxicity and Potion management work?",
+      "layer": "qa",
+      "body": "Potions generate Toxicity upon consumption. If Toxicity exceeds safe threshold (75% default), Geralt loses health over time. Acquired Tolerance increases max toxicity per known level 1/2/3 alchemy formula."
+    },
+    {
+      "title": "How do I kill Specters and Noonwraiths effectively?",
+      "layer": "qa",
+      "body": "Cast Yrden to force specters into tangible reality, enabling standard damage. Apply Specter Oil to silver blade, keep Quen active, and use Igni or Moon Dust bombs to prevent them from splitting into healing illusions."
+    },
+    {
+      "title": "How do I craft Grandmaster Witcher Gear?",
+      "layer": "qa",
+      "body": "Travel to Toussaint in the Blood and Wine expansion. Complete the 'Master Master Master Master!' quest to unlock Lazare Lafargue in Beauclair, the only blacksmith capable of crafting Grandmaster tier armor."
+    },
+    {
+      "title": "What is the key difference between Steel and Silver swords?",
+      "layer": "qa",
+      "body": "Steel swords (red health bar HUD context) are used against human bandits and non-magical animals like wolves. Silver swords (silver health bar) are used exclusively against monsters, specters, and magical beasts."
+    },
+    {
+      "title": "How do I win consistently in Gwent?",
+      "layer": "qa",
+      "body": "Build a Northern Realms deck focused on Spy cards (Thaler, Stennis, Dijkstra) and Decoys. Throw round one after drawing out opponent resources, stacking massive hand advantage for rounds two and three."
+    },
+    {
+      "title": "How do Mutagens interact with Character Skills?",
+      "layer": "qa",
+      "body": "Slot matching Mutagens alongside skill colors (Red Mutagen with Combat skills, Blue with Sign skills, Green with Alchemy skills) to gain up to +40% Attack Power, Sign Intensity, or Vitality per slot cluster."
+    },
+    {
+      "title": "What is the fastest way to earn Gold (Crowns)?",
+      "layer": "qa",
+      "body": "Loot weapons from slain bandits in Velen and Hanse bases in Toussaint, then sell them directly to armorers and blacksmiths in Novigrad or Beauclair who pay the highest market rates for equipment."
+    },
+    {
+      "title": "How do I get the best outcome in the Bloody Baron questline?",
+      "layer": "qa",
+      "body": "Deal with the Whispering Hillock spirit before visiting Crookback Bog for the Crones quest, or trick/destroy the spirit directly during the Crones prompt to ensure the Baron and Anna survive."
+    },
+    {
+      "title": "What benefits does the Runewright offer in Hearts of Stone?",
+      "layer": "qa",
+      "body": "The Runewright enchantments transform weapon and armor sockets into active unique perks, such as extending Whirl/Rend range (Severance) or making light armor bonuses apply to heavy armor sets (Levity)."
+    },
+    {
+      "title": "How do I unlock additional Mutation slots in Blood and Wine?",
+      "layer": "qa",
+      "body": "Complete the side quest 'Turn and Face the Strange' in Beauclair. This unlocks Professor Moreau's research table, allowing Geralt to spend Greater Mutagens and Ability Points for 4 additional skill slots."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for The Witcher 3: Wild Hunt?",
+      "layer": "qa",
+      "body": "For competitive play in The Witcher 3: Wild Hunt, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "game_id": "wild-rift",
+  "game_name": "League of Legends: Wild Rift",
+  "realm": "strategy",
+  "genre": "mobile_moba",
+  "buttons": [
+    {
+      "button_id": "virtual_joystick",
+      "platform": "touch",
+      "label_en": "Left Virtual Joystick",
+      "normal_action_en": "Controls champion movement direction on the map.",
+      "trial_behavior_en": "Displays immediate directional movement vector from center origin.",
+      "combo_context_en": "Used to maintain spacing and tethering during auto-attack animation resets.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "attack_button",
+      "platform": "touch",
+      "label_en": "Primary Attack Button",
+      "normal_action_en": "Executes auto-attacks against the highest priority targeted enemy within range.",
+      "trial_behavior_en": "Fires attack frame immediately upon release or press depending on input settings.",
+      "combo_context_en": "Interleaved between ability casts for champions like Riven or Lucian to optimize DPS.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "minion_attack",
+      "platform": "touch",
+      "label_en": "Minion Target Attack Button",
+      "normal_action_en": "Forces auto-attacks to target nearby enemy minions prioritizing lowest health.",
+      "trial_behavior_en": "Ignores champion targets to select the lowest absolute HP minion.",
+      "combo_context_en": "Crucial for last-hitting under turrets without accidentally drawing champion aggro.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "turret_attack",
+      "platform": "touch",
+      "label_en": "Turret Target Attack Button",
+      "normal_action_en": "Forces auto-attacks to target nearby enemy towers or structures.",
+      "trial_behavior_en": "Filters out all non-structure entities within auto-attack range.",
+      "combo_context_en": "Enables aggressive turret destruction while enemy champions are standing near the tower.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ability_1",
+      "platform": "touch",
+      "label_en": "Ability 1 (Skill 1)",
+      "normal_action_en": "Casts the champion's primary short-cooldown ability.",
+      "trial_behavior_en": "Highlights skillshot vector indicator or locks target depending on swipe/tap.",
+      "combo_context_en": "First sequence in standard damage rotations, such as Ezreal Q or Ahri Q.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ability_2",
+      "platform": "touch",
+      "label_en": "Ability 2 (Skill 2)",
+      "normal_action_en": "Casts the champion's utility, defense, or secondary attack ability.",
+      "trial_behavior_en": "Triggers defensive shields, movement speed boosts, or targeted status effects.",
+      "combo_context_en": "Used immediately after engage abilities to mitigate incoming counter-damage.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ability_3",
+      "platform": "touch",
+      "label_en": "Ability 3 (Skill 3)",
+      "normal_action_en": "Casts the champion's mobility dash, crowd control, or tertiary ability.",
+      "trial_behavior_en": "Executes directional dash or displacement targeting line.",
+      "combo_context_en": "Combined with Flash for animation cancels and extended engage ranges.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "ultimate",
+      "platform": "touch",
+      "label_en": "Ultimate Ability (Skill 4)",
+      "normal_action_en": "Unleashes the champion's highest impact, long-cooldown ultimate ability.",
+      "trial_behavior_en": "Displays ultimate targeting radius or global path indicator.",
+      "combo_context_en": "Executed after applying crowd control or setup abilities for maximum burst hit guarantee.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "summoner_spell_1",
+      "platform": "touch",
+      "label_en": "Summoner Spell 1 (e.g., Flash)",
+      "normal_action_en": "Instantly teleports champion a short distance towards the aiming direction.",
+      "trial_behavior_en": "Triggers instantaneous displacement without cast windup time.",
+      "combo_context_en": "Pressed mid-ability cast to reposition damage or crowd control hitboxes (Flash combos).",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "summoner_spell_2",
+      "platform": "touch",
+      "label_en": "Summoner Spell 2 (e.g., Smite / Ignite)",
+      "normal_action_en": "Deals true damage to targeted epic/large jungle monster or enemy champion.",
+      "trial_behavior_en": "Applies true damage directly to targeted unit based on current level tier.",
+      "combo_context_en": "Chained with high-damage abilities to secure Baron or Dragon objective secures.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "active_item",
+      "platform": "touch",
+      "label_en": "Enchantment Active Item",
+      "normal_action_en": "Activates boot enchantment active (e.g., Stasis/Zhonya's, Protobelt, Quicksilver).",
+      "trial_behavior_en": "Triggers temporary invulnerability, forward dash, or CC cleanse instantly.",
+      "combo_context_en": "Activated mid-fight to survive lethal burst damage or extend engage reach.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "target_lock_toggle",
+      "platform": "touch",
+      "label_en": "Target Lock Icon / Drag Lock",
+      "normal_action_en": "Locks auto-attacks and targeted spells onto a specific enemy champion portrait.",
+      "trial_behavior_en": "Draws yellow target line connecting player champion to locked target enemy.",
+      "combo_context_en": "Prevents accidental spell misdirection onto tanks or minions during high-density teamfights.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "recall",
+      "platform": "touch",
+      "label_en": "Recall Button",
+      "normal_action_en": "Channels for 8 seconds to teleport champion back to fountain.",
+      "trial_behavior_en": "Initiates non-combat channeling bar; cancelled by damage or movement inputs.",
+      "combo_context_en": "Used after crashing a minion wave to buy items and return without losing gold.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ping_wheel",
+      "platform": "touch",
+      "label_en": "Tactical Ping Wheel",
+      "normal_action_en": "Sends map alert pings ('Danger', 'On My Way', 'Enemy Missing', 'Assist Me').",
+      "trial_behavior_en": "Displays radial menu to select ping category or map location.",
+      "combo_context_en": "Warns laners of incoming roams or coordinates objective contest timing.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ward_trinket",
+      "platform": "touch",
+      "label_en": "Trinket / Ward Button",
+      "normal_action_en": "Places a Stealth Ward or activates Sweeping Lens to detect hidden enemy wards.",
+      "trial_behavior_en": "Displays placement circular boundary and vision radius overlay.",
+      "combo_context_en": "Dropped into unlit bushes right before entering to prevent facecheck ambushes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross Button (Mapped)",
+      "normal_action_en": "Triggers primary auto-attack target command on external controller mappers.",
+      "trial_behavior_en": "Registers button press as tap input on touch target area.",
+      "combo_context_en": "Repeatedly tapped during kiting maneuvers combined with left stick movement.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in League of Legends: Wild Rift.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in League of Legends: Wild Rift.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Flash-Cast Animation Canceling",
+      "layer": "tactics",
+      "body": "Buffer high-impact abilities (such as Lee Sin's Ultimate or Ahri's Charm) before immediately activating Flash. The spell projectile or hit box launches instantly from your post-Flash location, eliminating the cast windup time and leaving enemies zero reaction window to dodge."
+    },
+    {
+      "title": "Minion Wave Freezing near Turret",
+      "layer": "tactics",
+      "body": "Maintain 3 to 4 more enemy caster minions outside your turret hit range. Tank minion damage briefly before your wave arrives to hold the meeting point just outside turret range. This forces the opponent to overextend into the lane, exposing them to free jungle ganks."
+    },
+    {
+      "title": "Objective Smite Burst Stacking",
+      "layer": "tactics",
+      "body": "Never rely solely on Smite to secure Dragon or Baron. Combine your high-damage execution skill (e.g., Kha'Zix Q, Lee Sin Execute Q, or Lux Ultimate) simultaneously with Smite at the calculated combined health threshold to prevent enemy junglers from stealing."
+    },
+    {
+      "title": "Protobelt Engage Extension",
+      "layer": "tactics",
+      "body": "Purchase the Protobelt boot enchantment on initiation champions like Galio, Annie, or Kennen. Use Protobelt's short forward dash mid-cast or right before casting area-of-effect crowd control abilities to bridge gaps and catch high-priority backline targets off guard."
+    },
+    {
+      "title": "Target Lock Portrait Pinpointing",
+      "layer": "tactics",
+      "body": "Enable Champion Target Lock in settings. Drag your attack button or select enemy portraits directly during chaotic teamfights to force target prioritization onto the enemy Marksman or Mage, bypassing front-line tanks entirely."
+    },
+    {
+      "title": "Sweeper Bush Clearing Protocol",
+      "layer": "tactics",
+      "body": "Before contesting major objectives like Baron or Elemental Dragons, switch trinkets to Sweeping Lens. Route through brush pathways to clear all enemy vision wards, forcing the opposing team into blind facechecks where your team can set up ambushes."
+    },
+    {
+      "title": "Level 2 Power Spike All-In",
+      "layer": "tactics",
+      "body": "In Wild Rift, killing the first minion wave plus one melee minion grants Level 2. Position aggressively as the final minion dies, upgrade your second ability immediately, and engage on the enemy who is still Level 1 to secure first blood or blow flash spells."
+    },
+    {
+      "title": "Tethering & Auto-Attack Spacing",
+      "layer": "tactics",
+      "body": "Utilize the virtual movement stick to step backwards during your auto-attack cooldown animation (orb-walking). This preserves maximum distance from melee enemies while maintaining maximum DPS output as a ranged champion."
+    },
+    {
+      "title": "Fast Slow Push & Crash Routing",
+      "layer": "tactics",
+      "body": "Kill only enemy caster minions in a wave and last-hit the melee minions. This creates a massive slow-building wave of allied minions. Once 2-3 waves stack up, hard push into the enemy turret, forcing them to choose between clearing under tower or contesting map objectives."
+    },
+    {
+      "title": "Turret Plating Gold Harvesting",
+      "layer": "tactics",
+      "body": "Turret plates expire at 7:30 in Wild Rift. Time lane crashes to destroy outer turret plates early, funneling solo gold into your core carry. If local enemies drop low on health, call your jungler to dive under tower while absorbing plate gold."
+    },
+    {
+      "title": "Rift Herald Double-Tower Shell Drop",
+      "layer": "tactics",
+      "body": "Summon the Rift Herald when an outer turret is at low health (below 2 plating segments). The Herald crash will instantly destroy the outer turret while retaining almost all its health, allowing it to charge forward immediately into the inner turret."
+    },
+    {
+      "title": "Stasis (Zhonya's) Threat Dissipation",
+      "layer": "tactics",
+      "body": "Equip the Stasis enchantment on squishy carries or dive initiates (e.g., Zed, Morgana, Fizz). Activate Stasis immediately after drawing high-damage ultimate spells or tower aggro, transferring tower focus to your tank and wasting enemy cooldowns."
+    },
+    {
+      "title": "1-3-1 Split Push Map Control",
+      "layer": "tactics",
+      "body": "Assign two strong duelists with teleport or high mobility to Baron and Dragon lanes while 3 players hold the central mid lane. Force enemy defenders to divide, opening opportunities to collapse on isolated towers or take neutral epic monsters."
+    },
+    {
+      "title": "Riven Fast Q Auto-Cancel Sequence",
+      "layer": "tactics",
+      "body": "Input an attack action immediately as Riven's Q (Broken Wings) hits, then issue a directional move command to cancel the ending frame of the Q animation. Repeat this sequence (Q-Attack-Move-Q-Attack-Move) to maximize damage output speed."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in League of Legends: Wild Rift",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in League of Legends: Wild Rift."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Wild Rift Arena (Elemental Rift)",
+      "layer": "maps",
+      "body": "The core 5v5 map featured in ranked and unranked matches. Features mirroring geometry between Blue and Red bases, containing three lanes, four jungle quadrants, and two river pits. The map layout alters dynamically based on the third Elemental Dragon slain."
+    },
+    {
+      "title": "Baron Lane (Solo Top Lane)",
+      "layer": "maps",
+      "body": "The solo lane located adjacent to the Baron Pit. Designed for durable fighters, tanks, or self-sufficient duelists due to its isolation from early bottom-lane team objectives."
+    },
+    {
+      "title": "Mid Lane (Central Corridor)",
+      "layer": "maps",
+      "body": "The shortest lane on the map connecting directly between nexus bases. Ideal for mages and high-burst assassins who rely on fast minion clearing to roam quickly to Baron or Dragon lane."
+    },
+    {
+      "title": "Dragon Lane (Duo Bottom Lane)",
+      "layer": "maps",
+      "body": "The duo lane located adjacent to the Dragon Pit. Typically occupied by a gold-dependent Marksman (ADC) paired with a Support to secure early dragon priority and vision control."
+    },
+    {
+      "title": "Jungle Quadrants (Red & Blue Buff Camps)",
+      "layer": "maps",
+      "body": "Divided into four distinct zones containing neutral monsters (Red Brambleback, Blue Sentinel, Raptors, Murkwolves, Krugs, and Gromp). Provides jungle role players with EXP, gold, and temporary combat buffs."
+    },
+    {
+      "title": "Dragon Pit (Elemental & Elder Dragon)",
+      "layer": "maps",
+      "body": "Located in the lower river sector. Spawns Infernal, Mountain, Ocean, or Ice Elemental Dragons that grant permanent team-wide stat buffs, followed by the Elder Dragon which provides execution damage."
+    },
+    {
+      "title": "Baron Pit (Rift Herald & Baron Nashor)",
+      "layer": "maps",
+      "body": "Located in the upper river sector. Houses the Rift Herald during early game for structure destruction, and Baron Nashor past 13 minutes, providing empowering minion hand-of-baron buffs."
+    },
+    {
+      "title": "River & Scuttle Crab Paths",
+      "layer": "maps",
+      "body": "The central aquatic highway running diagonally across the map. Contains upper and lower Rift Scuttlers that grant movement speed zones and persistent vision upon defeat."
+    },
+    {
+      "title": "Fountain & Base Nexus Complex",
+      "layer": "maps",
+      "body": "The spawn zone featuring rapid health/mana regeneration, item shop access, and nexus nexus turrets. Inhibitor turrets spawn super minions in that lane when destroyed by enemy forces."
+    },
+    {
+      "title": "Howling Abyss (ARAM Map)",
+      "layer": "maps",
+      "body": "A single-lane bridge map dedicated to All Random All Mid (ARAM) mode. Features no jungle quadrants, accelerated passive gold gain, continuous teamfighting, and health relic pickups."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in League of Legends: Wild Rift",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in League of Legends: Wild Rift, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How does target locking work in Wild Rift compared to PC League?",
+      "layer": "qa",
+      "body": "Wild Rift uses a mobile-optimized target lock system. You can tap or drag the attack button directly toward enemy champion portraits or minion/turret sub-buttons. Locking onto a champion ensures all auto-attacks and targeted single-unit spells land on that champion until unlocked or out of range."
+    },
+    {
+      "title": "What is the most efficient clearing route for Junglers?",
+      "layer": "qa",
+      "body": "A standard pathing route starts at Red Brambleback, moves to Raptors, then Blue Sentinel to reach Level 3 quickly before contesting the Rift Scuttler in the river at 1:25. Alternatively, full-clearing all 5 camps allows you to hit Level 4 for early ultimate unlocks."
+    },
+    {
+      "title": "How do Elemental Dragons affect the terrain in Wild Rift?",
+      "layer": "qa",
+      "body": "When the second dragon is defeated, the map shifts to match the element of the third spawning dragon. Infernal burns away bushes and breaks walls; Ocean spawns extra bushes and honeyfruit; Mountain creates new rock walls; Ice adds sliding ice pathways."
+    },
+    {
+      "title": "Why does the map perspective flip when playing on Red Side?",
+      "layer": "qa",
+      "body": "Wild Rift uses dynamic camera rotation so that player teams always attack from left-to-bottom toward right-to-top on their screen. When spawned on Red Side, the map flips visually; indicator icons notify players whether their Duo/Dragon lane is on the top or bottom path."
+    },
+    {
+      "title": "How does Turret Plating function in Wild Rift?",
+      "layer": "qa",
+      "body": "Outer turrets feature 3 plating segments during the first 7 minutes and 30 seconds of the game. Destroying each plate grants localized bonus gold. Plating grants bonus armor and magic resist per destroyed segment to prevent instant early tower collapses."
+    },
+    {
+      "title": "How do active items work in Wild Rift compared to PC League?",
+      "layer": "qa",
+      "body": "In Wild Rift, active item effects (such as Zhonya's Stasis, Protobelt, Quicksilver, or Locket) are acquired by upgrading boots with an Enchantment. Players can only hold one active boot enchantment at a time, keeping control layouts clean."
+    },
+    {
+      "title": "How do I perform a Flash animation cancel combo?",
+      "layer": "qa",
+      "body": "Cast your champion's targeted or directional ability first, and during the initial startup cast frame, tap Flash toward your intended direction. The system instantly relocates your champion before the damage/crowd control box checks for hits."
+    },
+    {
+      "title": "What is the best way to control minion wave equilibrium?",
+      "layer": "qa",
+      "body": "To freeze, keep 3-4 extra enemy minions alive and stop attacking except for last hits. To hard push, use area-of-effect abilities to kill caster minions immediately so your wave crashes into the enemy tower."
+    },
+    {
+      "title": "How do Vision Wards and Sweeper Lens function?",
+      "layer": "qa",
+      "body": "Every champion carries a free trinket slot. Stealth Wards grant vision over invisible bush areas until killed or timed out. Sweeping Lens reveals invisible enemy wards and traps around your champion for 10 seconds, disabling enemy ward vision."
+    },
+    {
+      "title": "What benefits does securing the Rift Scuttler give?",
+      "layer": "qa",
+      "body": "Defeating the Rift Scuttler in either the upper or lower river provides gold, experience, an unkillable speed shrine in front of the dragon/baron pit that boosts allied movement speed, and persistent vision for your team."
+    },
+    {
+      "title": "How does the Champion Fortitude system work in Ranked play?",
+      "layer": "qa",
+      "body": "Ranked Fortitude rewards consistent performance, win streaks, and MVP performances with Fortitude Points. Filling the Fortitude bar prevents losing a mark/star upon defeat, acts as demotion protection, or awards bonus marks upon victory."
+    },
+    {
+      "title": "What does Elder Dragon buff do in end-game situations?",
+      "layer": "qa",
+      "body": "Defeating the Elder Dragon grants the Aspect of the Dragon buff. Damaging enemies applies a true damage burn effect over time, and landing attacks on enemy champions below 20% health instantly executes them with an unavoidable blast."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for League of Legends: Wild Rift?",
+      "layer": "qa",
+      "body": "For competitive play in League of Legends: Wild Rift, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

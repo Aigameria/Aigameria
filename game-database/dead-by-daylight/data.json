@@ -1,0 +1,385 @@
+{
+  "game_id": "dead-by-daylight",
+  "game_name": "Dead by Daylight",
+  "realm": "story",
+  "genre": "horror",
+  "buttons": [
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Perform basic attack as Killer or repair generator / heal teammate as Survivor.",
+      "trial_behavior_en": "Executes lunges on holding down R2 or primary interaction when targeted at objects.",
+      "combo_context_en": "Hold while chasing survivors to charge a full lunge attack around loops.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Use Killer main power or sprint as Survivor.",
+      "trial_behavior_en": "Activates power charge state for Killers like Nurse or Huntress, or triggers Survivor sprint.",
+      "combo_context_en": "Tap L2 while moving to initiate immediate sprint acceleration away from Killer.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1 Shoulder",
+      "normal_action_en": "Hit Skill Checks or execute Secondary Actions (vaulting/pallet drop).",
+      "trial_behavior_en": "Registers precise skill check needle hits inside success or great zones.",
+      "combo_context_en": "Press within 50ms of Skill Check needle entering the white zone for Great Skill Check.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1 Shoulder",
+      "normal_action_en": "Activate Active Perk Ability 1 (e.g., Dead Hard, Invocation).",
+      "trial_behavior_en": "Triggers immediate perk utility buffer window during chase or trial interactions.",
+      "combo_context_en": "Press when injured while running to activate Dead Hard endurance iframe window.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Drop equipped item or use Active Perk Ability 2.",
+      "trial_behavior_en": "Releases survivor item onto ground or triggers secondary perk conditions.",
+      "combo_context_en": "Press to drop item instantly before interacting with Franklins Demise or tech setup.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Emote 1 (Point direction) or switch power mode.",
+      "trial_behavior_en": "Triggers survivor pointing animation to communicate direction to teammates.",
+      "combo_context_en": "Use to signal generator location or bait killer attack visual read.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_left_stick",
+      "platform": "ps5",
+      "label_en": "Left Stick",
+      "normal_action_en": "Character directional movement.",
+      "trial_behavior_en": "Controls character vector and movement speed gradient across terrain.",
+      "combo_context_en": "Rotate 360 degrees quickly while turning camera to perform 360 spin tech against killer swing.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "ps5_right_stick",
+      "platform": "ps5",
+      "label_en": "Right Stick",
+      "normal_action_en": "Camera angle control / Look around.",
+      "trial_behavior_en": "Rotates player perspective view to spot killer, traps, or line of sight.",
+      "combo_context_en": "Flick opposite to character movement to maintain visual contact on killer during loops.",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "xbox_rt",
+      "platform": "xbox",
+      "label_en": "Right Trigger (RT)",
+      "normal_action_en": "Basic Attack / Primary Survivor Interaction.",
+      "trial_behavior_en": "Triggers Killer swing or initiates interaction with generators, hooks, and totems.",
+      "combo_context_en": "Hold RT to perform full-distance lunge attack to clip survivors vaulting pallets.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_lt",
+      "platform": "xbox",
+      "label_en": "Left Trigger (LT)",
+      "normal_action_en": "Killer Special Power / Survivor Sprint.",
+      "trial_behavior_en": "Engages secondary power meter or forces survivor character to sprint.",
+      "combo_context_en": "Hold LT to charge special attack like Chainsaw Sprint or Hatchet throw.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_rb",
+      "platform": "xbox",
+      "label_en": "Right Bumper (RB)",
+      "normal_action_en": "Skill Check Input / Action Perform.",
+      "trial_behavior_en": "Confirms skill check attempt or pulls down pallet / executes vault.",
+      "combo_context_en": "Press RB while running towards window at full speed to execute fast vault.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "xbox_lb",
+      "platform": "xbox",
+      "label_en": "Left Bumper (LB)",
+      "normal_action_en": "Active Ability 1 (Dead Hard / Sprint Burst trigger context).",
+      "trial_behavior_en": "Triggers perk active condition immediately.",
+      "combo_context_en": "Press LB while running injured to gain 0.5s Endurance window.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Drop Held Item / Active Ability 2.",
+      "trial_behavior_en": "Drops medkit, flashlight, or toolbox onto terrain.",
+      "combo_context_en": "Press X under pallet during CJ Tech sequence to drop item instead of vaulting.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_m1",
+      "platform": "pc",
+      "label_en": "Mouse 1 (Left Click)",
+      "normal_action_en": "Basic Attack (Killer) / Repair, Heal, Sabotage (Survivor).",
+      "trial_behavior_en": "Primary mouse input controlling attack swings or main survivor objective interactions.",
+      "combo_context_en": "Click and hold M1 to turn quick attack swing into extended lunge swing.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_m2",
+      "platform": "pc",
+      "label_en": "Mouse 2 (Right Click)",
+      "normal_action_en": "Special Power (Killer) / Use Item (Survivor).",
+      "trial_behavior_en": "Activates killer power mode or consumes survivor equipped item charges.",
+      "combo_context_en": "Hold M2 to shine Flashlight directly at Killer eyes during pickup animation.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_spacebar",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Skill Check Input / Vault / Drop Pallet / Hook Rescue.",
+      "trial_behavior_en": "Performs quick-time actions and environment interactions.",
+      "combo_context_en": "Press Spacebar at peak speed heading straight toward window to lock fast vault animation.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E Key",
+      "normal_action_en": "Active Perk Ability 1.",
+      "trial_behavior_en": "Triggers keybound active perk effect (e.g. Dead Hard, Plot Twist).",
+      "combo_context_en": "Press E right before Killer basic attack lands to absorb damage with Endurance.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_r",
+      "platform": "pc",
+      "label_en": "R Key",
+      "normal_action_en": "Drop Item.",
+      "trial_behavior_en": "Places currently held survivor item on ground.",
+      "combo_context_en": "Press R to surrender item to Killer or drop flashlight for a teammate.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Dead by Daylight.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Dead by Daylight.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Moonwalking Red Stain Mindgame",
+      "layer": "tactics",
+      "body": "As Killer, walk backward while navigating high-wall loops. Because the Red Stain shines forward, walking backward conceals your directional line of sight from the Survivor, tricking them into vaulting or running directly into your path."
+    },
+    {
+      "title": "360 Spin Tech",
+      "layer": "tactics",
+      "body": "As Survivor, when a Killer is right behind you initiating a lunge, rapidly rotate your movement direction (WASD or Left Stick circle) while swinging the camera in the opposite direction. This distorts your hurtbox and forces the Killer's attack camera lock to whiff."
+    },
+    {
+      "title": "Fast Vault vs Medium Vault Angle",
+      "layer": "tactics",
+      "body": "To achieve a Fast Vault (0.5s animation instead of 0.9s Medium Vault), you must be sprinting at full speed for at least 2.5 meters in a straight 90-degree vector perpendicular to the window before hitting the vault key."
+    },
+    {
+      "title": "CJ Tech",
+      "layer": "tactics",
+      "body": "When a Survivor is downed directly inside a dropped pallet footprint, pull down or stand by the pallet. When the Killer attempts to break the pallet, vault over it. This forces the Killer to pick up the downed survivor instead of breaking the pallet, opening a instantaneous flashlight save window."
+    },
+    {
+      "title": "Window Fake and Double-Back",
+      "layer": "tactics",
+      "body": "Run directly toward a vault window during a loop, triggering the Killer to commit to an attack swing or predict a vault. Stop right before the window threshold and step back, causing the Killer's lunge to hit the frame while you transition to another loop."
+    },
+    {
+      "title": "Killer Shack Loop Optimization",
+      "layer": "tactics",
+      "body": "Loop the Killer Shack keeping the outer wall close to your inside shoulder. Run counter-clockwise to force the Killer to take wider corners, allowing 3 full loops before needing to drop the extremely valuable Shack Pallet."
+    },
+    {
+      "title": "Blight Hugtech and Slide Glides",
+      "layer": "tactics",
+      "body": "As The Blight, look straight down or at precise collision geometry during a rush to slide off environment collisions without triggering a bump fatigue animation, allowing extended curved rushes around corner loops."
+    },
+    {
+      "title": "Pallet Stun Baiting",
+      "layer": "tactics",
+      "body": "Run past a pallet edge into the open, then immediately step back into the pallet center. Killers expecting you to keep running will swing into the pallet drop zone, landing you a secure pallet stun."
+    },
+    {
+      "title": "Slugging for Map Pressure",
+      "layer": "tactics",
+      "body": "Instead of hooking a downed Survivor immediately when multiple Survivors are nearby, leave them on the ground (slugging) to apply immediate pressure on surrounding survivors and disrupt generator progression."
+    },
+    {
+      "title": "3-Gen Setup Defense",
+      "layer": "tactics",
+      "body": "Early in the match, identify three generators situated closest to each other. Ignore distant generators and focus patrolling and damaging this cluster to create an unbreachable defensive perimeter in the late game."
+    },
+    {
+      "title": "Flashlight Save Timing",
+      "layer": "tactics",
+      "body": "Begin aiming the flashlight beam directly at the Killer's eyes exactly 1 second into their Survivor pickup animation. If timed correctly, the blinding effect triggers precisely as the pickup animation completes, forcing an instant drop."
+    },
+    {
+      "title": "Crouch-Dodging Ranged Attacks",
+      "layer": "tactics",
+      "body": "When running from ranged Killers like Huntress, Deathslinger, or Trickster, tap crouch right as you hear the throw audio cue or notice the aim lock. Ducking lowers your hurtbox below low-wall obstructions and hatchet collision planes."
+    },
+    {
+      "title": "Bodyblocking with Endurance",
+      "layer": "tactics",
+      "body": "After unhooking, use your baseline 10-second Endurance status effect and haste to physically block narrow choke points or doorways, taking a hit for the unhooker without taking damage."
+    },
+    {
+      "title": "99ing Exit Gates and Recovery",
+      "layer": "tactics",
+      "body": "Power the exit gate switch to 99% progress and stop. Opening the gate starts the Endgame Collapse timer; leaving it at 99% allows your team time to rescue hooked teammates without an active countdown."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Dead by Daylight",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Dead by Daylight."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Coal Tower",
+      "layer": "maps",
+      "body": "A landmark map in The MacMillan Estate featuring a two-story central brick tower structure. The upper floor window provides a strong drop-down loop into lower main terrain."
+    },
+    {
+      "title": "Ironworks of Misery",
+      "layer": "maps",
+      "body": "MacMillan Estate map featuring a large central factory building with a high roof pipe vault, central furnace room, and outer perimeter jungle gyms."
+    },
+    {
+      "title": "Suffocation Pit",
+      "layer": "maps",
+      "body": "A long, dumbbell-shaped map with main mine shaft buildings at opposing ends connected by a narrow central choke point where generators frequently spawn."
+    },
+    {
+      "title": "Azarov's Resting Place",
+      "layer": "maps",
+      "body": "An iconic hour-glass shaped Autohaven Wreckers map. Winning requires preventing the Killer from locking down the narrow central connecting corridor between both halves."
+    },
+    {
+      "title": "Blood Lodge",
+      "layer": "maps",
+      "body": "Autohaven realm map dense with open auto-wreckage loops, pallet tiles, and a central elevated wooden lodge structure."
+    },
+    {
+      "title": "The Thompson House",
+      "layer": "maps",
+      "body": "Coldwind Farm map with a prominent 2-story yellow farmhouse surrounded by high cornfields that obscure visibility for both Killers and Survivors."
+    },
+    {
+      "title": "Fractured Cowshed",
+      "layer": "maps",
+      "body": "Coldwind Farm realm map famous for its open barn main building featuring exceptionally strong window loop vaults and adjacent jungle gym structures."
+    },
+    {
+      "title": "Disturbed Ward",
+      "layer": "maps",
+      "body": "Crotus Prenn Asylum map dominated by a massive oval asylum building in the center, containing multiple floor levels, balcony drop-downs, and generator spawns."
+    },
+    {
+      "title": "Dead Dawg Saloon",
+      "layer": "maps",
+      "body": "Grave of Glenvale realm map styled as a Western town, featuring breakable walls, a 2-story saloon with a balcony, and a gallows generator location."
+    },
+    {
+      "title": "Midwich Elementary School",
+      "layer": "maps",
+      "body": "A square, indoor two-story map from Silent Hill. Features long corridors, stairwells at opposite corners, a central courtyard, and secret room drop-downs."
+    },
+    {
+      "title": "Raccoon City Police Department",
+      "layer": "maps",
+      "body": "Complex indoor map split into East Wing and West Wing variants, featuring tight hallways, main hall balcony loops, and multi-tier room layouts."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Dead by Daylight",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Dead by Daylight, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do Skill Checks work and how do I hit Great Skill Checks?",
+      "layer": "qa",
+      "body": "Skill Checks trigger randomly during interactions like repair and heal. A needle rotates clockwise around a circle. Press the Skill Check button when the needle is in the white zone for a Great Skill Check (+1% bonus progress) or the transparent zone for a Good Skill Check."
+    },
+    {
+      "title": "What is the Terror Radius and Red Stain?",
+      "layer": "qa",
+      "body": "The Terror Radius is an auditory heart-beat cue indicating the Killer's proximity. The Red Stain is a red light cone projected on the ground directly in front of the Killer, revealing their exact facing direction."
+    },
+    {
+      "title": "How does the Hook Stage system work?",
+      "layer": "qa",
+      "body": "Survivors have 3 hook stages: Stage 1 allows self-unhook attempts (4% base chance); Stage 2 triggers Skill Checks to resist entity sacrifice; Stage 3 results in immediate death. Re-hooking advances the stage by 1 level instantly."
+    },
+    {
+      "title": "What are Totems and what is the difference between Hex, Dull, and Boon?",
+      "layer": "qa",
+      "body": "Totems are 5 skull structures on the map. Dull Totems are unlit and inert; Hex Totems glow orange and grant strong Killer perks until cleansed; Boon Totems glow blue and are blessed by Survivors to grant area-of-effect buffs."
+    },
+    {
+      "title": "How does the Hatch spawn and how do I open or close it?",
+      "layer": "qa",
+      "body": "The Hatch spawns randomly when only 1 Survivor remains alive in the trial. It opens automatically with a loud hum. The Killer can stomp it shut to trigger Endgame Collapse, but the last Survivor can reopen it using a Dull or Skeleton Key."
+    },
+    {
+      "title": "What are Scratch Marks and how long do they last?",
+      "layer": "qa",
+      "body": "Scratch Marks are bright red glowing trails left on walls and ground when Survivors sprint. They remain visible to the Killer for 7 seconds by default before fading."
+    },
+    {
+      "title": "What is the Obsession mechanic?",
+      "layer": "qa",
+      "body": "One Survivor per match is designated as the Obsession, marked by tentacles surrounding their status icon. Specific Killer and Survivor perks trigger special effects when interacting with or affecting the Obsession."
+    },
+    {
+      "title": "What do status effects like Exposed, Deep Wound, and Exhaustion do?",
+      "layer": "qa",
+      "body": "Exposed allows basic Killer attacks to down healthy Survivors in 1 hit. Deep Wound forces Survivors to mend within a time limit or bleed out into the dying state. Exhaustion prevents re-using sprint-based Survivor perks until cooled down."
+    },
+    {
+      "title": "What triggers the Endgame Collapse (EGC)?",
+      "layer": "qa",
+      "body": "Endgame Collapse triggers when an exit gate is opened or when the Killer closes the Hatch. A 2-minute timer begins; any Survivor failing to escape before the timer runs out is consumed by the Entity."
+    },
+    {
+      "title": "How does the Bloodweb and Prestige system work?",
+      "layer": "qa",
+      "body": "Players spend Bloodpoints in the Bloodweb to unlock perks, items, add-ons, and offerings. Reaching Level 50 lets you Prestige a character, resetting their Bloodweb level while unlocking tier-1 versions of their unique perks globally for all other characters."
+    },
+    {
+      "title": "What is the difference between M1 (Basic Attack) and M2 (Special Power)?",
+      "layer": "qa",
+      "body": "M1 is the universal basic melee attack or repair/heal action. M2 activates individual character special powers (such as Hillbilly's Chainsaw, Huntress's Hatchets, or Survivor flashlight/medkit utility)."
+    },
+    {
+      "title": "What is the Undetectable status effect on Killers?",
+      "layer": "qa",
+      "body": "Undetectable suppresses the Killer's Terror Radius heartbeat, hides their Red Stain light, and prevents their aura from being revealed to Survivors via perks."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Dead by Daylight?",
+      "layer": "qa",
+      "body": "For competitive play in Dead by Daylight, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

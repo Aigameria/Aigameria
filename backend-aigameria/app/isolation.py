@@ -8,7 +8,7 @@ from typing import Any
 
 PERSIAN_RX = None  # compiled lazily to avoid a global regex dependency
 
-FOOTBALL_GAMES = {"fc27", "fc26", "fc25", "fifa", "efootball"}
+FOOTBALL_GAMES = {"fc27", "fc26", "fc25", "fifa", "efootball", "ea-fc-25", "ea-fc-26"}
 
 GAME_REALMS: dict[str, str] = {
     "cs2": "shooter",
@@ -19,6 +19,8 @@ GAME_REALMS: dict[str, str] = {
     "rainbow-six-siege": "shooter",
     "fc27": "sports",
     "fc26": "sports",
+    "ea-fc-25": "sports",
+    "ea-fc-26": "sports",
     "efootball": "sports",
     "nba2k": "sports_court",
     "tekken-8": "sports_court",

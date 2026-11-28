@@ -1,0 +1,371 @@
+{
+  "game_id": "helldivers-2",
+  "game_name": "Helldivers 2",
+  "realm": "shooter",
+  "genre": "coop_shooter",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Climb or vault over obstacles and low cover.",
+      "trial_behavior_en": "Character initiates a vaulting animation upon contact with a waist-high ledge.",
+      "combo_context_en": "Used after a sprint to clear fences without losing momentum.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Crouch (tap) or Prone (hold) to reduce visibility and recoil.",
+      "trial_behavior_en": "Stance changes from standing to crouched, then to prone if held.",
+      "combo_context_en": "Essential for stabilizing heavy machine gun fire or hiding from Automaton patrols.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Reload weapon or interact with terminals and pickups.",
+      "trial_behavior_en": "Triggers magazine replacement; holding opens the weapon customization wheel.",
+      "combo_context_en": "Hold Square to adjust scope zoom, fire rate, or flashlight settings.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Switch between primary and secondary weapons.",
+      "trial_behavior_en": "Swaps current held firearm; holding equips the support weapon.",
+      "combo_context_en": "Quickly swap to secondary when primary magazine is empty during a swarm.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Open Stratagem menu to input call-in codes.",
+      "trial_behavior_en": "HUD overlay appears showing available orbital strikes and equipment.",
+      "combo_context_en": "Hold L1 while using D-pad to call in a Reinforcement or Resupply.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Quick ping or open communication wheel.",
+      "trial_behavior_en": "Places a marker on the map or highlights an enemy for the squad.",
+      "combo_context_en": "Hold R1 to select specific voice commands like 'Thank You' or 'Sorry'.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Aim Down Sights (ADS) or tighten hip-fire spread.",
+      "trial_behavior_en": "Camera zooms in and crosshairs tighten for precision shots.",
+      "combo_context_en": "Required for targeting weak points on armored enemies like Chargers.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Fire current weapon or throw a stratagem beacon.",
+      "trial_behavior_en": "Discharges ammunition; pressure-sensitive triggers provide haptic feedback.",
+      "combo_context_en": "Release after inputting a stratagem code to deploy the beacon.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_w_a_s_d",
+      "platform": "pc",
+      "label_en": "W/A/S/D",
+      "normal_action_en": "Standard movement controls for the Helldiver.",
+      "trial_behavior_en": "Translates keyboard input into 360-degree directional movement.",
+      "combo_context_en": "Used in conjunction with Shift to sprint away from Terminid hunters.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "pc_ctrl",
+      "platform": "pc",
+      "label_en": "Left Ctrl",
+      "normal_action_en": "Hold to open the Stratagem input menu.",
+      "trial_behavior_en": "Displays the directional key requirements for orbital and eagle strikes.",
+      "combo_context_en": "Combine with WASD or Arrow keys to input codes rapidly.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_g",
+      "platform": "pc",
+      "label_en": "G",
+      "normal_action_en": "Quickly throw a grenade.",
+      "trial_behavior_en": "Character pulls and tosses a grenade at the current reticle position.",
+      "combo_context_en": "Essential for closing bug holes or destroying bot fabricators.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_v",
+      "platform": "pc",
+      "label_en": "V",
+      "normal_action_en": "Perform a melee strike.",
+      "trial_behavior_en": "Helldiver strikes with the butt of their weapon or a fist.",
+      "combo_context_en": "Used to push back small scavengers when they get too close.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "pc_tab",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Open the Minimap and mission objectives.",
+      "trial_behavior_en": "Toggles the holographic map overlay for navigation.",
+      "combo_context_en": "Right-click while map is open to place custom waypoints.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Dive to the ground to avoid damage.",
+      "trial_behavior_en": "Helldiver leaps forward or sideways into a prone position.",
+      "combo_context_en": "Crucial for extinguishing fire or dodging a Charger's rush.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "xbox_lb",
+      "platform": "pc",
+      "label_en": "LB (Controller)",
+      "normal_action_en": "Access Stratagem list.",
+      "trial_behavior_en": "Activates the stratagem interface for controller users.",
+      "combo_context_en": "Hold LB and use D-pad to call for an Eagle Airstrike.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "xbox_rb",
+      "platform": "pc",
+      "label_en": "RB (Controller)",
+      "normal_action_en": "Tag enemies or locations.",
+      "trial_behavior_en": "Places a contextual marker for teammates to see.",
+      "combo_context_en": "Double tap to mark a high-priority threat like a Hulk.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Helldivers 2.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Helldivers 2.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Tactical Reloading",
+      "layer": "tactics",
+      "body": "Reloading while a round is still in the chamber is faster than a dry reload because the Helldiver doesn't need to rack the bolt. Monitor your ammo count to save precious seconds during combat."
+    },
+    {
+      "title": "The Dive-Dodge",
+      "layer": "tactics",
+      "body": "Diving (Space/Circle) provides a brief window of invulnerability to explosion shockwaves and allows you to instantly go prone, which reduces damage from nearby blasts and puts out fire."
+    },
+    {
+      "title": "Stratagem Beacon Sticking",
+      "layer": "tactics",
+      "body": "You can stick stratagem beacons to enemies, particularly chargers or shield generators. If a blue beacon (equipment) sticks to an enemy, the pod will track and crush them upon impact."
+    },
+    {
+      "title": "Grenade Cooking",
+      "layer": "tactics",
+      "body": "Hold the grenade button to cook it. This is vital for air-bursting grenades over groups of enemies or ensuring a grenade explodes the moment it enters a bug hole."
+    },
+    {
+      "title": "Armor Stripping",
+      "layer": "tactics",
+      "body": "Use anti-tank weapons like the EAT-17 or Recoilless Rifle to blow the leg armor off a Charger. Once the orange flesh is exposed, small arms fire can kill it in seconds."
+    },
+    {
+      "title": "Stealth Infiltration",
+      "layer": "tactics",
+      "body": "Going prone significantly reduces your detection radius. You can crawl past entire Automaton patrols or Terminid nests without firing a single shot if you stay out of their direct line of sight."
+    },
+    {
+      "title": "Resupply Baiting",
+      "layer": "tactics",
+      "body": "In a pinch, use the Resupply pod as a weapon. Call it down directly on the path of a slow-moving heavy enemy like a Bile Titan to deal massive impact damage."
+    },
+    {
+      "title": "Eagle Rearm Management",
+      "layer": "tactics",
+      "body": "Manually trigger the 'Eagle Rearm' stratagem when you have one charge left and a lull in combat. This ensures you have a full payload ready for the next major engagement."
+    },
+    {
+      "title": "Stamina Boosting",
+      "layer": "tactics",
+      "body": "Using a Stim pack while at full health but low stamina will instantly refill your stamina bar and provide a brief window of infinite sprint. Useful for long-distance extraction runs."
+    },
+    {
+      "title": "Hellpod Steering",
+      "layer": "tactics",
+      "body": "When being reinforced, you can steer your Hellpod. Use this to land on high ground inaccessible to enemies or to crush a heavy unit like a Hulk on your way down."
+    },
+    {
+      "title": "Sentry High-Ground",
+      "layer": "tactics",
+      "body": "Always place sentries on elevated terrain or rocks. This prevents them from being easily destroyed by melee enemies and reduces the risk of friendly fire on your squad."
+    },
+    {
+      "title": "Fabricator Vent Sniping",
+      "layer": "tactics",
+      "body": "Automaton Fabricators can be destroyed by throwing a grenade into the top vents or by firing an Autocannon shot directly into the vent flap from a distance."
+    },
+    {
+      "title": "Sample Safety",
+      "layer": "tactics",
+      "body": "If you are carrying many samples, drop them at the Extraction Zone (hold D-pad Down/X) early in the mission. This ensures they are safe even if you die deep in enemy territory later."
+    },
+    {
+      "title": "Jump Pack Flanking",
+      "layer": "tactics",
+      "body": "Use the Jump Pack to reach the top of cliffs or buildings. From here, you can rain down fire with relative safety, as most Terminids cannot reach high elevations."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Helldivers 2",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Helldivers 2."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Malevelon Creek",
+      "layer": "maps",
+      "body": "A jungle planet known for its dense foliage and perpetual twilight. It is a primary front in the war against the Automatons, requiring high visibility gear and short-range tactics."
+    },
+    {
+      "title": "Hellmire",
+      "layer": "maps",
+      "body": "A desert world plagued by frequent fire tornadoes. Survival requires constant movement and monitoring of the environment to avoid being trapped in fire storms."
+    },
+    {
+      "title": "Erata Prime",
+      "layer": "maps",
+      "body": "A barren, sandy planet with low visibility due to dust storms. It is a common breeding ground for Terminids, making long-range engagement difficult."
+    },
+    {
+      "title": "Draupnir",
+      "layer": "maps",
+      "body": "A rocky, mountainous world with frequent fog. The verticality makes it ideal for Jump Pack users but difficult for heavy vehicle deployment."
+    },
+    {
+      "title": "Fenris III",
+      "layer": "maps",
+      "body": "A cold, moon-like environment with craters and frozen tundras. The lack of cover makes orbital strikes highly effective against large swarms."
+    },
+    {
+      "title": "Ubanea",
+      "layer": "maps",
+      "body": "A red-soiled planet with industrial ruins. It serves as a key strategic point for Automaton manufacturing and features many fortified bases."
+    },
+    {
+      "title": "Vandalon IV",
+      "layer": "maps",
+      "body": "An ice planet where extreme cold increases weapon heat sink efficiency but slows down Helldiver movement through deep snow."
+    },
+    {
+      "title": "Meridia",
+      "layer": "maps",
+      "body": "Formerly a jungle world, now a Supercolony of Terminids. It is the site of high-stakes missions involving experimental weaponry and massive bug density."
+    },
+    {
+      "title": "Estanu",
+      "layer": "maps",
+      "body": "A planet characterized by its bright blue flora and frequent blizzards. Visibility can drop to near zero, requiring the use of radar and pings."
+    },
+    {
+      "title": "Turing",
+      "layer": "maps",
+      "body": "A picturesque world with colorful forests. It is often a target for Terminid expansion, requiring rapid response to protect research outposts."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Helldivers 2",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Helldivers 2, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock new Stratagems?",
+      "layer": "qa",
+      "body": "Stratagems are purchased at the Ship Management terminal using Requisition Slips earned by completing missions and secondary objectives."
+    },
+    {
+      "title": "What are Warbonds?",
+      "layer": "qa",
+      "body": "Warbonds are the game's progression system. You spend Medals earned from missions to unlock new weapons, armor, and cosmetics."
+    },
+    {
+      "title": "How do I kill a Bile Titan?",
+      "layer": "qa",
+      "body": "Use heavy anti-tank weapons like the Railgun, Spear, or Orbital Precision Strike. Aim for the head or the green glowing sacks on its underbelly."
+    },
+    {
+      "title": "What is the difference between armor types?",
+      "layer": "qa",
+      "body": "Light armor offers high speed and stamina but low protection. Heavy armor provides high damage resistance but makes you move slower and drain stamina faster."
+    },
+    {
+      "title": "How do I find Super Samples?",
+      "layer": "qa",
+      "body": "Super Samples (Pink) only appear on Difficulty 7 (Suicide Mission) and higher. They are usually found around a unique, bulbous silver rock formation."
+    },
+    {
+      "title": "Can I play Helldivers 2 solo?",
+      "layer": "qa",
+      "body": "Yes, you can set your matchmaking to 'Private'. However, the game is balanced for four players, so solo play is significantly more challenging."
+    },
+    {
+      "title": "How do I destroy Automaton Dropships?",
+      "layer": "qa",
+      "body": "Shoot one of the four engines with an Expendable Anti-Tank (EAT), Recoilless Rifle, or Quasar Cannon to bring it down before it deploys troops."
+    },
+    {
+      "title": "What does the 'Booster' slot do?",
+      "layer": "qa",
+      "body": "Boosters provide passive buffs to the entire squad, such as increased stamina, more starting ammo, or faster extraction times."
+    },
+    {
+      "title": "How do I use the SOS Beacon?",
+      "layer": "qa",
+      "body": "The SOS Beacon is a stratagem available in every mission. Throwing it makes your lobby high-priority for players using the 'Quickplay' feature."
+    },
+    {
+      "title": "What is the Galactic War?",
+      "layer": "qa",
+      "body": "It is a live, community-driven campaign. Every mission completed contributes to the liberation of a planet, influenced by the entire player base."
+    },
+    {
+      "title": "How do I deal with 'Stalkers'?",
+      "layer": "qa",
+      "body": "Stalkers are camouflaged Terminids. If you see one, follow its retreat path to find and destroy the Stalker Nest, or they will keep spawning indefinitely."
+    },
+    {
+      "title": "What is 'Friendly Fire' policy?",
+      "layer": "qa",
+      "body": "Friendly fire is always on and is a core mechanic. Use communication and careful positioning to avoid killing your teammates with stratagems or stray bullets."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Helldivers 2?",
+      "layer": "qa",
+      "body": "For competitive play in Helldivers 2, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

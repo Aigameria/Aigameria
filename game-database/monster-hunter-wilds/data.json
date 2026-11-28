@@ -1,0 +1,371 @@
+{
+  "game_id": "monster-hunter-wilds",
+  "game_name": "Monster Hunter Wilds",
+  "realm": "story",
+  "genre": "action_rpg",
+  "buttons": [
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Standard Attack / Draw Weapon",
+      "trial_behavior_en": "Triggers basic combo starter; verifies input latency for melee engagement.",
+      "combo_context_en": "Primary link for overhead slashes and vertical strikes in most weapon trees.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Special Attack / Interaction",
+      "trial_behavior_en": "Executes weapon-specific unique moves or gathers materials from nodes.",
+      "combo_context_en": "Used for horizontal sweeps or heavy finishers depending on the current stance.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Evade / Roll",
+      "trial_behavior_en": "Initiates a dodge roll with i-frames to avoid monster hitboxes.",
+      "combo_context_en": "Cancels recovery frames after an attack to reposition for the next strike.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Use Item / Sheathe Weapon",
+      "trial_behavior_en": "Consumes selected item from the radial menu or puts weapon away.",
+      "combo_context_en": "Essential for transitioning into a sprint or using a Slinger burst mid-combat.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Radial Menu / Camera Reset",
+      "trial_behavior_en": "Opens the quick-access item wheel or centers camera on the target.",
+      "combo_context_en": "Used to quickly select whetstones or potions without stopping movement.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Focus Mode / Slinger Aim",
+      "trial_behavior_en": "Enters the new Focus Mode to highlight monster wounds and weak points.",
+      "combo_context_en": "Required for executing Focus Strikes and precise Slinger ammo placement.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Sprint / Sheathe",
+      "trial_behavior_en": "Increases movement speed at the cost of stamina while weapon is sheathed.",
+      "combo_context_en": "Transitions from a run into a leaping draw attack or wall-run.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Guard / Unique Action",
+      "trial_behavior_en": "Raises shield or activates the weapon's secondary mechanic (e.g., Spirit Blade).",
+      "combo_context_en": "Core button for high-damage finishers like the True Charged Slash or Elemental Discharge.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "y_button",
+      "platform": "xbox",
+      "label_en": "Y",
+      "normal_action_en": "Standard Attack",
+      "trial_behavior_en": "Standard vertical strike; checks for input registration during active frames.",
+      "combo_context_en": "The foundation for most ground-based offensive chains.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "b_button",
+      "platform": "xbox",
+      "label_en": "B",
+      "normal_action_en": "Special Attack",
+      "trial_behavior_en": "Triggers heavy or wide-reaching attacks unique to the weapon class.",
+      "combo_context_en": "Often used to pivot the character's direction during a combo.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "a_button",
+      "platform": "xbox",
+      "label_en": "A",
+      "normal_action_en": "Evade",
+      "trial_behavior_en": "Performs a defensive roll or slide to mitigate incoming damage.",
+      "combo_context_en": "Can be followed by a rising slash if timed correctly after a dodge.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x_button",
+      "platform": "xbox",
+      "label_en": "X",
+      "normal_action_en": "Use Item",
+      "trial_behavior_en": "Activates the currently selected item in the HUD.",
+      "combo_context_en": "Allows for rapid healing or buffing when the monster is staggered.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "mouse_left",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Primary Attack",
+      "trial_behavior_en": "Standard mouse-driven attack input for high precision.",
+      "combo_context_en": "Main input for basic attack strings on keyboard/mouse setups.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "mouse_right",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "Secondary Attack",
+      "trial_behavior_en": "Executes the secondary or heavy attack move set.",
+      "combo_context_en": "Combined with Left Click for powerful 'Both Buttons' special moves.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Evade / Jump",
+      "trial_behavior_en": "Standard evasion key for PC players.",
+      "combo_context_en": "Used for vaulting off ledges or dodging through monster roars.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "key_v",
+      "platform": "pc",
+      "label_en": "V Key",
+      "normal_action_en": "Focus Mode Toggle",
+      "trial_behavior_en": "Activates the Focus Mode overlay for targeting wounds.",
+      "combo_context_en": "Essential for PC users to transition into Focus Strikes during combat.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "L3 Click",
+      "normal_action_en": "Tactical sprint, boost, or camera reset.",
+      "trial_behavior_en": "Verifies stick deflection combined with click threshold.",
+      "combo_context_en": "Initiates slide-cancels and high-velocity positional rotations.",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "R3 Click",
+      "normal_action_en": "Melee strike, target lock-on, or zoom toggle.",
+      "trial_behavior_en": "Thumbstick click responsiveness under directional pressure.",
+      "combo_context_en": "Crucial for panic-melee encounters and rapid target snapping.",
+      "timing_ms": 90
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Focus Strike Wound Exploitation",
+      "layer": "tactics",
+      "body": "In Focus Mode, attacking highlighted red wounds on a monster deals massive damage and can cause a part break or stagger. Use Focus Strikes (L2 + R1/R2) to destroy these wounds for maximum efficiency."
+    },
+    {
+      "title": "Seikret Weapon Swapping",
+      "layer": "tactics",
+      "body": "While mounted on your Seikret, you can access your weapon bag to switch between two different weapon types mid-hunt, allowing you to adapt to different monster phases or elemental weaknesses."
+    },
+    {
+      "title": "Power Clash Struggle",
+      "layer": "tactics",
+      "body": "When certain heavy attacks collide with a monster's strike, a Power Clash begins. Rapidly press the attack button to win the struggle and knock the monster down for a massive opening."
+    },
+    {
+      "title": "Environmental Lightning Rods",
+      "layer": "tactics",
+      "body": "During the 'Inclemency' weather phase in the Windward Plains, you can lure monsters near lightning rods or use the Hook Slinger to trigger electrical discharges that paralyze the target."
+    },
+    {
+      "title": "Seikret Auto-Sharpen",
+      "layer": "tactics",
+      "body": "While riding the Seikret, you can use a Whetstone to sharpen your weapon. This allows you to maintain sharpness while chasing a fleeing monster without losing momentum."
+    },
+    {
+      "title": "Hook Slinger Long-Range Gathering",
+      "layer": "tactics",
+      "body": "The Hook Slinger can be used to gather plants, ores, and insects from a distance. It can also be used to trigger environmental traps like falling boulders from far away."
+    },
+    {
+      "title": "Offset Attacks",
+      "layer": "tactics",
+      "body": "Some weapons, like the Great Sword, have 'Offset Attacks' that can parry a monster's incoming strike if timed perfectly, leading directly into a powerful counter-attack."
+    },
+    {
+      "title": "Wound Creation via Repeated Hits",
+      "layer": "tactics",
+      "body": "Focusing your attacks on a specific body part will eventually create a 'Wound'. These wounds are visible in Focus Mode and act as temporary weak points for all players."
+    },
+    {
+      "title": "Slinger Burst Combo Extension",
+      "layer": "tactics",
+      "body": "After certain attacks, you can fire a Slinger Burst to flinch the monster and skip directly to the final hit of your weapon's most powerful combo."
+    },
+    {
+      "title": "Mounting Jump from Seikret",
+      "layer": "tactics",
+      "body": "While riding at high speed, use the jump command to launch yourself into the air. This provides an easy way to initiate aerial attacks and mount the monster."
+    },
+    {
+      "title": "Popo Herding for Protection",
+      "layer": "tactics",
+      "body": "Small monsters like Popo or Dalthydon react to the environment. You can use them as a meat shield or a distraction to lure a large predator into a specific trap zone."
+    },
+    {
+      "title": "Focus Guard Directional Blocking",
+      "layer": "tactics",
+      "body": "In Focus Mode, your character will automatically face the direction of the camera. This allows for 'Focus Guarding', making it easier to block attacks from mobile monsters."
+    },
+    {
+      "title": "Flashfly Cage Deployment",
+      "layer": "tactics",
+      "body": "Utilize the environment's Flashflies by hitting them with a Slinger pod. This creates a blinding flash that can knock flying monsters out of the air instantly."
+    },
+    {
+      "title": "Dung Pod Herd Separation",
+      "layer": "tactics",
+      "body": "Monsters in Wilds often travel in herds. Use Dung Pods to force a specific monster to leave the pack, allowing you to engage it in a 1v1 scenario without interference."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Monster Hunter Wilds",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Monster Hunter Wilds."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Windward Plains",
+      "layer": "maps",
+      "body": "A vast, open desert region characterized by shifting sands, rocky plateaus, and extreme weather cycles including devastating sandstorms."
+    },
+    {
+      "title": "Forbidden Lands",
+      "layer": "maps",
+      "body": "The primary setting of the game, an unexplored frontier filled with ancient ruins and diverse ecosystems that change dynamically over time."
+    },
+    {
+      "title": "Kunafa Village",
+      "layer": "maps",
+      "body": "A central hub village known for its cheese-making and Seikret breeding. It serves as the player's base for gear upgrades and quest management."
+    },
+    {
+      "title": "Base Camp",
+      "layer": "maps",
+      "body": "Customizable outposts that can be established in various locations across the map, providing a place to rest, eat, and change equipment."
+    },
+    {
+      "title": "The Scarlet Forest",
+      "layer": "maps",
+      "body": "A dense, vibrant woodland area with red-leafed trees and complex verticality, home to many agile and arboreal monsters."
+    },
+    {
+      "title": "Lightning Peaks",
+      "layer": "maps",
+      "body": "High-altitude crags where thunderstorms are frequent. The terrain is dangerous due to both the monsters and the constant threat of lightning strikes."
+    },
+    {
+      "title": "Underground Caverns",
+      "layer": "maps",
+      "body": "A network of tunnels beneath the Windward Plains where rare ores can be found and certain monsters retreat to sleep."
+    },
+    {
+      "title": "Oasis Outpost",
+      "layer": "maps",
+      "body": "A small, safe zone within the desert where hunters can replenish water supplies and interact with local researchers."
+    },
+    {
+      "title": "Sand Ship Deck",
+      "layer": "maps",
+      "body": "A mobile platform used for traversing the deep sands and engaging in massive-scale hunts against colossal desert-dwelling monsters."
+    },
+    {
+      "title": "Ancient Forest Remnants",
+      "layer": "maps",
+      "body": "A nostalgic area featuring overgrown structures that hint at the history of the Forbidden Lands and the civilizations that came before."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Monster Hunter Wilds",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Monster Hunter Wilds, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Does Monster Hunter Wilds support cross-play?",
+      "layer": "qa",
+      "body": "Yes, Monster Hunter Wilds supports full cross-play across PS5, Xbox Series X/S, and PC, allowing hunters on all platforms to play together."
+    },
+    {
+      "title": "What is Focus Mode?",
+      "layer": "qa",
+      "body": "Focus Mode is a new mechanic that allows players to aim attacks and guards more precisely while highlighting monster wounds and weak points for extra damage."
+    },
+    {
+      "title": "Can I carry two weapons at once?",
+      "layer": "qa",
+      "body": "Yes, you can equip two weapons in your Seikret's weapon bag and switch between them while mounted during a hunt."
+    },
+    {
+      "title": "How do Wounds work in Wilds?",
+      "layer": "qa",
+      "body": "Attacking the same part of a monster repeatedly creates a wound. These wounds can be exploited in Focus Mode to deal massive damage and cause staggers."
+    },
+    {
+      "title": "What is a Seikret?",
+      "layer": "qa",
+      "body": "The Seikret is your new animal mount. It can automatically navigate to targets, allow you to use items or sharpen weapons while moving, and carry a second weapon."
+    },
+    {
+      "title": "How does the weather affect the game?",
+      "layer": "qa",
+      "body": "The environment shifts between three states: Plenty (abundant resources), Fallow (harsh conditions), and Inclemency (dangerous storms that change monster behavior)."
+    },
+    {
+      "title": "Is there a village or hub area?",
+      "layer": "qa",
+      "body": "Yes, Kunafa Village serves as the main hub, but players can also set up temporary Base Camps throughout the open-world maps."
+    },
+    {
+      "title": "What is the Hook Slinger?",
+      "layer": "qa",
+      "body": "The Hook Slinger is an upgraded tool used for gathering items from a distance, interacting with environmental traps, and swinging from certain points."
+    },
+    {
+      "title": "Can I play the game solo?",
+      "layer": "qa",
+      "body": "Yes, the entire game can be played solo. You can also call in AI-controlled Support Hunters if you want help without playing with other people."
+    },
+    {
+      "title": "What are Power Clashes?",
+      "layer": "qa",
+      "body": "Power Clashes occur when your attack meets a monster's attack head-on. You must win a button-mashing mini-game to overpower the monster and create an opening."
+    },
+    {
+      "title": "How do I heal during a hunt?",
+      "layer": "qa",
+      "body": "You can use Potions or Mega Potions from your item bar. In Wilds, you can also consume these while riding your Seikret for safer healing."
+    },
+    {
+      "title": "What is the 'Inclemency' phase?",
+      "layer": "qa",
+      "body": "It is a peak environmental event, such as a massive lightning storm, where apex predators appear and the map becomes significantly more hazardous."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Monster Hunter Wilds?",
+      "layer": "qa",
+      "body": "For competitive play in Monster Hunter Wilds, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

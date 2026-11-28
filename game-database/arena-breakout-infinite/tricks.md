@@ -1,0 +1,20 @@
+# Arena Breakout: Infinite — Tricks, Tactics & Mechanics
+
+Master tactics, mechanical exploits, and execution combos for **Arena Breakout: Infinite** (`arena-breakout-infinite`).
+
+| Title | Layer | Details |
+| :--- | :--- | :--- |
+| **What are the core skills and mechanics to master in Arena Breakout: Infinite?** | `controls` | Ballistics and Armor Tier Penetration (T1–T6); Localized Limb Damage, Surgery Kits, and Painkiller Pre-Medding; Deep Gunsmith Weapon Modding and Recoil/Ergonomics Balancing; Audio Cue Tracking and Sound-Indicator Awareness; High-Value Loot Routing, Key Rooms, and Conditional Extractions |
+| **What are the main maps, worlds, or regions in Arena Breakout: Infinite?** | `controls` | Farm, Valley, Northridge, Armory, TV Station, Airport |
+| **What are the best meta strategies and progression approaches in Arena Breakout: Infinite?** | `controls` | Invest more Koen in high-penetration ammo (T4/T5) than in expensive gun attachments, as ammo tier determines time-to-kill against armored operators. \| Run 'leg meta' high-flesh-damage dum-dum or buckshot rounds on budget kits to bypass T5/T6 helmets and vests entirely. \| Pre-pop painkillers before pushing contested POIs like Motel (Farm) or TV Station corridors so blacked-out legs do not stop you from sprinting to cover. \| Memorize PMC spawn points at raid start to anticipate immediate flanking angles within the first 60 seconds. |
+| **What are the top pro tips and tricks for improving in Arena Breakout: Infinite?** | `controls` | Always inspect magazine ammo types and check chambered rounds before entering Lockdown or Forbidden Zone raids. \| Use Covert Ops (Scav) runs on cooldown to earn risk-free Koen and learn map layouts, key rooms, and extraction triggers. \| Equip tactical headsets (such as GS2 or Commander) on every serious raid—amplified footstep range wins more fights than heavier helmets. \| Sell high-demand barter items and gun parts directly on the Market rather than to Contacts for significantly higher Koen returns. |
+| **Advanced Movement & Trajectory Optimization in Arena Breakout: Infinite** | `tactics` | Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Arena Breakout: Infinite. |
+| **Animation Canceling & Recovery Optimization** | `tactics` | Canceling back-swing weapon animations or slide recoveries via weapon swap or crouch toggling shaves off crucial recovery frames. |
+| **Corner Peeking & Angle Advantage Protocol** | `tactics` | Utilizing perspective advantage when clearing corners: positioning further away from cover widens your field of view relative to opposing sightlines. |
+| **Optimal Ability & Cooldown Economy** | `tactics` | Synchronize cooldown expenditures with team pushes or objective timers rather than isolated panic casts to maximize value per engagement cycle. |
+| **High-Ground Control & Positional Anchoring** | `tactics` | Controlling elevated geography forces opponents into predictable approach angles while providing superior cover egress options. |
+| **Resource Management & Inventory Optimization** | `tactics` | Prioritizing high-tier consumables and ammo reserves tailored to the endgame phase prevents resource starvation during pivotal moments. |
+| **Frame-Perfect Input Queuing** | `tactics` | Buffering inputs during active animations ensures immediate next-action execution on the exact first available active frame. |
+| **Crosshair Placement & Pre-Aiming Fundamentals** | `tactics` | Maintain crosshair alignment strictly at opponent head/critical level at all times, pre-aiming common contact corners before exposing your character. |
+| **Bait-and-Switch Team Positioning** | `tactics` | Creating misdirection by showing presence on one flank while teammates rotate to the vulnerable weak-side flank. |
+| **Audio Cue Recognition & Sound Trapping** | `tactics` | Leveraging sound cues (footsteps, weapon reloads, ability activations) to pinpoint exact enemy coordinates through obstacles without visual confirmation. |

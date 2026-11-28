@@ -1,0 +1,24 @@
+# Valorant Mobile — Button & Trial Action Matrix
+
+Granular controller and keyboard/mouse mappings for **Valorant Mobile** (`valorant-mobile`), including real-time AIGAMERIA Controller Trainer trial behaviors, input timings, and combo chaining.
+
+| Platform | Button ID | Label | Normal Action | Trial / Trainer Behavior | Combo Context | Timing (ms) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| mobile | `touch_fire` | Right Fire Icon | Fires the equipped weapon continuously or in single taps. | Registers immediate touch press down event to trigger gun muzzle flash and recoil bloom. | Hold down while dragging thumb down to execute active recoil compensation. | 16 |
+| mobile | `touch_ads` | ADS / Focus Icon | Toggles or holds Aim Down Sights for improved zoom and tighter spread. | Triggers scope transition animation and adjusts camera sensitivity multiplier. | Tap immediately prior to firing continuous bursts with Vandal or Phantom. | 80 |
+| mobile | `touch_crouch` | Crouch Icon | Lowers agent stance to minimize crosshair inaccuracy and reduce hit box profile. | Transitions player camera vertically while altering movement speed multipliers. | Combine with forward sprint joystick to trigger a low-profile slide-peek. | 50 |
+| mobile | `touch_jump` | Jump Icon | Causes agent to hop vertically off ground level. | Applies vertical impulse to character model and increases air inaccuracy. | Tap at the exact instant of landing to perform smooth bunny-hopping momentum maintenance. | 100 |
+| mobile | `touch_ability_1` | Ability 1 Icon | Equips or instantly casts the agent's primary tactical utility. | Displays trajectory indicator arc or immediately triggers skill activation sound. | Chain with quick-swap weapon buttons to immediately swing after flash detonation. | 120 |
+| mobile | `touch_ability_2` | Ability 2 Icon | Equips or deploys secondary utility like smoke, wall, or trap. | Renders placement grid on ground terrain or shows casting animation. | Tap while holding jump button for elevated utility placement over obstacles. | 120 |
+| mobile | `touch_ability_3` | Ability 3 (Signature) | Casts agent signature ability which recharges via kills or cooldown. | Activates core signature skill HUD prompt and play sound effect. | Cast during peeking turn to clear chokepoints safe from sniper angles. | 150 |
+| mobile | `touch_ultimate` | Ultimate Icon | Unleashes high-impact ultimate ability when full ultimate points are gathered. | Plays map-wide agent voice line and triggers ultimate interface state. | Combine with initiator ping scan to target enemies through smoke structures. | 200 |
+| mobile | `touch_plant_defuse` | Spike Action Icon | Plants Spike on site or defuses active opponent Spike. | Displays circular channel bar requiring uninterrupted interaction hold. | Tap once to trigger audio bait, then immediately swap back to primary weapon. | 100 |
+| ps5 | `r2_fire` | R2 Trigger | Primary weapon discharge on connected gamepad configuration. | Analog trigger pull registers input dynamic from soft pull to bottom out. | Pull concurrently with gyro tilt for micro-recoil adjustment. | 20 |
+| ps5 | `l2_ads` | L2 Trigger | Focus mode weapon zoom and precision aim multiplier. | Engages adaptive trigger resistance and tightens spread parameters. | Hold L2 while pressing R2 for long-range single-tap headshots. | 60 |
+| ps5 | `cross_jump` | Cross (X) | Executes character jump movement. | Triggers vertical velocity change on press down. | Press while airborne to jump-spot over high boxes at chokepoints. | 90 |
+| ps5 | `circle_crouch` | Circle | Toggles stance into crouch position. | Changes height hitbox down to lower level. | Press during movement to perform drop-crouch shot to evade enemy crosshair height. | 40 |
+| xbox | `rt_fire` | Right Trigger (RT) | Fires active weapon. | Registers trigger depth for weapon auto-fire logic. | Tap rhythmically to maintain first-shot accuracy on long-range rifle engagements. | 20 |
+| xbox | `lt_ads` | Left Trigger (LT) | Activates focus mode or secondary zoom interface. | Engages dynamic zoom transition on game display. | Release right before sprinting away to avoid sight-out speed penalty. | 60 |
+| xbox | `a_jump` | A Button | Initiates jump mechanic. | Applies upward vector acceleration to model. | Time with crouch button in air to perform crouch-jump onto tall crates. | 90 |
+| ps5 | `cross` | Cross (X) | Primary interact, jump or confirm action in Valorant Mobile. | Verifies rapid input timing (100-150ms window) for responsive execution in Valorant Mobile. | Chains into sprint slides, combo starters, or aerial cancels. | 120 |
+| ps5 | `circle` | Circle (O) | Crouch, dodge, slide or cancel action. | Measures defensive reflex and directional evasion reaction time. | Essential for frame-perfect evasion and animation resets. | 130 |

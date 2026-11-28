@@ -1,0 +1,19 @@
+# Baldur's Gate 3 — Maps, Locations & Callouts
+
+Key competitive maps, callouts, and strategic territory guides for **Baldur's Gate 3** (`baldur-s-gate-3`).
+
+| Location / Map | Details |
+| :--- | :--- |
+| **Emerald Grove / Druid Grove** | Act 1 starting sanctuary region. Features the Sacred Pool, Tiefling Hideout, Arron's Vendor shop, Hollow training grounds, and Auntie Ethel's initial location. Contains crucial early quests regarding the Druid ritual, goblin threats, and recruiting Wyll and Gale nearby. |
+| **Blighted Village** | Act 1 central hub overrun by goblins and an ogre trio. Key landmarks include the Apothecary's Cellar leading to the Necromancy of Thay book, the Forge with the Sussur Bark blueprint, the Windmill where Barcus Wroot is trapped, and the main well entrance to the Whispering Depths phase spider lair. |
+| **Shattered Sanctum & Goblin Camp** | Act 1 enemy stronghold. Divided into the exterior Courtyard, Selûnite Temple interiors, and Sub-level Dungeons. Contains the three goblin leaders (Priestess Gut, Minthara, Dror Ragzlin), Volo's cage, Halsin's holding cell, and access routes down into the Underdark. |
+| **Underdark & Grymforge** | Act 1 subterranean network. Major callouts include the Selûnite Outpost, Myconid Colony, Decrepit Village docks, Arcane Tower, and the across-lake ancient Sharran fortress of Grymforge, featuring True Soul Nere and the Adamantine Forge encounter. |
+| **Rosymorn Monastery & Crèche Y'llek** | Act 1.5 Mountain Pass map. Key locations include the Monastery ruins top floor, Stained Glass Window puzzle room, and the basement Githyanki Crèche Y'llek housing the Zaith'isk, Inquisitor W'wargaz, and the Blood of Lathander legendary mace vault. |
+| **Last Light Inn** | Act 2 safe haven shielded by Isobel's lunar magic in the Shadow-Cursed Lands. Functions as the central quest hub housing Jaheira, Dammon the blacksmith, Counsel Florrick, Art Cullagh, and Isobel. Subject to an enemy assault encounter that dictates Act 2 outcomes. |
+| **Moonrise Towers** | Act 2 main seat of power for Absolute Cult leader General Ketheric Thorm. Features the Main Throne Room, Prison Dungeon level, Balthazar's Lab, Rooftop arena, and the Mind Flayer Colony descent shaft beneath the towers. |
+| **Gauntlet of Shar** | Act 2 sprawling ancient underground temple dedicated to Shar beneath the Shadow-Cursed Lands. Contains the Soft-Step, Self-Same, and Leap of Faith trials, the Silent Library (Spear of Night), Yurgir the Orthon encounter, and the entrance portal to the Shadowfell. |
+| **Rivington & Wyrm's Crossing** | Act 3 entry suburbs outside Baldur's Gate city walls. Includes the Circus of the Last Days, Open Hand Temple murder scene, Western Refugee Camp, South Span Checkpoint, Sharess' Caress, and Wyrm's Rock Fortress housing Enver Gortash's coronation. |
+| **Lower City of Baldur's Gate** | Act 3 massive urban zone. Features Sorcerous Sundries, Elfsong Tavern, Stormshore Tabernacle, House of Grief (Sharran Cloister), Counting House vaults, Iron Throne submersible dock, and the Guildhall subterranean criminal hideout. |
+| **House of Hope** | Act 3 secret Infernal plane domain belonging to Raphael, accessible via Devil's Fee ritual portal. Key areas include the Boudoir (Haarlep), Archive Room (Orphic Hammer and Gauntlets of Hill Giant Strength), and the Portal Chamber for the main Raphael boss battle. |
+| **Morphic Pool & Netherbrain Citadel** | Act 3 endgame point-of-no-return operational theater. Features the Morphic Pool docks, Upper City ruins battlefield under siege, High Hall courtyard, and the final climb to the Crown of Karsus atop the Netherbrain. |
+| **Primary Competitive Arena Alpha in Baldur's Gate 3** | The signature competitive proving ground in Baldur's Gate 3, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points. |

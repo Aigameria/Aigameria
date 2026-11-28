@@ -1,0 +1,371 @@
+{
+  "game_id": "gran-turismo-7",
+  "game_name": "Gran Turismo 7",
+  "realm": "sports_court",
+  "genre": "racing_sim",
+  "buttons": [
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Accelerate (Analog)",
+      "trial_behavior_en": "Gradual pressure increases throttle input; haptic feedback simulates tire grip loss.",
+      "combo_context_en": "Feathering the throttle mid-corner to maintain balance without inducing oversteer.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Brake (Analog)",
+      "trial_behavior_en": "Resistance increases to simulate hydraulic pressure; ABS vibration felt at threshold.",
+      "combo_context_en": "Used for trail braking to keep the nose tucked into the apex during entry.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1 Button",
+      "normal_action_en": "Shift Up (Manual Transmission)",
+      "trial_behavior_en": "Instant gear engagement; visual shift light on HUD flashes at optimal RPM.",
+      "combo_context_en": "Short-shifting to prevent wheelspin on exit or to save fuel in endurance races.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1 Button",
+      "normal_action_en": "Shift Down (Manual Transmission)",
+      "trial_behavior_en": "Downshifts with engine braking effect; prevents shift if RPM is too high.",
+      "combo_context_en": "Rapid downshifting during heavy braking zones to maximize engine braking torque.",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Confirm / Handbrake (Customizable)",
+      "trial_behavior_en": "Locks rear wheels instantly for sharp rotation in drift or rally modes.",
+      "combo_context_en": "Initiating a drift by flicking the steering and tapping the handbrake.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Reverse / Brake (Digital)",
+      "trial_behavior_en": "Full brake pressure applied instantly; less precision than L2 trigger.",
+      "combo_context_en": "Quickly engaging reverse after a spin to rejoin the track safely.",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Change Camera View",
+      "trial_behavior_en": "Cycles between Cockpit, Bonnet, Chase, and Bumper views.",
+      "combo_context_en": "Switching to bumper view for better apex visibility in tight technical sections.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Nitro / Overtake System",
+      "trial_behavior_en": "Activates nitrous oxide or ERS boost if the car is equipped.",
+      "combo_context_en": "Deploying boost on the main straight to complete a slipstream overtake.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "ps5_dpad_left",
+      "platform": "ps5",
+      "label_en": "D-Pad Left",
+      "normal_action_en": "MFD Scroll Left",
+      "trial_behavior_en": "Cycles through the Multi-Function Display (Fuel Map, TCS, Brake Balance).",
+      "combo_context_en": "Adjusting Brake Balance on the fly to compensate for tire wear.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "ps5_dpad_right",
+      "platform": "ps5",
+      "label_en": "D-Pad Right",
+      "normal_action_en": "MFD Scroll Right",
+      "trial_behavior_en": "Cycles through the Multi-Function Display options.",
+      "combo_context_en": "Switching to the Weather Radar to check for incoming rain clouds.",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "ps5_dpad_up",
+      "platform": "ps5",
+      "label_en": "D-Pad Up",
+      "normal_action_en": "MFD Value Increase",
+      "trial_behavior_en": "Increases the value of the selected MFD setting (e.g., TCS level).",
+      "combo_context_en": "Increasing Traction Control when rain starts to fall to prevent hydroplaning.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_dpad_down",
+      "platform": "ps5",
+      "label_en": "D-Pad Down",
+      "normal_action_en": "MFD Value Decrease",
+      "trial_behavior_en": "Decreases the value of the selected MFD setting.",
+      "combo_context_en": "Lowering the Fuel Map to 'Lean' (6) to extend a stint without pitting.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_left_stick",
+      "platform": "ps5",
+      "label_en": "Left Stick",
+      "normal_action_en": "Steering",
+      "trial_behavior_en": "Precise lateral input; sensitivity scales with vehicle speed.",
+      "combo_context_en": "Counter-steering rapidly to catch a slide when the rear loses traction.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_right_stick",
+      "platform": "ps5",
+      "label_en": "Right Stick",
+      "normal_action_en": "Look Around / Flash Lights",
+      "trial_behavior_en": "Free-look camera or flashing high beams (if clicked).",
+      "combo_context_en": "Checking the blind spot before moving across the track to defend a line.",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "ps5_touchpad",
+      "platform": "ps5",
+      "label_en": "Touchpad",
+      "normal_action_en": "Toggle HUD / Flash Headlights",
+      "trial_behavior_en": "Clears the screen of UI elements or signals other drivers.",
+      "combo_context_en": "Flashing lights to signal a slower car to move over during a blue flag.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_options",
+      "platform": "ps5",
+      "label_en": "Options",
+      "normal_action_en": "Pause Menu",
+      "trial_behavior_en": "Brings up the pause menu with settings and retry options.",
+      "combo_context_en": "Accessing settings to adjust Force Feedback strength mid-session.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Gran Turismo 7.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Gran Turismo 7.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Trail Braking",
+      "layer": "tactics",
+      "body": "Gradually releasing the brakes as you turn into a corner to keep weight on the front tires, improving turn-in response."
+    },
+    {
+      "title": "Slipstreaming (Drafting)",
+      "layer": "tactics",
+      "body": "Positioning your car directly behind another to reduce air resistance, allowing for higher top speeds and easier overtaking."
+    },
+    {
+      "title": "Short Shifting",
+      "layer": "tactics",
+      "body": "Shifting to a higher gear before reaching the redline to reduce wheelspin on corner exit or to conserve fuel."
+    },
+    {
+      "title": "Fuel Map Management",
+      "layer": "tactics",
+      "body": "Using the MFD to adjust fuel mixture (1-6). Higher numbers save fuel but reduce power, essential for endurance strategy."
+    },
+    {
+      "title": "Lift and Coast",
+      "layer": "tactics",
+      "body": "Lifting off the throttle before a braking zone and coasting to save fuel without significantly impacting lap times."
+    },
+    {
+      "title": "Dirty Air Management",
+      "layer": "tactics",
+      "body": "Avoiding the turbulent air behind a lead car in high-speed corners to maintain downforce and front-end grip."
+    },
+    {
+      "title": "Brake Balance Adjustment",
+      "layer": "tactics",
+      "body": "Moving brake bias forward for stability or rearward to help the car rotate during entry."
+    },
+    {
+      "title": "The Tomahawk Glitch (Historical)",
+      "layer": "glitches",
+      "body": "A specific tuning exploit using the Dodge SRT Tomahawk to lower its PP rating, allowing it into low-restriction races for easy credits."
+    },
+    {
+      "title": "Wall Riding (Tokyo Expressway)",
+      "layer": "glitches",
+      "body": "Using the outer walls of the Tokyo Expressway to maintain speed through corners without braking, though often penalized in online play."
+    },
+    {
+      "title": "Weight Transfer Control",
+      "layer": "tactics",
+      "body": "Using smooth throttle and brake inputs to manage the car's pitch and roll, preventing the suspension from becoming unsettled."
+    },
+    {
+      "title": "Tire Temperature Management",
+      "layer": "tactics",
+      "body": "Avoiding excessive sliding or lock-ups to keep tire surface temperatures within the optimal window for maximum grip."
+    },
+    {
+      "title": "Pit Entry Optimization",
+      "layer": "tactics",
+      "body": "Entering the pit lane at the maximum allowable speed and timing the menu selections to minimize stationary time."
+    },
+    {
+      "title": "Counter-Steer Catch",
+      "layer": "tactics",
+      "body": "Quickly steering into the direction of a skid to regain control when the rear end steps out (oversteer)."
+    },
+    {
+      "title": "Apex Clipping",
+      "layer": "tactics",
+      "body": "The practice of touching the innermost point of a corner (the apex) to maximize the radius of the turn and carry more speed."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Gran Turismo 7",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Gran Turismo 7."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Nürburgring Nordschleife",
+      "layer": "maps",
+      "body": "The 'Green Hell' in Germany, featuring over 20km of narrow, high-speed tarmac and 150+ corners."
+    },
+    {
+      "title": "Spa-Francorchamps",
+      "layer": "maps",
+      "body": "A Belgian classic known for the high-compression Eau Rouge/Raidillon section and unpredictable weather."
+    },
+    {
+      "title": "Trial Mountain Circuit",
+      "layer": "maps",
+      "body": "A fictional Gran Turismo staple featuring massive elevation changes and a high-speed tunnel section."
+    },
+    {
+      "title": "Deep Forest Raceway",
+      "layer": "maps",
+      "body": "A fan-favorite original track set in a dense forest, redesigned for GT7 with a new final sector."
+    },
+    {
+      "title": "Tokyo Expressway",
+      "layer": "maps",
+      "body": "A series of high-speed street circuits based on the Shuto Expressway, featuring tight barriers and night racing."
+    },
+    {
+      "title": "Mount Panorama (Bathurst)",
+      "layer": "maps",
+      "body": "An Australian track famous for its incredibly narrow mountain section and the high-speed Conrod Straight."
+    },
+    {
+      "title": "Suzuka Circuit",
+      "layer": "maps",
+      "body": "A unique figure-eight layout in Japan that tests a car's aerodynamic balance and high-speed stability."
+    },
+    {
+      "title": "Daytona International Speedway",
+      "layer": "maps",
+      "body": "Features both the high-banked tri-oval and the technical road course used for the 24 Hours of Daytona."
+    },
+    {
+      "title": "Sardegna - Road Track",
+      "layer": "maps",
+      "body": "A technical Mediterranean circuit often used for high-payout World Touring Car 800 events."
+    },
+    {
+      "title": "Circuit de la Sarthe (Le Mans)",
+      "layer": "maps",
+      "body": "The home of the 24 Hours of Le Mans, featuring the legendary Mulsanne Straight and technical Porsche Curves."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Gran Turismo 7",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Gran Turismo 7, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I earn credits fast in GT7?",
+      "layer": "qa",
+      "body": "The most efficient methods are the 'Sardegna WTC 800', 'Tokyo 600', and 'Le Mans 700' races, which offer high payouts for clean races."
+    },
+    {
+      "title": "What are Performance Points (PP)?",
+      "layer": "qa",
+      "body": "PP is a numerical value representing a car's overall performance based on power, weight, tires, and aerodynamics."
+    },
+    {
+      "title": "How do I unlock the Legend Cars dealership?",
+      "layer": "qa",
+      "body": "You must progress through the Menu Books in the GT Cafe; it typically unlocks around Collector Level 10-15."
+    },
+    {
+      "title": "How can I fix excessive understeer?",
+      "layer": "qa",
+      "body": "Soften the front anti-roll bars, increase front downforce, or adjust the differential to allow more rotation on entry."
+    },
+    {
+      "title": "What is the benefit of a Wide Body kit?",
+      "layer": "qa",
+      "body": "It allows for wider wheel offsets and tires, increasing the mechanical grip and stability of the vehicle."
+    },
+    {
+      "title": "How do I pass the S-10 License test?",
+      "layer": "qa",
+      "body": "Stay on the dry racing line at Spa; even a slight touch of the wet curb will result in an instant spin."
+    },
+    {
+      "title": "How does the Weather Radar work?",
+      "layer": "qa",
+      "body": "Accessible via the MFD, it shows incoming rain. Blue/Green is light rain, while Yellow/Pink indicates heavy downpours requiring Wet tires."
+    },
+    {
+      "title": "What is the difference between Racing Hard and Racing Soft tires?",
+      "layer": "qa",
+      "body": "Softs provide maximum grip but wear out very quickly; Hards have less grip but last significantly longer in endurance races."
+    },
+    {
+      "title": "How do I use the Nitro system?",
+      "layer": "qa",
+      "body": "You must purchase the Nitro kit from the Tuning Shop and assign a button (usually Circle) to activate it during a race."
+    },
+    {
+      "title": "What are Roulette Tickets?",
+      "layer": "qa",
+      "body": "Rewards earned for completing Daily Workouts or Menu Books that grant random prizes like credits, parts, or cars."
+    },
+    {
+      "title": "How do I share my custom liveries?",
+      "layer": "qa",
+      "body": "Save your design in the Livery Editor and then use the 'Share' function in the Showcase menu to make it public."
+    },
+    {
+      "title": "Why is my car bouncing at high speeds?",
+      "layer": "qa",
+      "body": "This is likely 'bottoming out.' Increase your ride height or stiffen the natural frequency of your suspension in the tuning menu."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Gran Turismo 7?",
+      "layer": "qa",
+      "body": "For competitive play in Gran Turismo 7, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

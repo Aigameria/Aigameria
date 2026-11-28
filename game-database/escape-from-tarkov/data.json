@@ -1,0 +1,371 @@
+{
+  "game_id": "escape-from-tarkov",
+  "game_name": "Escape from Tarkov",
+  "realm": "shooter",
+  "genre": "extraction_shooter",
+  "buttons": [
+    {
+      "button_id": "lmb",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Fire weapon or use current item.",
+      "trial_behavior_en": "Verify trigger response and semi-auto fire rate limits.",
+      "combo_context_en": "Hold while in ADS for precision fire; click rapidly for semi-auto weapons.",
+      "timing_ms": 15
+    },
+    {
+      "button_id": "rmb",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Aim Down Sights (ADS) or toggle optic zoom.",
+      "trial_behavior_en": "Check transition speed from point-fire to sighted view.",
+      "combo_context_en": "Combine with Alt to change reticle style or magnification level.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "r_key",
+      "platform": "pc",
+      "label_en": "R",
+      "normal_action_en": "Reload weapon from tactical rig or pockets.",
+      "trial_behavior_en": "Measure reload duration based on weapon mastery and ergonomics.",
+      "combo_context_en": "Double-tap for emergency quick-reload (drops magazine on ground).",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "f_key",
+      "platform": "pc",
+      "label_en": "F",
+      "normal_action_en": "Interact with doors, loot containers, or quest items.",
+      "trial_behavior_en": "Test interaction hitbox proximity and activation delay.",
+      "combo_context_en": "Hold to see sub-menu options like 'Unlock' or 'Breach' on specific doors.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "shift_l",
+      "platform": "pc",
+      "label_en": "Left Shift",
+      "normal_action_en": "Sprint or hold breath while aiming.",
+      "trial_behavior_en": "Monitor stamina drain rate and transition to steady aim.",
+      "combo_context_en": "Press while moving to sprint; press while stationary in ADS to steady the scope.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "c_key",
+      "platform": "pc",
+      "label_en": "C",
+      "normal_action_en": "Crouch or adjust stance height.",
+      "trial_behavior_en": "Verify stance transition and noise profile reduction.",
+      "combo_context_en": "Hold C and scroll mouse wheel to incrementally adjust height between standing and crouching.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "x_key",
+      "platform": "pc",
+      "label_en": "X",
+      "normal_action_en": "Prone (Lay down).",
+      "trial_behavior_en": "Check animation speed and collision with ground geometry.",
+      "combo_context_en": "Use to minimize silhouette and maximize recoil control for long-range shots.",
+      "timing_ms": 400
+    },
+    {
+      "button_id": "alt_l",
+      "platform": "pc",
+      "label_en": "Left Alt",
+      "normal_action_en": "Modifier for secondary actions (Lean/Check).",
+      "trial_behavior_en": "Verify modifier key registration for complex keybinds.",
+      "combo_context_en": "Alt + T to check magazine; Alt + W for overhead blind fire.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "tab_key",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Open inventory and character status screen.",
+      "trial_behavior_en": "Measure UI load time and inventory management responsiveness.",
+      "combo_context_en": "Use during downtime to manage loot or check health status.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "g_key",
+      "platform": "pc",
+      "label_en": "G",
+      "normal_action_en": "Throw grenade (Frag, Stun, or Smoke).",
+      "trial_behavior_en": "Test throw arc and fuse timing accuracy.",
+      "combo_context_en": "Equip grenade to hotbar for specific underhand or overhand selection.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "r2_trigger",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Fire weapon (Mapped via controller profile).",
+      "trial_behavior_en": "Test haptic feedback and trigger pull resistance.",
+      "combo_context_en": "Soft pull for steadying aim (if supported), full pull to discharge.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "l2_trigger",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Aim Down Sights (Mapped via controller profile).",
+      "trial_behavior_en": "Verify ADS transition speed on analog input.",
+      "combo_context_en": "Hold for precision; release to return to point-fire stance.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "rt_trigger",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Fire weapon (Mapped via controller profile).",
+      "trial_behavior_en": "Check vibration motor response on firing.",
+      "combo_context_en": "Standard fire input for console-mapped extraction gameplay.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "lt_trigger",
+      "platform": "xbox",
+      "label_en": "LT",
+      "normal_action_en": "Aim Down Sights (Mapped via controller profile).",
+      "trial_behavior_en": "Verify deadzone and sensitivity for analog aiming.",
+      "combo_context_en": "Essential for long-range engagements and recoil management.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "v_key",
+      "platform": "pc",
+      "label_en": "V",
+      "normal_action_en": "Melee attack or draw knife.",
+      "trial_behavior_en": "Test melee range and swing speed.",
+      "combo_context_en": "Double-tap for a quick bayonet/knife strike while holding a primary weapon.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "o_key",
+      "platform": "pc",
+      "label_en": "O",
+      "normal_action_en": "Check raid time and extraction points.",
+      "trial_behavior_en": "Verify UI overlay visibility and timer accuracy.",
+      "combo_context_en": "Double-tap to see the full list of available extraction zones.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Escape from Tarkov.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Escape from Tarkov.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Point Firing Mastery",
+      "layer": "tactics",
+      "body": "Unlike other shooters, Tarkov does not have a 'hip fire' penalty. Bullets travel where the barrel points. Use a laser attachment to master point-firing in close quarters to avoid the ADS speed penalty."
+    },
+    {
+      "title": "Right-Hand Peek Advantage",
+      "layer": "tactics",
+      "body": "The character is right-handed. Peeking around the right side of cover exposes less of your body than peeking from the left. Always try to rotate for a right-hand angle."
+    },
+    {
+      "title": "Pre-Medding",
+      "layer": "tactics",
+      "body": "Apply painkillers (Ibuprofen, Vaseline, Golden Star) before entering a predicted combat zone. This prevents the movement-stopping 'leg fracture' effect if you are shot during the fight."
+    },
+    {
+      "title": "Insurance Fraud",
+      "layer": "tactics",
+      "body": "If you find better gear on a fallen enemy, drop your own insured gear in a hidden spot (like deep water or thick bushes). You will get your gear back via insurance, allowing you to extract with the new loot."
+    },
+    {
+      "title": "Scav Karma Management",
+      "layer": "tactics",
+      "body": "Avoid killing other AI or player Scavs while playing as a Scav. High Fence reputation leads to better starting gear, faster Scav cooldowns, and more extraction points."
+    },
+    {
+      "title": "Ammo Penetration vs. Damage",
+      "layer": "tactics",
+      "body": "Ammo matters more than the gun. High-penetration rounds (like M995 or BS) are needed for armor, while high-damage rounds (like RIP) should be aimed at unarmored legs ('Leg Meta')."
+    },
+    {
+      "title": "Sound Cues and Headsets",
+      "layer": "tactics",
+      "body": "In-game active headsets (ComTacs, Sordins) amplify footsteps and reduce ambient noise. Never enter a raid without a headset, as sound is the primary way to locate enemies."
+    },
+    {
+      "title": "Slow Leaning",
+      "layer": "tactics",
+      "body": "Use Alt + A or Alt + D to incrementally lean. This allows you to peek just enough to see an enemy's pixel without exposing your entire head."
+    },
+    {
+      "title": "Blind Fire",
+      "layer": "tactics",
+      "body": "Use Alt + W (overhead) or Alt + S (side) to blind fire around cover. This is effective for suppressing enemies or forcing them to move without exposing yourself."
+    },
+    {
+      "title": "Quick Reloading",
+      "layer": "tactics",
+      "body": "Double-tap R to perform a combat reload. Your character will drop the current magazine on the ground instead of putting it in the rig, significantly increasing reload speed."
+    },
+    {
+      "title": "Chamber Checking",
+      "layer": "tactics",
+      "body": "Use Shift + T to check if a round is chambered. This is vital after a weapon jam or when picking up a weapon from a dead body to ensure it is ready to fire."
+    },
+    {
+      "title": "Zeroing Optics",
+      "layer": "tactics",
+      "body": "Use Page Up and Page Down to adjust your scope's zeroing distance. This compensates for bullet drop at long ranges (e.g., 100m, 200m) based on the specific ammo's velocity."
+    },
+    {
+      "title": "Desync Peeking (Peeker's Advantage)",
+      "layer": "tactics",
+      "body": "Due to netcode latency, the player pushing a corner often sees the stationary player first. Aggressive 'swinging' on a known enemy position is often safer than holding a static angle."
+    },
+    {
+      "title": "Weight Management",
+      "layer": "tactics",
+      "body": "Being overweight (yellow/red icon) increases stamina drain and makes footsteps louder. Drop your backpack before a fight to regain mobility and stealth."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Escape from Tarkov",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Escape from Tarkov."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Customs",
+      "layer": "maps",
+      "body": "An industrial park featuring a bridge, construction site, and the 'Dormitories'. It is the primary map for early-game quests and features the boss Reshala."
+    },
+    {
+      "title": "Interchange",
+      "layer": "maps",
+      "body": "Centered around the massive Ultra shopping mall. High-intensity indoor combat with valuable tech loot and the Killa boss. Features a complex basement parking garage."
+    },
+    {
+      "title": "Reserve",
+      "layer": "maps",
+      "body": "A secret military base with an extensive underground bunker system. High-tier military loot but difficult extraction points, often requiring specific items like a Red Rebel."
+    },
+    {
+      "title": "Shoreline",
+      "layer": "maps",
+      "body": "A large coastal map dominated by the Azure Coast Health Resort. Known for high-tier loot behind locked doors and long-range sniper engagements."
+    },
+    {
+      "title": "The Lab",
+      "layer": "maps",
+      "body": "An end-game underground facility. Requires a keycard to enter. Features no Scavs, only high-difficulty 'Raiders' and the best loot in the game."
+    },
+    {
+      "title": "Factory",
+      "layer": "maps",
+      "body": "The smallest map in the game. Focused on fast-paced, close-quarters combat. Ideal for quick PvP practice and finishing 'kill PMC' quests."
+    },
+    {
+      "title": "Woods",
+      "layer": "maps",
+      "body": "A vast forest area with a lumber mill at the center. Sniper-heavy gameplay with many hidden stashes and the boss Shturman."
+    },
+    {
+      "title": "Lighthouse",
+      "layer": "maps",
+      "body": "A coastal road leading to a water treatment plant guarded by 'Rogues'. Features high-value loot but dangerous AI with long-range capabilities."
+    },
+    {
+      "title": "Streets of Tarkov",
+      "layer": "maps",
+      "body": "A massive urban environment with multi-story buildings, shops, and apartments. The most complex map with high player counts and significant performance demands."
+    },
+    {
+      "title": "Ground Zero",
+      "layer": "maps",
+      "body": "A city center map designed for beginners (Level 1-20). Features basic extraction mechanics and introductory quests to help new players learn the game."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Escape from Tarkov",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Escape from Tarkov, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I find my extraction points?",
+      "layer": "qa",
+      "body": "Double-tap 'O' to see your available extracts. Some are always open, while others (marked with ???) require specific conditions like money, a flare, or a power switch."
+    },
+    {
+      "title": "What happens when the game 'Wipes'?",
+      "layer": "qa",
+      "body": "Every few months, the developers reset all player progress (level, stash, quests) to test new features. Everyone starts fresh with their initial edition items."
+    },
+    {
+      "title": "How do I stop a Heavy Bleed?",
+      "layer": "qa",
+      "body": "Heavy bleeds require specific medical items like an Esmarch tourniquet, CALOK-B, or a Salewa kit. Standard bandages will only fix light bleeds."
+    },
+    {
+      "title": "What is the difference between a PMC and a Scav?",
+      "layer": "qa",
+      "body": "A PMC is your main character with your own gear. A Scav is a randomly geared character provided by the game; anything you extract with as a Scav goes to your PMC stash."
+    },
+    {
+      "title": "How do I unlock the Flea Market?",
+      "layer": "qa",
+      "body": "The Flea Market (player-to-player trading) unlocks once your PMC reaches Level 15. Until then, you must rely on AI Traders."
+    },
+    {
+      "title": "What is the Secure Container for?",
+      "layer": "qa",
+      "body": "Items placed inside your Secure Container (Alpha, Beta, Gamma, etc.) are not lost upon death. Use it for expensive keys, meds, or rare loot."
+    },
+    {
+      "title": "How do I fix a weapon malfunction?",
+      "layer": "qa",
+      "body": "First, press 'L' to inspect the weapon to identify the malfunction. Then, press 'Shift + T' to clear the jam or bolt-rack the weapon."
+    },
+    {
+      "title": "How can I tell a player apart from an AI Scav?",
+      "layer": "qa",
+      "body": "AI Scavs usually move in predictable patterns, shout in Russian, and don't jump. Players (PMCs or Player Scavs) move erratically, loot bodies, and use tactical leaning."
+    },
+    {
+      "title": "What is the Hideout?",
+      "layer": "qa",
+      "body": "The Hideout is your personal base. Upgrading modules like the Medstation or Workbench allows you to craft items, heal faster, and gain passive bonuses."
+    },
+    {
+      "title": "How do I increase my carry weight limit?",
+      "layer": "qa",
+      "body": "Level up your 'Strength' skill by walking while overweight or throwing grenades. Higher strength allows you to carry more and move faster."
+    },
+    {
+      "title": "Why is my screen blurry and shaking?",
+      "layer": "qa",
+      "body": "This is likely due to 'Pain' or 'Tremors' from an injury. Use painkillers to temporarily remove the effect, or heal the underlying fracture/wound."
+    },
+    {
+      "title": "How do I use the Compass?",
+      "layer": "qa",
+      "body": "Once equipped in a special slot, press 'U' to bring up the compass. It shows your heading in degrees, which is essential for navigating maps like Woods."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Escape from Tarkov?",
+      "layer": "qa",
+      "body": "For competitive play in Escape from Tarkov, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

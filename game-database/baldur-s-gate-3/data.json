@@ -1,0 +1,390 @@
+{
+  "game_id": "baldur-s-gate-3",
+  "game_name": "Baldur's Gate 3",
+  "realm": "story",
+  "genre": "crpg",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Confirm selection, interact with object/NPC, or initiate action.",
+      "trial_behavior_en": "Press to select targeted objects; held input triggers search area ping around the active character.",
+      "combo_context_en": "Used to select active spell targets or execute physical melee attacks during combat turns.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Open context menu for selected target or items.",
+      "trial_behavior_en": "Triggers pop-up menu for options like Examine, Pick Up, Throw, or Send to Camp.",
+      "combo_context_en": "Access item options during exploration or turn-based actions without consuming standard action resource.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "End current active turn in combat or skip dialogue.",
+      "trial_behavior_en": "Hold down to skip cutscene lines; short press signals turn completion in combat.",
+      "combo_context_en": "Finalize character turn after all action and bonus action points are spent.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Cancel action, back out of menu, or toggle stealth mode.",
+      "trial_behavior_en": "Cancels active spell cast target indicator or backs out of container view.",
+      "combo_context_en": "Hold to enter group stealth mode immediately before initiating a surprise round ambush.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Open action wheel / radial menu.",
+      "trial_behavior_en": "Opens primary action, spell, and item wheel for quick selection during turn.",
+      "combo_context_en": "Allows rapid toggling between Class Actions, Spells, Items, and Passives.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Open party management menu / active character selection.",
+      "trial_behavior_en": "Displays party sidebar to switch active controlled character or group/ungroup party members.",
+      "combo_context_en": "Used to select specific companions for skill checks or stealth placement.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1 Bumper",
+      "normal_action_en": "Cycle radial menu tabs right / Next target selection.",
+      "trial_behavior_en": "Navigates between spell level tabs or targets next enemy in combat view.",
+      "combo_context_en": "Cycles through available targets rapidly during multi-target spells like Magic Missile.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Cycle radial menu tabs left / Previous target selection.",
+      "trial_behavior_en": "Navigates backward through character sheet tabs or radial pages.",
+      "combo_context_en": "Quickly selects previous combat entity in initiative order.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "dpad_up",
+      "platform": "ps5",
+      "label_en": "D-Pad Up",
+      "normal_action_en": "Initiate Jump action / Toggle Torch.",
+      "trial_behavior_en": "Press to enter jump trajectory mode; hold to equip main-hand light source.",
+      "combo_context_en": "Sets up traversal jumps over obstacles or vertical repositioning during tactical combat.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "dpad_down",
+      "platform": "ps5",
+      "label_en": "D-Pad Down",
+      "normal_action_en": "Toggle Crouch / Stealth mode.",
+      "trial_behavior_en": "Toggles individual character stealth view, highlighting enemy sight cones in red.",
+      "combo_context_en": "Prepares character for sneaking into pickpocket range or stealth attacks.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "a_button",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Confirm selection, interact with environment/NPCs.",
+      "trial_behavior_en": "Interacts with highlighted object; hold down to trigger area scan ping.",
+      "combo_context_en": "Confirms target position for ranged attacks or environmental manipulations.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "y_button",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "End Turn / Skip Dialogue.",
+      "trial_behavior_en": "Short press skips dialogue sequence; hold press ends current turn in combat.",
+      "combo_context_en": "Finishes turn flow once actions and movement points are spent.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "key_i",
+      "platform": "pc",
+      "label_en": "I Key",
+      "normal_action_en": "Open Active Character Inventory.",
+      "trial_behavior_en": "Opens inventory grid view to manage equipables, potions, scrolls, and quest items.",
+      "combo_context_en": "Used to quickly consume potions or swap weapons mid-encounter.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "key_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "End Turn / Skip Dialogue.",
+      "trial_behavior_en": "Skips active voice line in conversation or ends turn during combat initiative.",
+      "combo_context_en": "Used continuously to fast-forward low-threat enemy turns or conversation sequences.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "key_c",
+      "platform": "pc",
+      "label_en": "C Key",
+      "normal_action_en": "Toggle Crouch (Stealth).",
+      "trial_behavior_en": "Forces character into stealth mode showing red vision cones of enemies.",
+      "combo_context_en": "Activates Rogue Cunning Action Hide or sets up pre-combat stealth attacks.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "key_z",
+      "platform": "pc",
+      "label_en": "Z Key",
+      "normal_action_en": "Initiate Jump Action.",
+      "trial_behavior_en": "Selects Jump action and previews jump distance arc based on Strength attribute.",
+      "combo_context_en": "Allows high-strength martial builds to gap-close high ground distance rapidly.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "key_tab",
+      "platform": "pc",
+      "label_en": "Tab Key",
+      "normal_action_en": "Open Party View Inventory & Character Sheets.",
+      "trial_behavior_en": "Displays all four party member inventories side-by-side for item management.",
+      "combo_context_en": "Facilitates rapid item distribution between party members without opening individual menus.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "key_shift",
+      "platform": "pc",
+      "label_en": "Left Shift Key",
+      "normal_action_en": "Display Enemy Vision Cones.",
+      "trial_behavior_en": "Holds down to render red sight line cones for all active NPCs and guards in line-of-sight.",
+      "combo_context_en": "Crucial for pathing around guards during stealth infiltrations and pickpocketing setup.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "L3 Click",
+      "normal_action_en": "Tactical sprint, boost, or camera reset.",
+      "trial_behavior_en": "Verifies stick deflection combined with click threshold.",
+      "combo_context_en": "Initiates slide-cancels and high-velocity positional rotations.",
+      "timing_ms": 95
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Barrelmancy Explosive Setup",
+      "layer": "tactics",
+      "body": "Collect Smokyepowder, Firewine, and Oil barrels throughout the campaign and store them in the Camp Chest via 'Send to Camp'. Prior to a high-difficulty boss encounter, enter turn-based mode or stealth, position multiple barrels adjacent to enemies, step back to safe distance, and ignite them with a fire attack or Firebolt spell for instant multi-hundred burst damage."
+    },
+    {
+      "title": "Wet Condition & Lightning/Cold Damage Double Multiplier",
+      "layer": "tactics",
+      "body": "Applying the 'Wet' status effect (via Throwing a Water Bottle, casting Create Water, or using Ice Storm) doubles all incoming Cold and Lightning damage to affected targets. Pair a Cleric/Druid casting Create Water with a Tempest Sorcerer casting Chain Lightning or Glyph of Warding: Lightning for massive doubled critical burst damage."
+    },
+    {
+      "title": "Owlbear Top-Rope Crushing Flight Combo",
+      "layer": "tactics",
+      "body": "Use a Druid transformed into an Owlbear, stack size bonuses using Enlarge spell and Colossus Elixir to maximize weight, then jump onto high elevation ground above a boss target. Use the 'Crushing Flight' action onto the boss below. Damage scales based on total character mass and falling distance, dealing upwards of thousands of bludgeoning damage and killing act bosses instantly."
+    },
+    {
+      "title": "Infinite Vendor Pickpocketing & Level-Up Reset",
+      "layer": "tactics",
+      "body": "Vendor inventories and available gold reset every time any party member levels up or after a Long Rest. Cast Silence over a vendor to suppress alarm calls, cast Guidance and Enhance Ability (Cat's Grace) on a High-Dexterity Rogue, turn on Turn-Based mode, pickpocket money and magical items, and if caught, flee to camp or reset vendor inventories by leveling up a bench character at Withers."
+    },
+    {
+      "title": "Haste & Elixir of Bloodlust Action Economy Stacking",
+      "layer": "tactics",
+      "body": "Stacking the Haste spell (or Potions of Speed) with Elixir of Bloodlust gives martial classes multiple extra full Action points per turn. Fighter builds utilizing Action Surge alongside Haste and Bloodlust can execute 9 to 12 weapon attacks in a single turn, melting boss health bars before enemy turns trigger."
+    },
+    {
+      "title": "Shove & Repelling Blast Environmental Insta-Kills",
+      "layer": "tactics",
+      "body": "Position high-Strength characters or Warlocks with Repelling Blast Eldritch Blast near chasms, cliffs, and pit edges. Pushing heavy boss enemies into bottomless chasms instantly kills them. Note: While this forfeits non-story body loot, quest progression remains intact."
+    },
+    {
+      "title": "Darkness Spell + Devil's Sight Invincibility Bubble",
+      "layer": "tactics",
+      "body": "Cast the Darkness spell (or Hunger of Hadar) over your party and equip Warlock characters with the 'Devil's Sight' Eldritch Invocation (or Blindness Immunity gear like Eversight Ring). Ranged enemies cannot target inside Darkness, while your characters enjoy permanent Advantage on attacks and complete projectile immunity."
+    },
+    {
+      "title": "Tavern Brawler Throwing Barbarian / Monk Overpower Build",
+      "layer": "tactics",
+      "body": "Take the 'Tavern Brawler' feat at Level 4 on a Strength-based character (e.g., Berserker Barbarian / Eldritch Knight or Way of the Open Hand Monk). Tavern Brawler adds your Strength modifier *twice* to both attack rolls and damage rolls when throwing weapons or unarmed strikes, rendering hit chances near 95% even on Tactician/Honour mode."
+    },
+    {
+      "title": "Surprise Round Setup via Turn-Based Mode Stealth",
+      "layer": "tactics",
+      "body": "Initiate combat manually by enabling Turn-Based mode while invisible or hidden in stealth. Attack an enemy outside their vision cone using an invisible rogue or invisible Shovel familiar. This forces all enemies into a 'Surprise' condition, granting your entire team a full free turn of attacks where enemies cannot act or react."
+    },
+    {
+      "title": "Camp Buff Mercenary Stacking",
+      "layer": "tactics",
+      "body": "Hire hirelings from Withers at camp and spec them as Clerics, Transmutation Wizards, and Bards. Before leaving camp after a Long Rest, have these hirelings cast non-concentration long-rest buffs (Freedom of Movement, Death Ward, Aid, Heroes' Feast, Protection from Poison, Longstrider, Darkvision) on your main active party members. Swap your main party back in; all buffs remain active without spending your main team's spell slots."
+    },
+    {
+      "title": "Command: Drop Weapon Boss Neutering",
+      "layer": "tactics",
+      "body": "Use a Cleric, Paladin, or Fiend Warlock to cast the 1st-level spell 'Command: Drop' on armed bosses (such as Commander Zhalk on the Nautilus, Githyanki Kith'rak Voss, or Sarevok). If successful, the boss drops their legendary/unique weapon onto the floor. Have an ally run over, pick up the weapon, and equip or store it, drastically lowering enemy damage output."
+    },
+    {
+      "title": "Minor Illusion Distraction Trap Setup",
+      "layer": "tactics",
+      "body": "Cast 'Minor Illusion' to cluster multiple patrol guards or neutral enemies into a tight group outside of combat. Once grouped, switch to Turn-Based mode and drop area-of-effect spells like Cloudkill, Ice Storm, Fireball, or detonate barrel clusters on top of them before they disperse."
+    },
+    {
+      "title": "Sanctuary Spirit Guardians Lawnmover Strategy",
+      "layer": "tactics",
+      "body": "Cast Spirit Guardians on a Cleric, then cast Sanctuary on them. The active radiant/necrotic damage aura continues to melt enemies as the Cleric runs through the battlefield, while enemies cannot target the Cleric with direct attacks or spells due to Sanctuary unless the Cleric directly initiates an attack spell action."
+    },
+    {
+      "title": "Drop and Cast Free Item Manipulation",
+      "layer": "tactics",
+      "body": "Dropping items from character inventory to the ground costs 0 Actions and 0 Bonus Actions in combat. Drop water bottles, explosive bombs, or potions at your feet, then hit them with an off-hand attack, melee swing, or companion attack to apply splash effects to multiple party members at once for minimal action economy expenditure."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Baldur's Gate 3",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Baldur's Gate 3."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Emerald Grove / Druid Grove",
+      "layer": "maps",
+      "body": "Act 1 starting sanctuary region. Features the Sacred Pool, Tiefling Hideout, Arron's Vendor shop, Hollow training grounds, and Auntie Ethel's initial location. Contains crucial early quests regarding the Druid ritual, goblin threats, and recruiting Wyll and Gale nearby."
+    },
+    {
+      "title": "Blighted Village",
+      "layer": "maps",
+      "body": "Act 1 central hub overrun by goblins and an ogre trio. Key landmarks include the Apothecary's Cellar leading to the Necromancy of Thay book, the Forge with the Sussur Bark blueprint, the Windmill where Barcus Wroot is trapped, and the main well entrance to the Whispering Depths phase spider lair."
+    },
+    {
+      "title": "Shattered Sanctum & Goblin Camp",
+      "layer": "maps",
+      "body": "Act 1 enemy stronghold. Divided into the exterior Courtyard, Selûnite Temple interiors, and Sub-level Dungeons. Contains the three goblin leaders (Priestess Gut, Minthara, Dror Ragzlin), Volo's cage, Halsin's holding cell, and access routes down into the Underdark."
+    },
+    {
+      "title": "Underdark & Grymforge",
+      "layer": "maps",
+      "body": "Act 1 subterranean network. Major callouts include the Selûnite Outpost, Myconid Colony, Decrepit Village docks, Arcane Tower, and the across-lake ancient Sharran fortress of Grymforge, featuring True Soul Nere and the Adamantine Forge encounter."
+    },
+    {
+      "title": "Rosymorn Monastery & Crèche Y'llek",
+      "layer": "maps",
+      "body": "Act 1.5 Mountain Pass map. Key locations include the Monastery ruins top floor, Stained Glass Window puzzle room, and the basement Githyanki Crèche Y'llek housing the Zaith'isk, Inquisitor W'wargaz, and the Blood of Lathander legendary mace vault."
+    },
+    {
+      "title": "Last Light Inn",
+      "layer": "maps",
+      "body": "Act 2 safe haven shielded by Isobel's lunar magic in the Shadow-Cursed Lands. Functions as the central quest hub housing Jaheira, Dammon the blacksmith, Counsel Florrick, Art Cullagh, and Isobel. Subject to an enemy assault encounter that dictates Act 2 outcomes."
+    },
+    {
+      "title": "Moonrise Towers",
+      "layer": "maps",
+      "body": "Act 2 main seat of power for Absolute Cult leader General Ketheric Thorm. Features the Main Throne Room, Prison Dungeon level, Balthazar's Lab, Rooftop arena, and the Mind Flayer Colony descent shaft beneath the towers."
+    },
+    {
+      "title": "Gauntlet of Shar",
+      "layer": "maps",
+      "body": "Act 2 sprawling ancient underground temple dedicated to Shar beneath the Shadow-Cursed Lands. Contains the Soft-Step, Self-Same, and Leap of Faith trials, the Silent Library (Spear of Night), Yurgir the Orthon encounter, and the entrance portal to the Shadowfell."
+    },
+    {
+      "title": "Rivington & Wyrm's Crossing",
+      "layer": "maps",
+      "body": "Act 3 entry suburbs outside Baldur's Gate city walls. Includes the Circus of the Last Days, Open Hand Temple murder scene, Western Refugee Camp, South Span Checkpoint, Sharess' Caress, and Wyrm's Rock Fortress housing Enver Gortash's coronation."
+    },
+    {
+      "title": "Lower City of Baldur's Gate",
+      "layer": "maps",
+      "body": "Act 3 massive urban zone. Features Sorcerous Sundries, Elfsong Tavern, Stormshore Tabernacle, House of Grief (Sharran Cloister), Counting House vaults, Iron Throne submersible dock, and the Guildhall subterranean criminal hideout."
+    },
+    {
+      "title": "House of Hope",
+      "layer": "maps",
+      "body": "Act 3 secret Infernal plane domain belonging to Raphael, accessible via Devil's Fee ritual portal. Key areas include the Boudoir (Haarlep), Archive Room (Orphic Hammer and Gauntlets of Hill Giant Strength), and the Portal Chamber for the main Raphael boss battle."
+    },
+    {
+      "title": "Morphic Pool & Netherbrain Citadel",
+      "layer": "maps",
+      "body": "Act 3 endgame point-of-no-return operational theater. Features the Morphic Pool docks, Upper City ruins battlefield under siege, High Hall courtyard, and the final climb to the Crown of Karsus atop the Netherbrain."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Baldur's Gate 3",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Baldur's Gate 3, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I respec my character class and attributes?",
+      "layer": "qa",
+      "body": "Explore the Dank Crypt near the Overgrown Ruins in Act 1 to unlock Withers. Once recruited, Withers stays permanently at your Camp. For 100 Gold, Withers allows you to reset your main character or any companion back to Level 1, letting you choose a different class, redistribute starting attributes, and reselect proficiencies."
+    },
+    {
+      "title": "What are the consequences of using Illithid Tadpoles?",
+      "layer": "qa",
+      "body": "Consuming Illithid Tadpoles unlocks powerful Mind Flayer abilities in a dedicated skill tree (such as Cull the Weak, Psionic Backlash, and Favorable Beginnings). Doing so has no negative effect on your companions' approval or ending choices during Act 1 and Act 2. However, accepting the Astral-Touched Tadpole in Act 3 changes your character's physical appearance and unlocks Tier 3 abilities."
+    },
+    {
+      "title": "How does the 'Wet' status condition affect combat damage?",
+      "layer": "qa",
+      "body": "Targets coated in water receive the 'Wet' condition, which grants them Resistance to Fire damage (halving fire damage taken), but causes them to take double damage (Vulnerability) from all Lightning and Cold attacks. Throwing water bottles or casting Create Water before casting Lightning Bolt or Ice Storm doubles elemental damage output."
+    },
+    {
+      "title": "Can I recruit Karlach without destroying Emerald Grove?",
+      "layer": "qa",
+      "body": "Yes. To recruit Karlach, avoid joining Minthara's raid on the Grove. Either defeat Minthara and the goblin leaders to save the Grove, or skip the Grove vs. Goblins conflict entirely by moving directly to Act 2. Knocking Minthara out with Non-Lethal attacks allows you to save the Grove and still recruit both Karlach and Minthara later."
+    },
+    {
+      "title": "How do I operate the Adamantine Forge in Grymforge?",
+      "layer": "qa",
+      "body": "Place a weapon or armor Mould into the Mould Chamber and Mithral Ore into the Crucible. Pull the Forge Lever to lower the platform into the lava chamber. Turn the Lava Valve to flood the floor, bringing out the guardian Grym. Lure Grym onto the central forge anvil using a ranged character, then activate the Forge Lever to drop the massive hammer, dealing heavy bludgeoning damage to destroy Grym and forge your item."
+    },
+    {
+      "title": "How do Advantage and Disadvantage work in dice rolls?",
+      "layer": "qa",
+      "body": "When rolling with Advantage, you roll two 20-sided dice (d20) and keep the higher result. When rolling with Disadvantage, you roll two d20s and are forced to use the lower result. Advantage is granted by attacking from stealth, targeting blinded/prone targets, or using spells like Enhance Ability and Guiding Bolt."
+    },
+    {
+      "title": "How do I cure or lift the Shadow Curse in Act 2?",
+      "layer": "qa",
+      "body": "Speak to Art Cullagh at Last Light Inn to start Thaniel's quest line. Wake Art using the Battered Lute retrieved from Malus Thorm at the House of Healing. Protect Halsin while he opens a portal to the Shadowfell to retrieve Thaniel, then locate Thaniel's missing half, Oliver, in the shadow ruins. Defeating General Ketheric Thorm will fully lift the curse upon leaving Act 2."
+    },
+    {
+      "title": "How do I open sturdy locked doors or chests without lockpicks?",
+      "layer": "qa",
+      "body": "Examine the object's stats to check its Toughness rating. Objects with Medium Toughness ignore damage below 22, while Sturdy objects resist minor damage. You can bypass lockpicking by dealing high force damage (Great Weapon Master, Eldritch Blast, Smokepowder Barrels) or using the Knock spell (2nd-level Transmutation), which instantly unlocks non-magical locks."
+    },
+    {
+      "title": "Do Long Rests fail active timed quests?",
+      "layer": "qa",
+      "body": "Most main quests are not time-sensitive, but specific active scenarios will fail if you take a Long Rest after triggering them. Examples include: saving True Soul Nere from poisoning in Grymforge, rescuing Counsellor Florrick from the burning Waukeen's Rest, saving trapped NPCs from poison gas, or resolving the Stop the Presses quest in Act 3."
+    },
+    {
+      "title": "How do I defeat Gerringothe Thorm (Tollhouse Collector) without fighting?",
+      "layer": "qa",
+      "body": "Engage Gerringothe Thorm in dialogue using a high-Charisma character. Pass consecutive Persuasion, Deception, or Intimidation dialogue skill checks inquiring about the toll purpose and asking why she stays. Passing all checks causes her to explode instantly from her own greed, skipping the combat phase entirely."
+    },
+    {
+      "title": "Why is the Tavern Brawler feat considered top-tier?",
+      "layer": "qa",
+      "body": "Tavern Brawler adds your Strength modifier *twice* to the attack roll and damage roll of unarmed strikes, improvised weapons, and thrown attacks. This double-scaling effectively eliminates the chance of missing rolls (often maintaining a 95% hit cap) while significantly inflating base damage for Berserker Thrower builds and Way of the Open Hand Monks."
+    },
+    {
+      "title": "How do I disable the Steel Watch constructs in Act 3?",
+      "layer": "qa",
+      "body": "Infiltrate the Steel Watch Foundry located in the southwest of the Lower City. Either aid the blind Gondian Toobin in reaching the central neural switchboard in the sub-basement control room, or use the Runepowder Bomb provided by Wulbren Bongle of the Ironhand Gnomes to blow up the Foundry's core, deactivating all Steel Watchers city-wide."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Baldur's Gate 3?",
+      "layer": "qa",
+      "body": "For competitive play in Baldur's Gate 3, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

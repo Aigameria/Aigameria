@@ -1,0 +1,371 @@
+{
+  "game_id": "chess",
+  "game_name": "Chess",
+  "realm": "strategy",
+  "genre": "classic_strategy",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Select a piece or confirm the target square for a move.",
+      "trial_behavior_en": "Verifies selection latency and ensures the piece highlights within 120ms.",
+      "combo_context_en": "Used in rapid succession during blitz mode to execute pre-moves.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Deselect the currently active piece or cancel a pending move.",
+      "trial_behavior_en": "Resets the selection state and clears the move-path UI.",
+      "combo_context_en": "Quickly switch between pieces to evaluate different tactical lines.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Toggle the move history log and notation panel.",
+      "trial_behavior_en": "Opens the sidebar overlay to review previous algebraic notation.",
+      "combo_context_en": "Hold to scroll through the game history using the D-pad.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Toggle the engine analysis or best-move hint overlay.",
+      "trial_behavior_en": "Triggers the Stockfish evaluation bar and arrow indicators.",
+      "combo_context_en": "Used in training mode to compare player moves with optimal lines.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Step back one move in the game history.",
+      "trial_behavior_en": "Reverts the board state to the previous ply for review.",
+      "combo_context_en": "Rapidly tap to return to the opening phase.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Step forward one move in the game history.",
+      "trial_behavior_en": "Advances the board state to the next recorded ply.",
+      "combo_context_en": "Used to fast-forward through a recorded PGN file.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Pick up a piece or drop it on a valid destination square.",
+      "trial_behavior_en": "Confirms the move and triggers the clock switch for the opponent.",
+      "combo_context_en": "Primary interaction for executing tactical combinations.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Cancel the current piece selection or close the menu.",
+      "trial_behavior_en": "Clears the active square highlight and returns to neutral state.",
+      "combo_context_en": "Used to back out of promotion sub-menus.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Request a draw or offer a rematch in online play.",
+      "trial_behavior_en": "Sends a notification to the opponent's UI for confirmation.",
+      "combo_context_en": "Contextual based on game state (Draw/Rematch).",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Resign the current game.",
+      "trial_behavior_en": "Requires a long press to prevent accidental forfeits.",
+      "combo_context_en": "Ends the match and updates the Elo rating.",
+      "timing_ms": 1000
+    },
+    {
+      "button_id": "pc_left_click",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Select piece, drag piece, or click destination square.",
+      "trial_behavior_en": "Standard mouse interaction for drag-and-drop mechanics.",
+      "combo_context_en": "Essential for bullet chess speed and precision.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_right_click",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "Draw arrows or highlight squares for planning.",
+      "trial_behavior_en": "Visual aid tool that does not affect the actual game state.",
+      "combo_context_en": "Hold and drag to create multi-square tactical arrows.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump to the most recent move in the game history.",
+      "trial_behavior_en": "Instantly snaps the board view to the current live position.",
+      "combo_context_en": "Used after reviewing lines to return to the active clock.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_esc",
+      "platform": "pc",
+      "label_en": "Escape",
+      "normal_action_en": "Open the settings menu or exit full-screen mode.",
+      "trial_behavior_en": "Interrupts UI overlays and returns to the main dashboard.",
+      "combo_context_en": "Used to quickly exit analysis mode.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_scroll_wheel",
+      "platform": "pc",
+      "label_en": "Scroll Wheel",
+      "normal_action_en": "Iterate through the move history list.",
+      "trial_behavior_en": "Provides granular control over move-by-move analysis.",
+      "combo_context_en": "Scroll up for previous moves, down for next moves.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "pc_f5",
+      "platform": "pc",
+      "label_en": "F5",
+      "normal_action_en": "Flip the board perspective (White/Black view).",
+      "trial_behavior_en": "Rotates the 8x8 grid 180 degrees for the player.",
+      "combo_context_en": "Used to analyze the position from the opponent's perspective.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Chess.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Chess.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "En Passant",
+      "layer": "tactics",
+      "body": "A special pawn capture that can only occur immediately after a pawn makes a double-step move from its starting square, landing beside an opponent's pawn."
+    },
+    {
+      "title": "Castling",
+      "layer": "tactics",
+      "body": "A move involving the King and either Rook to improve King safety and connect Rooks, provided neither piece has moved and the path is clear."
+    },
+    {
+      "title": "The Fork",
+      "layer": "tactics",
+      "body": "A tactical maneuver where a single piece (often a Knight) attacks two or more of the opponent's pieces simultaneously."
+    },
+    {
+      "title": "The Pin",
+      "layer": "tactics",
+      "body": "Restricting an opponent's piece from moving because doing so would expose a more valuable piece (usually the King) to capture."
+    },
+    {
+      "title": "The Skewer",
+      "layer": "tactics",
+      "body": "An attack on a high-value piece that, when moved, reveals a less valuable piece behind it that can then be captured."
+    },
+    {
+      "title": "Discovered Attack",
+      "layer": "tactics",
+      "body": "Moving one piece out of the way to reveal an attack from a long-range piece (Queen, Rook, or Bishop) behind it."
+    },
+    {
+      "title": "Zwischenzug",
+      "layer": "tactics",
+      "body": "An 'in-between' move where a player makes an unexpected move that forces an immediate response before completing the expected sequence."
+    },
+    {
+      "title": "The Windmill",
+      "layer": "tactics",
+      "body": "A combination involving a series of discovered checks and regular checks that allows a player to win multiple pieces in succession."
+    },
+    {
+      "title": "Smothered Mate",
+      "layer": "tactics",
+      "body": "A checkmate delivered by a Knight where the King is completely surrounded by its own pieces and has no squares to escape to."
+    },
+    {
+      "title": "Greek Gift Sacrifice",
+      "layer": "tactics",
+      "body": "A classic Bishop sacrifice on the h7 (or h2) square to draw the King out and initiate a devastating mating attack."
+    },
+    {
+      "title": "Deflection",
+      "layer": "tactics",
+      "body": "A tactic that forces an opponent's piece to move away from a square, file, or diagonal it is currently defending."
+    },
+    {
+      "title": "Decoy",
+      "layer": "tactics",
+      "body": "Luring an opponent's piece to a specific square, often through a sacrifice, to set up a tactical combination or checkmate."
+    },
+    {
+      "title": "X-Ray Attack",
+      "layer": "tactics",
+      "body": "When a long-range piece exerts pressure on a square or piece through an intervening piece of either color."
+    },
+    {
+      "title": "Back-Rank Mate",
+      "layer": "tactics",
+      "body": "A checkmate delivered by a Rook or Queen on the opponent's first or eighth rank because the King is trapped by its own pawns."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Chess",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Chess."
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Standard 8x8 Grid",
+      "layer": "maps",
+      "body": "The primary battlefield consisting of 64 squares of alternating light and dark colors, labeled a-h and 1-8."
+    },
+    {
+      "title": "The Kingside",
+      "layer": "maps",
+      "body": "The half of the board consisting of the e, f, g, and h files, where the King usually seeks safety after castling."
+    },
+    {
+      "title": "The Queenside",
+      "layer": "maps",
+      "body": "The half of the board consisting of the a, b, c, and d files, often the site of early pawn storms or expansion."
+    },
+    {
+      "title": "The Center",
+      "layer": "maps",
+      "body": "The critical squares d4, d5, e4, and e5. Controlling these squares is fundamental to controlling the flow of the game."
+    },
+    {
+      "title": "The Extended Center",
+      "layer": "maps",
+      "body": "The 16 squares in the middle (c3-f3 to c6-f6) that represent the broader zone of influence for piece development."
+    },
+    {
+      "title": "The 7th Rank (The Pig Rank)",
+      "layer": "maps",
+      "body": "The rank where Rooks are most powerful, often used to trap the opponent's King or devour defending pawns."
+    },
+    {
+      "title": "The Back Rank",
+      "layer": "maps",
+      "body": "The 1st or 8th rank where pieces start. It is a critical zone for King safety and Rook coordination."
+    },
+    {
+      "title": "Open Files",
+      "layer": "maps",
+      "body": "Vertical columns with no pawns of either color, serving as highways for Rooks and Queens to penetrate the enemy position."
+    },
+    {
+      "title": "The Long Diagonals",
+      "layer": "maps",
+      "body": "The a1-h8 and h1-a8 diagonals, which are the most powerful paths for fianchettoed Bishops."
+    },
+    {
+      "title": "Outpost Squares",
+      "layer": "maps",
+      "body": "Squares (usually on the 4th, 5th, or 6th ranks) protected by a pawn that cannot be easily attacked by enemy pawns, ideal for Knights."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Chess",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Chess, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I perform a legal Castle?",
+      "layer": "qa",
+      "body": "Ensure the King and Rook haven't moved, no pieces are between them, the King isn't in check, and doesn't pass through or land on a square under attack."
+    },
+    {
+      "title": "What is the difference between Stalemate and Checkmate?",
+      "layer": "qa",
+      "body": "Checkmate is a win where the King is in check and cannot escape. Stalemate is a draw where the player has no legal moves but their King is NOT in check."
+    },
+    {
+      "title": "When can I promote a pawn?",
+      "layer": "qa",
+      "body": "A pawn is promoted to any piece (except a King or another pawn) the moment it reaches the furthest rank from its starting position."
+    },
+    {
+      "title": "What are the relative piece values?",
+      "layer": "qa",
+      "body": "Standard values are: Pawn (1), Knight (3), Bishop (3), Rook (5), and Queen (9). The King has infinite value as its loss ends the game."
+    },
+    {
+      "title": "What is a 'Blunder' in chess analysis?",
+      "layer": "qa",
+      "body": "A blunder is a move that significantly worsens your position, often leading to the loss of a piece or a forced checkmate."
+    },
+    {
+      "title": "How does the 'Touch-Move' rule work?",
+      "layer": "qa",
+      "body": "In physical play, if you intentionally touch a piece, you must move it if it has a legal move. If you touch an opponent's piece, you must capture it."
+    },
+    {
+      "title": "What is 'The Opening' phase?",
+      "layer": "qa",
+      "body": "The first phase of the game focused on developing pieces, controlling the center, and securing the King's safety."
+    },
+    {
+      "title": "What is a 'Draw by Threefold Repetition'?",
+      "layer": "qa",
+      "body": "A game is a draw if the exact same position (including move rights like castling) occurs three times during the match."
+    },
+    {
+      "title": "How do I win by 'Resignation'?",
+      "layer": "qa",
+      "body": "A player wins if their opponent chooses to end the game early, usually because the position is hopelessly lost."
+    },
+    {
+      "title": "What is 'Time Control'?",
+      "layer": "qa",
+      "body": "The amount of time each player has to complete their moves. Common formats include Blitz (3-5 mins) and Classical (90+ mins)."
+    },
+    {
+      "title": "What is a 'Fianchetto'?",
+      "layer": "qa",
+      "body": "A development pattern where a Bishop is placed on the long diagonal (squares g2, b2, g7, or b7) after moving the adjacent pawn."
+    },
+    {
+      "title": "What is the '50-Move Rule'?",
+      "layer": "qa",
+      "body": "A player can claim a draw if no pawn has been moved and no piece has been captured within the last 50 consecutive moves by each side."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Chess?",
+      "layer": "qa",
+      "body": "For competitive play in Chess, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "game_id": "dark-souls-3",
+  "game_name": "Dark Souls III",
+  "realm": "story",
+  "genre": "action_rpg",
+  "buttons": [
+    {
+      "button_id": "r1_ps5",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Standard Right Hand Light Attack / Cast Weapon Light Attack",
+      "trial_behavior_en": "Registers instant light attack swing; holding initiates continuous light combo chain",
+      "combo_context_en": "Chain after dodge roll for a quick rolling R1 attack",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r2_ps5",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Standard Right Hand Heavy Attack / Fully Chargeable Strike",
+      "trial_behavior_en": "Triggers heavy attack animation; holding charges the strike for increased poise break and damage",
+      "combo_context_en": "Follow up R1 light attack with R2 for a delayed heavy combo branch",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "l1_ps5",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Block with Left-Hand Shield or Dual-Wield L1 Attack Sequence",
+      "trial_behavior_en": "Raises guard instantly; when dual-wielding pair weapons, triggers paired weapon attack",
+      "combo_context_en": "Spam paired weapon L1 attacks for Sellsword Winblades high DPS output",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "l2_ps5",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Weapon Art / Skill / Shield Parry",
+      "trial_behavior_en": "Executes equipped weapon's unique skill or shield parry window",
+      "combo_context_en": "Hold L2 stance and press R1 or R2 for stance-specific weapon art extensions",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "circle_ps5",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Roll / Backstep / Sprint (Hold)",
+      "trial_behavior_en": "Press while moving to dodge roll with i-frames; tap while stationary to backstep; hold while moving to sprint",
+      "combo_context_en": "Press Circle mid-sprint to perform a running jump attack combined with R1/R2",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross_ps5",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Action / Interact / Ladder Climb Accelerate",
+      "trial_behavior_en": "Interacts with bonfires, fog gates, items, doors, and NPCs",
+      "combo_context_en": "Hold Cross while climbing ladders to speed up ascent",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "square_ps5",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Use Currently Equipped Quick Item",
+      "trial_behavior_en": "Consumes chosen item such as Estus Flask, Green Blossom, or Resin",
+      "combo_context_en": "Use instantly after dodging to execute a quick healing recovery",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "triangle_ps5",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Toggle Two-Hand Weapon Mode / Left-Hand Two-Hand Hold",
+      "trial_behavior_en": "Tap to two-hand main right-hand weapon; hold to two-hand left-hand weapon",
+      "combo_context_en": "Switch to two-handed mode mid-combat to increase effective Strength stat by 1.5x",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "dpad_up_ps5",
+      "platform": "ps5",
+      "label_en": "D-Pad Up",
+      "normal_action_en": "Cycle Equipped Spells (Sorceries, Miracles, Pyromancies)",
+      "trial_behavior_en": "Cycles forward through spell slots; hold down to automatically reset to slot 1",
+      "combo_context_en": "Hold D-Pad Up during combat panic to safely snap back to Primary Healing or Offensive Spell",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "dpad_down_ps5",
+      "platform": "ps5",
+      "label_en": "D-Pad Down",
+      "normal_action_en": "Cycle Quick Belt Consumable Items",
+      "trial_behavior_en": "Cycles forward through quick item slots; hold down to return to slot 1 (Estus Flask)",
+      "combo_context_en": "Hold D-Pad Down under pressure to instantly select main Estus Flask",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "rb_xbox",
+      "platform": "xbox",
+      "label_en": "RB",
+      "normal_action_en": "Right-Hand Light Attack",
+      "trial_behavior_en": "Triggers standard quick attack sequence",
+      "combo_context_en": "Combine with left-stick forward for standard light attack initiate",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "rt_xbox",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Right-Hand Heavy Attack",
+      "trial_behavior_en": "Initiates heavy swing; hold RT to extend charge up to max power",
+      "combo_context_en": "Timing charged RT on enemy wake-up ensures maximum hyper-armor hit",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "lb_xbox",
+      "platform": "xbox",
+      "label_en": "LB",
+      "normal_action_en": "Block Guard / Off-Hand Light Attack",
+      "trial_behavior_en": "Raises shield to mitigate physical/elemental damage based on shield stability",
+      "combo_context_en": "Hold LB while circling enemy to perform safe backstab setup",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "lt_xbox",
+      "platform": "xbox",
+      "label_en": "LT",
+      "normal_action_en": "Weapon Skill / Off-Hand Parry",
+      "trial_behavior_en": "Triggers weapon art stance, weapon skill, or shield parry deflect",
+      "combo_context_en": "Time LT parry right as enemy attack active frame approaches player model",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "b_xbox",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Dodge Roll / Sprint / Backstep",
+      "trial_behavior_en": "Triggers dodge movement with temporary invincibility frames",
+      "combo_context_en": "Roll through boss sweep attacks into immediate R1 counter strike",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "lmb_pc",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Right-Hand Light Attack",
+      "trial_behavior_en": "Triggers fast primary weapon attack",
+      "combo_context_en": "Click in succession to execute full light attack combo",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "space_pc",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Dodge Roll / Sprint / Backstep",
+      "trial_behavior_en": "Dodge roll on key release; sprint on key hold while moving",
+      "combo_context_en": "Spacebar dodge timing must align with enemy hitboxes to utilize i-frames",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Dark Souls III.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Dark Souls III.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Parrying and Riposte Mastery",
+      "layer": "tactics",
+      "body": "Equip a small shield (e.g., Target Shield, Buckler) or Parrying Dagger for maximum parry active frames. Time the L2 parry so the active frames match the hit frame of the enemy's attack. Upon a successful deflect, step up close and press R1 to execute a high-critical Riposte attack."
+    },
+    {
+      "title": "Kick Mechanic Guard Break",
+      "layer": "tactics",
+      "body": "Press Forward + Light Attack (R1/RB) simultaneously. Performing a Kick knocks back turtling enemies and instantly breaks the guard of shield-holding targets, exposing them to a front critical critical strike."
+    },
+    {
+      "title": "Stance Weapon Art Guard Break",
+      "layer": "tactics",
+      "body": "Straight Swords feature the 'Stance' weapon art (L2). Holding L2 and pressing R1 performs an upward thrusting Guard Break attack that bypasses heavy shields and opens enemies to immediate ripostes."
+    },
+    {
+      "title": "I-Frame Dodge Rolling and Equipment Load Thresholds",
+      "layer": "tactics",
+      "body": "Keep Equip Load below 70.0% to avoid heavy 'fat rolling'. Under 70%, dodge rolls provide 13 invincibility frames (i-frames). Under 30%, rolls cover extra distance while maintaining the same i-frame timing."
+    },
+    {
+      "title": "Plunging Attacks",
+      "layer": "tactics",
+      "body": "Drop from high ledges onto enemies and press Light Attack (R1) in mid-air to execute a high-damage Plunging Attack. Mandatory mechanic against early bosses like the Wyvern at Archdragon Peak."
+    },
+    {
+      "title": "Weapon Buff Stacking & Ticking",
+      "layer": "tactics",
+      "body": "Apply body buffs like Deep Protection or Tears of Denial alongside weapon buffs like Lightning Blade, Darkmoon Blade, or Resins. Body buffs and weapon buffs stack, granting immense statutory benefits."
+    },
+    {
+      "title": "Moveset Swapping / Stance Tech",
+      "layer": "tactics",
+      "body": "Advanced tech involving fast inventory equipment swapping mid-animation to transfer weapon art properties or speed properties across weapon classes, often used in speedruns and high-level PvP."
+    },
+    {
+      "title": "Estus Cancel Tech",
+      "layer": "tactics",
+      "body": "Legacy high-level tech where unlocking target lock, initiating an item use (Estus), and inputting a unlock/pivot movement cancels the trailing recovery frames of drinking Estus."
+    },
+    {
+      "title": "Red Tearstone Ring & Morion Blade Low HP Synergies",
+      "layer": "tactics",
+      "body": "Equip Red Tearstone Ring and off-hand Morion Blade when below 20% HP to receive massive multiplicative physical damage boosts (+20% each), creating extreme glass-cannon setups."
+    },
+    {
+      "title": "Hyper Armor and Poise System",
+      "layer": "tactics",
+      "body": "Poise in DS3 activates during active attack frames on heavy weapons (Greatswords, Ultra Greatswords, Great hammers). High poise prevents getting staggered while swinging heavy weapons, trading hits profitably."
+    },
+    {
+      "title": "Backstab Fishing and Pivot Backstabs",
+      "layer": "tactics",
+      "body": "Circle tightly around enemy attacks without blocking to conserve movement speed. Sprint past their back shoulder, turn 180 degrees quickly, and press R1 to lock them into a backstab animation."
+    },
+    {
+      "title": "Sellsword Winblades L1 Spam Combo",
+      "layer": "tactics",
+      "body": "Equip Sellsword Winblades transformed (two-handed). Buff with Sharp Infusion, high Dexterity, and Sharp Resin. Repeated paired L1 attacks trigger rapid successive hits that trigger Pontiff's Right Eye and Old Wolf Curved Sword buffs."
+    },
+    {
+      "title": "Bow Glitch (Legacy Tech)",
+      "layer": "tactics",
+      "body": "A famous glitch sequence involving casting spells using a bow's firing stance animation, allowing instantaneous casting of long-winded miracles like Sacred Oath or Wrath of the Gods without standard casting animations."
+    },
+    {
+      "title": "Roll Catching in PvP/PvE",
+      "layer": "tactics",
+      "body": "Delay heavy attacks or use long-reach weapons (like Spears or Straight Sword R1s) to strike opponent right as their dodge roll invincibility frames end, catching them in roll recovery frames."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Dark Souls III",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Dark Souls III."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Cemetery of Ash",
+      "layer": "maps",
+      "body": "The starting area of Dark Souls III. Introduces basic mechanics, weak undead hollows, and culminates in the tutorial boss battle against Iudex Gundyr."
+    },
+    {
+      "title": "Firelink Shrine",
+      "layer": "maps",
+      "body": "The central hub area connecting all realms. Contains key NPCs: Fire Keeper (level up), Firelink Shrine Handmaid (vendor), Andre (blacksmith), and Ludleth of Courland (transposition)."
+    },
+    {
+      "title": "High Wall of Lothric",
+      "layer": "maps",
+      "body": "A sprawling castle exterior. Features patrolling Lothric Knights, Wyvern flame traps, Greirat's cell key location, and leads to Vordt of the Boreal Valley and Dancer of the Boreal Valley."
+    },
+    {
+      "title": "Undead Settlement",
+      "layer": "maps",
+      "body": "Dilapidated town filled with peasant hollows, Evangelists, Siegward of Catarina, Cornyx of the Great Swamp, and the Curse-Rotted Greatwood boss fight."
+    },
+    {
+      "title": "Road of Sacrifices & Farron Keep",
+      "layer": "maps",
+      "body": "A muddy marshland transitioning into a poisonous swamp. Requires extinguishing 3 fires to open the gate to the Abyss Watchers boss fight."
+    },
+    {
+      "title": "Cathedral of the Deep",
+      "layer": "maps",
+      "body": "A colossal cathedral guarded by Grave Wardens, Cathedral Knights, and Giants. Home to Rosaria's Bed Chamber and the Deacons of the Deep boss fight."
+    },
+    {
+      "title": "Catacombs of Carthus & Smouldering Lake",
+      "layer": "maps",
+      "body": "Subterranean tomb system with rolling skeletons and Carthus swordsmen. Leads to High Lord Wolnir and the secret optional zone Smouldering Lake with the Old Demon King."
+    },
+    {
+      "title": "Irithyll of the Boreal Valley",
+      "layer": "maps",
+      "body": "A frozen, moonlight-drenched city guarded by Pontiff Knights and Fire Witches. Features the high-difficulty Pontiff Sulyvahn boss fight."
+    },
+    {
+      "title": "Anor Londo",
+      "layer": "maps",
+      "body": "The legendary cathedral city from DS1, now icy and corrupted. Guarded by Silver Knights and home to Aldrich, Devourer of Gods."
+    },
+    {
+      "title": "Lothric Castle & Grand Archives",
+      "layer": "maps",
+      "body": "Upper reaches of the kingdom filled with elite knights, scholars, gargoyles, and wax pools. Contains Dragonslayer Armour and Twin Princes boss fights."
+    },
+    {
+      "title": "Archdragon Peak",
+      "layer": "maps",
+      "body": "Secret optional region accessed by performing the 'Path of the Dragon' gesture at Irithyll Dungeon. Contains Ancient Wyvern and Nameless King."
+    },
+    {
+      "title": "Kiln of the First Flame",
+      "layer": "maps",
+      "body": "The endgame realm where the ash of all previous ages converges. Site of the final story boss fight against Soul of Cinder."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Dark Souls III",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Dark Souls III, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock boss weapon soul transposition?",
+      "layer": "qa",
+      "body": "Defeat the optional boss Curse-Rotted Greatwood in Undead Settlement to obtain the Transposing Kiln. Deliver the Transposing Kiln to Ludleth of Courland sitting on his throne in Firelink Shrine to enable boss soul transposition."
+    },
+    {
+      "title": "What is the best build for beginner players?",
+      "layer": "qa",
+      "body": "A Quality Build (30-40 Strength / 30-40 Dexterity) or a Pure Dexterity Sellsword Winblades build. Quality allows using almost all physical weapons (e.g., Longsword, Lothric Knight Sword, Claymore) with high damage and shield security."
+    },
+    {
+      "title": "How do Hollowing and the Dark Sigil work?",
+      "layer": "qa",
+      "body": "Yoel of Londor grants up to 5 free level-ups, inserting Dark Sigils into your key items. Each death increases your Hollowing level based on how many Dark Sigils you hold. Hollowing turns your skin hollow but boosts Hollow-infused weapon scaling."
+    },
+    {
+      "title": "How do I allocate Estus charges between Health and FP?",
+      "layer": "qa",
+      "body": "Visit Blacksmith Andre in Firelink Shrine and select 'Allot Estus'. Melee builds should dedicate nearly all charges to regular HP Estus, keeping 0-2 Ashen Estus for weapon arts. Spellcasters prioritize a balance."
+    },
+    {
+      "title": "Where do I find Titanite Slabs to upgrade weapons to +10?",
+      "layer": "qa",
+      "body": "Titanite Slabs are found in limited quantities per playthrough: bought from Shrine Handmaid after delivering Dragonchaser's Ashes, rewarded for completing Siegward's questline, found in Grand Archives, Archdragon Peak, and DLC regions."
+    },
+    {
+      "title": "How does weapon stat scaling (S, A, B, C, D, E) work?",
+      "layer": "qa",
+      "body": "Letters indicate bonus damage derived from stats (Strength, Dexterity, Intelligence, Faith). S is highest, E is lowest. Infusions (Heavy, Sharp, Refined, Crystal, Lightning, Chaos) change and optimize these scaling letters."
+    },
+    {
+      "title": "What is the weight capacity threshold for fat rolling?",
+      "layer": "qa",
+      "body": "Equip Load at or above 70.0% causes a fat roll (slow dodge animation, fewer i-frames, terrible recovery). Keep your Equip Load at 69.9% or lower at all times by upgrading Vitality or wearing Havel's Ring."
+    },
+    {
+      "title": "How do I enter the DLC areas (Ashes of Ariandel & The Ringed City)?",
+      "layer": "qa",
+      "body": "Ashes of Ariandel: Talk to Slave Knight Gael at the Cathedral of the Deep altar bonfire. The Ringed City: Access via the bonfire at the end of Painted World of Ariandel or the bonfire right before Soul of Cinder at Kiln of the First Flame."
+    },
+    {
+      "title": "How do I recruit Siegward of Catarina for the Yhorm fight?",
+      "layer": "qa",
+      "body": "Complete all his steps: 1) Help kill Fire Demon in Undead Settlement, 2) Buy his armor from Patches and throw it down the well at Cathedral of the Deep, 3) Meet him in Irithyll kitchen, 4) Rescue him from his cell in Irithyll Dungeon. He will join Yhorm's fight automatically."
+    },
+    {
+      "title": "How do NPC Covenants work and how do I rank up?",
+      "layer": "qa",
+      "body": "Equip a Covenant Badge in your character equipment menu. Offer covenant items (e.g., Proof of a Concord Kept, Pale Tongues, Sunlight Medals) to designated altars across the world to unlock unique spells, rings, and weapons."
+    },
+    {
+      "title": "What is the best way to farm souls early game?",
+      "layer": "qa",
+      "body": "Farm the three Lothric Knights near the Vordt bonfire at High Wall of Lothric, or farm the Ghru enemies right outside the Keep Ruins bonfire in Farron Keep using Silver Serpent Ring and Shield of Want."
+    },
+    {
+      "title": "How do I cure the Dark Sigil and reverse Hollowing?",
+      "layer": "qa",
+      "body": "To reverse appearance only, buy Purging Stones from Yuria of Londor or pray at the Velka Statue in Undead Settlement. To permanently cure Dark Sigils, obtain the Fire Keeper Soul from the Firelink Shrine tower and pay Blacksmith Andre / Fire Keeper a soul fee based on your character level."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Dark Souls III?",
+      "layer": "qa",
+      "body": "For competitive play in Dark Souls III, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

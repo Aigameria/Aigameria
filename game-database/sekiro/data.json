@@ -1,0 +1,371 @@
+{
+  "game_id": "sekiro",
+  "game_name": "Sekiro: Shadows Die Twice",
+  "realm": "story",
+  "genre": "action_adventure",
+  "buttons": [
+    {
+      "button_id": "l1_ps5",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Guard / Deflect incoming melee attacks and projectiles.",
+      "trial_behavior_en": "Registers frame-accurate deflection prompt upon press; holding maintains block.",
+      "combo_context_en": "Tap right before enemy strike lands to perform a Deflect, rapidly filling the attacker's Posture meter.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "r1_ps5",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Perform a Kusabimaru katana slash attack.",
+      "trial_behavior_en": "Triggers immediate light attack animation; can be queued during posture recovery.",
+      "combo_context_en": "Chain up to five consecutive slashes, or hold R1 to execute a Thrust Attack.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r2_ps5",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Use active Shinobi Prosthetic Tool.",
+      "trial_behavior_en": "Consumes Spirit Emblems to deploy equipped prosthetic tool instantly.",
+      "combo_context_en": "Follow up with R1 (Chasedown Slice/Living Force) to chain Prosthetic attacks into katana strikes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l2_ps5",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Deploy Grappling Hook toward valid anchor points.",
+      "trial_behavior_en": "Fires grapple wire when reticle turns green on designated terrain or targets.",
+      "combo_context_en": "Use mid-air or after jumping over sweep attacks to quickly close distance or escape danger.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "square_ps5",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Interact with objects, pick up loot, or vacuum loose Sen/items by holding.",
+      "trial_behavior_en": "Pressing interacts; holding activates suction effect for dropped items.",
+      "combo_context_en": "Hold down while sprinting through cleared enemy areas to gather drops automatically.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "triangle_ps5",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Cycle through equipped Shinobi Prosthetic Tools.",
+      "trial_behavior_en": "Switches active Prosthetic slot sequentially in combat or exploration.",
+      "combo_context_en": "Quickly switch between Shuriken for fast gaps and Flame Vent for heavy burn damage.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "circle_ps5",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Step Dodge or hold to Sprint.",
+      "trial_behavior_en": "Provides invulnerability frames on tap; transitions to sprint if held down.",
+      "combo_context_en": "Press toward a thrust attack when Mikiri Counter skill is unlocked to perform Mikiri Counter.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "cross_ps5",
+      "platform": "ps5",
+      "label_en": "Cross",
+      "normal_action_en": "Jump / Wall Jump.",
+      "trial_behavior_en": "Launches Sekiro airborne; press again near walls to kick off surface.",
+      "combo_context_en": "Jump over unblockable Sweep attacks ('Kanji' prompt) and press Jump again to stomp target's head.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "lb_xbox",
+      "platform": "xbox",
+      "label_en": "LB",
+      "normal_action_en": "Guard / Deflect incoming enemy attacks.",
+      "trial_behavior_en": "Triggers defensive stance instantly; perfectly timed taps deflect attacks.",
+      "combo_context_en": "Tap repeatedly with precise rhythm against multi-hit boss flurry combos to max out enemy Posture.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "rb_xbox",
+      "platform": "xbox",
+      "label_en": "RB",
+      "normal_action_en": "Standard Katana Attack.",
+      "trial_behavior_en": "Executes light sword swing; holding initiates heavy thrust attack.",
+      "combo_context_en": "Press immediately after deflecting an enemy strike to cancel their recovery frames.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rt_xbox",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Activate Equipped Prosthetic Tool.",
+      "trial_behavior_en": "Expends required Spirit Emblems to trigger equipped prosthetic effect.",
+      "combo_context_en": "Combine with skill skills like Fang and Claw or Projection Force for specialized tool follow-ups.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "lt_xbox",
+      "platform": "xbox",
+      "label_en": "LT",
+      "normal_action_en": "Fire Grappling Hook.",
+      "trial_behavior_en": "Attaches grapple to high vantage points or staggering boss target icons.",
+      "combo_context_en": "Grapple toward stasis targets such as the Headless Ape or Gyobu Masataka Oniwa for free punishes.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "x_xbox",
+      "platform": "xbox",
+      "label_en": "X",
+      "normal_action_en": "Interact / Vacuum Sen.",
+      "trial_behavior_en": "Triggers door opens, deathblow execution setups, or Sen attraction feature when held.",
+      "combo_context_en": "Hold after defeating groups of enemies to draw dropped currency and craft materials.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "mouse_right_pc",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Guard / Deflect.",
+      "trial_behavior_en": "Maintains guard on hold; precise click timing triggers deflection.",
+      "combo_context_en": "Right click right before incoming hit connects to perform perfect deflect and safeguard posture.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "mouse_left_pc",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Attack.",
+      "trial_behavior_en": "Executes primary katana slashes.",
+      "combo_context_en": "Alternate Left Click and Right Click rhythmically to participate in Sekiro's core swordplay loop.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "space_pc",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Jump.",
+      "trial_behavior_en": "Vertical jump / wall climb jump trigger.",
+      "combo_context_en": "Spacebar jump to evade perilous sweep attacks, followed by Spacebar in mid-air for Head Stomp Posture damage.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Sekiro: Shadows Die Twice.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Sekiro: Shadows Die Twice.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Perfect Deflection Frame Dynamics",
+      "layer": "mechanics",
+      "body": "A normal deflection window lasts 30 frames (0.5 seconds at 60 FPS). However, spamming L1/Guard repeatedly shrinks this window down to as low as 7 frames. To maintain maximum deflection frames, time your button press precisely as the enemy weapon lands rather than button-mashing."
+    },
+    {
+      "title": "Mikiri Counter Optimization",
+      "layer": "mechanics",
+      "body": "When a perilous 'Danger' Kanji symbol appears for a thrust attack, dodge forward directly into the incoming blade rather than sideways. Sekiro will step onto the blade, dealing massive Posture damage to the enemy."
+    },
+    {
+      "title": "Sweep Counter Head Stomp",
+      "layer": "tactics",
+      "body": "When an enemy initiates an unblockable perilous sweep attack, jump vertically over the blade and press Jump again in mid-air to land on the enemy's head. This inflicts heavy Posture buildup and resets posture pressure."
+    },
+    {
+      "title": "Mid-Air Combat Art / Jump Mortal Draw",
+      "layer": "combos",
+      "body": "Activating the Combat Art 'Mortal Draw' while jumping applies the fully charged ground version's damage multiplier instantaneously, allowing for higher burst damage without the ground startup animation delay."
+    },
+    {
+      "title": "Lightning Reversal Protocol",
+      "layer": "mechanics",
+      "body": "When hit by lightning attacks while airborne, hit the Attack button before touching the ground. Sekiro will discharge the lightning back at the attacker, dealing massive damage and inflicting shock stun."
+    },
+    {
+      "title": "Posture Recovery Guard Stance",
+      "layer": "tactics",
+      "body": "Holding Guard while stationary causes Sekiro's Posture meter to regenerate significantly faster than doing nothing. Maintain distance and hold Guard whenever your Posture bar gets dangerously full."
+    },
+    {
+      "title": "Chasedown Slice Traversal",
+      "layer": "combos",
+      "body": "Unlocking the Shinobi Prosthetic skill 'Chasedown Slice' allows you to tap Attack right after throwing a Loaded Shuriken, causing Sekiro to dash across long gaps instantly with a lunging strike."
+    },
+    {
+      "title": "Flame Vent + Living Force Weapon Coating",
+      "layer": "combos",
+      "body": "Using Flame Vent followed by an immediate attack with the 'Living Force' skill coats Sekiro's katana in fire for several seconds, dealing persistent Burn status and chip damage through block."
+    },
+    {
+      "title": "Firecracker Stun Loop Tactics",
+      "layer": "tactics",
+      "body": "Shinobi Firecrackers stagger human and beast bosses for up to 2 seconds. Use Firecrackers, execute two regular katana slashes, then repeat or step back to safely loop posture recovery."
+    },
+    {
+      "title": "Divine Abduction Instant Backstab",
+      "layer": "tactics",
+      "body": "Activating the Divine Abduction prosthetic forces non-boss humanoid enemies to spin around with their backs turned, allowing you to immediately perform a mid-combat Stealth Deathblow."
+    },
+    {
+      "title": "High Monk Anti-Sweep Counter",
+      "layer": "combos",
+      "body": "Equipping the Temple Arts combat art 'High Monk' or 'Leaping Kick' replaces normal jump sweep punishment, dealing extreme Posture damage when timed directly over an enemy sweep attack."
+    },
+    {
+      "title": "Loaded Spear Armor Peel",
+      "layer": "mechanics",
+      "body": "Using the Loaded Spear tool (Pull action) on oversized armored enemies like Enfeeble monks or the Headless Ape's neck cavity pulls out armor or centipedes for immense health and posture damage."
+    },
+    {
+      "title": "Gyoubu Gate Cliff Clamber Glitch",
+      "layer": "glitches",
+      "body": "By jumping onto the watchtower near the Ashina Castle Gate battlefield and wall-clambering onto the outer wall, players can trigger Gyoubu Masataka Oniwa to fall off the map cliff, bypassing the fight entirely."
+    },
+    {
+      "title": "Line-of-Sight Stealth Reset Technique",
+      "layer": "tactics",
+      "body": "When detected by mini-bosses or groups, grapple to a high roof or swim underwater to break line-of-sight. Wait until the health gauge disappears to re-engage with a stealth Deathblow."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Sekiro: Shadows Die Twice",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Sekiro: Shadows Die Twice."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Ashina Outskirts - Castle Gate",
+      "layer": "maps",
+      "body": "The wide open courtyard where Gyoubu Oniwa is fought on horseback. Key features include watchtowers for stealth vantage points and the nearby Battlefield Memorial Mob vendor."
+    },
+    {
+      "title": "Hirata Estate - Dragonspring & Bamboo Thicket",
+      "layer": "maps",
+      "body": "A memory region featuring narrow burning corridors, bamboo hills, hidden shinobi shortcuts, and key encounters with Shinobi Hunter Enshin and Lady Butterfly."
+    },
+    {
+      "title": "Ashina Castle - Upper Tower Antechamber",
+      "layer": "maps",
+      "body": "Intricate indoor tatami rooms with blue-robed Ashina Fencers, ceiling grapple routes, access to Genichiro Ashina's Dojo, and the rooftop lookout tower."
+    },
+    {
+      "title": "Ashina Castle - Reservoir & Secret Passage",
+      "layer": "maps",
+      "body": "The game's prologue and climax site featuring cliffside grassy fields, the moonlit flower field, lookout towers, and the path to the Silvergrass Field."
+    },
+    {
+      "title": "Senpou Temple, Mt. Kongo - Main Hall",
+      "layer": "maps",
+      "body": "A sprawling mountain monastery surrounded by maple trees, housing infected monks, clawed Senpou Assassins, and the altar to enter the Folding Screen Monkeys domain."
+    },
+    {
+      "title": "Sunken Valley - Gun Fort",
+      "layer": "maps",
+      "body": "Vertical snowy cliffs and hazardous rope bridges patrolled by sniper riflemen, leading to the long cavern corridor housing Long-arm Centipede Giraffe."
+    },
+    {
+      "title": "Sunken Valley - Bodhisattva Valley",
+      "layer": "maps",
+      "body": "A deep swamp valley surrounded by giant decaying Buddha statues, poison pools, and the main boss arena for the Guardian Ape."
+    },
+    {
+      "title": "Ashina Depths - Mibu Village",
+      "layer": "maps",
+      "body": "A dark, flooded village covered in mist and inhabited by endless respawning villagers, featuring the watermill, Corrupted Monk illusion, and Shelter Stone shrine."
+    },
+    {
+      "title": "Ashina Depths - Hidden Forest",
+      "layer": "maps",
+      "body": "A fog-filled forest arena filled with spectral phantoms, ghostly apparitions, and a central mist temple housing the Mist Noble."
+    },
+    {
+      "title": "Fountainhead Palace - Great Sakura",
+      "layer": "maps",
+      "body": "A radiant celestial sanctuary built around large lakes and Japanese structures, guarded by Okami lightning warriors, underwater Carp channels, and the True Corrupted Monk bridge."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Sekiro: Shadows Die Twice",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Sekiro: Shadows Die Twice, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How does the Posture system work compared to Health?",
+      "layer": "qa",
+      "body": "Posture is Sekiro's core combat resource. Filling an enemy's Posture bar allows you to deal a instant-kill Deathblow regardless of remaining Health. Reducing an enemy's Health slows down their Posture regeneration rate."
+    },
+    {
+      "title": "What is the difference between Guarding and Deflecting?",
+      "layer": "qa",
+      "body": "Guarding (holding L1) prevents incoming damage but builds up your own Posture bar quickly. Deflecting (tapping L1 just before impact) mitigates damage completely, builds enemy Posture, and prevents your own Posture from breaking."
+    },
+    {
+      "title": "How do I deal with unblockable 'Kanji' attacks?",
+      "layer": "qa",
+      "body": "Unblockable attacks are split into three types: Thrusts (countered with Mikiri Counter), Sweeps (countered by Jumping over and Stomping), and Grabs (countered by Step Dodging far away)."
+    },
+    {
+      "title": "What is Dragonrot and how do I cure it?",
+      "layer": "qa",
+      "body": "Dying repeatedly causes Dragonrot to infect NPCs, pausing their questlines and lowering your Unseen Aid chance. Cure it by offering a Dragon's Blood Droplet and Recovery Charm at any Sculptor's Idol."
+    },
+    {
+      "title": "How do I upgrade Sekiro's Health and Posture?",
+      "layer": "qa",
+      "body": "Collect 4 Prayer Beads dropped by mini-bosses or found in secret chest locations, then confront them at a Sculptor's Idol to create Prayer Necklaces that permanently boost maximum Health and Posture."
+    },
+    {
+      "title": "How do I upgrade Attack Power?",
+      "layer": "qa",
+      "body": "Defeating main story bosses rewards 'Memories'. Confront these Memories at any Sculptor's Idol to permanently increase your base Attack Power."
+    },
+    {
+      "title": "What are Gourd Seeds and how many are in the game?",
+      "layer": "qa",
+      "body": "Gourd Seeds are key items brought to Emma to increase your Healing Gourd uses. There are a total of 9 Gourd Seeds, granting up to 10 maximum charges."
+    },
+    {
+      "title": "How do I defeat Guardian Ape's second headless phase?",
+      "layer": "qa",
+      "body": "Deflect its sword swings; when it performs a tall overhead slam, execute a perfect deflection to stagger it to the ground. Then, use the Loaded Spear (Pull action) into its neck hole to pull out the centipede for massive Posture damage."
+    },
+    {
+      "title": "What tools or items reduce Terror status buildup?",
+      "layer": "qa",
+      "body": "Consume Pacifying Agent or the Mottled Purple Gourd to cure and boost resistance to Terror. Equipping the Phoenix's Lilac Umbrella prosthetic absorbs all Terror and dark magic damage completely."
+    },
+    {
+      "title": "How do I perform a Lightning Reversal properly?",
+      "layer": "qa",
+      "body": "When an enemy casts lightning, jump into the air to absorb the voltage, then press Attack while still mid-air before hitting the ground to unleash a counter shockwave."
+    },
+    {
+      "title": "How do Spirit Emblems work and how do I replenish them?",
+      "layer": "qa",
+      "body": "Spirit Emblems are consumed when using Prosthetic Tools and Combat Arts. Acquire them by defeating enemies, purchasing them at Idols, or using ceremonial items like the Ceremonial Tanto."
+    },
+    {
+      "title": "What are the requirements for the 'Return' (Dragon's Homecoming) Ending?",
+      "layer": "qa",
+      "body": "Obtain the Holy Chapter: Infested, feed the Divine Child of High Ground Rice and Persimmons, secure the Snake Viscera items (Fresh and Dried), and feed her the Frozen Tears before giving them to Kuro at the end of the game."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Sekiro: Shadows Die Twice?",
+      "layer": "qa",
+      "body": "For competitive play in Sekiro: Shadows Die Twice, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

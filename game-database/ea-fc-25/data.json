@@ -1,0 +1,371 @@
+{
+  "game_id": "ea-fc-25",
+  "game_name": "EA Sports FC 25",
+  "realm": "sports",
+  "genre": "sports",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Executes a short ground pass to the nearest teammate in the direction of the left stick.",
+      "trial_behavior_en": "Trainer shows a blue passing line indicating the trajectory and power level for accuracy verification.",
+      "combo_context_en": "Hold L1 while pressing X to perform a 'Give and Go' where the passer immediately makes a forward run.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Performs a standard shot towards the goal; power is determined by the duration of the press.",
+      "trial_behavior_en": "Timed Finishing indicator appears above the player's head to gauge the second tap window.",
+      "combo_context_en": "Press L1 + R1 + Circle for a Power Shot, which triggers a zoomed-in animation and high-velocity strike.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Sends a lobbed pass or cross into the box depending on the player's position on the pitch.",
+      "trial_behavior_en": "The landing zone is highlighted on the pitch when the Trainer is active for crossing drills.",
+      "combo_context_en": "Double tap Square for a low-driven cross that stays close to the ground to beat tall defenders.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Plays a through ball into open space ahead of a teammate for them to run onto.",
+      "trial_behavior_en": "Visualizes the passing lane and potential interception points by opposing defenders.",
+      "combo_context_en": "Hold R1 + Triangle for a Precision Through Ball, allowing manual control over the exact landing spot.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Triggers a manual forward run from a nearby teammate or switches the active defender.",
+      "trial_behavior_en": "A white arrow appears under the teammate indicating they have started their offensive run.",
+      "combo_context_en": "Hold L1 while dribbling to perform 'Strafing' for tighter ball control in congested areas.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Activates Controlled Sprint, allowing the player to move faster while keeping the ball close.",
+      "trial_behavior_en": "The player's stamina bar glows slightly to indicate the use of technical dribbling modifiers.",
+      "combo_context_en": "Hold R1 while shooting (Circle) to perform a Finesse Shot with high curve and accuracy.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Standard ground pass to a teammate; direction is controlled by the left analog stick.",
+      "trial_behavior_en": "Input overlay displays the exact angle of the left stick at the moment of release.",
+      "combo_context_en": "Hold RB + A for a Driven Pass, which travels at higher speed but is harder to control.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Initiates a shot on goal or a standing tackle when the player is on defense.",
+      "trial_behavior_en": "Defensive range circle expands to show the reach of the tackle attempt.",
+      "combo_context_en": "Press B then A quickly to perform a Fake Shot, useful for beating goalkeepers or defenders.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Lobbed pass or slide tackle depending on possession status.",
+      "trial_behavior_en": "Slide tackle trajectory is shown to help avoid red card offenses from behind.",
+      "combo_context_en": "Hold LB + X for a high-arching lobbed through ball over the defensive line.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Through ball into space or causes the goalkeeper to rush out when defending.",
+      "trial_behavior_en": "Goalkeeper pathing is highlighted to show the interception point for an incoming long ball.",
+      "combo_context_en": "Double tap Y for a threaded through ball that curves around the last defender.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "xbox_rt",
+      "platform": "xbox",
+      "label_en": "RT",
+      "normal_action_en": "Sprint; increases the player's running speed at the cost of ball control and stamina.",
+      "trial_behavior_en": "The sprint meter depletes in real-time, showing the impact of fatigue on top speed.",
+      "combo_context_en": "Flick the Right Stick while holding RT to knock the ball ahead for a 'Big Push' sprint.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "xbox_lt",
+      "platform": "xbox",
+      "label_en": "LT",
+      "normal_action_en": "Shield the ball from defenders or perform a 'Jockey' movement while defending.",
+      "trial_behavior_en": "The player's center of gravity lowers, and a physical contact icon appears during shielding.",
+      "combo_context_en": "Hold LT + RT to perform a 'Fast Jockey' for lateral movement against fast wingers.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Shoot or primary defensive action in mouse-control mode.",
+      "trial_behavior_en": "Cursor turns red when aimed within the goal frame during the shooting phase.",
+      "combo_context_en": "Combine with Shift for a Power Shot modifier on keyboard/mouse setups.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Click",
+      "normal_action_en": "Pass or secondary defensive action (jockey/tackle).",
+      "trial_behavior_en": "A line extends from the player to the cursor to show the intended pass vector.",
+      "combo_context_en": "Right click while holding Ctrl to perform a flair pass (backheel or no-look).",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_r3",
+      "platform": "ps5",
+      "label_en": "R3 (Right Stick Click)",
+      "normal_action_en": "Lifts the ball into the air for a flick or volley setup.",
+      "trial_behavior_en": "The ball height is indicated by a vertical meter for volley timing.",
+      "combo_context_en": "Click R3 while sprinting to perform a 'Rainbow Flick' if the player has 4-star skills.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_touchpad",
+      "platform": "ps5",
+      "label_en": "Touchpad",
+      "normal_action_en": "Changes the camera angle or opens the quick-tactics menu in specific modes.",
+      "trial_behavior_en": "Cycles through Tele Broadcast, Co-op, and Dynamic camera views instantly.",
+      "combo_context_en": "In Career Mode, press to open the 'Tactical View' to simulate the match from the touchline.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in EA Sports FC 25.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in EA Sports FC 25.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "FC IQ Tactical Presets",
+      "layer": "tactics",
+      "body": "A new tactical foundation that uses real-world data to influence player positioning. Players can choose from presets like 'Tiki-Taka' or 'Counter-Attack' which automatically adjust the team's width, depth, and build-up play."
+    },
+    {
+      "title": "Player Roles (Role+)",
+      "layer": "tactics",
+      "body": "Individual players now have specific roles (e.g., 'False 9', 'Inside Forward'). Players with a 'Role+' designation perform significantly better in those positions, unlocking unique movement patterns and AI behaviors."
+    },
+    {
+      "title": "Power Shot (L1+R1+Shoot)",
+      "layer": "mechanics",
+      "body": "A high-risk, high-reward mechanic that triggers a long wind-up animation. If timed correctly and aimed manually, it results in the most powerful shot in the game, often beating goalkeepers from long range."
+    },
+    {
+      "title": "Controlled Sprint (R1/RB)",
+      "layer": "mechanics",
+      "body": "A dribbling state between walking and sprinting. It allows the player to move at high speed while maintaining a very close touch on the ball, making it the meta choice for weaving through tight defenses."
+    },
+    {
+      "title": "Tactical Foul (L1+R1 / LB+RB)",
+      "layer": "mechanics",
+      "body": "A new mechanic for FC 25 that allows a player to intentionally pull back or trip an opponent to stop a counter-attack. This almost always results in a yellow card but can prevent a certain goal."
+    },
+    {
+      "title": "Precision Passing",
+      "layer": "mechanics",
+      "body": "By holding R1/RB while passing, players can manually aim the landing spot of the ball with a visual indicator, allowing for passes into space that the AI-assisted passing might miss."
+    },
+    {
+      "title": "Stepover Exit",
+      "layer": "combos",
+      "body": "Rotate the Right Stick from the front to the side of the player's direction, then immediately exit with the Left Stick. This provides a massive speed boost and is the most effective way to beat a defender 1v1."
+    },
+    {
+      "title": "The Elastico",
+      "layer": "combos",
+      "body": "Requires a 5-star skill move player. Rotate the Right Stick in a half-circle from the right to the left (clockwise). It shifts the ball rapidly from outside to inside, confusing the defender's momentum."
+    },
+    {
+      "title": "German Cross",
+      "layer": "tactics",
+      "body": "Triggered by passing with L1/LB + X/A and then immediately triggering a manual run for the passer. This creates a vertical overlap where a midfielder runs past the strikers for a lobbed cross."
+    },
+    {
+      "title": "Green Timed Finishing",
+      "layer": "mechanics",
+      "body": "Pressing the shoot button a second time exactly when the player's foot contacts the ball. A 'Green' timing significantly increases the accuracy and power of the shot, even from difficult angles."
+    },
+    {
+      "title": "Ball Roll Drag",
+      "layer": "combos",
+      "body": "Hold L1/LB and flick the Right Stick forward then side. This move allows the player to change direction while keeping the ball protected, perfect for opening up passing lanes in the midfield."
+    },
+    {
+      "title": "Trivela Shot (L2/LT + Shoot)",
+      "layer": "mechanics",
+      "body": "Forces the player to use the outside of their foot. This creates a swerving trajectory that is difficult for goalkeepers to track, especially effective for players with the 'Trivela' PlayStyle."
+    },
+    {
+      "title": "Goalkeeper Movement (R3)",
+      "layer": "tactics",
+      "body": "By clicking and holding R3, the player can manually move the goalkeeper. This is used to anticipate far-post shots or to close down the angle during a 1v1 breakaway."
+    },
+    {
+      "title": "Corner Kick Glitch (Near Post)",
+      "layer": "glitches",
+      "body": "Aiming the corner delivery with maximum power to the near post while a tall player with the 'Aerial' PlayStyle+ is positioned there. This often results in a header that the AI keeper cannot react to in time."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in EA Sports FC 25",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in EA Sports FC 25."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Santiago Bernabéu",
+      "layer": "maps",
+      "body": "Home of Real Madrid. Known for its steep stands and intimidating atmosphere. In FC 25, it features the new fully retractable pitch and roof visuals."
+    },
+    {
+      "title": "Anfield",
+      "layer": "maps",
+      "body": "Liverpool FC's stadium. Features the 'You'll Never Walk Alone' anthem and high-intensity crowd audio that boosts home team momentum in Career Mode."
+    },
+    {
+      "title": "Etihad Stadium",
+      "layer": "maps",
+      "body": "Manchester City's home ground. Characterized by its wide pitch dimensions which favor teams using the 'Wing Play' tactical preset."
+    },
+    {
+      "title": "Signal Iduna Park",
+      "layer": "maps",
+      "body": "Borussia Dortmund's stadium. Features the 'Yellow Wall' (Südtribüne), the largest terrace for standing spectators in European football, rendered with high density."
+    },
+    {
+      "title": "San Siro",
+      "layer": "maps",
+      "body": "Shared by AC Milan and Inter Milan. A historic venue with unique lighting and shadow patterns that affect visibility during day matches."
+    },
+    {
+      "title": "Stamford Bridge",
+      "layer": "maps",
+      "body": "Chelsea FC's stadium. A compact arena where the crowd is very close to the pitch, making the 'Rush' mode feel particularly intense."
+    },
+    {
+      "title": "Parc des Princes",
+      "layer": "maps",
+      "body": "PSG's home. Known for its modern aesthetic and vibrant light shows during night matches in the Champions League mode."
+    },
+    {
+      "title": "Wanda Metropolitano",
+      "layer": "maps",
+      "body": "Atletico Madrid's stadium. Features a unique roof structure that creates distinct acoustic echoes for crowd chants."
+    },
+    {
+      "title": "Old Trafford",
+      "layer": "maps",
+      "body": "The 'Theatre of Dreams'. One of the largest stadiums in the game, featuring the iconic tunnel entrance and Sir Alex Ferguson Stand."
+    },
+    {
+      "title": "Emirates Stadium",
+      "layer": "maps",
+      "body": "Arsenal's home. Known for its perfect pitch quality and symmetrical design, providing a neutral visual field for competitive play."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in EA Sports FC 25",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in EA Sports FC 25, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What is the new FC IQ system?",
+      "layer": "qa",
+      "body": "FC IQ is a total overhaul of the tactical system. It replaces the old work rates with 'Player Roles' and uses AI models based on real-world Opta data to dictate how players move off the ball."
+    },
+    {
+      "title": "How do I perform a Tactical Foul?",
+      "layer": "qa",
+      "body": "Press L1+R1 (PS5) or LB+RB (Xbox). Your player will pull the opponent's shirt or trip them. Use this sparingly as it is a guaranteed yellow card."
+    },
+    {
+      "title": "What is the 'Rush' game mode?",
+      "layer": "qa",
+      "body": "Rush is a new 5v5 experience integrated across Ultimate Team, Clubs, and Kick-Off. It features a smaller pitch, blue cards (sin bins), and no fixed positions."
+    },
+    {
+      "title": "How does Role+ affect my players?",
+      "layer": "qa",
+      "body": "A player with Role+ has mastered a specific role (like 'Deep Lying Playmaker'). They will make smarter runs, find better space, and have more effective AI positioning than a player without it."
+    },
+    {
+      "title": "How do I win more headers in FC 25?",
+      "layer": "qa",
+      "body": "Use players with the 'Aerial' PlayStyle. Hold L2/LT to jockey for position before the ball arrives, and time your jump using the Square/X button just as the ball reaches its apex."
+    },
+    {
+      "title": "What is the best way to defend against pace?",
+      "layer": "qa",
+      "body": "Use 'Controlled Jockey' (L2+R2 / LT+RT) to keep your defender between the ball and the goal. Avoid lunging in with tackles; instead, use the new 'Tactical' defending setting to intercept passes."
+    },
+    {
+      "title": "How do I earn FC Coins quickly in Ultimate Team?",
+      "layer": "qa",
+      "body": "Complete the 'Foundations' SBCs, play your weekly 15 matches in Rivals for rewards, and participate in the Rush mode events which offer high coin multipliers for short matches."
+    },
+    {
+      "title": "What are PlayStyles and PlayStyles+?",
+      "layer": "qa",
+      "body": "PlayStyles are signature abilities (like 'Power Header' or 'Whipped Cross'). PlayStyles+ are elite versions that significantly boost the effectiveness of that specific action to world-class levels."
+    },
+    {
+      "title": "How do I change tactics mid-match?",
+      "layer": "qa",
+      "body": "Use the D-Pad (Left/Right) to switch between your pre-set tactical game plans (Ultra Defensive to Ultra Offensive) without pausing the game."
+    },
+    {
+      "title": "Can I play cross-platform in FC 25?",
+      "layer": "qa",
+      "body": "Yes, cross-play is available between PS5, Xbox Series X|S, and PC. PS4 and Xbox One players can also play together, but cross-gen play (PS5 vs PS4) is not supported."
+    },
+    {
+      "title": "How do I use the new 'Cranium' technology?",
+      "layer": "qa",
+      "body": "Cranium is an automated system for player faces. You don't 'use' it, but you will notice that generic players in Career Mode now have much more realistic and varied facial structures."
+    },
+    {
+      "title": "How do I trigger a manual teammate run?",
+      "layer": "qa",
+      "body": "Point the Left Stick at a teammate and tap L1/LB. To lock to a player, press L3+R3, which allows you to control the off-ball player while the AI handles the ball carrier."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for EA Sports FC 25?",
+      "layer": "qa",
+      "body": "For competitive play in EA Sports FC 25, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

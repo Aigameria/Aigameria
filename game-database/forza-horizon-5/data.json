@@ -1,0 +1,371 @@
+{
+  "game_id": "forza-horizon-5",
+  "game_name": "Forza Horizon 5",
+  "realm": "sports_court",
+  "genre": "racing",
+  "buttons": [
+    {
+      "button_id": "rt_gas",
+      "platform": "xbox",
+      "label_en": "Right Trigger (RT)",
+      "normal_action_en": "Accelerate the vehicle by applying throttle.",
+      "trial_behavior_en": "Gradual pressure increases RPM; full press for maximum torque.",
+      "combo_context_en": "Feathering the trigger during corners prevents wheel spin in RWD cars.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "lt_brake",
+      "platform": "xbox",
+      "label_en": "Left Trigger (LT)",
+      "normal_action_en": "Apply brakes or reverse when the vehicle is stationary.",
+      "trial_behavior_en": "Threshold braking detection; prevents lock-up without ABS.",
+      "combo_context_en": "Used in conjunction with steering for trail braking into apexes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "a_handbrake",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Engage the emergency handbrake for sharp turns.",
+      "trial_behavior_en": "Instant rear wheel lock-up to initiate a drift.",
+      "combo_context_en": "Tap during a high-speed turn to initiate a 'Scandinavian Flick'.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "b_shift_up",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Shift to a higher gear (Manual transmission).",
+      "trial_behavior_en": "Optimal shift point verification at the redline.",
+      "combo_context_en": "Combine with LB (Clutch) for faster, damage-free gear changes.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "x_shift_down",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Shift to a lower gear (Manual transmission).",
+      "trial_behavior_en": "Engine braking verification during high-speed deceleration.",
+      "combo_context_en": "Rapid downshifting helps rotate the car during tight hairpins.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "y_rewind",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Rewind time to correct a driving mistake.",
+      "trial_behavior_en": "Temporal state restoration to a previous checkpoint.",
+      "combo_context_en": "Used during practice to perfect a specific racing line or jump.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "lb_clutch",
+      "platform": "xbox",
+      "label_en": "Left Bumper (LB)",
+      "normal_action_en": "Engage the clutch for manual gear shifts.",
+      "trial_behavior_en": "Disengages engine from drivetrain to allow gear selection.",
+      "combo_context_en": "Clutch kicking is used to spike RPMs and maintain a drift.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "rb_view",
+      "platform": "xbox",
+      "label_en": "Right Bumper (RB)",
+      "normal_action_en": "Cycle through different camera perspectives.",
+      "trial_behavior_en": "Instantaneous FOV and perspective shift.",
+      "combo_context_en": "Switch to cockpit view for immersion or hood view for precision.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "r2_gas_ps",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Accelerate the vehicle.",
+      "trial_behavior_en": "Adaptive trigger resistance simulates pedal pressure.",
+      "combo_context_en": "Modulating throttle to maintain traction on dirt surfaces.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l2_brake_ps",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Brake or reverse.",
+      "trial_behavior_en": "Haptic feedback indicates brake lock-up or ABS activation.",
+      "combo_context_en": "Left-foot braking while maintaining throttle for mid-corner stability.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "cross_handbrake_ps",
+      "platform": "ps5",
+      "label_en": "Cross",
+      "normal_action_en": "Handbrake engagement.",
+      "trial_behavior_en": "Immediate rear axle locking.",
+      "combo_context_en": "Essential for 180-degree turns in tight urban circuits.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "w_gas_pc",
+      "platform": "pc",
+      "label_en": "W Key",
+      "normal_action_en": "Full throttle acceleration.",
+      "trial_behavior_en": "Binary input for maximum engine output.",
+      "combo_context_en": "Tapping W allows for micro-adjustments in low-grip scenarios.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "s_brake_pc",
+      "platform": "pc",
+      "label_en": "S Key",
+      "normal_action_en": "Full braking or reverse.",
+      "trial_behavior_en": "Binary input for maximum braking force.",
+      "combo_context_en": "Used with A/D keys to perform power slides.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "space_handbrake_pc",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "E-brake engagement.",
+      "trial_behavior_en": "Instantaneous friction application to rear tires.",
+      "combo_context_en": "Primary tool for initiating drift zones and skill chains.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "ls_steer",
+      "platform": "xbox",
+      "label_en": "Left Stick",
+      "normal_action_en": "Steer the vehicle left or right.",
+      "trial_behavior_en": "Analog input mapping for steering rack angle.",
+      "combo_context_en": "Counter-steering is required to catch a slide and maintain control.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "dpad_anna",
+      "platform": "xbox",
+      "label_en": "D-Pad Down",
+      "normal_action_en": "Activate ANNA (Automated Natural Navigation Assistant).",
+      "trial_behavior_en": "Menu overlay for GPS and race recommendations.",
+      "combo_context_en": "Quickly find the nearest race or event without opening the map.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Forza Horizon 5.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Forza Horizon 5.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Scandinavian Flick",
+      "layer": "tactics",
+      "body": "Steer away from the corner briefly before snapping the car into the turn to use weight transfer for a sharper entry."
+    },
+    {
+      "title": "Trail Braking",
+      "layer": "tactics",
+      "body": "Gradually releasing the brakes while entering a corner to keep weight on the front tires for better turn-in grip."
+    },
+    {
+      "title": "Drafting (Slipstreaming)",
+      "layer": "tactics",
+      "body": "Following closely behind an opponent to reduce air resistance, allowing for higher top speeds and easier overtaking."
+    },
+    {
+      "title": "Clutch Kicking",
+      "layer": "tactics",
+      "body": "Briefly engaging and releasing the clutch while on throttle to spike the RPMs and break rear traction for drifting."
+    },
+    {
+      "title": "Launch Control",
+      "layer": "tactics",
+      "body": "Holding the handbrake and throttle simultaneously at a standstill to build boost/RPM for a perfect race start."
+    },
+    {
+      "title": "Power Oversteer",
+      "layer": "tactics",
+      "body": "Applying excessive throttle in a Rear-Wheel Drive car mid-corner to force the rear end to slide out."
+    },
+    {
+      "title": "E-Drift Entry",
+      "layer": "tactics",
+      "body": "Using a short pull of the handbrake to lock the rear wheels and initiate a high-angle drift into a corner."
+    },
+    {
+      "title": "Skill Chain Banking",
+      "layer": "tactics",
+      "body": "Combining wreckage, air, and speed skills to build a multiplier, then stopping safely to bank the XP."
+    },
+    {
+      "title": "Manual with Clutch Shifting",
+      "layer": "tactics",
+      "body": "Using the clutch button manually between shifts to reduce the shift time compared to standard manual or automatic."
+    },
+    {
+      "title": "Tuning: Gear Ratio Optimization",
+      "layer": "tactics",
+      "body": "Adjusting the final drive to ensure the car reaches its top speed just as it hits the redline in the highest gear."
+    },
+    {
+      "title": "Aero Downforce Balancing",
+      "layer": "tactics",
+      "body": "Increasing rear wing angle for high-speed stability at the cost of top speed, or decreasing it for drag strips."
+    },
+    {
+      "title": "Brake Bias Adjustment",
+      "layer": "tactics",
+      "body": "Shifting brake pressure to the front for stability or to the rear to help the car rotate during braking."
+    },
+    {
+      "title": "Rewind Correction",
+      "layer": "tactics",
+      "body": "Using the rewind feature to analyze a missed apex and re-attempt the entry with a different braking point."
+    },
+    {
+      "title": "Auction House Sniping",
+      "layer": "tactics",
+      "body": "Searching for rare 'Hard-to-Find' cars with low 'Buy It Now' prices and purchasing them instantly before others."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Forza Horizon 5",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Forza Horizon 5."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Guanajuato",
+      "layer": "maps",
+      "body": "A dense urban environment featuring narrow streets, tunnels, and sharp 90-degree turns, ideal for street racing."
+    },
+    {
+      "title": "Gran Caldera",
+      "layer": "maps",
+      "body": "The massive volcano featuring a long, winding paved road on one side and a technical dirt trail on the other."
+    },
+    {
+      "title": "Dunas Blancas",
+      "layer": "maps",
+      "body": "Expansive white sand dunes in the northwest, perfect for off-road cross-country events and big air jumps."
+    },
+    {
+      "title": "Horizon Festival Mexico",
+      "layer": "maps",
+      "body": "The central hub of the game, featuring a drag strip and the main landing pad for festival activities."
+    },
+    {
+      "title": "La Selva",
+      "layer": "maps",
+      "body": "A lush jungle region in the south containing the Uxmal ruins and dense vegetation that challenges visibility."
+    },
+    {
+      "title": "Baja California",
+      "layer": "maps",
+      "body": "A rugged desert area featuring the Baja Circuit and numerous dirt tracks for trophy trucks and buggies."
+    },
+    {
+      "title": "Copper Canyon",
+      "layer": "maps",
+      "body": "A deep canyon system with high-speed sweeping curves and dramatic elevation changes, great for drifting."
+    },
+    {
+      "title": "San Sebastián",
+      "layer": "maps",
+      "body": "A picturesque farmland area with rolling hills and high-speed flowing roads near the eastern coast."
+    },
+    {
+      "title": "Hotel Castillo",
+      "layer": "maps",
+      "body": "A luxury estate that serves as a player house, offering a daily free Wheelspin and a technical hill climb."
+    },
+    {
+      "title": "The Colossus",
+      "layer": "maps",
+      "body": "The ultimate road racing event that spans across the entire eastern side of the map from south to north."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Forza Horizon 5",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Forza Horizon 5, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock Fast Travel to any location?",
+      "layer": "qa",
+      "body": "Purchase the 'Buenas Vistas' player house in the Baja region and smash all 50 Fast Travel bonus boards."
+    },
+    {
+      "title": "What is the fastest car in the game?",
+      "layer": "qa",
+      "body": "The Koenigsegg Jesko is widely considered the fastest, capable of exceeding 300 mph with the right tune."
+    },
+    {
+      "title": "How do I earn Credits (CR) quickly?",
+      "layer": "qa",
+      "body": "Participate in Horizon Festival playlist events, use Forza Edition cars with CR boosts, and flip cars on the Auction House."
+    },
+    {
+      "title": "How do I trigger a Skill Song?",
+      "layer": "qa",
+      "body": "Purchase the 'Casa Bella' house to unlock Skill Songs, which double your skill point multiplier while they play on the radio."
+    },
+    {
+      "title": "What are Barn Finds?",
+      "layer": "qa",
+      "body": "Hidden classic cars located in sheds across the map. They are unlocked via rumors triggered by gameplay progression."
+    },
+    {
+      "title": "How do I change the season?",
+      "layer": "qa",
+      "body": "Seasons change automatically every Thursday for all players as part of the Festival Playlist cycle."
+    },
+    {
+      "title": "How do I join a Convoy with friends?",
+      "layer": "qa",
+      "body": "Open the Pause Menu, go to the Online tab, select Convoy, and invite friends from your platform friends list."
+    },
+    {
+      "title": "What is the benefit of 'Manual w/ Clutch'?",
+      "layer": "qa",
+      "body": "It provides the fastest possible shift times and allows for clutch kicking to maintain drifts, though it is harder to master."
+    },
+    {
+      "title": "How do I get more Wheelspins?",
+      "layer": "qa",
+      "body": "Level up your global rank, complete seasonal challenges, or spend Skill Points in the Car Mastery tree of your vehicles."
+    },
+    {
+      "title": "How do I find the Treasure Chest?",
+      "layer": "qa",
+      "body": "Solve the riddle in the Seasonal Treasure Hunt, which will reveal a search area on the map where the chest is hidden."
+    },
+    {
+      "title": "What is the Horizon Arcade?",
+      "layer": "qa",
+      "body": "A series of collaborative mini-games (like Piñata Pop or Drift 2.0) that appear randomly on the map for online players."
+    },
+    {
+      "title": "How do I share my car tunes?",
+      "layer": "qa",
+      "body": "Go to the 'Garage' tab, select 'Tuning', and press the 'Share' button to upload your setup to the community database."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Forza Horizon 5?",
+      "layer": "qa",
+      "body": "For competitive play in Forza Horizon 5, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

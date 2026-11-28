@@ -1,0 +1,371 @@
+{
+  "game_id": "black-myth-wukong",
+  "game_name": "Black Myth: Wukong",
+  "realm": "story",
+  "genre": "action_rpg",
+  "buttons": [
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Executes standard Light Attack combo with the staff.",
+      "trial_behavior_en": "Triggers immediate light attack animation sequence with 0ms startup delay.",
+      "combo_context_en": "Chains into Heavy Attack (Resolute Strike) after any light attack hit when focus points are available.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Executes Heavy Attack or consumes Focus Points for powerful stance strikes.",
+      "trial_behavior_en": "Initiates charge stance if held, or immediate heavy sweep if pressed once.",
+      "combo_context_en": "Used at the end of a light attack sequence to perform Resolute Strike or Tactical Retreat.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Performs a directional Dodge or Perfect Dodge if timed right before impact.",
+      "trial_behavior_en": "Executes quick-step evasion animation, granting invulnerability frames.",
+      "combo_context_en": "Can be followed immediately by a light attack counter or Cloud Step trigger.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Jumps into the air to evade low attacks or initiate jump attacks.",
+      "trial_behavior_en": "Lifts character airborne with instant upward acceleration.",
+      "combo_context_en": "Press Light Attack or Heavy Attack mid-air for aerial staff strikes.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_r1_square",
+      "platform": "ps5",
+      "label_en": "R1 + Square",
+      "normal_action_en": "Casts Cloud Step spell to leave a decoy and enter stealth.",
+      "trial_behavior_en": "Spawns a phantom decoy while rendering the Destined One invisible.",
+      "combo_context_en": "Follow up with a un-stealth heavy backstab attack for massive critical damage.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "ps5_r1_triangle",
+      "platform": "ps5",
+      "label_en": "R1 + Triangle",
+      "normal_action_en": "Casts Immobilize spell to freeze target enemy in place.",
+      "trial_behavior_en": "Sends out a gold sigil wave that locks enemy animations upon contact.",
+      "combo_context_en": "Cast mid-combo to lock aggressive bosses mid-attack for uninterrupted focus accumulation.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "ps5_r1_circle",
+      "platform": "ps5",
+      "label_en": "R1 + Circle",
+      "normal_action_en": "Casts Rock Solid spell to parry incoming melee strikes.",
+      "trial_behavior_en": "Turns body to iron for a split second to deflect incoming blows.",
+      "combo_context_en": "Successful deflection instantly restores focus and staggers lighter enemies.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "ps5_l2_r2",
+      "platform": "ps5",
+      "label_en": "L2 + R2",
+      "normal_action_en": "Activates equipped Spirit Transformation / Skill.",
+      "trial_behavior_en": "Consumes Spirit gauge to unleash selected transformation attack.",
+      "combo_context_en": "Provides invulnerability frames during initial transformation phase.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Performs standard Light Attack combo.",
+      "trial_behavior_en": "Fires light staff strike command instantly.",
+      "combo_context_en": "Base builder for accumulating Focus points across all staff stances.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Performs Heavy Attack or discharges accumulated Focus Points.",
+      "trial_behavior_en": "Triggers heavy slam or charge up phase based on hold duration.",
+      "combo_context_en": "Cancels light attack recovery animations into heavy finisher moves.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Executes directional Dodge roll / quick-step evasion.",
+      "trial_behavior_en": "Triggers immediate evasion i-frames.",
+      "combo_context_en": "Perfect Dodge leaves behind a afterimage and generates half a focus point.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Jumps upward.",
+      "trial_behavior_en": "Triggers upward vertical motion.",
+      "combo_context_en": "Allows airborne staff heavy slam to crush grounded enemies.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Performs basic Light Attack combo sequence.",
+      "trial_behavior_en": "Sends primary melee attack command on click.",
+      "combo_context_en": "Generates focus meter per successful strike.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Performs Heavy Attack / Stance Finisher.",
+      "trial_behavior_en": "Triggers heavy strike or starts focus charging state.",
+      "combo_context_en": "Executes stance-specific variation when woven into light attack sequences.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Executes Dodge or Jump depending on key binding configuration.",
+      "trial_behavior_en": "Executes immediate evasion response.",
+      "combo_context_en": "Cancels recovery frames of light attack combo finishers.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_r",
+      "platform": "pc",
+      "label_en": "R Key",
+      "normal_action_en": "Uses the Healing Gourd to restore Health and trigger soak effects.",
+      "trial_behavior_en": "Initiates gourd drinking animation.",
+      "combo_context_en": "Triggers activated curios and gourd soak buffs simultaneously.",
+      "timing_ms": 400
+    },
+    {
+      "button_id": "pc_vessel",
+      "platform": "pc",
+      "label_en": "F Key",
+      "normal_action_en": "Activates equipped Relic / Vessel (e.g., Wind Tamer, Weaver's Needle).",
+      "trial_behavior_en": "Triggers vessel active skill animation instantly.",
+      "combo_context_en": "Used to break boss ultimate channelings or purge environmental hazards.",
+      "timing_ms": 300
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Black Myth: Wukong.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Black Myth: Wukong.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Resolute Strike Parrying (Smash Stance)",
+      "layer": "tactics",
+      "body": "In Smash Stance, pressing Heavy Attack right as an enemy attack lands during a Light Attack combo executes Resolute Strike. This grants see-through invulnerability, negates damage, and delivers a massive counter-strike."
+    },
+    {
+      "title": "Cloud Step Decoy Critical Backstab",
+      "layer": "tactics",
+      "body": "Activate Cloud Step to drop a illusion decoy. While invisible, maneuver behind the enemy and charge a Heavy Attack. Uncloaking with a backstab deals heavy critical damage and staggers elite enemies."
+    },
+    {
+      "title": "Perfect Dodge Focus Generation",
+      "layer": "tactics",
+      "body": "Timing a dodge right before an attack hits triggers a Perfect Dodge, leaving behind a white afterimage. This instantly refunds stamina and builds a significant portion of a Focus Point."
+    },
+    {
+      "title": "Pillar Stance Height Safety Play",
+      "layer": "tactics",
+      "body": "Extend your staff in Pillar Stance to perch above ground level. This makes you completely immune to sweeping low attacks and ground shockwaves while charging a heavy overhead drop attack."
+    },
+    {
+      "title": "Staff Spin Projectile Deflection",
+      "layer": "tactics",
+      "body": "Hold the Mobile Spin button while advancing forward to deflect incoming arrows and ranged spells completely, building Focus meter rapidly while closing the distance on ranged enemies."
+    },
+    {
+      "title": "Rock Solid Frame Deflection",
+      "layer": "tactics",
+      "body": "Rock Solid acts as a tight-frame parry spell. Activating it just as a melee blow connects instantly recoils the boss, restores a portion of mana on successful deflects, and breaks boss combo chains."
+    },
+    {
+      "title": "Pluck of Many Boss Burst Melt",
+      "layer": "tactics",
+      "body": "Combine Immobilize with Pluck of Many. Freeze the boss first, then cast Pluck of Many so all duplicated clones can execute full uninhibited heavy combos simultaneously without drawing immediate aggro reset."
+    },
+    {
+      "title": "Transformation i-Frame Emergency Shield",
+      "layer": "tactics",
+      "body": "Activating your Spirit Transformation (e.g., Wandering Wight or Guangzhi) gives full invulnerability frames during startup and provides an entirely separate health pool to absorb lethal damage."
+    },
+    {
+      "title": "Thrust Stance Whirling Retreat",
+      "layer": "tactics",
+      "body": "In Thrust Stance, inputting Heavy Attack during a light combo triggers Tactical Retreat, hopping backward out of enemy attack range while maintaining target lock for an immediate follow-up long-range thrust."
+    },
+    {
+      "title": "Vessel Interruption Mechanics",
+      "layer": "tactics",
+      "body": "Equipping area-specific Vessels (such as the Wind Tamer for Chapter 2's Yellow Wind Sage or Weaver's Needle for Chapter 4's Hundred-Eyed Daoist Master) instantly neutralizes their realm phase transformations and dispels domain buffs."
+    },
+    {
+      "title": "Gourd Soak Stat Stacking",
+      "layer": "tactics",
+      "body": "Combine specific drinks (e.g., Coconut Wine) with complementary Soaks (like Iron Pellet or Laurel Bud) to gain damage reduction and poise immunity every time you drink, allowing uninterrupted healing mid-boss attack."
+    },
+    {
+      "title": "Wandering Wight Stagger Locking",
+      "layer": "tactics",
+      "body": "The Wandering Wight spirit headbutt deals massive poise/stagger damage. Use it immediately following a 3-Focus Heavy Attack to lock human-sized bosses into extended knockdowns."
+    },
+    {
+      "title": "Focus Point Storage and Stance Switching",
+      "layer": "tactics",
+      "body": "You can build Focus Points in light Smash Stance, then switch mid-fight to Thrust or Pillar Stance to discharge the accumulated points for specific range or evasive needs."
+    },
+    {
+      "title": "Relic Tuning Counter Builds",
+      "layer": "tactics",
+      "body": "Re-allocate your Relic perks at Keeper's Shrines before tough encounters. Switching between attack speed, defense recovery, or mana conservation allows tailored counters against fast or tanky bosses."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Black Myth: Wukong",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Black Myth: Wukong."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Black Wind Mountain - Forest of Wolves",
+      "layer": "maps",
+      "body": "The starting woodland area in Chapter 1 containing key bosses Bull Guard and Guangzhi. Key callout paths lead to Guanyin Temple and the secret bell ringing puzzle."
+    },
+    {
+      "title": "Black Wind Mountain - Bamboo Grove",
+      "layer": "maps",
+      "body": "Mid-chapter bamboo realm leading to Snake Trail and Marsh of White Mist. Features encounters with Bao-Li-Guh-Lang and Whiteclad Noble near the lake."
+    },
+    {
+      "title": "Black Wind Mountain - Black Cloud Palace",
+      "layer": "maps",
+      "body": "The summit arena where the Black Bear Guai boss fight takes place. Features fiery environment traps and high vertical paths."
+    },
+    {
+      "title": "Yellow Wind Ridge - Sandgate Village",
+      "layer": "maps",
+      "body": "Desolate desert fortress in Chapter 2 filled with rat archers, spear wielders, the Lang-Li-Guh-Baw boss, and the entrance to the village pit."
+    },
+    {
+      "title": "Yellow Wind Ridge - Crouching Tiger Temple",
+      "layer": "maps",
+      "body": "Grand blood-pool courtyard leading to the Tiger Vanguard battle. Features secret trapdoors requiring the Tally item to drain the blood pool."
+    },
+    {
+      "title": "Yellow Wind Ridge - Fright Cliff",
+      "layer": "maps",
+      "body": "Rocky canyon expanse containing Buddha Head Statues, the Rock Rest Flat shrine, and boss arenas for Stone Vanguard and Shigandang."
+    },
+    {
+      "title": "New Thunderclap Temple - Pagoda Realm",
+      "layer": "maps",
+      "body": "Multi-tiered prison structure in Chapter 3 with narrow ledges, periodic health-draining curse mechanics, and the Captain Lotus-Vision boss."
+    },
+    {
+      "title": "New Thunderclap Temple - Mahavira Hall",
+      "layer": "maps",
+      "body": "The central grand sanctuary of Chapter 3 where the climax battle against Yellowbrow occurs across multiple cinematic phases."
+    },
+    {
+      "title": "Purple Cloud Mountain (Secret Area)",
+      "layer": "maps",
+      "body": "Hidden realm in Chapter 4 accessible via the Venom Daoist questline. Houses the Daoist Mi quest, Scorpionlord, and the Duskveil secret boss."
+    },
+    {
+      "title": "Mount Huaguo - Water Curtain Cave",
+      "layer": "maps",
+      "body": "Endgame high-altitude mountain zone in Chapter 6 requiring the Somersault Cloud to traverse floating peaks and legendary armor trials."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Black Myth: Wukong",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Black Myth: Wukong, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock the secret area in Chapter 1?",
+      "layer": "qa",
+      "body": "Locate and ring all three secret bells in Black Wind Mountain (found after defeating Guangzhi, Guangmou, and Whiteclad Noble). Ringing the third bell teleports you to the Secret Ancient Guanyin Temple to fight Elder Jinchi and obtain the Fireproof Mantle."
+    },
+    {
+      "title": "How do I access the secret Loong boss fights?",
+      "layer": "qa",
+      "body": "Obtain the Loong Scales item behind the sand waterfall in Chapter 2 (requires breaking the relief wall with First Prince of Flowing Sands or Wandering Wight spirit). The scales unlock interaction with frozen Loong statues in Chapters 1, 2, 3, and 4."
+    },
+    {
+      "title": "Which staff stance is best for beginner players?",
+      "layer": "qa",
+      "body": "Smash Stance is recommended for beginners due to its versatile light-to-heavy combo transitions, mobility while charging heavy attacks, and access to the Resolute Strike see-through parry mechanic."
+    },
+    {
+      "title": "How do I beat Yellow Wind Sage's second phase sandstorm?",
+      "layer": "qa",
+      "body": "Obtain the Wind Tamer Vessel by completing the Kingdom of Sahāli secret questline in Chapter 2. Activating the Wind Tamer during the sandstorm phase calms the wind instantly and stuns the boss."
+    },
+    {
+      "title": "Can you respec sparks and attribute points?",
+      "layer": "qa",
+      "body": "Yes, respecs are free and unlimited. Interact with any Keeper's Shrine, open the Self-Refinement menu, and select Reclaim Sparks to redistribute all skill points at any time without penalty."
+    },
+    {
+      "title": "How do Mind Cores work and where do I spend them?",
+      "layer": "qa",
+      "body": "Mind Cores are rare upgrade materials dropped by major bosses or found in chests. Unlock Xu Dog in Chapter 2 to craft Celestial Medicine, permanently boosting base stats like Health, Mana, Stamina, and Elemental Resistances."
+    },
+    {
+      "title": "How do I counter poison build-up in Chapter 4?",
+      "layer": "qa",
+      "body": "Equip Antimiasma Powder on your quick item slot, slot poison resistance curios, or craft Gourd drinks with anti-poison Soaks. Also, upgrading defense attributes under Self-Refinement increases overall resistance."
+    },
+    {
+      "title": "What does the Weaver's Needle vessel do in combat?",
+      "layer": "qa",
+      "body": "When activated, the Weaver's Needle autonomously seeks out targets, dealing continuous physical damage and interrupting boss casting animations. It also forces the Hundred-Eyed Daoist Master out of his gold-realm phase in Chapter 4."
+    },
+    {
+      "title": "How do I reach the True Ending in Black Myth: Wukong?",
+      "layer": "qa",
+      "body": "Unlock and clear the secret areas in Chapters 1, 2, 4, and 5, and complete the Treasure Hunter quest line in Chapter 3. Before completing the final boss of Chapter 6, visit The Great Pagoda in Chapter 3 to access Mount Mei and defeat Erlang Shen."
+    },
+    {
+      "title": "What is the difference between Spirits and Transformations?",
+      "layer": "qa",
+      "body": "Spirits deliver a swift, single skill execution or brief burst attack (consuming Spirit Meter) while granting passive stat boosts. Transformations temporarily replace your character model, move set, and health bar entirely with that of a defeated boss."
+    },
+    {
+      "title": "How do I unlock Somersault Cloud for free flight?",
+      "layer": "qa",
+      "body": "Somersault Cloud is unlocked automatically during Chapter 6 story progression upon entering Mount Huaguo, allowing open exploration across the mountain's open sky terrain."
+    },
+    {
+      "title": "How do I cure frostbite during Chapter 3 Pagoda Realm?",
+      "layer": "qa",
+      "body": "Use Body-Warming Powder items to instantly cleanse frostbite buildup and boost cold resistance, or equip flame-infused spirits and soak curio traits that grant passive status recovery."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Black Myth: Wukong?",
+      "layer": "qa",
+      "body": "For competitive play in Black Myth: Wukong, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

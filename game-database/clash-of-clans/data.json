@@ -1,0 +1,371 @@
+{
+  "game_id": "clash-of-clans",
+  "game_name": "Clash of Clans",
+  "realm": "strategy",
+  "genre": "mobile_strategy",
+  "buttons": [
+    {
+      "button_id": "touch_tap",
+      "platform": "mobile",
+      "label_en": "Single Tap",
+      "normal_action_en": "Selects a building, deploys a single unit, or confirms a menu selection.",
+      "trial_behavior_en": "Verifies touch registration and unit deployment latency.",
+      "combo_context_en": "Used in rapid succession for 'finger-painting' troop deployment lines.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "touch_long_press",
+      "platform": "mobile",
+      "label_en": "Long Press",
+      "normal_action_en": "Opens detailed information panels for troops or buildings in the shop.",
+      "trial_behavior_en": "Tests the hold-to-info trigger threshold.",
+      "combo_context_en": "Essential for checking troop stats before committing to an upgrade.",
+      "timing_ms": 500
+    },
+    {
+      "button_id": "pinch_zoom",
+      "platform": "mobile",
+      "label_en": "Pinch",
+      "normal_action_en": "Adjusts the camera zoom level to see the whole base or specific details.",
+      "trial_behavior_en": "Measures multi-touch scaling responsiveness.",
+      "combo_context_en": "Used during attacks to zoom in for precise spell placement.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "two_finger_drag",
+      "platform": "mobile",
+      "label_en": "Two-Finger Drag",
+      "normal_action_en": "Pans the camera across the village or battlefield without deploying troops.",
+      "trial_behavior_en": "Ensures camera movement doesn't trigger accidental unit drops.",
+      "combo_context_en": "Critical for scouting large bases during the 30-second prep phase.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "pc_left_click",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Primary interaction for selecting units and clicking UI buttons.",
+      "trial_behavior_en": "Validates click-to-action response time on Google Play Games PC.",
+      "combo_context_en": "Used with hotkeys to rapidly switch between troop types.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "pc_scroll_wheel",
+      "platform": "pc",
+      "label_en": "Scroll Wheel",
+      "normal_action_en": "Zooms the camera in and out of the village.",
+      "trial_behavior_en": "Tests incremental zoom steps for smooth navigation.",
+      "combo_context_en": "Allows quick transition from macro strategy to micro unit management.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_key_1",
+      "platform": "pc",
+      "label_en": "Key 1",
+      "normal_action_en": "Selects the first unit or spell in the deployment bar.",
+      "trial_behavior_en": "Verifies keyboard mapping to the first UI slot.",
+      "combo_context_en": "Part of a 1-2-3 sequence for rapid multi-unit deployment.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "pc_key_q",
+      "platform": "pc",
+      "label_en": "Key Q",
+      "normal_action_en": "Activates the Hero ability for the currently selected Hero.",
+      "trial_behavior_en": "Tests the ability trigger delay during high-particle combat.",
+      "combo_context_en": "Timed with the Grand Warden's Eternal Tome for maximum invincibility.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Cycles through available troop types in the deployment tray.",
+      "trial_behavior_en": "Ensures rapid cycling doesn't skip units.",
+      "combo_context_en": "Used to quickly find the Wall Breaker after a main tank is dropped.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "Button A",
+      "normal_action_en": "Confirms building placement or upgrades in the village view.",
+      "trial_behavior_en": "Tests button debounce for menu navigation.",
+      "combo_context_en": "Used in the shop to quickly buy resources or shields.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_lb",
+      "platform": "xbox",
+      "label_en": "Left Bumper",
+      "normal_action_en": "Tabs left through the different shop categories.",
+      "trial_behavior_en": "Verifies UI pagination speed.",
+      "combo_context_en": "Used to navigate from 'Resources' to 'Defenses' quickly.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross",
+      "normal_action_en": "Selects a target building for upgrade or movement.",
+      "trial_behavior_en": "Measures haptic feedback response on selection.",
+      "combo_context_en": "Primary confirm button for all modal popups.",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2 Trigger",
+      "normal_action_en": "Accelerates the camera panning speed across the map.",
+      "trial_behavior_en": "Tests analog pressure sensitivity for pan speed.",
+      "combo_context_en": "Used to quickly scan the edges of the map for hidden Teslas.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "pc_esc",
+      "platform": "pc",
+      "label_en": "Escape",
+      "normal_action_en": "Closes the current menu or cancels the current building move.",
+      "trial_behavior_en": "Ensures immediate UI state reset.",
+      "combo_context_en": "Used to quickly back out of the attack log to the main village.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "touch_double_tap",
+      "platform": "mobile",
+      "label_en": "Double Tap",
+      "normal_action_en": "Automatically centers the camera on the Town Hall or Capital Hall.",
+      "trial_behavior_en": "Tests the double-tap interval detection.",
+      "combo_context_en": "Used to quickly reset perspective after a complex deployment.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_arrow_keys",
+      "platform": "pc",
+      "label_en": "Arrow Keys",
+      "normal_action_en": "Moves the camera view in cardinal directions.",
+      "trial_behavior_en": "Tests directional scrolling smoothness.",
+      "combo_context_en": "Allows for precise camera positioning while using the mouse to deploy.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Clash of Clans.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Clash of Clans.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Funneling",
+      "layer": "tactics",
+      "body": "Clearing outside buildings with small groups of units to ensure the main army pathfinds toward the center of the base."
+    },
+    {
+      "title": "Queen Walk",
+      "layer": "tactics",
+      "body": "Deploying the Archer Queen with 4-5 Healers to clear a significant portion of the base before the main attack begins."
+    },
+    {
+      "title": "ZapQuake",
+      "layer": "mechanics",
+      "body": "Using a combination of Lightning Spells and one Earthquake Spell to precisely destroy high-value defenses like Air Defenses or Inferno Towers."
+    },
+    {
+      "title": "Lavaloon",
+      "layer": "tactics",
+      "body": "A classic air strategy using Lava Hounds to tank Air Defenses while Balloons follow behind to destroy structures."
+    },
+    {
+      "title": "Blizzard",
+      "layer": "advanced",
+      "body": "Sending a Battle Blimp filled with Super Wizards into the core, then using Invisibility and Rage spells to gut the base."
+    },
+    {
+      "title": "Surgical Deployment",
+      "layer": "tactics",
+      "body": "Deploying small numbers of troops (like Hogs or Loons) on specific defenses rather than spamming them in one spot."
+    },
+    {
+      "title": "Clan Castle Luring",
+      "layer": "tactics",
+      "body": "Using a single unit to draw out defending troops from the Clan Castle to the edge of the map where they can be easily dispatched."
+    },
+    {
+      "title": "Warden Eternal Tome Timing",
+      "layer": "mechanics",
+      "body": "Activating the Grand Warden's ability just as the army enters the core to negate damage from the Town Hall's Giga Bomb."
+    },
+    {
+      "title": "Corner Building Check",
+      "layer": "tactics",
+      "body": "Always checking the four corners of the map for Builder Huts to prevent a 99% 2-star time fail."
+    },
+    {
+      "title": "Hybrid Attack",
+      "layer": "tactics",
+      "body": "A combination of Miners and Hog Riders that move through the base together, supported by a Heal Spell."
+    },
+    {
+      "title": "Freeze Spell Layering",
+      "layer": "mechanics",
+      "body": "Timing Freeze Spells on Single-Target Inferno Towers just before they reach their maximum damage stage."
+    },
+    {
+      "title": "Pathing Manipulation",
+      "layer": "advanced",
+      "body": "Using Jump Spells or Quad-Earthquakes to create a specific 'highway' for troops to follow into the core."
+    },
+    {
+      "title": "Invisibility Chaining",
+      "layer": "mechanics",
+      "body": "Dropping Invisibility Spells every 4 seconds to keep a Royal Champion or Super Wizards hidden while they destroy key targets."
+    },
+    {
+      "title": "Wall Breaker AI Prediction",
+      "layer": "mechanics",
+      "body": "Understanding that Wall Breakers target the nearest enclosed building to open up compartments effectively."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Clash of Clans",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Clash of Clans."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Home Village",
+      "layer": "maps",
+      "body": "The primary arena where players build their base, farm resources, and participate in Clan Wars."
+    },
+    {
+      "title": "Builder Base",
+      "layer": "maps",
+      "body": "A secondary night-themed village featuring Versus Battles and unique troop abilities."
+    },
+    {
+      "title": "Capital Peak",
+      "layer": "maps",
+      "body": "The central hub of the Clan Capital where the Capital Hall is located and Raid Weekends begin."
+    },
+    {
+      "title": "Barbarian Camp",
+      "layer": "maps",
+      "body": "A Clan Capital district focused on massive troop capacity and ground-based warfare."
+    },
+    {
+      "title": "Wizard Valley",
+      "layer": "maps",
+      "body": "A district in the Clan Capital that unlocks powerful spells and magical defenses."
+    },
+    {
+      "title": "Balloon Lagoon",
+      "layer": "maps",
+      "body": "A water-heavy Clan Capital district where air units and the Skeleton Barrel are prominent."
+    },
+    {
+      "title": "Builder's Workshop",
+      "layer": "maps",
+      "body": "A district dedicated to mechanical units like the Raid Cart and Mountain Golem."
+    },
+    {
+      "title": "Dragon Cliffs",
+      "layer": "maps",
+      "body": "A challenging district featuring Super Dragons as defending units that must be lured and defeated."
+    },
+    {
+      "title": "Golem Quarry",
+      "layer": "maps",
+      "body": "A rugged district known for high-health defensive structures and the Mountain Golem."
+    },
+    {
+      "title": "Skeleton Park",
+      "layer": "maps",
+      "body": "A spooky district that utilizes graveyard spells and swarms of skeleton units."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Clash of Clans",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Clash of Clans, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What should I upgrade first at a new Town Hall level?",
+      "layer": "qa",
+      "body": "Prioritize the Laboratory, Clan Castle, and Army Camps to boost your offensive power before focusing on defenses."
+    },
+    {
+      "title": "How do I get the 5th Builder without spending money?",
+      "layer": "qa",
+      "body": "Save all Gems earned from clearing obstacles and completing achievements; do not use them to speed up timers."
+    },
+    {
+      "title": "What is 'Rushing' and is it bad?",
+      "layer": "qa",
+      "body": "Rushing is upgrading your Town Hall before maxing buildings. It can help reach end-game content faster but makes defending difficult."
+    },
+    {
+      "title": "How do Clan War Leagues (CWL) differ from regular Clan Wars?",
+      "layer": "qa",
+      "body": "CWL is a week-long event where clans compete in a group of 8, with only one attack per player per day."
+    },
+    {
+      "title": "How do I unlock Super Troops?",
+      "layer": "qa",
+      "body": "Once your Town Hall is level 11, you can boost eligible level troops using Dark Elixir or a Super Potion for 3 days."
+    },
+    {
+      "title": "What is the best use for Raid Medals?",
+      "layer": "qa",
+      "body": "Raid Medals are best spent on Research Potions to speed up the Laboratory or on self-filling your Clan Castle for attacks."
+    },
+    {
+      "title": "How does the Eagle Artillery trigger?",
+      "layer": "qa",
+      "body": "The Eagle Artillery activates once a certain number of troop housing spaces (usually 150-200) have been deployed."
+    },
+    {
+      "title": "What are Magic Items?",
+      "layer": "qa",
+      "body": "Consumables like Books, Hammers, and Potions that instantly complete upgrades or provide temporary boosts."
+    },
+    {
+      "title": "How do I defend against Electro Dragons?",
+      "layer": "qa",
+      "body": "Space your buildings at least 2 tiles apart to prevent the chain lightning from jumping between structures."
+    },
+    {
+      "title": "What is the Forge used for?",
+      "layer": "qa",
+      "body": "The Forge allows you to convert Home Village and Builder Base resources into Capital Gold to upgrade the Clan Capital."
+    },
+    {
+      "title": "How do I get the 6th Builder (B.O.B)?",
+      "layer": "qa",
+      "body": "Complete specific tasks in the Builder Base, including reaching high level Hero stages and upgrading specific defenses."
+    },
+    {
+      "title": "What is the benefit of joining a Clan?",
+      "layer": "qa",
+      "body": "You gain access to troop donations, Clan Wars, Clan Games, and the Clan Capital, which significantly speeds up progress."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Clash of Clans?",
+      "layer": "qa",
+      "body": "For competitive play in Clash of Clans, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

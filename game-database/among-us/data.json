@@ -1,0 +1,371 @@
+{
+  "game_id": "among-us",
+  "game_name": "Among Us",
+  "realm": "strategy",
+  "genre": "social_deduction",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Interact with tasks or use the 'Use' button on-screen.",
+      "trial_behavior_en": "Triggers task interface immediately upon proximity to a highlight.",
+      "combo_context_en": "Used to quickly start a task after moving into position.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Report a dead body found on the floor.",
+      "trial_behavior_en": "Instantly initiates the meeting transition screen.",
+      "combo_context_en": "Used immediately after discovering a body to prevent self-report suspicion.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Perform a kill as an Impostor.",
+      "trial_behavior_en": "Executes the kill animation if within range of a crewmate.",
+      "combo_context_en": "Often followed by a quick vent or sabotage to escape.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Open the mini-map to view tasks or locations.",
+      "trial_behavior_en": "Toggles the map overlay on and off.",
+      "combo_context_en": "Used while moving to optimize pathing between tasks.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Interact with objects and complete tasks.",
+      "trial_behavior_en": "Confirms selection within task mini-games.",
+      "combo_context_en": "Primary interaction button for all crewmate activities.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_x",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Report a body to call an emergency meeting.",
+      "trial_behavior_en": "Interrupts current movement to start the voting phase.",
+      "combo_context_en": "Critical for stopping the clock when an Impostor is spotted.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Kill action for Impostors.",
+      "trial_behavior_en": "Checks kill distance and executes if valid.",
+      "combo_context_en": "Used in 'stack kills' where multiple players are on one spot.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "xbox_y",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Toggle the map view.",
+      "trial_behavior_en": "Displays task icons and player location.",
+      "combo_context_en": "Essential for navigating complex maps like The Airship.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_e",
+      "platform": "pc",
+      "label_en": "E / Space",
+      "normal_action_en": "Use or Interact with tasks and vents.",
+      "trial_behavior_en": "Opens the task UI or enters/exits a vent.",
+      "combo_context_en": "Used by Impostors to quickly enter a vent after a kill.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q",
+      "normal_action_en": "Kill command for Impostors.",
+      "trial_behavior_en": "Triggers the kill cooldown and removes a crewmate.",
+      "combo_context_en": "The standard key for high-speed Impostor gameplay.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_r",
+      "platform": "pc",
+      "label_en": "R",
+      "normal_action_en": "Report a body.",
+      "trial_behavior_en": "Calls the meeting UI.",
+      "combo_context_en": "Used to report bodies from a distance as soon as the button lights up.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_tab",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Open Map.",
+      "trial_behavior_en": "Shows task locations and room names.",
+      "combo_context_en": "Kept open briefly to check for sabotage locations.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_wasd",
+      "platform": "pc",
+      "label_en": "W/A/S/D",
+      "normal_action_en": "Character movement.",
+      "trial_behavior_en": "Moves the player avatar across the map.",
+      "combo_context_en": "Used for 'jiggling' to show friendliness or suspicion.",
+      "timing_ms": 10
+    },
+    {
+      "button_id": "mobile_joystick",
+      "platform": "mobile",
+      "label_en": "Virtual Joystick",
+      "normal_action_en": "Drag to move the character.",
+      "trial_behavior_en": "Analog movement control for precise positioning.",
+      "combo_context_en": "Used to navigate around obstacles and other players.",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "mobile_use",
+      "platform": "mobile",
+      "label_en": "Use Button (UI)",
+      "normal_action_en": "Tap to interact with tasks.",
+      "trial_behavior_en": "Context-sensitive tap for task completion.",
+      "combo_context_en": "Primary interaction for touch-screen users.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "mobile_kill",
+      "platform": "mobile",
+      "label_en": "Kill Button (UI)",
+      "normal_action_en": "Tap to kill a crewmate.",
+      "trial_behavior_en": "Activates when an Impostor is in range of a target.",
+      "combo_context_en": "Requires quick thumb reaction during chases.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Among Us.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Among Us.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "The Stack Kill",
+      "layer": "tactics",
+      "body": "Impostors stand inside a group of crewmates performing a task (like fixing lights) and kill. It makes it impossible to tell who the killer was."
+    },
+    {
+      "title": "Venting Logic",
+      "layer": "mechanics",
+      "body": "Impostors can use vents to travel between rooms instantly. Engineers can also vent but have a limited stay time and a cooldown."
+    },
+    {
+      "title": "Visual Task Baiting",
+      "layer": "tactics",
+      "body": "Crewmates with visual tasks (like MedBay Scan) wait for others to watch them to prove their innocence definitively."
+    },
+    {
+      "title": "Common Task Tracking",
+      "layer": "tactics",
+      "body": "If one person has a common task (like Swipe Card), everyone has it. If you see someone faking a common task no one else has, they are the Impostor."
+    },
+    {
+      "title": "Admin Table Monitoring",
+      "layer": "mechanics",
+      "body": "The Admin map shows icons in rooms. If an icon disappears and reappears in another room instantly, someone just vented."
+    },
+    {
+      "title": "Camera Blinking",
+      "layer": "mechanics",
+      "body": "Security cameras blink red when someone is actively watching them. Impostors should avoid killing in camera zones when the light is on."
+    },
+    {
+      "title": "Marinating",
+      "layer": "tactics",
+      "body": "An Impostor spends the whole game protecting one crewmate to gain their trust, so that crewmate defends them during meetings."
+    },
+    {
+      "title": "Sabotage Timing",
+      "layer": "tactics",
+      "body": "Sabotaging lights right before a kill limits vision, while sabotaging Comms hides the task list and security feeds."
+    },
+    {
+      "title": "The Self-Report",
+      "layer": "tactics",
+      "body": "An Impostor kills a crewmate and immediately reports the body themselves to act like they just found it."
+    },
+    {
+      "title": "Vitals Checking",
+      "layer": "mechanics",
+      "body": "On Polus and Airship, the Vitals monitor shows who is alive or dead. Checking this frequently helps catch fresh kills."
+    },
+    {
+      "title": "Door Locking Strategy",
+      "layer": "tactics",
+      "body": "Impostors can lock doors to trap crewmates in a room for a kill or to prevent them from reaching a sabotage in time."
+    },
+    {
+      "title": "Task Faking",
+      "layer": "tactics",
+      "body": "Impostors stand at task stations. To be convincing, they must wait for the task bar at the top to move (caused by someone else) before leaving."
+    },
+    {
+      "title": "Pathing Analysis",
+      "layer": "tactics",
+      "body": "Experienced crewmates track where everyone goes. If someone claims they were in Navigation but was seen in MedBay, they are caught."
+    },
+    {
+      "title": "Double Kill Coordination",
+      "layer": "tactics",
+      "body": "Two Impostors enter a room with two crewmates and kill both simultaneously to prevent any reports."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Among Us",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Among Us."
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Skeld",
+      "layer": "maps",
+      "body": "The original spaceship map. Features a central Cafeteria and high-risk areas like Electrical and Storage."
+    },
+    {
+      "title": "MIRA HQ",
+      "layer": "maps",
+      "body": "A high-altitude station. All vents are interconnected, making it the most dangerous map for crewmates regarding Impostor mobility."
+    },
+    {
+      "title": "Polus",
+      "layer": "maps",
+      "body": "A large planetary base. Features a Vitals monitor, decontamination rooms, and a unique lava pit for ejections."
+    },
+    {
+      "title": "The Airship",
+      "layer": "maps",
+      "body": "The largest map, based on the Henry Stickmin series. Includes ladders, moving platforms, and multiple starting spawn points."
+    },
+    {
+      "title": "The Fungle",
+      "layer": "maps",
+      "body": "A deserted island map with unique tasks like marshmallow roasting and a mushroom-based sabotage that obscures vision."
+    },
+    {
+      "title": "Electrical (Location)",
+      "layer": "maps",
+      "body": "A notorious room on The Skeld known for being a 'death trap' due to its high walls and single entrance/exit."
+    },
+    {
+      "title": "MedBay (Location)",
+      "layer": "maps",
+      "body": "Contains the 'Submit Scan' visual task. It is a key location for proving innocence and checking player health."
+    },
+    {
+      "title": "Security (Location)",
+      "layer": "maps",
+      "body": "The hub for monitoring cameras. A high-priority target for Impostors to disable or kill the monitor."
+    },
+    {
+      "title": "Admin (Location)",
+      "layer": "maps",
+      "body": "Contains the Admin Map which tracks player counts in rooms, essential for detecting venting and kills."
+    },
+    {
+      "title": "Reactor (Location)",
+      "layer": "maps",
+      "body": "A critical sabotage point. Requires two players to hold scanners simultaneously to prevent a game-ending meltdown."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Among Us",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Among Us, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I win as a Crewmate?",
+      "layer": "qa",
+      "body": "Complete all assigned tasks or correctly identify and vote out all Impostors."
+    },
+    {
+      "title": "How do I win as an Impostor?",
+      "layer": "qa",
+      "body": "Kill enough crewmates until the number of Impostors equals the number of Crewmates, or win via a critical sabotage countdown."
+    },
+    {
+      "title": "What are Visual Tasks?",
+      "layer": "qa",
+      "body": "Tasks that have an animation visible to other players, such as the MedBay Scan, Clear Asteroids (weapons), or Prime Shields."
+    },
+    {
+      "title": "What is a 'Common Task'?",
+      "layer": "qa",
+      "body": "A task that every single crewmate has. If you don't have it, no one else does. Examples include Swipe Card or Fix Wiring."
+    },
+    {
+      "title": "How does the 'Ghost' mechanic work?",
+      "layer": "qa",
+      "body": "After dying, you become a ghost. You can still complete tasks to help your team win, but you cannot speak in meetings."
+    },
+    {
+      "title": "What does the Scientist role do?",
+      "layer": "qa",
+      "body": "The Scientist can check Vitals from anywhere on the map but must complete tasks to recharge their battery."
+    },
+    {
+      "title": "What is the Shapeshifter role?",
+      "layer": "qa",
+      "body": "An Impostor role that can transform into any other player for a limited time to frame them for kills."
+    },
+    {
+      "title": "How do I fix the lights?",
+      "layer": "qa",
+      "body": "Go to Electrical and flip the switches so that all green lights are on. Note that other players may be flipping them at the same time."
+    },
+    {
+      "title": "What is the 'Guardian Angel'?",
+      "layer": "qa",
+      "body": "The first crewmate to die becomes a Guardian Angel and can cast a temporary shield on living crewmates to block a kill."
+    },
+    {
+      "title": "How do Emergency Meetings work?",
+      "layer": "qa",
+      "body": "Pressing the button in the Cafeteria/Office forces all players into a discussion. You have a limited number of presses per game."
+    },
+    {
+      "title": "What happens if the Reactor Meltdown timer hits zero?",
+      "layer": "qa",
+      "body": "The Impostors win the game immediately, regardless of how many crewmates are still alive."
+    },
+    {
+      "title": "How can I tell if someone is venting?",
+      "layer": "qa",
+      "body": "Look for the vent lid moving or a player appearing/disappearing suddenly near a vent opening."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Among Us?",
+      "layer": "qa",
+      "body": "For competitive play in Among Us, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

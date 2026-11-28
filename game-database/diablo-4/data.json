@@ -1,0 +1,371 @@
+{
+  "game_id": "diablo-4",
+  "game_name": "Diablo IV",
+  "realm": "story",
+  "genre": "action_rpg",
+  "buttons": [
+    {
+      "button_id": "ps5_cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Interact with objects, pick up loot, or execute the Basic Skill assigned to the primary slot.",
+      "trial_behavior_en": "Verify immediate interaction with environmental triggers and loot proximity detection.",
+      "combo_context_en": "Used to initiate resource generation before transitioning into a Core Skill spender.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Execute the Core Skill or secondary combat ability assigned to this slot.",
+      "trial_behavior_en": "Measure animation startup frames for resource-spending attacks.",
+      "combo_context_en": "Follows a Basic Skill to maximize damage output during Vulnerable windows.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "ps5_circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Execute the third assigned skill, typically a defensive or utility ability.",
+      "trial_behavior_en": "Check for frame-perfect activation of defensive barriers or crowd control.",
+      "combo_context_en": "Used reactively to mitigate incoming damage during boss telegraphs.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "ps5_triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Execute the fourth assigned skill, often a high-cooldown or mobility power.",
+      "trial_behavior_en": "Verify cooldown UI synchronization upon successful activation.",
+      "combo_context_en": "Often the finisher or the setup for a massive Area of Effect (AoE) burst.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ps5_r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Execute the fifth assigned skill slot.",
+      "trial_behavior_en": "Test input buffering when pressed during other skill animations.",
+      "combo_context_en": "Integrated into the rotation for maintaining class-specific buffs.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "ps5_l1",
+      "platform": "ps5",
+      "label_en": "L1",
+      "normal_action_en": "Consume a Healing Potion to restore a portion of Life immediately.",
+      "trial_behavior_en": "Verify instant health bar increment and potion charge decrement.",
+      "combo_context_en": "Essential for survival when health drops below the 'Healthy' threshold (80%).",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "ps5_r2",
+      "platform": "ps5",
+      "label_en": "R2",
+      "normal_action_en": "Perform an Evade maneuver to dash a short distance and avoid attacks.",
+      "trial_behavior_en": "Test invulnerability frames (i-frames) and distance traveled.",
+      "combo_context_en": "Used to cancel long recovery animations of heavy attacks.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "ps5_l2",
+      "platform": "ps5",
+      "label_en": "L2",
+      "normal_action_en": "Execute the sixth assigned skill, usually the Ultimate ability.",
+      "trial_behavior_en": "Confirm screen-shake and visual effects trigger upon activation.",
+      "combo_context_en": "The centerpiece of a build's burst phase, usually saved for Elites or Bosses.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "xbox_a",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Primary interaction and Basic Skill execution.",
+      "trial_behavior_en": "Ensure low-latency response for resource generation attacks.",
+      "combo_context_en": "Spammed to build Essence, Fury, or Mana for higher-tier skills.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "xbox_b",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Evade dash to reposition or dodge incoming projectiles.",
+      "trial_behavior_en": "Measure the dash cooldown reset speed on the UI.",
+      "combo_context_en": "Repositioning tool to maintain distance for ranged builds.",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "pc_lmb",
+      "platform": "pc",
+      "label_en": "Left Mouse Button",
+      "normal_action_en": "Move to location and use Basic Skill on targeted enemies.",
+      "trial_behavior_en": "Verify pathfinding accuracy and click-to-move responsiveness.",
+      "combo_context_en": "The foundational input for all movement and initial combat engagement.",
+      "timing_ms": 30
+    },
+    {
+      "button_id": "pc_rmb",
+      "platform": "pc",
+      "label_en": "Right Mouse Button",
+      "normal_action_en": "Use Core Skill on the cursor's current target or direction.",
+      "trial_behavior_en": "Check for skill targeting precision and projectile trajectory.",
+      "combo_context_en": "The primary damage dealer in most endgame character builds.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Evade in the direction of the mouse cursor.",
+      "trial_behavior_en": "Test the responsiveness of directional dodging relative to mouse position.",
+      "combo_context_en": "Crucial for escaping ground-based 'telegraph' effects from bosses.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q Key",
+      "normal_action_en": "Drink a Healing Potion.",
+      "trial_behavior_en": "Ensure the potion is used even while other keys are held down.",
+      "combo_context_en": "Panic button for immediate recovery during high-density combat.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_1",
+      "platform": "pc",
+      "label_en": "1 Key",
+      "normal_action_en": "Activate the first skill on the action bar.",
+      "trial_behavior_en": "Verify keybind mapping and skill activation speed.",
+      "combo_context_en": "Typically mapped to a defensive or crowd-control skill.",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "pc_tab",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Toggle the Map and Quest Log overlay.",
+      "trial_behavior_en": "Check for UI transition speed and map rendering.",
+      "combo_context_en": "Used for navigation between objectives in the open world.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Primary interact, jump or confirm action in Diablo IV.",
+      "trial_behavior_en": "Verifies rapid input timing (100-150ms window) for responsive execution in Diablo IV.",
+      "combo_context_en": "Chains into sprint slides, combo starters, or aerial cancels.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle (O)",
+      "normal_action_en": "Crouch, dodge, slide or cancel action.",
+      "trial_behavior_en": "Measures defensive reflex and directional evasion reaction time.",
+      "combo_context_en": "Essential for frame-perfect evasion and animation resets.",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Animation Canceling with Evade",
+      "layer": "tactics",
+      "body": "Use the Evade button immediately after the damage frame of a slow skill (like Upheaval) to skip the remaining recovery animation, allowing for faster movement or the next attack."
+    },
+    {
+      "title": "Aspect Snapshotting",
+      "layer": "tactics",
+      "body": "Certain buffs are 'snapshotted' when a channeled skill begins. Ensure all temporary damage multipliers are active before starting a channel like Whirlwind for maximum duration benefit."
+    },
+    {
+      "title": "Targeted Helltide Farming",
+      "layer": "tactics",
+      "body": "Focus on gathering Cinders to open 'Tortured Gifts of Mysteries' first, as they provide the highest legendary drop rate per cinder spent compared to specific gear chests."
+    },
+    {
+      "title": "Staggering World Bosses",
+      "layer": "tactics",
+      "body": "Apply Crowd Control (CC) effects like Chill, Daze, or Slow to fill the stagger bar under a boss's health. Once full, the boss is immobilized and takes significantly increased damage."
+    },
+    {
+      "title": "Lucky Hit Optimization",
+      "layer": "tactics",
+      "body": "Stack 'Lucky Hit Chance' on gear to trigger powerful proc effects. Note that each skill has a base Lucky Hit coefficient; high-frequency skills trigger these effects more often."
+    },
+    {
+      "title": "Vulnerable Damage Scaling",
+      "layer": "tactics",
+      "body": "Prioritize skills that apply the 'Vulnerable' status (purple health bar outline). This is a multiplicative damage bucket that significantly boosts total DPS against elites."
+    },
+    {
+      "title": "Paragon Board Pathing",
+      "layer": "tactics",
+      "body": "Focus on reaching Glyph Sockets via the shortest path possible. Prioritize Rare Nodes that match your build's primary stat requirements to double their bonuses."
+    },
+    {
+      "title": "Nightmare Sigil Salvaging",
+      "layer": "tactics",
+      "body": "Salvage Sigils with 'Resource Burn' or 'Cold Enchanted' affixes at the Occultist, as these are generally inefficient for speed-clearing and high-tier progression."
+    },
+    {
+      "title": "Mount Sprint Management",
+      "layer": "tactics",
+      "body": "Space out your mount's sprint charges. Using them all at once is less efficient for long-distance travel than timing them to maintain a consistent top speed."
+    },
+    {
+      "title": "Tempering Pity System",
+      "layer": "tactics",
+      "body": "When Tempering gear, if you fail to hit your desired roll multiple times, consider switching to a different item to 'reset' your perceived RNG streak before trying again on your best gear."
+    },
+    {
+      "title": "Elixir Stacking for XP",
+      "layer": "tactics",
+      "body": "Always keep an Elixir active, even if the combat bonus is minor. The flat 5% Experience gain is vital for reaching level 100 and progressing through the Paragon system."
+    },
+    {
+      "title": "Renown Speedrunning",
+      "layer": "tactics",
+      "body": "Complete Strongholds and find Altars of Lilith first. These provide the highest Renown-to-time ratio and grant permanent stat boosts across all characters."
+    },
+    {
+      "title": "Overpower Mechanics",
+      "layer": "tactics",
+      "body": "For Barbarians and Druids, stack Fortify and Life. Overpower damage scales based on your current Life and Fortified Life, making tanky builds deal massive burst damage."
+    },
+    {
+      "title": "Codex of Power Management",
+      "layer": "tactics",
+      "body": "Salvage Legendaries with high-roll Aspects to automatically upgrade your Codex of Power. This allows you to imprint the highest possible version of an effect infinitely."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Diablo IV",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Diablo IV."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Fractured Peaks",
+      "layer": "maps",
+      "body": "A cold, mountainous region featuring the capital city of Kyovashad. It is the starting zone for the campaign and home to the Cathedral of Light."
+    },
+    {
+      "title": "Scosglen",
+      "layer": "maps",
+      "body": "The verdant, rainy home of the Druids. Characterized by deep forests, highlands, and the coastal city of Cerrigar."
+    },
+    {
+      "title": "Dry Steppes",
+      "layer": "maps",
+      "body": "A rugged, arid landscape where the city of Ked Bardu resides. Known for its canyon passes and the presence of cannibal tribes."
+    },
+    {
+      "title": "Hawezar",
+      "layer": "maps",
+      "body": "A deadly swampland filled with poison and disease. Players visit Zarbinzet here and encounter the Tree of Whispers."
+    },
+    {
+      "title": "Kehjistan",
+      "layer": "maps",
+      "body": "A vast desert region containing the ruins of Caldeum. It is a hotspot for Helltide events and cultist activity."
+    },
+    {
+      "title": "Fields of Hatred",
+      "layer": "maps",
+      "body": "Dedicated PvP zones located in Dry Steppes and Kehjistan where players collect Seeds of Hatred to purify into Red Dust."
+    },
+    {
+      "title": "Kyovashad",
+      "layer": "maps",
+      "body": "The primary hub city in Fractured Peaks. Contains all essential vendors, the World Tier Statue, and the Stash."
+    },
+    {
+      "title": "The Pit of Artificers",
+      "layer": "maps",
+      "body": "An endgame dungeon system used to farm Masterworking materials. It features a timer and a final boss encounter."
+    },
+    {
+      "title": "The Gauntlet",
+      "layer": "maps",
+      "body": "A fixed-layout weekly dungeon where players compete for high scores on a global leaderboard by killing enemies and collecting seals."
+    },
+    {
+      "title": "Nightmare Dungeons",
+      "layer": "maps",
+      "body": "Modified versions of standard dungeons activated via Sigils. They feature increased difficulty and unique affixes like Volatile Blood or Storming Wrath."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Diablo IV",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Diablo IV, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I unlock the mount?",
+      "layer": "qa",
+      "body": "Complete the quest 'Donan's Favor' at the start of Act 4. Once completed, the mount is available for all characters on your account."
+    },
+    {
+      "title": "What is the maximum level in Diablo IV?",
+      "layer": "qa",
+      "body": "The character level cap is 100. After level 50, you stop gaining skill points and begin earning Paragon points (4 per level)."
+    },
+    {
+      "title": "How do I access World Tier 3?",
+      "layer": "qa",
+      "body": "You must complete the Campaign and the 'Cathedral of Light' Capstone Dungeon in Kyovashad on World Tier 2 difficulty."
+    },
+    {
+      "title": "What are Helltides?",
+      "layer": "qa",
+      "body": "Regional events that occur in World Tier 3 and 4. Enemies are higher level and drop Aberrant Cinders used to open Tortured Gift chests."
+    },
+    {
+      "title": "What is the difference between Sacred and Ancestral gear?",
+      "layer": "qa",
+      "body": "Sacred items drop in World Tier 3 and have higher stat ranges than normal. Ancestral items drop in World Tier 4 and represent the highest tier of power."
+    },
+    {
+      "title": "How do I increase my Potion capacity?",
+      "layer": "qa",
+      "body": "Earn Renown in each of the five regions. Reaching the second Renown tier in a region grants a permanent +1 Potion Capacity charge."
+    },
+    {
+      "title": "What does the Occultist do?",
+      "layer": "qa",
+      "body": "The Occultist allows you to Imprint Aspects onto gear, Enchant items to reroll specific stats, and craft/salvage Nightmare Sigils."
+    },
+    {
+      "title": "How do I get Nightmare Sigils?",
+      "layer": "qa",
+      "body": "Sigils can be found in Tree of Whispers caches, dropped by enemies in Nightmare Dungeons, or crafted at the Occultist using Sigil Powder."
+    },
+    {
+      "title": "What is the Tree of Whispers?",
+      "layer": "qa",
+      "body": "An endgame bounty system. Complete 'Whispers' (marked on the map) to earn Grim Favors. Turn in 10 Favors for XP and loot caches."
+    },
+    {
+      "title": "How does the Wardrobe work?",
+      "layer": "qa",
+      "body": "Located in major towns, the Wardrobe allows you to change your gear's appearance (Transmog) using looks unlocked by salvaging items."
+    },
+    {
+      "title": "What is the Purveyor of Curiosities?",
+      "layer": "qa",
+      "body": "A vendor who sells randomized gear in exchange for Murmuring Obols, which are earned by completing world events."
+    },
+    {
+      "title": "How do I reset a dungeon?",
+      "layer": "qa",
+      "body": "Open the Map, expand the Quest Journal, and select 'Reset Dungeons' at the bottom. This works for standard dungeons but not Nightmare Dungeons."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Diablo IV?",
+      "layer": "qa",
+      "body": "For competitive play in Diablo IV, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}

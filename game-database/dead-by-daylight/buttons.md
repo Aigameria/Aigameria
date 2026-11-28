@@ -1,0 +1,25 @@
+# Dead by Daylight — Button & Trial Action Matrix
+
+Granular controller and keyboard/mouse mappings for **Dead by Daylight** (`dead-by-daylight`), including real-time AIGAMERIA Controller Trainer trial behaviors, input timings, and combo chaining.
+
+| Platform | Button ID | Label | Normal Action | Trial / Trainer Behavior | Combo Context | Timing (ms) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| ps5 | `ps5_r2` | R2 Trigger | Perform basic attack as Killer or repair generator / heal teammate as Survivor. | Executes lunges on holding down R2 or primary interaction when targeted at objects. | Hold while chasing survivors to charge a full lunge attack around loops. | 150 |
+| ps5 | `ps5_l2` | L2 Trigger | Use Killer main power or sprint as Survivor. | Activates power charge state for Killers like Nurse or Huntress, or triggers Survivor sprint. | Tap L2 while moving to initiate immediate sprint acceleration away from Killer. | 100 |
+| ps5 | `ps5_r1` | R1 Shoulder | Hit Skill Checks or execute Secondary Actions (vaulting/pallet drop). | Registers precise skill check needle hits inside success or great zones. | Press within 50ms of Skill Check needle entering the white zone for Great Skill Check. | 50 |
+| ps5 | `ps5_l1` | L1 Shoulder | Activate Active Perk Ability 1 (e.g., Dead Hard, Invocation). | Triggers immediate perk utility buffer window during chase or trial interactions. | Press when injured while running to activate Dead Hard endurance iframe window. | 80 |
+| ps5 | `ps5_square` | Square | Drop equipped item or use Active Perk Ability 2. | Releases survivor item onto ground or triggers secondary perk conditions. | Press to drop item instantly before interacting with Franklins Demise or tech setup. | 120 |
+| ps5 | `ps5_triangle` | Triangle | Emote 1 (Point direction) or switch power mode. | Triggers survivor pointing animation to communicate direction to teammates. | Use to signal generator location or bait killer attack visual read. | 200 |
+| ps5 | `ps5_left_stick` | Left Stick | Character directional movement. | Controls character vector and movement speed gradient across terrain. | Rotate 360 degrees quickly while turning camera to perform 360 spin tech against killer swing. | 16 |
+| ps5 | `ps5_right_stick` | Right Stick | Camera angle control / Look around. | Rotates player perspective view to spot killer, traps, or line of sight. | Flick opposite to character movement to maintain visual contact on killer during loops. | 16 |
+| xbox | `xbox_rt` | Right Trigger (RT) | Basic Attack / Primary Survivor Interaction. | Triggers Killer swing or initiates interaction with generators, hooks, and totems. | Hold RT to perform full-distance lunge attack to clip survivors vaulting pallets. | 150 |
+| xbox | `xbox_lt` | Left Trigger (LT) | Killer Special Power / Survivor Sprint. | Engages secondary power meter or forces survivor character to sprint. | Hold LT to charge special attack like Chainsaw Sprint or Hatchet throw. | 100 |
+| xbox | `xbox_rb` | Right Bumper (RB) | Skill Check Input / Action Perform. | Confirms skill check attempt or pulls down pallet / executes vault. | Press RB while running towards window at full speed to execute fast vault. | 50 |
+| xbox | `xbox_lb` | Left Bumper (LB) | Active Ability 1 (Dead Hard / Sprint Burst trigger context). | Triggers perk active condition immediately. | Press LB while running injured to gain 0.5s Endurance window. | 80 |
+| xbox | `xbox_x` | X Button | Drop Held Item / Active Ability 2. | Drops medkit, flashlight, or toolbox onto terrain. | Press X under pallet during CJ Tech sequence to drop item instead of vaulting. | 120 |
+| pc | `pc_m1` | Mouse 1 (Left Click) | Basic Attack (Killer) / Repair, Heal, Sabotage (Survivor). | Primary mouse input controlling attack swings or main survivor objective interactions. | Click and hold M1 to turn quick attack swing into extended lunge swing. | 50 |
+| pc | `pc_m2` | Mouse 2 (Right Click) | Special Power (Killer) / Use Item (Survivor). | Activates killer power mode or consumes survivor equipped item charges. | Hold M2 to shine Flashlight directly at Killer eyes during pickup animation. | 50 |
+| pc | `pc_spacebar` | Spacebar | Skill Check Input / Vault / Drop Pallet / Hook Rescue. | Performs quick-time actions and environment interactions. | Press Spacebar at peak speed heading straight toward window to lock fast vault animation. | 30 |
+| pc | `pc_e` | E Key | Active Perk Ability 1. | Triggers keybound active perk effect (e.g. Dead Hard, Plot Twist). | Press E right before Killer basic attack lands to absorb damage with Endurance. | 40 |
+| pc | `pc_r` | R Key | Drop Item. | Places currently held survivor item on ground. | Press R to surrender item to Killer or drop flashlight for a teammate. | 100 |
+| ps5 | `cross` | Cross (X) | Primary interact, jump or confirm action in Dead by Daylight. | Verifies rapid input timing (100-150ms window) for responsive execution in Dead by Daylight. | Chains into sprint slides, combo starters, or aerial cancels. | 120 |

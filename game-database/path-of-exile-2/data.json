@@ -1,0 +1,371 @@
+{
+  "game_id": "path-of-exile-2",
+  "game_name": "Path of Exile 2",
+  "realm": "story",
+  "genre": "action_rpg",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Cross (X)",
+      "normal_action_en": "Interact with NPCs, pick up loot, or execute the primary bound skill.",
+      "trial_behavior_en": "Press to confirm interaction; hold to continuously pick up nearby currency items.",
+      "combo_context_en": "Can be used to cancel the recovery frames of certain heavy melee strikes.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Circle",
+      "normal_action_en": "Perform a Dodge Roll to evade incoming projectiles and melee attacks.",
+      "trial_behavior_en": "Triggers a 400ms invulnerability window; requires precise timing against boss slams.",
+      "combo_context_en": "Use immediately after a skill animation to reposition without losing momentum.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Square",
+      "normal_action_en": "Execute the secondary skill bound to the face buttons.",
+      "trial_behavior_en": "Activates area-of-effect or utility spells depending on the equipped gem.",
+      "combo_context_en": "Often used for 'set-up' skills like Frost Wall or ground-targeted debuffs.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Triangle",
+      "normal_action_en": "Execute the tertiary skill bound to the face buttons.",
+      "trial_behavior_en": "Typically reserved for high-cooldown or high-mana cost finishing moves.",
+      "combo_context_en": "Best used when the enemy's stagger bar is depleted for maximum damage.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "R1",
+      "normal_action_en": "Consume the first equipped Life or Mana Flask.",
+      "trial_behavior_en": "Instant recovery or buff application; check flask charges before engagement.",
+      "combo_context_en": "Use during a Dodge Roll to maintain health while repositioning.",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "a_button",
+      "platform": "xbox",
+      "label_en": "A Button",
+      "normal_action_en": "Primary interaction and basic attack/skill execution.",
+      "trial_behavior_en": "Standard input for movement-based targeting and loot collection.",
+      "combo_context_en": "Hold to channel skills like Cyclone or Incinerate.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "b_button",
+      "platform": "xbox",
+      "label_en": "B Button",
+      "normal_action_en": "Dodge Roll mechanic for tactical evasion.",
+      "trial_behavior_en": "Provides i-frames; essential for avoiding 'one-shot' boss mechanics.",
+      "combo_context_en": "Can be chained with movement skills for rapid traversal.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "x_button",
+      "platform": "xbox",
+      "label_en": "X Button",
+      "normal_action_en": "Secondary skill execution.",
+      "trial_behavior_en": "Input for utility or crowd control abilities.",
+      "combo_context_en": "Links into primary rotations for elemental synergy.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "y_button",
+      "platform": "xbox",
+      "label_en": "Y Button",
+      "normal_action_en": "Tertiary skill execution.",
+      "trial_behavior_en": "Input for powerful, long-cast time abilities.",
+      "combo_context_en": "Use after a successful parry or block for counter-attacks.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "pc_w",
+      "platform": "pc",
+      "label_en": "W Key",
+      "normal_action_en": "Move character forward (WASD movement mode).",
+      "trial_behavior_en": "Allows for independent aiming and movement, a first for the series.",
+      "combo_context_en": "Essential for kiting enemies while firing projectiles backwards.",
+      "timing_ms": 10
+    },
+    {
+      "button_id": "pc_space",
+      "platform": "pc",
+      "label_en": "Spacebar",
+      "normal_action_en": "Execute Dodge Roll.",
+      "trial_behavior_en": "The primary defensive tool for PC players to avoid ground-targeted hazards.",
+      "combo_context_en": "Interrupts long casting animations to avoid incoming damage.",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "pc_q",
+      "platform": "pc",
+      "label_en": "Q Key",
+      "normal_action_en": "Activate skill in slot 1.",
+      "trial_behavior_en": "Standard hotkey for primary clear skills or debuffs.",
+      "combo_context_en": "Part of the standard 1-2-3 rotation for optimal DPS.",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "pc_tab",
+      "platform": "pc",
+      "label_en": "Tab",
+      "normal_action_en": "Toggle the overlay map.",
+      "trial_behavior_en": "Displays the procedural layout of the current zone.",
+      "combo_context_en": "Used while moving to navigate complex dungeon layouts.",
+      "timing_ms": 0
+    },
+    {
+      "button_id": "pc_left_click",
+      "platform": "pc",
+      "label_en": "Left Click",
+      "normal_action_en": "Move-to-point or primary attack (Classic mode).",
+      "trial_behavior_en": "Standard ARPG movement input; can be remapped to a skill.",
+      "combo_context_en": "Used for precise positioning in boss arenas.",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "pc_1",
+      "platform": "pc",
+      "label_en": "1 Key",
+      "normal_action_en": "Use Flask in slot 1.",
+      "trial_behavior_en": "Typically mapped to a Life Flask for emergency healing.",
+      "combo_context_en": "Activate before entering a pack of monsters for defensive buffs.",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "pc_x",
+      "platform": "pc",
+      "label_en": "X Key",
+      "normal_action_en": "Swap between Weapon Set 1 and Weapon Set 2.",
+      "trial_behavior_en": "Swaps active skills and passive tree specializations instantly.",
+      "combo_context_en": "Switch to a single-target weapon set when a boss appears.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "L1 Bumper",
+      "normal_action_en": "Aim down sights, tactical block, or ability slot 1.",
+      "trial_behavior_en": "Sustained hold latency check with quick-release tracking.",
+      "combo_context_en": "Buffered during movement transitions for instant activation.",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "L2 Trigger",
+      "normal_action_en": "Precision aiming, parry timing, or secondary fire.",
+      "trial_behavior_en": "Analog trigger depth profiling from initial pull to bottom-out.",
+      "combo_context_en": "Synchronized with R2 for recoil control and pre-aiming corners.",
+      "timing_ms": 125
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Dodge Roll i-Frame Optimization",
+      "layer": "tactics",
+      "body": "The dodge roll provides invulnerability frames. Timing the roll through a projectile rather than away from it allows you to close the gap on ranged enemies safely."
+    },
+    {
+      "title": "Spirit Reservation Management",
+      "layer": "tactics",
+      "body": "Spirit is a new resource for permanent buffs and minions. Avoid over-reserving Spirit so you have enough left for emergency utility skills."
+    },
+    {
+      "title": "Dual-Specialization Pathing",
+      "layer": "tactics",
+      "body": "You can assign different passive points to different weapon sets. Use a staff for AOE spells and a wand for single-target, and the tree will swap automatically."
+    },
+    {
+      "title": "Stagger Bar Exploitation",
+      "layer": "tactics",
+      "body": "Bosses have a stagger bar below their health. Use heavy 'slam' or 'impact' skills to deplete this, granting a window of massive damage with no retaliation."
+    },
+    {
+      "title": "Skill Gem Meta-Socketing",
+      "layer": "tactics",
+      "body": "In PoE 2, support gems are socketed directly into skill gems, not gear. This allows you to have multiple 6-link skills simultaneously."
+    },
+    {
+      "title": "Environmental Comboing",
+      "layer": "tactics",
+      "body": "Certain skills interact with the environment. For example, using a fire skill on a patch of oil created by a barrel or another skill will cause a massive explosion."
+    },
+    {
+      "title": "Animation Canceling",
+      "layer": "tactics",
+      "body": "Most skills can be canceled early by a Dodge Roll. This is vital for survival when a boss starts a 'telegraphed' heavy attack during your cast."
+    },
+    {
+      "title": "Weapon Swap Buff Retention",
+      "layer": "tactics",
+      "body": "Some buffs persist for a short duration after swapping weapons. Use a defensive shield skill, then swap to a two-handed weapon for a burst of protected damage."
+    },
+    {
+      "title": "Reactive Flask Triggering",
+      "layer": "tactics",
+      "body": "Flasks no longer gain charges as easily from white mobs. Save your flask charges for blue/rare packs and bosses where the mitigation is actually needed."
+    },
+    {
+      "title": "Minion Command Chaining",
+      "layer": "tactics",
+      "body": "Use the 'Signal' skill to direct your minions to focus a specific high-threat target, preventing them from wasting damage on trash mobs."
+    },
+    {
+      "title": "Gold Economy Optimization",
+      "layer": "tactics",
+      "body": "Gold is now a primary currency for vendors. Prioritize picking up gold in the early game to afford better base items from town vendors before Act 2."
+    },
+    {
+      "title": "Crowd Control Layering",
+      "layer": "tactics",
+      "body": "Freeze and Stun work together. Freezing an enemy makes it easier to land heavy hits that contribute to the Stun/Stagger threshold."
+    },
+    {
+      "title": "Mobility Skill Interleaving",
+      "layer": "tactics",
+      "body": "Combine the Dodge Roll with movement skills like Leap Slam or Frostblink to cover vast distances and avoid ground hazards in one motion."
+    },
+    {
+      "title": "Support Gem Synergy Stacking",
+      "layer": "tactics",
+      "body": "Look for support gems that add 'tags' to skills. Adding a 'Cold' tag to a physical skill allows it to benefit from both physical and cold damage modifiers."
+    },
+    {
+      "title": "Advanced Movement & Trajectory Optimization in Path of Exile 2",
+      "layer": "tactics",
+      "body": "Mastering input buffering and momentum conservation allows players to maintain top-tier velocity across complex arena terrain in Path of Exile 2."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Osgulath",
+      "layer": "maps",
+      "body": "The central hub of Act 1, a dark and gothic settlement serving as the primary quest and trade center."
+    },
+    {
+      "title": "The Island of Ngamakanui",
+      "layer": "maps",
+      "body": "A tropical, volcanic island inhabited by the Karui, featuring dense jungles and treacherous cliffs."
+    },
+    {
+      "title": "The Trapped Woods",
+      "layer": "maps",
+      "body": "A dense forest area filled with environmental hazards and camouflaged predators that ambush the player."
+    },
+    {
+      "title": "The Ancient Crypts",
+      "layer": "maps",
+      "body": "A multi-level underground dungeon focusing on undead enemies and intricate lever-based puzzles."
+    },
+    {
+      "title": "The Maraketh Plains",
+      "layer": "maps",
+      "body": "Wide-open desert spaces where mounted combat and long-range engagement are common."
+    },
+    {
+      "title": "The Sunken City",
+      "layer": "maps",
+      "body": "An underwater-themed ruin where movement is slowed in certain areas, requiring careful use of mobility skills."
+    },
+    {
+      "title": "The Devourer's Lair",
+      "layer": "maps",
+      "body": "A boss arena characterized by shifting sands and burrowing enemies that attack from below."
+    },
+    {
+      "title": "The Glimmering Grotto",
+      "layer": "maps",
+      "body": "A crystalline cave system where light sources are limited, and enemies reflect certain types of elemental damage."
+    },
+    {
+      "title": "The Forsaken Cathedral",
+      "layer": "maps",
+      "body": "A large, open indoor arena featuring high ceilings and stained-glass windows that can be shattered to change the lighting."
+    },
+    {
+      "title": "The Burning Steppe",
+      "layer": "maps",
+      "body": "A volcanic wasteland where players must manage a 'heat' meter or take periodic fire damage while exploring."
+    },
+    {
+      "title": "Primary Competitive Arena Alpha in Path of Exile 2",
+      "layer": "maps",
+      "body": "The signature competitive proving ground in Path of Exile 2, featuring balanced dual-lane sightlines, contested central objectives, and critical high-ground choke points."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Can I use WASD movement in PoE 2?",
+      "layer": "qa",
+      "body": "Yes, Path of Exile 2 introduces full WASD movement support alongside the traditional click-to-move ARPG controls."
+    },
+    {
+      "title": "How does the new Spirit resource work?",
+      "layer": "qa",
+      "body": "Spirit is a dedicated resource for persistent effects like Auras and Minions, separating them from your active Mana pool used for skills."
+    },
+    {
+      "title": "Are Skill Gems still socketed into armor?",
+      "layer": "qa",
+      "body": "No, Skill Gems now have their own dedicated menu and sockets, meaning you don't need to re-roll sockets when you change gear."
+    },
+    {
+      "title": "Does the Dodge Roll have a cooldown?",
+      "layer": "qa",
+      "body": "The Dodge Roll has no cooldown, but it does have a brief animation. It is intended to be used reactively rather than for constant travel."
+    },
+    {
+      "title": "What is Dual-Specialization?",
+      "layer": "qa",
+      "body": "It allows you to allocate passive points to two different weapon sets. When you swap weapons, your passive tree adjustments swap automatically."
+    },
+    {
+      "title": "Is there couch co-op in Path of Exile 2?",
+      "layer": "qa",
+      "body": "Yes, the game features a fully redesigned couch co-op experience for consoles with shared screen and optimized UI."
+    },
+    {
+      "title": "How does the Stagger mechanic affect bosses?",
+      "layer": "qa",
+      "body": "Dealing enough heavy impact damage fills a bar; once full, the boss is stunned for several seconds, allowing for safe damage windows."
+    },
+    {
+      "title": "Will my microtransactions from PoE 1 carry over?",
+      "layer": "qa",
+      "body": "Yes, Grinding Gear Games has confirmed that almost all microtransactions will be shared across both PoE 1 and PoE 2."
+    },
+    {
+      "title": "Is there a gold system now?",
+      "layer": "qa",
+      "body": "Yes, gold has been introduced as a currency for vendor transactions and certain endgame mechanics, though bartering remains for high-level trade."
+    },
+    {
+      "title": "How many Ascendancy classes are there?",
+      "layer": "qa",
+      "body": "There are 36 Ascendancy classes in total, with 3 for each of the 12 base character classes."
+    },
+    {
+      "title": "Can I play the story with friends?",
+      "layer": "qa",
+      "body": "Yes, the entire campaign supports party play for up to 6 players, with monster difficulty scaling based on the number of players."
+    },
+    {
+      "title": "What happens to Mana when I use Auras?",
+      "layer": "qa",
+      "body": "In PoE 2, Auras typically reserve Spirit instead of Mana, allowing you to use your full Mana pool for casting skills."
+    },
+    {
+      "title": "What are the best controller sensitivity settings for Path of Exile 2?",
+      "layer": "qa",
+      "body": "For competitive play in Path of Exile 2, a balanced linear or dynamic response curve with 5-7 sensitivity and minimal deadzones (0.03-0.05) delivers maximum target tracking without sacrificing flick speed."
+    }
+  ]
+}
