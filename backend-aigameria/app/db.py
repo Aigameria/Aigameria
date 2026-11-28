@@ -125,12 +125,40 @@ CREATE TABLE IF NOT EXISTS raw_ingest_archive (
   processed_at TEXT,
   status TEXT NOT NULL DEFAULT 'archived'
 );
+CREATE TABLE IF NOT EXISTS search_gaps (
+  gap_id TEXT PRIMARY KEY,
+  query TEXT NOT NULL,
+  category TEXT NOT NULL DEFAULT 'all',  -- all | game | button | topic | record
+  game_id_requested TEXT NOT NULL DEFAULT '',
+  hit_count INTEGER NOT NULL DEFAULT 0,
+  lookup_count INTEGER NOT NULL DEFAULT 1,
+  last_searched_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS training_records (
+  dedupe_key TEXT PRIMARY KEY,
+  game_id TEXT NOT NULL,
+  genre TEXT NOT NULL DEFAULT 'unknown',
+  platforms TEXT NOT NULL DEFAULT '["pc"]',
+  layer TEXT NOT NULL,             -- controls|tactics|maps|glitch|mechanic|qa|links
+  title TEXT NOT NULL,
+  body TEXT NOT NULL,
+  source TEXT NOT NULL DEFAULT 'knowledge_store',
+  url TEXT,
+  updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS ingest_state (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_training_game ON training_records(game_id, layer);
 CREATE INDEX IF NOT EXISTS idx_topics_game ON topics(game_id);
 CREATE INDEX IF NOT EXISTS idx_combo_game ON combo_moves(game_id);
 CREATE INDEX IF NOT EXISTS idx_button_game ON button_actions(game_id, platform);
 CREATE INDEX IF NOT EXISTS idx_alias_game ON game_aliases(game_id);
 CREATE INDEX IF NOT EXISTS idx_raw_source ON raw_ingest_archive(source, status);
 CREATE INDEX IF NOT EXISTS idx_raw_checksum ON raw_ingest_archive(checksum);
+CREATE INDEX IF NOT EXISTS idx_gaps_count ON search_gaps(lookup_count DESC);
+CREATE INDEX IF NOT EXISTS idx_gaps_query ON search_gaps(query);
 CREATE INDEX IF NOT EXISTS idx_stream_game ON stream_cache(game_id);
 CREATE INDEX IF NOT EXISTS idx_games_genre ON games(genre);
 CREATE INDEX IF NOT EXISTS idx_games_realm ON games(realm);
@@ -179,10 +207,38 @@ def migrate_schema() -> None:
       processed_at TEXT,
       status TEXT NOT NULL DEFAULT 'archived'
     );
+    CREATE TABLE IF NOT EXISTS search_gaps (
+      gap_id TEXT PRIMARY KEY,
+      query TEXT NOT NULL,
+      category TEXT NOT NULL DEFAULT 'all',
+      game_id_requested TEXT NOT NULL DEFAULT '',
+      hit_count INTEGER NOT NULL DEFAULT 0,
+      lookup_count INTEGER NOT NULL DEFAULT 1,
+      last_searched_at TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS training_records (
+      dedupe_key TEXT PRIMARY KEY,
+      game_id TEXT NOT NULL,
+      genre TEXT NOT NULL DEFAULT 'unknown',
+      platforms TEXT NOT NULL DEFAULT '["pc"]',
+      layer TEXT NOT NULL,
+      title TEXT NOT NULL,
+      body TEXT NOT NULL,
+      source TEXT NOT NULL DEFAULT 'knowledge_store',
+      url TEXT,
+      updated_at TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS ingest_state (
+      key TEXT PRIMARY KEY,
+      value TEXT NOT NULL
+    );
+    CREATE INDEX IF NOT EXISTS idx_training_game ON training_records(game_id, layer);
     CREATE INDEX IF NOT EXISTS idx_button_game ON button_actions(game_id, platform);
     CREATE INDEX IF NOT EXISTS idx_alias_game ON game_aliases(game_id);
     CREATE INDEX IF NOT EXISTS idx_raw_source ON raw_ingest_archive(source, status);
     CREATE INDEX IF NOT EXISTS idx_raw_checksum ON raw_ingest_archive(checksum);
+    CREATE INDEX IF NOT EXISTS idx_gaps_count ON search_gaps(lookup_count DESC);
+    CREATE INDEX IF NOT EXISTS idx_gaps_query ON search_gaps(query);
     """)
 
     cols = {r[1] for r in get_db().execute("PRAGMA table_info(games)").fetchall()}

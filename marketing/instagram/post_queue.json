@@ -5,83 +5,168 @@
     {
       "id": "ig-post-v2-shooter-94bbc30b",
       "realmId": "shooter",
-      "title": "AIGAMERIA Reel: CS2 Mirage A-Ramp Pre-Aim & Crosshair Drift",
+      "title": "AIGAMERIA Reel #1: CS2 Mirage A-Ramp Pre-Aim & Crosshair Drift",
       "mediaPath": "marketing/flow/outputs/v2_shooter/aigameria_reel_v2_shooter_94bbc30b.mp4",
       "mediaType": "REELS",
-      "caption": "Your crosshair is 14 pixels too low on this peek. Here is the frame breakdown...",
+      "caption": "Your crosshair is 14 pixels too low on this peek...",
       "hashtags": [
         "#AIGAMERIA",
-        "#CS2",
-        "#GamingCoach",
-        "#EsportsCoach"
+        "#CS2"
       ],
       "status": "published",
+      "publishedPostId": "DgQAXrEMicn",
       "retryCount": 0,
       "maxRetries": 3,
-      "publishedPostId": "DgQAXrEMicn",
-      "createdAt": "2026-11-27T15:32:53.268Z",
-      "updatedAt": "2026-11-27T15:32:53.268Z"
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
     },
     {
       "id": "ig-post-v2-sports-d904daa4",
       "realmId": "sports",
-      "title": "AIGAMERIA Reel: EA FC 25 4-2-3-1 Half-Space Through-Ball Timing",
+      "title": "AIGAMERIA Reel #2: EA FC 25 4-2-3-1 Half-Space Through-Ball Timing",
       "mediaPath": "marketing/flow/outputs/v2_sports/aigameria_reel_v2_sports_d904daa4.mp4",
       "mediaType": "REELS",
       "caption": "Why your 4-2-3-1 collapses under high press—and the 1 pass that beats it...",
       "hashtags": [
         "#AIGAMERIA",
         "#EAFC25",
-        "#FC25",
-        "#GamingCoach"
+        "#FC25"
       ],
-      "scheduledTime": "2026-11-27T16:17:53.268Z",
-      "status": "pending",
+      "status": "published",
+      "publishedPostId": "DgScS5WhmW5",
       "retryCount": 0,
       "maxRetries": 3,
-      "createdAt": "2026-11-27T15:32:53.268Z",
-      "updatedAt": "2026-11-27T15:32:53.268Z"
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
     },
     {
       "id": "ig-post-v2-strategy-ac18c98b",
       "realmId": "strategy",
-      "title": "AIGAMERIA Reel: Dota 2 Roshan Smoke Timing & Wave Equilibrium",
+      "title": "AIGAMERIA Reel #3: Dota 2 Roshan Smoke Timing & Wave Equilibrium",
       "mediaPath": "marketing/flow/outputs/v2_strategy/aigameria_reel_v2_strategy_ac18c98b.mp4",
       "mediaType": "REELS",
-      "caption": "Your blunder happened 4 seconds before the fight started. Watch the wave timing...",
+      "caption": "Your blunder happened 4 seconds before the fight started...",
       "hashtags": [
         "#AIGAMERIA",
         "#Dota2",
-        "#Chess",
-        "#MacroGaming"
+        "#Chess"
       ],
-      "scheduledTime": "2026-11-27T17:02:53.268Z",
+      "scheduledTime": "2026-11-28T15:08:54.855Z",
       "status": "pending",
       "retryCount": 0,
       "maxRetries": 3,
-      "createdAt": "2026-11-27T15:32:53.268Z",
-      "updatedAt": "2026-11-27T15:32:53.268Z"
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
     },
     {
       "id": "ig-post-v2-story-fd1fe54f",
       "realmId": "story",
-      "title": "AIGAMERIA Reel: RDR2 High-Honor Frontier Dusk Cinematography",
+      "title": "AIGAMERIA Reel #4: RDR2 High-Honor Frontier Dusk Cinematography",
       "mediaPath": "marketing/flow/outputs/v2_story/aigameria_reel_v2_story_fd1fe54f.mp4",
       "mediaType": "REELS",
-      "caption": "Rockstar hid this lighting transition in Chapter 6—tied directly to your honor score...",
+      "caption": "Rockstar hid this lighting transition in Chapter 6...",
       "hashtags": [
         "#AIGAMERIA",
-        "#RDR2",
-        "#CinematicGaming",
-        "#StoryGames"
+        "#RDR2"
       ],
-      "scheduledTime": "2026-11-27T17:47:53.268Z",
+      "scheduledTime": "2026-11-28T15:53:54.855Z",
       "status": "pending",
       "retryCount": 0,
       "maxRetries": 3,
-      "createdAt": "2026-11-27T15:32:53.268Z",
-      "updatedAt": "2026-11-27T15:32:53.268Z"
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "ig-post-v3-shooter-a82779b0",
+      "realmId": "shooter",
+      "title": "AIGAMERIA Reel #5: CS2 Inferno Banana Retake Utility & Spacing",
+      "mediaPath": "marketing/flow/outputs/v3_shooter/aigameria_reel_v3_shooter_a82779b0.mp4",
+      "mediaType": "REELS",
+      "caption": "You are throwing this counter-flash wrong. Watch the CT smoke gap.\n\nInside @aigameria's live spatial web OS: Entry flash pops 0.4s too early, leaving a one-way gap for the defender to hold off Tetris.\nFix: Wait for the bounce audio cue before committing shoulder peek; pair with second-man high flash.",
+      "hashtags": [
+        "#AIGAMERIA",
+        "#CS2",
+        "#CounterStrike2",
+        "#GamingCoach",
+        "#AimTraining",
+        "#EsportsCoach",
+        "#CS2Highlights"
+      ],
+      "scheduledTime": "2026-11-28T16:38:54.855Z",
+      "status": "pending",
+      "retryCount": 0,
+      "maxRetries": 3,
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "ig-post-v3-sports-50ba6e49",
+      "realmId": "sports",
+      "title": "AIGAMERIA Reel #6: EA FC 25 Green-Timed Finesse & Keeper Shift Detection",
+      "mediaPath": "marketing/flow/outputs/v3_sports/aigameria_reel_v3_sports_50ba6e49.mp4",
+      "mediaType": "REELS",
+      "caption": "The goalkeeper shifted early. This exact angle guarantees a goal.\n\nInside @aigameria's live spatial web OS: Shooting near post when the goalkeeper weight is already committed across the six-yard box.\nFix: Green-time the far-post driven finesse the moment the keeper shifts lateral weight.",
+      "hashtags": [
+        "#AIGAMERIA",
+        "#EAFC25",
+        "#FC25",
+        "#FIFA25",
+        "#ProClubs",
+        "#GamingCoach",
+        "#UltimateTeam"
+      ],
+      "scheduledTime": "2026-11-28T17:23:54.855Z",
+      "status": "pending",
+      "retryCount": 0,
+      "maxRetries": 3,
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "ig-post-v3-strategy-b82533cd",
+      "realmId": "strategy",
+      "title": "AIGAMERIA Reel #7: Chess & Dota 2 Knight Outpost Pin-and-Fork",
+      "mediaPath": "marketing/flow/outputs/v3_strategy/aigameria_reel_v3_strategy_b82533cd.mp4",
+      "mediaType": "REELS",
+      "caption": "This knight outpost wins the game. Watch the legal move restriction.\n\nInside @aigameria's live spatial web OS: Greedy trade in the center concessions the key d5 outpost to black.\nFix: Lock the outpost with c4 support to permanently paralyze the kingside bishop.",
+      "hashtags": [
+        "#AIGAMERIA",
+        "#Chess",
+        "#ChessTactics",
+        "#Dota2",
+        "#Grandmaster",
+        "#MacroGaming",
+        "#Esports"
+      ],
+      "scheduledTime": "2026-11-28T18:08:54.855Z",
+      "status": "pending",
+      "retryCount": 0,
+      "maxRetries": 3,
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "ig-post-v3-story-e23a8d66",
+      "realmId": "story",
+      "title": "AIGAMERIA Reel #8: RDR2 Narrative Crossroads & Dialogue Audio Cues",
+      "mediaPath": "marketing/flow/outputs/v3_story/aigameria_reel_v3_story_e23a8d66.mp4",
+      "mediaType": "REELS",
+      "caption": "Did you notice the subtle audio cue before this camp confrontation?\n\nInside @aigameria's live spatial web OS: Committing dialogue choices before checking camp honor state triggers.\nFix: Monitor ambient violin frequency shifts to unlock canonical high-honor responses.",
+      "hashtags": [
+        "#AIGAMERIA",
+        "#RDR2",
+        "#RedDeadRedemption2",
+        "#ArthurMorgan",
+        "#CinematicGaming",
+        "#GamingCommunity"
+      ],
+      "scheduledTime": "2026-11-28T18:53:54.855Z",
+      "status": "pending",
+      "retryCount": 0,
+      "maxRetries": 3,
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
     }
   ],
-  "lastRun": "2026-11-27T15:32:53.268Z"
+  "lastRun": "2026-11-28T14:23:54.855Z"
 }

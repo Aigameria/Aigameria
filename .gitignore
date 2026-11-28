@@ -13,5 +13,7 @@ __pycache__/
 .venv/
 *.sqlite
 *.sqlite-*
+.data/
+raw_archive/
 marketing/flow/outputs/
 marketing/flow/real_app_frames/

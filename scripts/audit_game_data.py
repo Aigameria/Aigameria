@@ -60,7 +60,7 @@ gta_search = rq.json().get('data', {}).get('games', [])
 print(f"GET /games?q=gta -> {len(gta_search)} matched game(s): {[g['game_id'] for g in gta_search]}")
 
 # 2. Alias resolution checks
-for alias in ("gta", "fifa-24", "apex-legends", "rdr2", "csgo"):
+for alias in ("gta", "fifa-24", "apex-legends", "rdr2", "csgo", "ow2", "t8", "mc", "siege"):
     ra = requests.get(f"{base}/games/{alias}")
     resolved = ra.json().get('data', {}).get('game', {}).get('game_id') if ra.status_code == 200 else f"ERR_{ra.status_code}"
     print(f"  Alias lookup '/games/{alias}' -> resolved to: {resolved}")
@@ -73,20 +73,33 @@ search_queries = [
     "crosshair",
     "parry",
     "finesse",
+    "superglide",
+    "redstone",
+    "drive impact",
 ]
 print("\nUniversal Search API (/api/v1/search):")
 for sq in search_queries:
     rs = requests.get(f"{base}/search?q={sq}")
     sdata = rs.json().get('data', {})
     counts = sdata.get('counts', {})
-    print(f"  Search '{sq:<12}' -> Total hits: {counts.get('total', 0):2d} (games: {counts.get('games', 0)}, records: {counts.get('records', 0)}, topics: {counts.get('topics', 0)}, buttons: {counts.get('buttons', 0)})")
+    print(f"  Search '{sq:<14}' -> Total hits: {counts.get('total', 0):2d} (games: {counts.get('games', 0)}, records: {counts.get('records', 0)}, topics: {counts.get('topics', 0)}, buttons: {counts.get('buttons', 0)})")
 
 # 4. Button-to-action Trainer checks
 print("\nGamepad Button Actions (/api/v1/gamepad/{game_id}):")
-for gid in ("fifa", "gta-v", "cs2", "elden-ring", "nba2k"):
+for gid in ("fifa", "gta-v", "cs2", "elden-ring", "nba2k", "apex", "fortnite", "tekken-8", "dota2", "minecraft", "cod-mobile"):
     rg = requests.get(f"{base}/gamepad/{gid}")
     gd = rg.json().get('data', {})
     btn_list = gd.get('buttons', [])
     combos_len = len(gd.get('combos', []))
     sample_btn = f"{btn_list[0]['button_id']}: {btn_list[0]['label']}" if btn_list else "None"
-    print(f"  [{gid:<12}] buttons: {len(btn_list):2d} | combos: {combos_len} | sample: {sample_btn}")
+    print(f"  [{gid:<16}] buttons: {len(btn_list):2d} | combos: {combos_len} | sample: {sample_btn}")
+
+# 5. Search Gap Tracker Audit
+print("\nSearch-Gap Tracker (/api/v1/search/gaps):")
+# Trigger a low-result search to ensure tracking works
+requests.get(f"{base}/search?q=unreleased_game_xyz_query")
+rgaps = requests.get(f"{base}/search/gaps")
+gaps_data = rgaps.json().get('data', {})
+print(f"  Status {rgaps.status_code} | Total distinct gaps: {gaps_data.get('total_distinct_gaps', 0)} | Unresolved gaps: {gaps_data.get('unresolved_gaps', 0)}")
+for gap in gaps_data.get('gaps', [])[:5]:
+    print(f"    - Query: '{gap.get('query')}' (category: {gap.get('category')}, hits: {gap.get('hit_count')}, lookups: {gap.get('lookup_count')})")

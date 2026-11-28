@@ -1,4 +1,6 @@
 """Routes — FastAPI REST API, gameId-isolated, EN/FA language safe."""
+from datetime import datetime, timezone
+import hashlib
 import json
 from typing import Any
 
@@ -65,6 +67,17 @@ GAME_ALIASES: dict[str, str] = {
     "sc2": "starcraft",
     "nba": "nba2k",
     "nba-2k": "nba2k",
+    "ow2": "overwatch-2",
+    "overwatch": "overwatch-2",
+    "r6": "rainbow-six-siege",
+    "siege": "rainbow-six-siege",
+    "rainbow6": "rainbow-six-siege",
+    "r6s": "rainbow-six-siege",
+    "mc": "minecraft",
+    "t8": "tekken-8",
+    "tekken": "tekken-8",
+    "sf6": "street-fighter-6",
+    "street-fighter": "street-fighter-6",
 }
 
 
@@ -96,10 +109,36 @@ def resolve_game_id(raw_id: str) -> str:
     return gid
 
 
+def record_search_gap(query: str, category: str = "all", game_id_requested: str = "", hit_count: int = 0) -> None:
+    """Telemetry: logs empty or low-hit queries so missing games/data surface as priority expansion targets."""
+    q_clean = (query or "").strip().lower()
+    if not q_clean:
+        return
+    gap_id = hashlib.sha1(f"{category}:{game_id_requested}:{q_clean}".encode("utf-8")).hexdigest()
+    now_iso = datetime.now(timezone.utc).isoformat()
+    try:
+        db = get_db()
+        db.execute(
+            """
+            INSERT INTO search_gaps (gap_id, query, category, game_id_requested, hit_count, lookup_count, last_searched_at)
+            VALUES (?, ?, ?, ?, ?, 1, ?)
+            ON CONFLICT(gap_id) DO UPDATE SET
+              hit_count = excluded.hit_count,
+              lookup_count = search_gaps.lookup_count + 1,
+              last_searched_at = excluded.last_searched_at
+            """,
+            (gap_id, q_clean, category, game_id_requested, hit_count, now_iso),
+        )
+        db.commit()
+    except Exception:
+        pass
+
+
 def _game_row(game_id: str) -> Any:
     canonical_id = resolve_game_id(game_id)
     row = get_db().execute("SELECT * FROM games WHERE game_id = ?", (canonical_id,)).fetchone()
     if not row:
+        record_search_gap(game_id, category="game", game_id_requested=game_id, hit_count=0)
         # Unknown game → isolated 404, never another game's data.
         raise HTTPException(status_code=404, detail=f"unknown game '{game_id}'")
     return row
@@ -490,6 +529,9 @@ def gamepad(
             "timing_ms": b["timing_ms"],
         })
 
+    if len(buttons) == 0:
+        record_search_gap(f"gamepad:{game['game_id']}", category="button", game_id_requested=game["game_id"], hit_count=0)
+
     return {
         "success": True,
         "data": {
@@ -651,6 +693,9 @@ def search(
             })
 
     total_hits = len(matched_games) + len(matched_records) + len(matched_topics) + len(matched_buttons)
+    if total_hits < 3:
+        record_search_gap(q_clean, category="search", game_id_requested=canonical_game_id, hit_count=total_hits)
+
     return {
         "success": True,
         "data": {
@@ -666,6 +711,43 @@ def search(
             "records": matched_records,
             "topics": matched_topics,
             "buttons": matched_buttons,
+        }
+    }
+
+
+@router.get("/search/gaps")
+def search_gaps(
+    category: str = Query(default=""),
+    unresolved_only: bool = Query(default=False),
+    limit: int = Query(default=50),
+) -> dict[str, Any]:
+    """Surfaces search and lookup gaps where queries yielded zero or low results."""
+    sql = "SELECT gap_id, query, category, game_id_requested, hit_count, lookup_count, last_searched_at FROM search_gaps WHERE 1=1"
+    params: list[Any] = []
+    if category:
+        sql += " AND category = ?"
+        params.append(category.lower().strip())
+    if unresolved_only:
+        sql += " AND hit_count = 0"
+    sql += " ORDER BY lookup_count DESC, last_searched_at DESC LIMIT ?"
+    params.append(min(max(limit, 1), 200))
+
+    try:
+        rows = [dict(r) for r in get_db().execute(sql, params).fetchall()]
+        total_count = get_db().execute("SELECT count(*) FROM search_gaps").fetchone()[0]
+        unresolved_count = get_db().execute("SELECT count(*) FROM search_gaps WHERE hit_count = 0").fetchone()[0]
+    except Exception:
+        rows = []
+        total_count = 0
+        unresolved_count = 0
+
+    return {
+        "success": True,
+        "data": {
+            "gaps": rows,
+            "total_distinct_gaps": total_count,
+            "unresolved_gaps": unresolved_count,
+            "count": len(rows),
         }
     }
 

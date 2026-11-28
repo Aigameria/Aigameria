@@ -25,7 +25,7 @@ from pathlib import Path
 from typing import Any
 
 from . import config, isolation, puzzles
-from .db import get_db
+from .db import get_db, init_db
 
 log = logging.getLogger("aigameria.pipeline")
 
@@ -63,6 +63,15 @@ ALIAS_MAP = {
     "gow": "god-of-war",
     "cs": "cs2",
     "csgo": "cs2",
+    "ow2": "overwatch-2",
+    "overwatch": "overwatch-2",
+    "r6": "rainbow-six-siege",
+    "siege": "rainbow-six-siege",
+    "mc": "minecraft",
+    "t8": "tekken-8",
+    "tekken": "tekken-8",
+    "sf6": "street-fighter-6",
+    "street-fighter": "street-fighter-6",
 }
 
 
@@ -98,6 +107,7 @@ def archive_raw_payload(source: str, source_type: str, payload: list[dict] | dic
     archive_file = RAW_ARCHIVE_DIR / f"{date_prefix}_{safe_source}_{checksum[:8]}.json"
     archive_file.write_text(payload_str, encoding="utf-8")
 
+    init_db()
     db = get_db()
     rec_count = len(payload) if isinstance(payload, list) else 1
     db.execute(
@@ -125,6 +135,43 @@ def normalize_record(item: dict[str, Any], now: str) -> dict[str, str]:
     text_blob = f"{item.get('title','')} {item.get('body','')} {item.get('normal_action_en','')} {item.get('headline_en','')}"
     if not is_football and FOOTBALL_MARKER_RX.search(text_blob):
         return {"status": "skipped", "reason": "football_isolation_violation"}
+
+    # 0. Game Definition
+    if item.get("kind") == "game" or ("name_en" in item and "realm" in item and "rating_label_en" in item):
+        platforms_val = json.dumps(item.get("platforms", ["pc"])) if isinstance(item.get("platforms"), list) else str(item.get("platforms", '["pc"]'))
+        db.execute(
+            """INSERT INTO games (
+                game_id, name_en, name_fa, realm, genre, platforms, avatar_override,
+                is_football, rating_label_en, rating_value, stat_one_label_en, stat_one_value,
+                stat_two_label_en, stat_two_value, accent_color
+            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+            ON CONFLICT(game_id) DO UPDATE SET
+                name_en=excluded.name_en, name_fa=excluded.name_fa, realm=excluded.realm,
+                genre=excluded.genre, platforms=excluded.platforms, accent_color=excluded.accent_color""",
+            (
+                game_id,
+                item.get("name_en", game_id.title()),
+                item.get("name_fa", item.get("name_en", game_id.title())),
+                item.get("realm", "shooter"),
+                item.get("genre", "shooter"),
+                platforms_val,
+                item.get("avatar_override"),
+                1 if is_football else 0,
+                item.get("rating_label_en", "Competitive Rating"),
+                int(item.get("rating_value", 92)),
+                item.get("stat_one_label_en", "Precision Window"),
+                int(item.get("stat_one_value", 88)),
+                item.get("stat_two_label_en", "Tactical Depth"),
+                int(item.get("stat_two_value", 94)),
+                item.get("accent_color", "#38BDF8"),
+            )
+        )
+        for alias in item.get("aliases", []):
+            try:
+                db.execute("INSERT OR REPLACE INTO game_aliases (alias, game_id) VALUES (?, ?)", (alias.lower().strip(), game_id))
+            except Exception:
+                pass
+        return {"status": "inserted", "table": "games", "key": game_id}
 
     # 1. Button Action Mapping
     if "button_id" in item or "trial_behavior_en" in item or item.get("kind") == "button_action":

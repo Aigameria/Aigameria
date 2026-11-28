@@ -15,12 +15,20 @@ GAME_REALMS: dict[str, str] = {
     "warzone": "shooter",
     "valorant": "shooter",
     "apex": "shooter",
+    "overwatch-2": "shooter",
+    "rainbow-six-siege": "shooter",
     "fc27": "sports",
     "fc26": "sports",
     "efootball": "sports",
     "nba2k": "sports_court",
+    "tekken-8": "sports_court",
+    "street-fighter-6": "sports_court",
     "dota2": "strategy",
     "lol": "strategy",
+    "starcraft": "strategy",
+    "minecraft": "story",
+    "gta-v": "story",
+    "elden-ring": "story",
 }
 
 # Football vocabulary that must never appear in a non-football response.

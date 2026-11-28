@@ -1,8 +1,100 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-27T14:48:31.497Z",
-  "totalAssets": 28,
+  "lastUpdated": "2026-11-28T14:23:54.892Z",
+  "totalAssets": 32,
   "assets": [
+    {
+      "id": "flow-v3-story-e23a8d66",
+      "realmId": "story",
+      "title": "[Batch 3 Real App UI] RDR2 Narrative Crossroads & Dialogue Audio Cues",
+      "hookAngle": "Did you notice the subtle audio cue before this camp confrontation?",
+      "targetFeature": "AIGAMERIA STORY Engine (RDR2 Narrative Crossroads & Dialogue Audio Cues)",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro.",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v3_story/aigameria_reel_v3_story_e23a8d66.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v3_story/aigameria_cover_v3_story_6c1601ca.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "story",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-3",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "flow-v3-strategy-b82533cd",
+      "realmId": "strategy",
+      "title": "[Batch 3 Real App UI] Chess & Dota 2 Knight Outpost Pin-and-Fork",
+      "hookAngle": "This knight outpost wins the game. Watch the legal move restriction.",
+      "targetFeature": "AIGAMERIA STRATEGY Engine (Chess & Dota 2 Knight Outpost Pin-and-Fork)",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro.",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v3_strategy/aigameria_reel_v3_strategy_b82533cd.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v3_strategy/aigameria_cover_v3_strategy_c5516495.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "strategy",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-3",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "flow-v3-sports-50ba6e49",
+      "realmId": "sports",
+      "title": "[Batch 3 Real App UI] EA FC 25 Green-Timed Finesse & Keeper Shift Detection",
+      "hookAngle": "The goalkeeper shifted early. This exact angle guarantees a goal.",
+      "targetFeature": "AIGAMERIA SPORTS Engine (EA FC 25 Green-Timed Finesse & Keeper Shift Detection)",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro.",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v3_sports/aigameria_reel_v3_sports_50ba6e49.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v3_sports/aigameria_cover_v3_sports_99169e5d.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "sports",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-3",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
+    {
+      "id": "flow-v3-shooter-a82779b0",
+      "realmId": "shooter",
+      "title": "[Batch 3 Real App UI] CS2 Inferno Banana Retake Utility & Spacing",
+      "hookAngle": "You are throwing this counter-flash wrong. Watch the CT smoke gap.",
+      "targetFeature": "AIGAMERIA SHOOTER Engine (CS2 Inferno Banana Retake Utility & Spacing)",
+      "aspectRatio": "9:16",
+      "rawPrompt": "Rendered with Omni 1.2 Flash (720p, 8s, 9:16). Cover with Nano Banana Pro.",
+      "status": "rendered",
+      "localMediaPath": "marketing/flow/outputs/v3_shooter/aigameria_reel_v3_shooter_a82779b0.mp4",
+      "thumbnailPath": "marketing/flow/outputs/v3_shooter/aigameria_cover_v3_shooter_99afc5b5.jpg",
+      "durationSeconds": 8,
+      "tags": [
+        "shooter",
+        "9:16",
+        "omni-1.2-flash",
+        "batch-3",
+        "real-app-ui",
+        "rendered"
+      ],
+      "createdAt": "2026-11-28T14:23:54.855Z",
+      "updatedAt": "2026-11-28T14:23:54.855Z"
+    },
     {
       "id": "flow-v2-story-fd1fe54f",
       "realmId": "story",
