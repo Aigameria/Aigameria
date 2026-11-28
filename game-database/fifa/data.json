@@ -1,0 +1,147 @@
+{
+  "game_id": "fifa",
+  "game_name": "FIFA",
+  "realm": "sports",
+  "genre": "sports",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Shoot / Standing Tackle",
+      "normal_action_en": "Charges shot power gauge on attack; executes standing tackle on defense.",
+      "trial_behavior_en": "Green-timed finishing challenge: tap second time right at ball contact.",
+      "combo_context_en": "Hold L1 + Circle for chip shot over rushing goalkeeper.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Ground Pass / Contain",
+      "normal_action_en": "Delivers direct grounded pass to feet; in defense holds jockey contain.",
+      "trial_behavior_en": "Evaluates pass accuracy and release angle within 220ms window.",
+      "combo_context_en": "Tap L1 + Cross for 1-2 give-and-go pass with forward sprint trigger.",
+      "timing_ms": 220
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Shield Ball / Jockey Defense",
+      "normal_action_en": "Puts physical body between opponent and ball; defensive jockey stance.",
+      "trial_behavior_en": "Tests defensive lane interception reaction time without overcommitting.",
+      "combo_context_en": "Hold L2 + R2 for fast running jockey along lateral wingers.",
+      "timing_ms": 190
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Controlled Sprint / Second Man Press",
+      "normal_action_en": "High-agility close control dribble; calls AI teammate to pressure ball carrier.",
+      "trial_behavior_en": "Tests tight space navigation through slalom obstacle cones.",
+      "combo_context_en": "Hold R1 + Circle for precision finesse curl shot into upper 90.",
+      "timing_ms": 210
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Lob Pass / Slide Tackle",
+      "normal_action_en": "Lofted aerial cross or clearance; executes sliding challenge on defense.",
+      "trial_behavior_en": "Measures crossing height and box placement timing.",
+      "combo_context_en": "Hold L1 + Square for early whipped cross into the corridor of uncertainty.",
+      "timing_ms": 240
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Through Ball / Goalkeeper Rush",
+      "normal_action_en": "Threaded pass into open space ahead of runner; commands keeper off line.",
+      "trial_behavior_en": "Tests weight of pass matching the acceleration curve of attacker.",
+      "combo_context_en": "Hold L1 + Triangle for lofted through ball over center-backs.",
+      "timing_ms": 230
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Ground Pass / Contain",
+      "normal_action_en": "Ground pass to closest teammate; defensive contain.",
+      "trial_behavior_en": "Release pass under pressure within 200ms of tackle proximity.",
+      "combo_context_en": "Hold LB + A to trigger 1-2 pass return sprint.",
+      "timing_ms": 200
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Low Driven Shot and Skill Move Cancels",
+      "layer": "controls",
+      "body": "Charge shot power to 2.5 bars, then tap both bumpers (L1 + R1 / LB + RB) right before strike to drill the ball along the turf past diving goalkeepers."
+    },
+    {
+      "title": "Elastico and Reverse Elastico Animation Cancel",
+      "layer": "glitch",
+      "body": "Perform an Elastico (Right stick rotate 180 degrees clockwise), then tap L2 + R2 halfway through the skill to cancel into an immediate standing sprint burst, freezing opposing defenders in place."
+    },
+    {
+      "title": "Speed-Boost Step-Over Acceleration",
+      "layer": "glitch",
+      "body": "Flick Right Stick forward and then 45 degrees left or right to perform a step-over, then immediately hold R2 Sprint. The player accelerates 25% faster than a normal sprint start from standstill."
+    },
+    {
+      "title": "FIFA Ultimate Team Official Database",
+      "layer": "links",
+      "body": "Comprehensive player stats, squad builder tools, and historical price trackers."
+    },
+    {
+      "title": "EA FIFA Official Pitch Notes Archive",
+      "layer": "links",
+      "body": "Historical and competitive tuning updates, gameplay patch notes, and esports rules from EA SPORTS."
+    },
+    {
+      "title": "4-4-2 Flat Balance and High Press Traps",
+      "layer": "tactics",
+      "body": "Set team instructions to 'Press After Possession Loss' with 71 Depth. The 71 Depth setting automatically triggers offside traps when opponent plays backward passes."
+    },
+    {
+      "title": "4-2-2-2 Box Overload Attack Formation",
+      "layer": "tactics",
+      "body": "The 4-2-2-2 setup provides dual defensive pivots and twin CAMs. Set CAMs to 'Free Roam' and fullbacks to 'Stay Back While Attacking'. Creates dynamic 4v3 counter-attacking overloads in the attacking third."
+    },
+    {
+      "title": "Corner Kick Near-Post Header Routine",
+      "layer": "tactics",
+      "body": "Select corner taker with high curve stat. Call second man to drag one defender out of the six-yard box, charge cross to 3.2 bars aiming at front edge of the penalty box, and jump for a driving near-post header."
+    },
+    {
+      "title": "Manual Goalkeeper Movement (R3) against Finesse",
+      "layer": "tactics",
+      "body": "Click and hold R3 (Right Stick) to manually move the goalkeeper toward the far post when an opponent winds up for a curler outside the box. Shuts down 90% of long-range finesse shots."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Six-Yard Box and Cutback Delivery Angles",
+      "layer": "maps",
+      "body": "The space between the six-yard box line and penalty spot is the prime scoring zone. Driven ground crosses (R1 + Ground Pass) delivered from within 10 yards of the byline bypass goalkeeper reach automatically."
+    },
+    {
+      "title": "Midfield Third Pocket Navigation (Zone 14)",
+      "layer": "maps",
+      "body": "Zone 14 is the central area right outside the opponent penalty arc. Stationing a playmaker here allows instant through balls to wide wingers or low driven strikes past rushing center-backs."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What camera angle offers the best tactical view of the entire pitch?",
+      "layer": "qa",
+      "body": "Tele Broadcast with Camera Height set to 17-20 and Camera Zoom set to 0-3 provides maximum vision of wide wing runs and defensive transitions."
+    },
+    {
+      "title": "What are the best individual instructions for central midfielders?",
+      "layer": "qa",
+      "body": "For defensive midfielders, set Defensive Support to 'Stay Back While Attacking' and Defensive Position to 'Cover Center'. For box-to-box midfielders, set Support on Crosses to 'Get Into The Box'."
+    },
+    {
+      "title": "How does chemistry affect Ultimate Team player attribute boosts?",
+      "layer": "qa",
+      "body": "3 Chemistry points maximize chemistry style stat increases (e.g. Hunter style grants +8 Pace and +6 Shooting). Players on 0 chemistry play with base face stats with zero penalties."
+    }
+  ]
+}

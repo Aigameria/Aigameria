@@ -1,0 +1,168 @@
+{
+  "game_id": "cyberpunk",
+  "game_name": "Cyberpunk 2077",
+  "realm": "story",
+  "genre": "rpg",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Crouch / Dodge / Air Dash",
+      "normal_action_en": "Duck into cover; tap mid-air with Reflexes perk to execute Air Dash.",
+      "trial_behavior_en": "Air mobility chain test: jump, air dash, and bunnyhop on landing.",
+      "combo_context_en": "Double tap Circle while holding W to dash forward into katana slice.",
+      "timing_ms": 170
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Cyberware Hotkey Configuration",
+      "layer": "controls",
+      "body": "Bind Sandevistan / Berserk / Overclock to a dedicated mouse thumb button or E+Q combo for instantaneous reflex activation in firefights."
+    },
+    {
+      "title": "Vehicle Handling Calibration",
+      "layer": "controls",
+      "body": "Adjust steering sensitivity and camera follow distance in settings for smoother drift control in high-speed street races."
+    },
+    {
+      "title": "CD Projekt Red Cyberpunk 2077 Patch Archive",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for CYBERPUNK: CD Projekt Red Cyberpunk 2077 Patch Archive"
+    },
+    {
+      "title": "Sandevistan Time Dilation & Reflexes",
+      "layer": "mechanic",
+      "body": "Operating system cyberware that slows time up to 90%, allowing players to slice through entire squads with katanas before enemies fire a single shot."
+    },
+    {
+      "title": "Netrunning RAM Queue & Overclock",
+      "layer": "mechanic",
+      "body": "Queue multiple quickhacks (Contagion + Overheat, Cyberware Malfunction + Short Circuit) on a single enemy; activate Overclock to expend health as additional RAM."
+    },
+    {
+      "title": "Air Dash & Double Jump Traversal",
+      "layer": "mechanic",
+      "body": "Combine Reinforced Tendons (Double Jump) with the Reflexes Dash skill to execute mid-air dash loops across Night City rooftops at highway speeds."
+    },
+    {
+      "title": "Contagion + Burn Explosion Synergy",
+      "layer": "tactics",
+      "body": "Upload the Contagion quickhack to spread poison across a group; immediately ignite the poisoned enemies with thermal bullets or Overheat to trigger massive combustions."
+    },
+    {
+      "title": "Smart Weapon Tracking Protocol",
+      "layer": "tactics",
+      "body": "Equip Smart Link hand cyberware and smart SMGs; aim slightly above cover to allow micro-guided bullets to curve over barriers and strike enemy heads."
+    },
+    {
+      "title": "Air Dash and Double Jump Bunnyhop Chaining",
+      "layer": "controls",
+      "body": "Equip Reinforced Tendons cyberware and unlock Air Dash perk in Reflexes tree. Input: Jump -> Air Dash -> Jump right as feet touch ground. Maintains 80mph travel speed through Night City."
+    },
+    {
+      "title": "Infinite Carry Capacity Disassembly Trick",
+      "layer": "glitch",
+      "body": "Disassembling weapons into crafting components converts heavy inventory items into zero-weight crafting items, avoiding over-encumbrance while storing thousands of materials."
+    },
+    {
+      "title": "Cyberpunk 2077 Official Build Planner",
+      "layer": "links",
+      "body": "Official perk trees, relic attribute simulators, and patch notes from CD PROJEKT RED."
+    },
+    {
+      "title": "Breach Protocol Buffer Solving Algorithm",
+      "layer": "puzzle",
+      "body": "Align horizontal and vertical matrix rows to match target sequences (e.g. 55-BD-E9). Work backward from the final sequence target to find the starting entry point in the top row."
+    },
+    {
+      "title": "Sandevistan vs Netrunner Quickhack Synergies",
+      "layer": "tactics",
+      "body": "Sandevistan (Apogee) slows time by 85% for crit katana/pistol builds. Netrunners pair Cyberware Malfunction with Short Circuit for massive burst stacks on bosses."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Cyberpunk 2077?",
+      "layer": "controls",
+      "body": "2.0+ Perk Tree builds across Body, Reflexes, Technical Ability, Intelligence, and Cool; Cyberware Capacity management and Operating System specialization (Cyberdeck Netrunning, Sandevistan slow-mo, Berserk melee); Quickhack queuing, Overclock health-to-RAM conversion, and breach protocol hacking; Air Dash + Double Jump (Reinforced Tendons) vertical mobility and katana bullet deflection; Phantom Liberty Relic skill tree upgrades and vehicular combat"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Cyberpunk 2077?",
+      "layer": "controls",
+      "body": "Watson, Westbrook, City Center, Heywood, Pacifica, Dogtown (Phantom Liberty)"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Cyberpunk 2077?",
+      "layer": "controls",
+      "body": "Overclock Netrunner build combining Intelligence 20 + Body 15 (Adrenaline Rush) + Biomonitor to spam Synapse Burnout and Contagion/Overheat combos infinitely | Apogee Sandevistan Katana/Throwing-Knife build using Reflexes 20 (Air Dash + Finisher) and Axolotl cyberware to reset slow-motion on every kill | Invest into Technical Ability (Edgerunner perk) on almost every endgame build to unlock higher Cyberware Capacity and extra armor/healing charges | Clear NCPD Scanner Hustles and Fixer Gigs early in Watson to hit Tier 5 Cyberware and iconic weapons before tackling Phantom Liberty"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Cyberpunk 2077?",
+      "layer": "controls",
+      "body": "Disassemble unwanted Tier 5 weapons rather than selling them once you have enough Eurodollars, as crafting components are the bottleneck for upgrading Iconic gear | Always buy the Reinforced Tendons (double jump) from any Ripperdoc as your first major cyberware upgrade—it transforms exploration and stealth | You can respec Perks freely at any time, but you only get one full Attribute reset per playthrough, so plan your 20-point Attributes carefully | Sleep in V's apartment for a 1-hour +20% Skill XP buff before clearing clusters of Gigs or Dogtown Airdrops"
+    },
+    {
+      "title": "Is the Phantom Liberty expansion worth starting before finishing the main story?",
+      "layer": "controls",
+      "body": "Yes, Phantom Liberty unlocks mid-way through Act 2 after completing the Voodoo Boys questline and adds Dogtown, the Relic skill tree, and a new ending path."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Cyberpunk 2077?",
+      "layer": "glitch",
+      "body": "Dash-Jump-Air Dash momentum chaining (combining ground dash, Reinforced Tendons jump, and mid-air dash to outpace cars across Night City) | Kerenzikov slide-boost movement (triggering Kerenzikov aim-dodge during a slide for speedrun burst traversal) | Quickhack queue discount tech (stacking Control quickhacks like Cyberware Malfunction before Ultimate hacks to slash RAM costs and trigger massive damage multipliers)"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Night City Center & Corpo Plaza",
+      "layer": "maps",
+      "body": "Towering corporate monoliths with tight security checkpoints, pedestrian skyways, and high-tier cyberware ripperdocs."
+    },
+    {
+      "title": "Dogtown (Phantom Liberty Combat Zone)",
+      "layer": "maps",
+      "body": "Walled-off black-market enclave ruled by Barghest; features airdrop combat crates and high-stakes vehicle smuggling contracts."
+    },
+    {
+      "title": "Badlands & Pacifica",
+      "layer": "maps",
+      "body": "Arid desert perimeter and derelict coastal ruins housing nomad camps, wind turbines, and Voodoo Boys data hubs."
+    },
+    {
+      "title": "Dogtown High-Tier Iconics and Air Drop Caches",
+      "layer": "maps",
+      "body": "In Dogtown, watch for red smoke flares indicating supply crate drops. Eliminate Barghest guards to loot Tier 5++ weapons and permanent stat shards."
+    },
+    {
+      "title": "Arasaka Tower Executive Penthouse Infiltration",
+      "layer": "maps",
+      "body": "During the finale, ascend the exterior mag-lev elevator to Arasaka penthouse. High-tier Netrunner decks can shut down Smasher's ICE remotely from security rooms."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What is the best way to earn money (Eurodollars) quickly?",
+      "layer": "qa",
+      "body": "Complete NCPD Scanner Hustles and sell dropped tier 4 and tier 5 weapons at drop points rather than disassembling them early on."
+    },
+    {
+      "title": "How do I survive maximum 5-star police MaxTac encounters?",
+      "layer": "qa",
+      "body": "Keep moving continuously using Air Dash; MaxTac officers possess heavy cyberware that resists single quickhacks; use EMP grenades to disable their Sandevistan."
+    },
+    {
+      "title": "How to unlock the secret Don't Fear the Reaper ending?",
+      "layer": "qa",
+      "body": "During Chippin' In conversation at Johnny's grave, select: 'The Guy who saved my life' -> 'Nah, fucked that up too' -> 'What do you want from me?' -> 'As far as second chances go, this is your last'. Wait 5 minutes on the roof choice."
+    },
+    {
+      "title": "Can I reset my character's Attributes and Perks?",
+      "layer": "qa",
+      "body": "Perks can be refunded and reassigned for free at any time, while Attributes can be reset once per save file."
+    },
+    {
+      "title": "Does Cyberpunk 2077 have New Game Plus?",
+      "layer": "qa",
+      "body": "No official New Game Plus mode exists, though players can load back before the Point of No Return ('Nocturne Op55N1') to experience all endings and remaining content."
+    }
+  ]
+}

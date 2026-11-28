@@ -1,0 +1,134 @@
+{
+  "game_id": "assassins-creed",
+  "game_name": "Assassin's Creed",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Crouch / Social Stealth",
+      "normal_action_en": "Crouches in haystacks/bushes or blends with monk clusters",
+      "trial_behavior_en": "Trainer checks guard detection meter decay while blending",
+      "combo_context_en": "Blend with crowd to lose wanted level",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Eagle Vision / Tools",
+      "normal_action_en": "Activates target tagging eagle vision or deploys smoke bomb",
+      "trial_behavior_en": "Trainer monitors smoke bomb escape latency when surrounded by guards",
+      "combo_context_en": "Throw smoke bomb -> parkour to rooftops",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Parry Counter",
+      "normal_action_en": "Parries incoming enemy attack with window for instant counter-kill",
+      "trial_behavior_en": "Trainer measures parry window against heavy weapon swings",
+      "combo_context_en": "Wait for guard attack flash -> tap L2 -> counter",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Parkour / Sprint",
+      "normal_action_en": "High profile sprint and free-running climb up buildings",
+      "trial_behavior_en": "Trainer checks wall-eject angle precision to reach higher handholds",
+      "combo_context_en": "Sprint up wall -> flick stick right + cross to eject",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Hidden Blade / Attack",
+      "normal_action_en": "Silent assassination from stealth or primary weapon slash",
+      "trial_behavior_en": "Trainer evaluates assassination prompt distance and line-of-sight checks",
+      "combo_context_en": "Approach from behind -> tap square for instant kill",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Crouch / Social Stealth",
+      "normal_action_en": "Crouches in haystacks/bushes or blends with monk clusters",
+      "trial_behavior_en": "Trainer checks guard detection meter decay while blending",
+      "combo_context_en": "Blend with crowd to lose wanted level",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Eagle Vision / Tools",
+      "normal_action_en": "Activates target tagging eagle vision or deploys smoke bomb",
+      "trial_behavior_en": "Trainer monitors smoke bomb escape latency when surrounded by guards",
+      "combo_context_en": "Throw smoke bomb -> parkour to rooftops",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Parry Counter",
+      "normal_action_en": "Parries incoming enemy attack with window for instant counter-kill",
+      "trial_behavior_en": "Trainer measures parry window against heavy weapon swings",
+      "combo_context_en": "Wait for guard attack flash -> tap L2 -> counter",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Parkour / Sprint",
+      "normal_action_en": "High profile sprint and free-running climb up buildings",
+      "trial_behavior_en": "Trainer checks wall-eject angle precision to reach higher handholds",
+      "combo_context_en": "Sprint up wall -> flick stick right + cross to eject",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Hidden Blade / Attack",
+      "normal_action_en": "Silent assassination from stealth or primary weapon slash",
+      "trial_behavior_en": "Trainer evaluates assassination prompt distance and line-of-sight checks",
+      "combo_context_en": "Approach from behind -> tap square for instant kill",
+      "timing_ms": 90
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Parkour Up/Down Flow and Leap of Faith",
+      "layer": "controls",
+      "body": "Hold Parkour High Profile button (RT / R2) while moving toward ledges. Press Jump to ascend vertical grips or Drop to descend safely without fall damage. Synchronize at high viewpoints and Leap of Faith into haystacks."
+    },
+    {
+      "title": "Assassin's Creed Official Ubisoft Hub",
+      "layer": "links",
+      "body": "Official franchise lore archives, patch notes, and Animus synchronization data."
+    },
+    {
+      "title": "Isu Ancient Vault Door Mechanisms",
+      "layer": "puzzle",
+      "body": "Solve optical light beam alignments or astronomical stone wheels inside First Civilization Isu temples to unlock Pieces of Eden and precursor lore recordings."
+    },
+    {
+      "title": "Social Stealth Blending and Whistle Lures",
+      "layer": "tactics",
+      "body": "Blend with groups of monks or civilians in crowded plazas to bypass guarded gates. Crouch behind low walls and press Whistle to lure solitary guards into hidden blade assassinations."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Viewpoint Synchronization and Fast Travel Nodes",
+      "layer": "maps",
+      "body": "Climb high towers marked with eagle emblems to synchronize map sectors. This reveals all local side contracts, bureau locations, and fast-travel points across historical cities."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What tools are most effective for clearing fortress captains?",
+      "layer": "qa",
+      "body": "Smoke Bombs provide an instant 5-second cloud allowing 2-3 guaranteed assassinations, while Sleep Darts neutralize lookout snipers from range without triggering base alarms."
+    }
+  ]
+}

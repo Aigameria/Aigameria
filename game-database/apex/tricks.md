@@ -1,0 +1,26 @@
+# Apex Legends — Tricks, Tactics & Mechanics
+
+Master tactics, mechanical exploits, and execution combos for **Apex Legends** (`apex`).
+
+| Title | Layer | Details |
+| :--- | :--- | :--- |
+| **Scroll Wheel Keybind Optimization** | `controls` | Bind 'Move Forward' to Scroll Wheel Up (enables tap-strafing) and 'Jump' to Scroll Wheel Down (enables effortless bunnyhopping and zip line bounces). |
+| **Linear vs Classic Controller Settings** | `controls` | Linear response curve with 4-3 sensitivity offers maximum close-range tracking smoothness for SMG one-clips, while Classic offers extra stability at long range. |
+| **Apex Legends Official News & Weapon Updates** | `links` | Official verified reference link and meta resource for APEX: Apex Legends Official News & Weapon Updates |
+| **Apex Legends Status Tracker & Ranked Meta** | `links` | Official verified reference link and meta resource for APEX: Apex Legends Status Tracker & Ranked Meta |
+| **Tap-Strafing & Momentum Redirection** | `mechanic` | By binding forward movement to mouse scroll wheel, players can execute up to 90 to 180-degree sharp aerial turns without losing horizontal momentum. |
+| **Supergliding 1-Frame Execution** | `mechanic` | Pressing jump and crouch simultaneously on the exact frame a mantle animation finishes accelerates the legend to 400 u/s velocity across flat ground. |
+| **Wall Bouncing & Fatigue Bounce** | `mechanic` | Jump into any vertical wall without pressing forward; press jump the instant your character touches the wall to launch outward. Fatigue bounce allows wall bounces from a standing start. |
+| **Armor Swapping Under Fire** | `mechanic` | Death boxes refresh player shields to 100% instantly. Open a death box and click the shield slot within 0.2 seconds to turn a losing 1v2 fight around. |
+| **Zone vs Edge Strategy** | `tactics` | Zone teams secure position in the final ring early using beacon scans and Wattson/Caustic/Catalyst setups; Edge teams play the perimeter, wiping trailing squads for red armor upgrades. |
+| **Bubble Fighting (Gibraltar / Bangalore Smoke)** | `tactics` | Dance between the inner and outer edge of protective barriers with Peacekeeper or Mastiff; shoot when passing the threshold and step back to cover during weapon pump. |
+| **Tap-Strafing and Scroll-Wheel Forward Binding** | `controls` | Bind Move Forward to Scroll Wheel Down. Execute a slide jump, release W, hold A or D, and flick scroll wheel while turning mouse 90-180 degrees to execute sharp aerial redirection. |
+| **Super-Glide Execution at Obstacle Mantles** | `controls` | When reaching the exact summit of a mantle animation, press Jump and Crouch simultaneously (within 1 frame). This propels your legend forward at 600+ velocity. |
+| **Wall-Bounce Without Momentum Run-Up** | `glitch` | Slide jump into any vertical surface from 1 meter away, immediately release all directional inputs, and press Jump the instant hands touch the wall to bounce outward. |
+| **Apex Legends Official Balance Tracker** | `links` | Respawn official weapon balancing notes, ALGS rulebooks, and legend reworks. |
+| **Third-Party Engagement Windows and Reset Pacing** | `tactics` | Apex gunfights attract third parties within 20 seconds. If a team fight is not concluded within 35 seconds, disengage to high ground, pop Shield Batteries, and ambush the incoming third party. |
+| **What are the core skills and mechanics to master in Apex Legends?** | `controls` | Evo Shield leveling via combat damage, Evo Harvesters, and class perks; Legend Class Passives (Assault weapon bins, Support banner crafting, Skirmisher care package scans, Recon survey beacons, Controller ring consoles); Source-engine momentum movement (slide-jumping, wall-bouncing, zipline jumps); Recoil smoothing during horizontal strafe tracking; Ring rotation timing and third-party engagement discipline |
+| **What are the best meta strategies and progression approaches in Apex Legends?** | `controls` | Zone-first macro using a Controller Legend to scan Ring Consoles early and secure endgame god-spot power positions \| Edge-fighting composition pairing mobility Skirmishers with Support Legends for safe resets and Evo farming \| Armor swapping mid-fight from nearby death boxes instead of popping Shield Batteries during close-quarters pushes \| Inventory economy balancing 2–3 stacks of primary ammo, 4–6 Shield Cells, 2–4 Batteries, and 2+ throwables for area denial |
+| **Does Apex Legends support cross-progression across PC and consoles?** | `controls` | Yes, cross-progression merges cosmetics, currencies, and unlocks across linked EA accounts on PC, PlayStation, Xbox, and Switch. |
+| **Can any Legend craft dead teammates' banners?** | `controls` | When a Support Legend is on the squad, any teammate can craft expired banners at a Replicator. |
+| **What are the known glitches, exploits, animation cancels, or advanced tech in Apex Legends?** | `glitch` | Tap-strafing (binding forward input to scroll wheel on PC to execute sharp 90–180 degree mid-air directional redirects) \| Supergliding (frame-perfect jump + crouch input at the apex of a mantle climb for an instant horizontal speed burst) \| Mantle jumping (canceling a zipline interact into a brief ledge mantle and super-jump out of vertical shafts) |

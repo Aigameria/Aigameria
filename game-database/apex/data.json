@@ -1,0 +1,344 @@
+{
+  "game_id": "apex",
+  "game_name": "Apex Legends",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Crouch / Slide",
+      "normal_action_en": "Initiates slide when moving, or enters crouch",
+      "trial_behavior_en": "Trainer checks slide cooldown recovery (2.5s) and fatigue bounce chaining",
+      "combo_context_en": "Sprint 3 steps -> hold circle -> jump",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Jump / Superglide",
+      "normal_action_en": "Jumps or climbs terrain",
+      "trial_behavior_en": "Trainer measures 1-frame jump+crouch window at mantle apex for 400u/s superglide",
+      "combo_context_en": "Mantle edge -> jump+crouch at peak (16ms)",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Tactical Ability",
+      "normal_action_en": "Deploys legend tactical (e.g. Phase, Grapple, Smoke, Stim)",
+      "trial_behavior_en": "Trainer calculates tactical launch angle and velocity trajectory",
+      "combo_context_en": "Aim 45 deg -> tap L1 -> air strafe",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "l1_r1",
+      "platform": "ps5",
+      "label_en": "Ultimate Ability",
+      "normal_action_en": "Triggers legend ultimate ability",
+      "trial_behavior_en": "Trainer monitors ultimate cooldown pacing and zone rotation placement",
+      "combo_context_en": "Deploy ultimate to secure ring high ground",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Down Sights (ADS)",
+      "normal_action_en": "Stabilizes optic zoom and tightens projectile spread",
+      "trial_behavior_en": "Trainer monitors ADS in-and-out quick scoping for shotgun peeks",
+      "combo_context_en": "Slide -> ADS -> shoot -> release ADS",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Ping / Callout",
+      "normal_action_en": "Highlights enemy positions, loot, or rotation routes",
+      "trial_behavior_en": "Trainer evaluates ping accuracy and distance telemetry",
+      "combo_context_en": "Double tap R1 for enemy contact alert",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire / Shoot",
+      "normal_action_en": "Fires equipped weapon",
+      "trial_behavior_en": "Trainer tracks recoil smoothing during high-velocity strafing",
+      "combo_context_en": "Strafe left/right while pulling trigger to eliminate recoil",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "Melee Strike",
+      "normal_action_en": "Deals 30 damage with physical melee strike",
+      "trial_behavior_en": "Trainer tests melee lunge tracking and door kick breaches",
+      "combo_context_en": "Double tap melee to kick door open",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Reload / Interact / Open Door",
+      "normal_action_en": "Reloads gun or interacts with doors and loot crates",
+      "trial_behavior_en": "Trainer checks door-blocking heal interaction mechanics",
+      "combo_context_en": "Block door with body -> hold square to shield swap",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Holster / Weapon Swap",
+      "normal_action_en": "Taps to swap guns, holds to holster for maximum sprint velocity (299 u/s)",
+      "trial_behavior_en": "Trainer evaluates holster frequency during repositioning",
+      "combo_context_en": "Hold triangle immediately upon leaving combat",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Jump / Superglide",
+      "normal_action_en": "Jumps or climbs terrain",
+      "trial_behavior_en": "Trainer measures 1-frame jump+crouch window at mantle apex for 400u/s superglide",
+      "combo_context_en": "Mantle edge -> jump+crouch at peak (16ms)",
+      "timing_ms": 16
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Crouch / Slide",
+      "normal_action_en": "Initiates slide when moving, or enters crouch",
+      "trial_behavior_en": "Trainer checks slide cooldown recovery (2.5s) and fatigue bounce chaining",
+      "combo_context_en": "Sprint 3 steps -> hold circle -> jump",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l1_r1",
+      "platform": "xbox",
+      "label_en": "Ultimate Ability",
+      "normal_action_en": "Triggers legend ultimate ability",
+      "trial_behavior_en": "Trainer monitors ultimate cooldown pacing and zone rotation placement",
+      "combo_context_en": "Deploy ultimate to secure ring high ground",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Tactical Ability",
+      "normal_action_en": "Deploys legend tactical (e.g. Phase, Grapple, Smoke, Stim)",
+      "trial_behavior_en": "Trainer calculates tactical launch angle and velocity trajectory",
+      "combo_context_en": "Aim 45 deg -> tap L1 -> air strafe",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Down Sights (ADS)",
+      "normal_action_en": "Stabilizes optic zoom and tightens projectile spread",
+      "trial_behavior_en": "Trainer monitors ADS in-and-out quick scoping for shotgun peeks",
+      "combo_context_en": "Slide -> ADS -> shoot -> release ADS",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Ping / Callout",
+      "normal_action_en": "Highlights enemy positions, loot, or rotation routes",
+      "trial_behavior_en": "Trainer evaluates ping accuracy and distance telemetry",
+      "combo_context_en": "Double tap R1 for enemy contact alert",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "rs",
+      "platform": "xbox",
+      "label_en": "Melee Strike",
+      "normal_action_en": "Deals 30 damage with physical melee strike",
+      "trial_behavior_en": "Trainer tests melee lunge tracking and door kick breaches",
+      "combo_context_en": "Double tap melee to kick door open",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire / Shoot",
+      "normal_action_en": "Fires equipped weapon",
+      "trial_behavior_en": "Trainer tracks recoil smoothing during high-velocity strafing",
+      "combo_context_en": "Strafe left/right while pulling trigger to eliminate recoil",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Reload / Interact / Open Door",
+      "normal_action_en": "Reloads gun or interacts with doors and loot crates",
+      "trial_behavior_en": "Trainer checks door-blocking heal interaction mechanics",
+      "combo_context_en": "Block door with body -> hold square to shield swap",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Holster / Weapon Swap",
+      "normal_action_en": "Taps to swap guns, holds to holster for maximum sprint velocity (299 u/s)",
+      "trial_behavior_en": "Trainer evaluates holster frequency during repositioning",
+      "combo_context_en": "Hold triangle immediately upon leaving combat",
+      "timing_ms": 70
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Scroll Wheel Keybind Optimization",
+      "layer": "controls",
+      "body": "Bind 'Move Forward' to Scroll Wheel Up (enables tap-strafing) and 'Jump' to Scroll Wheel Down (enables effortless bunnyhopping and zip line bounces)."
+    },
+    {
+      "title": "Linear vs Classic Controller Settings",
+      "layer": "controls",
+      "body": "Linear response curve with 4-3 sensitivity offers maximum close-range tracking smoothness for SMG one-clips, while Classic offers extra stability at long range."
+    },
+    {
+      "title": "Apex Legends Official News & Weapon Updates",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for APEX: Apex Legends Official News & Weapon Updates"
+    },
+    {
+      "title": "Apex Legends Status Tracker & Ranked Meta",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for APEX: Apex Legends Status Tracker & Ranked Meta"
+    },
+    {
+      "title": "Tap-Strafing & Momentum Redirection",
+      "layer": "mechanic",
+      "body": "By binding forward movement to mouse scroll wheel, players can execute up to 90 to 180-degree sharp aerial turns without losing horizontal momentum."
+    },
+    {
+      "title": "Supergliding 1-Frame Execution",
+      "layer": "mechanic",
+      "body": "Pressing jump and crouch simultaneously on the exact frame a mantle animation finishes accelerates the legend to 400 u/s velocity across flat ground."
+    },
+    {
+      "title": "Wall Bouncing & Fatigue Bounce",
+      "layer": "mechanic",
+      "body": "Jump into any vertical wall without pressing forward; press jump the instant your character touches the wall to launch outward. Fatigue bounce allows wall bounces from a standing start."
+    },
+    {
+      "title": "Armor Swapping Under Fire",
+      "layer": "mechanic",
+      "body": "Death boxes refresh player shields to 100% instantly. Open a death box and click the shield slot within 0.2 seconds to turn a losing 1v2 fight around."
+    },
+    {
+      "title": "Zone vs Edge Strategy",
+      "layer": "tactics",
+      "body": "Zone teams secure position in the final ring early using beacon scans and Wattson/Caustic/Catalyst setups; Edge teams play the perimeter, wiping trailing squads for red armor upgrades."
+    },
+    {
+      "title": "Bubble Fighting (Gibraltar / Bangalore Smoke)",
+      "layer": "tactics",
+      "body": "Dance between the inner and outer edge of protective barriers with Peacekeeper or Mastiff; shoot when passing the threshold and step back to cover during weapon pump."
+    },
+    {
+      "title": "Tap-Strafing and Scroll-Wheel Forward Binding",
+      "layer": "controls",
+      "body": "Bind Move Forward to Scroll Wheel Down. Execute a slide jump, release W, hold A or D, and flick scroll wheel while turning mouse 90-180 degrees to execute sharp aerial redirection."
+    },
+    {
+      "title": "Super-Glide Execution at Obstacle Mantles",
+      "layer": "controls",
+      "body": "When reaching the exact summit of a mantle animation, press Jump and Crouch simultaneously (within 1 frame). This propels your legend forward at 600+ velocity."
+    },
+    {
+      "title": "Wall-Bounce Without Momentum Run-Up",
+      "layer": "glitch",
+      "body": "Slide jump into any vertical surface from 1 meter away, immediately release all directional inputs, and press Jump the instant hands touch the wall to bounce outward."
+    },
+    {
+      "title": "Apex Legends Official Balance Tracker",
+      "layer": "links",
+      "body": "Respawn official weapon balancing notes, ALGS rulebooks, and legend reworks."
+    },
+    {
+      "title": "Third-Party Engagement Windows and Reset Pacing",
+      "layer": "tactics",
+      "body": "Apex gunfights attract third parties within 20 seconds. If a team fight is not concluded within 35 seconds, disengage to high ground, pop Shield Batteries, and ambush the incoming third party."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Apex Legends?",
+      "layer": "controls",
+      "body": "Evo Shield leveling via combat damage, Evo Harvesters, and class perks; Legend Class Passives (Assault weapon bins, Support banner crafting, Skirmisher care package scans, Recon survey beacons, Controller ring consoles); Source-engine momentum movement (slide-jumping, wall-bouncing, zipline jumps); Recoil smoothing during horizontal strafe tracking; Ring rotation timing and third-party engagement discipline"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Apex Legends?",
+      "layer": "controls",
+      "body": "Zone-first macro using a Controller Legend to scan Ring Consoles early and secure endgame god-spot power positions | Edge-fighting composition pairing mobility Skirmishers with Support Legends for safe resets and Evo farming | Armor swapping mid-fight from nearby death boxes instead of popping Shield Batteries during close-quarters pushes | Inventory economy balancing 2–3 stacks of primary ammo, 4–6 Shield Cells, 2–4 Batteries, and 2+ throwables for area denial"
+    },
+    {
+      "title": "Does Apex Legends support cross-progression across PC and consoles?",
+      "layer": "controls",
+      "body": "Yes, cross-progression merges cosmetics, currencies, and unlocks across linked EA accounts on PC, PlayStation, Xbox, and Switch."
+    },
+    {
+      "title": "Can any Legend craft dead teammates' banners?",
+      "layer": "controls",
+      "body": "When a Support Legend is on the squad, any teammate can craft expired banners at a Replicator."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Apex Legends?",
+      "layer": "glitch",
+      "body": "Tap-strafing (binding forward input to scroll wheel on PC to execute sharp 90–180 degree mid-air directional redirects) | Supergliding (frame-perfect jump + crouch input at the apex of a mantle climb for an instant horizontal speed burst) | Mantle jumping (canceling a zipline interact into a brief ledge mantle and super-jump out of vertical shafts)"
+    }
+  ],
+  "maps": [
+    {
+      "title": "World's Edge (Competitive Benchmark)",
+      "layer": "maps",
+      "body": "Monument / Fragment center drop zones offer multi-story zip lines for zip-dancing; Skyhook and Lava Siphon provide defensive anchor positions for zone teams."
+    },
+    {
+      "title": "Storm Point (Vertical Scaling)",
+      "layer": "maps",
+      "body": "Expansive island with gravity cannons and command center high-ground tunnels; demands Valkyrie or evac tower coordination for rotation over mountain spines."
+    },
+    {
+      "title": "Olympus (Open Highway & Phase Driver)",
+      "layer": "maps",
+      "body": "Sleek floating city featuring trident vehicle transit, Bonsai Plaza rooftop battles, and Phase Runner teleportation loops."
+    },
+    {
+      "title": "World's Edge Fragment East vs Skyhook Chokepoints",
+      "layer": "maps",
+      "body": "Control construction building zipline shafts with defensive legends (Wattson, Caustic, Catalyst). Trap doors and hold roof elevation to command Central Fragment rotations."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I improve my close-quarters PK shotgun consistency?",
+      "layer": "qa",
+      "body": "Stop shooting while moving erratically; counter-strafe to zero velocity for half a second right as you pull the trigger to keep the star pellet spread tight on chest/head."
+    },
+    {
+      "title": "What is the fastest way to gain RP in Ranked?",
+      "layer": "qa",
+      "body": "Prioritize placement points over early kills. Take safe drops, craft banners if a teammate dies, and look for third-party fights once the lobby reaches top 8."
+    },
+    {
+      "title": "What legend composition dominates high-tier ALGS meta?",
+      "layer": "qa",
+      "body": "A balanced composition includes a Controller legend (Catalyst/Wattson for ring control), a Recon legend (Bloodhound/Crypto for survey beacons), and a Skirmisher/Support (Bangalore/Conduit for resets)."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Apex Legends?",
+      "layer": "qa",
+      "body": "Kings Canyon, World's Edge, Olympus, Storm Point, Broken Moon, E-District"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Apex Legends?",
+      "layer": "qa",
+      "body": "Holster your weapon while rotating or sliding downhill to maximize sprint velocity and momentum retention | Use horizontal strafing while firing automatic weapons to trigger recoil smoothing and eliminate horizontal kick | Pre-place grenades on downed enemies or doorways to force revivers off cover before pushing | Drop your empty Evo Shield on the ground before using a Replicator or when coordinating quick swaps with teammates"
+    },
+    {
+      "title": "How do Legend Upgrades work in matches?",
+      "layer": "qa",
+      "body": "Dealing damage, opening bins, and scanning beacons earns Evo points that upgrade your armor tier and unlock Level 2 and Level 3 Legend-specific perks."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "game_id": "tekken-8",
+  "game_name": "Tekken 8",
+  "realm": "sports_court",
+  "genre": "fighting",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Right Kick (4)",
+      "normal_action_en": "Heavy homing kick or sweep",
+      "trial_behavior_en": "Trainer evaluates homing properties against opponent sidestepping",
+      "combo_context_en": "Opponent sidesteps -> press 4 to catch",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Left Kick (3)",
+      "normal_action_en": "Mid/low utility kick for space control",
+      "trial_behavior_en": "Trainer checks poke range spacing and counter-hit timing",
+      "combo_context_en": "3 poke at tip range",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Special Style Toggle",
+      "normal_action_en": "Toggles auto-combo accessibility overlay",
+      "trial_behavior_en": "Trainer confirms standard manual execution proficiency",
+      "combo_context_en": "Manual execution mastery check",
+      "timing_ms": 0
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Heat Burst / Heat Engager",
+      "normal_action_en": "Activates Heat mode with armored hit or executes Heat Dash",
+      "trial_behavior_en": "Trainer checks Heat timer preservation and Heat Smash finisher window",
+      "combo_context_en": "Heat Burst -> dash in -> 50/50 mixup",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Rage Art",
+      "normal_action_en": "Cinematic armored comeback super when HP is below 25%",
+      "trial_behavior_en": "Trainer monitors block-punish windows (-15 on block) before raw Rage Art usage",
+      "combo_context_en": "Block enemy unsafe launcher -> instant Rage Art",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Left Punch (1)",
+      "normal_action_en": "Fastest standing jab (i10 frames)",
+      "trial_behavior_en": "Trainer measures frame advantage (+1 on block, +8 on hit) and hit-confirming",
+      "combo_context_en": "1 -> 1 -> 2 basic string",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Right Punch (2)",
+      "normal_action_en": "Heavier right punch for combo starters",
+      "trial_behavior_en": "Trainer evaluates duck-and-launch punishers on opponent highs",
+      "combo_context_en": "Crouch under high jab -> 2 launch",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Left Kick (3)",
+      "normal_action_en": "Mid/low utility kick for space control",
+      "trial_behavior_en": "Trainer checks poke range spacing and counter-hit timing",
+      "combo_context_en": "3 poke at tip range",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Right Kick (4)",
+      "normal_action_en": "Heavy homing kick or sweep",
+      "trial_behavior_en": "Trainer evaluates homing properties against opponent sidestepping",
+      "combo_context_en": "Opponent sidesteps -> press 4 to catch",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Special Style Toggle",
+      "normal_action_en": "Toggles auto-combo accessibility overlay",
+      "trial_behavior_en": "Trainer confirms standard manual execution proficiency",
+      "combo_context_en": "Manual execution mastery check",
+      "timing_ms": 0
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Heat Burst / Heat Engager",
+      "normal_action_en": "Activates Heat mode with armored hit or executes Heat Dash",
+      "trial_behavior_en": "Trainer checks Heat timer preservation and Heat Smash finisher window",
+      "combo_context_en": "Heat Burst -> dash in -> 50/50 mixup",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Rage Art",
+      "normal_action_en": "Cinematic armored comeback super when HP is below 25%",
+      "trial_behavior_en": "Trainer monitors block-punish windows (-15 on block) before raw Rage Art usage",
+      "combo_context_en": "Block enemy unsafe launcher -> instant Rage Art",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Left Punch (1)",
+      "normal_action_en": "Fastest standing jab (i10 frames)",
+      "trial_behavior_en": "Trainer measures frame advantage (+1 on block, +8 on hit) and hit-confirming",
+      "combo_context_en": "1 -> 1 -> 2 basic string",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Right Punch (2)",
+      "normal_action_en": "Heavier right punch for combo starters",
+      "trial_behavior_en": "Trainer evaluates duck-and-launch punishers on opponent highs",
+      "combo_context_en": "Crouch under high jab -> 2 launch",
+      "timing_ms": 120
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Arcade Stick & Hitbox Layout",
+      "layer": "controls",
+      "body": "Standard layout maps LP (Square/1), RP (Triangle/2), LK (Cross/3), RK (Circle/4); bind L1 to 1+2, R1 to Heat, L2 to 3+4, R2 to Rage Art for zero-drop execution."
+    },
+    {
+      "title": "Just-Frame Electric Input",
+      "layer": "controls",
+      "body": "Down-forward must be pressed on the exact same frame as Right Punch (2). Clean input yields blue spark Electric Wind God Fist with +5 on block advantage."
+    },
+    {
+      "title": "Tekken Official Frame Data & Patch Repository",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for TEKKEN-8: Tekken Official Frame Data & Patch Repository"
+    },
+    {
+      "title": "Wavu Wiki Tekken 8 Frame Database",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for TEKKEN-8: Wavu Wiki Tekken 8 Frame Database"
+    },
+    {
+      "title": "Heat System Mechanics & Heat Dash",
+      "layer": "mechanic",
+      "body": "Activating Heat via Heat Burst or Heat Engager grants chip damage on block and unlocks enhanced character moves. Heat Dash extends juggle combos by canceling engagers for huge carry."
+    },
+    {
+      "title": "Frame Advantage & Block Punish Tiers",
+      "layer": "mechanic",
+      "body": "Moves leave players at plus or minus frames on block. -10 is punishable by 1,2 jabs; -12 by twin pistons/kicks; -14/15 by full hopkick launchers into 70+ damage aerial juggles."
+    },
+    {
+      "title": "Sidestep & Sidewalk Geometry",
+      "layer": "mechanic",
+      "body": "3D movement bypasses linear attacks. Sidestep towards your opponent's weak side (e.g., Sidestep Left against Kazuya's Mishima wave dash) to cleanly evade godfists and hellsweeps."
+    },
+    {
+      "title": "Throw Breaks & Tech Windows",
+      "layer": "mechanic",
+      "body": "Break generic throws with 1 or 2; command throws require matching hand inputs (Left hand 1 for Giant Swing, Right hand 2 for Tombstone, Both hands 1+2 for Shining Wizard)."
+    },
+    {
+      "title": "Mishima Wave Dash 50/50 Mindgame",
+      "layer": "tactics",
+      "body": "Execute rapid forward-neutral-down-down/forward crouch dashes. Force opponent to choose between blocking low (punished by Electric Wind God Fist mid) or blocking mid (punished by Hellsweep low)."
+    },
+    {
+      "title": "Heat Gauge Resource Management",
+      "layer": "tactics",
+      "body": "Save Heat activation for combo extensions that confirm wall splat; avoid burning full Heat Smash on blocked opponents unless chip damage can confirm round kill."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Coliseum of Fate (Breakable Walls)",
+      "layer": "maps",
+      "body": "Features multiple destructible stone pillars and wall blasts; wall carry combos break boundaries into secondary arenas for reset juggle scaling."
+    },
+    {
+      "title": "Yakushima (Nature Sanctuary)",
+      "layer": "maps",
+      "body": "Expansive floor space with subtle slope dynamics; rewards space control and neutral whiff punishment over aggressive wall pin pressure."
+    },
+    {
+      "title": "Rebel Hangar (Floor Blast)",
+      "layer": "maps",
+      "body": "Industrial hangar with destructible floor plates; executing high-impact slams triggers Floor Blast launches, adding 30+ bonus damage to combo enders."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I beat opponent continuous aggression and plus frames?",
+      "layer": "qa",
+      "body": "Use Power Crush (armored mid attacks) to absorb incoming hits; execute dickjab (crouch punch 1) to interrupt highs; or sidestep into neutral block."
+    },
+    {
+      "title": "What does 'Tornado' mean in Tekken 8 combos?",
+      "layer": "qa",
+      "body": "Tornado is the combo extender mechanic replacing Screw/Tailspin. Moves with Tornado properties spin opponents airborne, allowing dash-in wall carry follow-ups."
+    }
+  ]
+}

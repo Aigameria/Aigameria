@@ -1,0 +1,163 @@
+{
+  "game_id": "red-dead",
+  "game_name": "Red Dead Redemption 2",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "Dead Eye / Eagle Eye",
+      "normal_action_en": "Clicks right stick while aiming to slow time and tag lethal hitboxes.",
+      "trial_behavior_en": "Dead eye multi-tag speed trial: paint 4 vital head tags within 1.5s.",
+      "combo_context_en": "Draw weapon (L2) -> click R3 (Dead Eye) -> tag (R1) -> fire (R2).",
+      "timing_ms": 200
+    }
+  ],
+  "tricks": [
+    {
+      "title": "First-Person vs Third-Person Controls",
+      "layer": "controls",
+      "body": "Toggle first-person mode for fluid indoors looting and faster walk speeds inside buildings; third-person provides maximum spatial awareness on horseback."
+    },
+    {
+      "title": "Quick Weapon Holster Tap",
+      "layer": "controls",
+      "body": "Double tap L1/LB to execute a stylish handgun spin holster flourish before returning sidearm to holster."
+    },
+    {
+      "title": "Rockstar Games Red Dead Redemption 2 Official",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for RED-DEAD: Rockstar Games Red Dead Redemption 2 Official"
+    },
+    {
+      "title": "Dead Eye Manual Targeting & Lethal Shading",
+      "layer": "mechanic",
+      "body": "Leveling Dead Eye allows manual tagging of targets with R1/RB; higher levels highlight vital organs (brain, heart) in red for guaranteed one-shot kills."
+    },
+    {
+      "title": "Horse Bonding & Drift Physics",
+      "layer": "mechanic",
+      "body": "Reaching Level 4 horse bonding unlocks the horse drift (hold Square/X while moving) and rear-up, maximizing escape agility through thick forests."
+    },
+    {
+      "title": "Core Degradation & Temperature Management",
+      "layer": "mechanic",
+      "body": "Health, Stamina, and Dead Eye cores drain faster in extreme cold or heat; wear climate-appropriate outfits stored on your horse saddle."
+    },
+    {
+      "title": "Bounty Hunter Ambush Defense",
+      "layer": "tactics",
+      "body": "When lawmen or bounty hunters track you, dismount immediately and take high ground behind rocks; use the Rolling Block rifle to eliminate them before they close range."
+    },
+    {
+      "title": "Hunting Perfect Pelts (3-Star Protocol)",
+      "layer": "tactics",
+      "body": "Study animals through binoculars to verify 3-star status; use the Bow with Improved Arrows for big game or Varmint Rifle for small game, aiming strictly for headshots."
+    },
+    {
+      "title": "Dead Eye Manual Tagging and Core Management",
+      "layer": "controls",
+      "body": "Reach Dead Eye Level 4 to manually paint target tags with R1/RB. Always consume Big Game Meat seasoned with Thyme, Mint, or Oregano to fortify Dead Eye, Health, and Stamina cores to gold."
+    },
+    {
+      "title": "Limpany Gold Bar Infinite Respawn Glitch",
+      "layer": "glitch",
+      "body": "Inspect the sheriff office lockbox in burned town Limpany. Grabbing gold bar and saving during pickup animation causes bar to respawn on reload."
+    },
+    {
+      "title": "Red Dead Companion and Interactive Map",
+      "layer": "links",
+      "body": "Official Rockstar companion app data, dinosaur bone coordinates, and rock carving locations."
+    },
+    {
+      "title": "Strange Statues Cave Riddle Solution",
+      "layer": "puzzle",
+      "body": "Inside the cave near Window Rock, count the fingers on each of the 7 statues. Press the buttons on statues with prime-number fingers (2, 3, 5, 7 fingers) to open the center plinth containing 3 gold bars ($1500)."
+    },
+    {
+      "title": "Clean Hunting Pelts and Weapon Requirements",
+      "layer": "tactics",
+      "body": "Use Bow with Small Game Arrows for rodents/snakes; Varmint Rifle for rabbits/beavers; Bolt Action Rifle or Springfield with headshots for deer, wolves, and bears to preserve 3-star perfect pelts."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Red Dead Redemption 2?",
+      "layer": "controls",
+      "body": "Dead Eye targeting system (progressing from auto-tag to manual tagging and vital-organ highlights); Health, Stamina, and Dead Eye Cores vs. Outer Rings management through eating, resting, and tonics; Hunting and Perfect Pelt system (matching animal size to Varmint Rifle, Bow, or Rifle headshots); Horse bonding (Levels 1–4), calming, stamina pulsing, and saddle inventory management; Dynamic Honor system shaping story cutscenes, store discounts, and ending outcomes"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Red Dead Redemption 2?",
+      "layer": "controls",
+      "body": "Craft the Legend of the East Satchel at Pearson's Camp in Chapter 2 to expand almost every inventory slot from 3–5 up to 99 items | Hunt the Legendary Buck immediately and craft the Buck Antler Trinket at a Fence to increase your odds of obtaining 3-star Perfect Pelts | Collect free early-game Gold Bars (Limpany Sheriff's Office, Crashed Train in Cotorra Springs, Strange Statues puzzle) for $3,000+ in Chapter 2 | In Red Dead Online, unlock the Collector and Bounty Hunter roles first for the fastest cash and Gold Bar generation"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Red Dead Redemption 2?",
+      "layer": "controls",
+      "body": "Tap the Calm/Pat button every 10–15 seconds while galloping on a Level 4 bonded horse to restore a chunk of horse stamina indefinitely | Clean your weapons regularly with Gun Oil—dirty guns suffer noticeably lower damage, fire rate, and accuracy | Upgrade Dutch's lodging and then Arthur's lodging at Camp to unlock Fast Travel from your camp map and wilderness campfires | Keep a pair of Horse Revivers in your satchel at all times so an accidental cliff fall doesn't permanently kill a rare horse like the White Arabian"
+    },
+    {
+      "title": "Does Honor affect the ending of Red Dead Redemption 2?",
+      "layer": "controls",
+      "body": "Yes, your Honor level alters key dialogue, side missions, store prices, and determines which variation of the Chapter 6 finale plays out."
+    },
+    {
+      "title": "Do I lose my pelts if I die?",
+      "layer": "controls",
+      "body": "Regular pelts stowed on your horse are lost on death, but Legendary Animal pelts automatically transfer to the Trapper if abandoned or lost."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Red Dead Redemption 2?",
+      "layer": "glitch",
+      "body": "Dead Eye instant reload (activating and immediately canceling Dead Eye instantaneously reloads any empty revolver, repeater, or rifle) | New Austin buggy/wagon method (driving a covered Saint Denis buggy or Appleseed wagon with specific camera angles to shield Arthur from the invisible New Austin sniper and pick herbs early) | Bridge launch glitch (throwing knives at specific planks on the Hennigan's Stead rope bridge to catapult Arthur across the map)"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Saint Denis (Industrial Frontier City)",
+      "layer": "maps",
+      "body": "Bustling cobblestone metropolis with police patrols, trolley cars, theater houses, and underground fencing operations."
+    },
+    {
+      "title": "Valentine & The Heartlands",
+      "layer": "maps",
+      "body": "Classic mud-soaked livestock town featuring the iconic saloon, gunsmith, and expansive open plains."
+    },
+    {
+      "title": "Colter & The Grizzlies",
+      "layer": "maps",
+      "body": "Frozen snow-capped peaks in Ambarino, home to legendary white bison, wolves, and the Flaco Hernandez hideout."
+    },
+    {
+      "title": "Legendary Animal Spawns and Trapper Outposts",
+      "layer": "maps",
+      "body": "Track clues (droppings, fur, blood) using Eagle Eye (L3 + R3) inside Legendary territories. Bring pristine pelts to the Trapper near Saint Denis or West Elizabeth to craft unique gear."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I avoid losing honor during missions?",
+      "layer": "qa",
+      "body": "Greet townspeople regularly; throw caught fish back into rivers; never loot innocent bystander corpses in public areas."
+    },
+    {
+      "title": "Where is the best horse in the game found for free?",
+      "layer": "qa",
+      "body": "The White Arabian horse spawns along the western shore of Lake Isabella in Ambarino; approach slowly while calming it to mount and break it."
+    },
+    {
+      "title": "Where can you find the best free wild Arabian horse?",
+      "layer": "qa",
+      "body": "The White Arabian spawns on the western shore of Lake Isabella in the snowy Ambarino mountains. Approach slowly while calming with Square/X, mount, and break the horse."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Red Dead Redemption 2?",
+      "layer": "qa",
+      "body": "New Hanover, Ambarino, Lemoyne (Saint Denis), West Elizabeth, New Austin, Guarma"
+    },
+    {
+      "title": "Where can I get one of the best horses early in Story Mode?",
+      "layer": "qa",
+      "body": "A wild White Arabian spawns on the western shore of Lake Isabella in Ambarino as early as Chapter 2 after completing the bear-hunting mission with Hosea."
+    }
+  ]
+}

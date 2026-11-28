@@ -1,0 +1,252 @@
+{
+  "game_id": "warzone",
+  "game_name": "Call of Duty: Warzone",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Slide Cancel / Crouch",
+      "normal_action_en": "Initiates slide and cancels momentum for instant sprint recovery",
+      "trial_behavior_en": "Trainer measures slide-cancel button interval (Slide -> Slide -> Jump in 220ms)",
+      "combo_context_en": "Circle -> Circle -> Cross for instant camera reset",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Jump / Parachute",
+      "normal_action_en": "Jumps, climbs obstacles, or opens parachute in mid-air",
+      "trial_behavior_en": "Trainer measures low-altitude parachute cut timing for fast rooftop landings",
+      "combo_context_en": "Cut chute -> drop 10m -> open chute before impact",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Tactical Equipment",
+      "normal_action_en": "Throws flash, stun grenade, or injects stim for sprint reset",
+      "trial_behavior_en": "Trainer evaluates stim boost timing during gas rotations",
+      "combo_context_en": "Inject stim -> tac-sprint through gas zone",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Down Sights (ADS)",
+      "normal_action_en": "Enters weapon optic",
+      "trial_behavior_en": "Trainer verifies center-screen pre-aim before ADS lock",
+      "combo_context_en": "Align center dot -> ADS snap",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Lethal Equipment",
+      "normal_action_en": "Throws thermite, throwing knife, or Semtex",
+      "trial_behavior_en": "Trainer measures throwing knife trajectory for instant downed enemy thirst",
+      "combo_context_en": "Down enemy -> instant knife throw to thirst",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire Weapon",
+      "normal_action_en": "Fires primary gun",
+      "trial_behavior_en": "Trainer measures trigger deadzone and burst pacing for long-range AR beams",
+      "combo_context_en": "Pull trigger smoothly -> track moving target",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "Slide / Crouch / Prone",
+      "normal_action_en": "Tactical layout slide; drops stance behind barricades.",
+      "trial_behavior_en": "Slide-cancel timing: double-tap crouch then jump within 200ms.",
+      "combo_context_en": "Tac-sprint -> Slide (R3) -> Slide (R3) -> Jump (X) to reset sprint.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Reload / Loot / Open Door",
+      "normal_action_en": "Reloads firearm or interacts with loadout drops and buy stations",
+      "trial_behavior_en": "Trainer tests tap-to-interact looting speed on buy station buys",
+      "combo_context_en": "Tap square -> instant buy UAV -> escape",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Armor Plate / Swap Weapon",
+      "normal_action_en": "Hold to insert 3 armor plates; tap to switch weapons",
+      "trial_behavior_en": "Trainer evaluates plating movement speed and tactical positioning",
+      "combo_context_en": "Hold triangle while tactical-sprinting through doorway",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Jump / Parachute",
+      "normal_action_en": "Jumps, climbs obstacles, or opens parachute in mid-air",
+      "trial_behavior_en": "Trainer measures low-altitude parachute cut timing for fast rooftop landings",
+      "combo_context_en": "Cut chute -> drop 10m -> open chute before impact",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Slide Cancel / Crouch",
+      "normal_action_en": "Initiates slide and cancels momentum for instant sprint recovery",
+      "trial_behavior_en": "Trainer measures slide-cancel button interval (Slide -> Slide -> Jump in 220ms)",
+      "combo_context_en": "Circle -> Circle -> Cross for instant camera reset",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Tactical Equipment",
+      "normal_action_en": "Throws flash, stun grenade, or injects stim for sprint reset",
+      "trial_behavior_en": "Trainer evaluates stim boost timing during gas rotations",
+      "combo_context_en": "Inject stim -> tac-sprint through gas zone",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Down Sights (ADS)",
+      "normal_action_en": "Enters weapon optic",
+      "trial_behavior_en": "Trainer verifies center-screen pre-aim before ADS lock",
+      "combo_context_en": "Align center dot -> ADS snap",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Lethal Equipment",
+      "normal_action_en": "Throws thermite, throwing knife, or Semtex",
+      "trial_behavior_en": "Trainer measures throwing knife trajectory for instant downed enemy thirst",
+      "combo_context_en": "Down enemy -> instant knife throw to thirst",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire Weapon",
+      "normal_action_en": "Fires primary gun",
+      "trial_behavior_en": "Trainer measures trigger deadzone and burst pacing for long-range AR beams",
+      "combo_context_en": "Pull trigger smoothly -> track moving target",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Reload / Loot / Open Door",
+      "normal_action_en": "Reloads firearm or interacts with loadout drops and buy stations",
+      "trial_behavior_en": "Trainer tests tap-to-interact looting speed on buy station buys",
+      "combo_context_en": "Tap square -> instant buy UAV -> escape",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Armor Plate / Swap Weapon",
+      "normal_action_en": "Hold to insert 3 armor plates; tap to switch weapons",
+      "trial_behavior_en": "Trainer evaluates plating movement speed and tactical positioning",
+      "combo_context_en": "Hold triangle while tactical-sprinting through doorway",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Slide Cancel and Tac-Sprint Reset Technique",
+      "layer": "controls",
+      "body": "Slide canceling refreshes Tactical Sprint immediately. Input: Slide (C or Circle) -> Slide -> Jump (Space or X). This maintains top movement speed and reduces hitboxes when crossing open sniper lanes."
+    },
+    {
+      "title": "Drop-Shotting and Jump-Peeking Keybinds",
+      "layer": "controls",
+      "body": "Configure controller to Tactical layout (swapping Melee and Crouch/Prone). Press Prone during close-quarters automatic fire to instantly drop below opponent head-level tracking."
+    },
+    {
+      "title": "Parachute Cut Velocity Preservation",
+      "layer": "glitch",
+      "body": "Spam cut parachute (Space/X) at 15-meter intervals while angling forward to travel horizontally 40% faster than standard freefall glide speeds."
+    },
+    {
+      "title": "Warzone Meta and Weapon Tuning Tracker",
+      "layer": "links",
+      "body": "Comprehensive community TTK analysis, recoil graphs, and competitive weapon builds."
+    },
+    {
+      "title": "Early Circle Edge Pinching vs Center Pinning",
+      "layer": "tactics",
+      "body": "In early circles, complete Scavenger or Bounty contracts to purchase primary loadout drop. In Circles 4-6, hold high ground along the short side of the gas rotation to gatekeep teams forced to run through open terrain."
+    },
+    {
+      "title": "Gulag Positioning and Audio Cues",
+      "layer": "tactics",
+      "body": "In the 1v1 Gulag, avoid rushing down center sightlines. Use tactical equipment (stun or flash) off spawn wall bounces. Listen for metal footsteps to pinpoint exact lane commitment before mounting corners."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Call of Duty: Modern Warfare 4 / Warzone (HQ)?",
+      "layer": "controls",
+      "body": "Verdansk, Rebirth Island, Urzikstan, Area 99, Fortune's Keep, Vondel"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Call of Duty: Modern Warfare 4 / Warzone (HQ)?",
+      "layer": "controls",
+      "body": "Pairing a low-recoil long-range Assault Rifle (such as the Cronen Osprey or Han 86) with a high-mobility close-range SMG (such as the ISO Nightshade or WZ.55 Striga) | Chaining Recon contracts early to reveal final circles and lock down elevated power positions before rotations collapse | Stacking UAVs (three simultaneous UAVs trigger an Advanced UAV showing enemy facing directions) before pushing compounds | Holding a Portable Buy Station and Precision Airstrike for late-game circle pulls to force teams off rooftops"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Call of Duty: Modern Warfare 4 / Warzone (HQ)?",
+      "layer": "controls",
+      "body": "Set Armor Plate Behavior to 'Apply All' so one button press continuously plates you while still letting you sprint or cancel by firing | Enable Automatic Tactical Sprint to reduce finger fatigue and speed up slide-cancel chains | Always ping enemies before engaging in squads so teammates can crossfire or trade immediately | Drop your cash to one teammate right before reaching a Buy Station to secure an early Loadout Drop marker"
+    },
+    {
+      "title": "Is Call of Duty: Warzone free to play through Call of Duty HQ?",
+      "layer": "controls",
+      "body": "Yes, Warzone is free-to-play inside the Call of Duty HQ launcher on PC and consoles, with optional paid annual Call of Duty multiplayer and campaign packs."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Call of Duty: Modern Warfare 4 / Warzone (HQ)?",
+      "layer": "glitch",
+      "body": "Slide canceling (initiating a tactical sprint slide and canceling with jump/stance to reset tactical sprint and snap camera angles) | Snaking (rapidly alternating between prone and crouch behind head-glitch cover to gather intel while keeping your hitbox hidden) | Camera breaking (using high-speed corner slides or omni-dives past close enemies to exceed their turn-speed tracking)"
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Call of Duty: Modern Warfare 4 / Warzone (HQ)?",
+      "layer": "tactics",
+      "body": "Custom Loadout Drop economy and Gunsmith 5-to-8 attachment tuning for recoil, bullet velocity, and ADS speed; Omnimovement and sprint-slide-dive chaining for aggressive peeking and breaking aim assist; Contract economy (Bounty, Scavenger, Recon, Most Wanted) to fund Buy Station UAVs, Self-Revives, and Loadouts; Gulag 1v1 respawn duels and Resurgence countdown survival mechanics; Gas mask rotation timing and endgame circle pull prediction"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Urzikstan High-Ground and Power Positions",
+      "layer": "maps",
+      "body": "Secure roofs in Downtown Urzikstan with deployable ziplines and trophy systems. Maintain proximity to redeploy balloons for rapid relocation when storm circles shift away."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What is the recommended weapon balance for Warzone loadouts?",
+      "layer": "qa",
+      "body": "Pair an Assault Rifle or LMG built for maximum bullet velocity and low recoil with a Submachine Gun tuned for high sprint-to-fire speed and hipfire mobility."
+    },
+    {
+      "title": "How do I stay up to date with the best weapon loadouts?",
+      "layer": "qa",
+      "body": "Meta weapons shift with every seasonal balance patch; tracking current S-tier TTK and attachment builds on sites like WZStats keeps your loadouts competitive."
+    },
+    {
+      "title": "What is the difference between Battle Royale and Resurgence?",
+      "layer": "qa",
+      "body": "Battle Royale sends eliminated players to the Gulag or requires a Buy Station buyback, while Resurgence automatically redeploys eliminated squadmates on a timer as long as one teammate survives."
+    },
+    {
+      "title": "What is the latest Call of Duty release in late 2026?",
+      "layer": "qa",
+      "body": "Call of Duty: Modern Warfare 4 (developed by Infinity Ward) launched on October 23, 2026 for PC, PlayStation 5, Xbox Series X/S, and Nintendo Switch 2."
+    }
+  ]
+}

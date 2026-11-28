@@ -1,0 +1,1197 @@
+{
+  "game_id": "elden-ring",
+  "game_name": "Elden Ring",
+  "realm": "story",
+  "genre": "rpg",
+  "buttons": [
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Skill / Ash of War / Parry",
+      "normal_action_en": "Activates equipped weapon Ash of War or shield parry.",
+      "trial_behavior_en": "Parry timing frame window: deflect attack exactly on frames 4-10.",
+      "combo_context_en": "Parry stance break -> step forward -> R1 for critical riposte.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Heavy Attack / Charged Strike",
+      "normal_action_en": "Delivers high-poise damage heavy attack; hold to charge fully.",
+      "trial_behavior_en": "Stance break gauge tester: land 3 consecutive fully-charged R2s.",
+      "combo_context_en": "Jump (Cross) + Heavy Attack (R2) for high poise damage jump attack.",
+      "timing_ms": 240
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Pouch Quick-Item Setup",
+      "layer": "controls",
+      "body": "Assign healing Flask of Crimson Tears to Up-Pouch and Cerulean Flask to Down-Pouch; assign Torrent whistle to Left-Pouch. This frees your main item bar for consumables."
+    },
+    {
+      "title": "Target Lock Switching",
+      "layer": "controls",
+      "body": "Flick right stick left or right to switch lock-on between boss head and limbs; lock off temporarily when fighting giant dragons to free camera movement around feet."
+    },
+    {
+      "title": "Bandai Namco Elden Ring Patch Notes",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for ELDEN-RING: Bandai Namco Elden Ring Patch Notes"
+    },
+    {
+      "title": "Fextralife Elden Ring Complete Interactive Wiki",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for ELDEN-RING: Fextralife Elden Ring Complete Interactive Wiki"
+    },
+    {
+      "title": "Poise & Stance Breaking Systems",
+      "layer": "mechanic",
+      "body": "Every enemy and boss has an invisible Stance meter. Heavy attacks, jumping heavy attacks, and heavy Ashes of War deal heavy poise damage; breaking poise opens bosses to critical ripostes."
+    },
+    {
+      "title": "Invulnerability Frames (I-Frames) & Light Load",
+      "layer": "mechanic",
+      "body": "Rolling grants 26 i-frames on medium load (under 70% weight) and 30 i-frames with extended distance on light load (under 30%). Over 70% induces heavy fat-rolling."
+    },
+    {
+      "title": "Buff Stacking Hierarchy",
+      "layer": "mechanic",
+      "body": "You can stack 1 Body Buff (e.g. Flame Grant Me Strength, Black Flame Protection), 1 Aura Buff (Golden Vow), 1 Weapon Buff (Grease / Scholar's Armament), and multiple Unique Talisman Buffs simultaneously."
+    },
+    {
+      "title": "Jump Attack Dodging & Hitbox Evasion",
+      "layer": "mechanic",
+      "body": "Jumping retracts the lower half of player hitboxes; low boss ground shockwaves (e.g. Godfrey stomp, Radagon hammer wave) can be jumped over while executing a free aerial heavy attack."
+    },
+    {
+      "title": "Boss Stagger Looping Strategy",
+      "layer": "tactics",
+      "body": "Pair colossal weapons or dual greatswords with the Claw Talisman and Raptor's Black Feathers armor. Alternate jumping heavy attacks to stagger bosses every 3-4 hits."
+    },
+    {
+      "title": "Status Effect Exploitation (Bleed / Frostbite)",
+      "layer": "tactics",
+      "body": "Hemorrhage (Bleed) deals 15% max HP percentage damage on proc; Frostbite deals 10% max HP damage and debuffs enemy defense by 20% for 30 seconds."
+    },
+    {
+      "title": "Parry Timing Windows and Guard Counters",
+      "layer": "controls",
+      "body": "Parry small shields (Buckler) have the earliest active frames (frames 4-10). Press L2 as the enemy hand begins forward swinging. Guard Counters: Press R2 immediately after blocking an attack with a 100% physical shield."
+    },
+    {
+      "title": "Zip Glitch and Physics Collision Clip",
+      "layer": "glitch",
+      "body": "Guarding while micro-tapping forward on specific framerates creates an accumulator overflow, teleporting player character miles forward across map gaps."
+    },
+    {
+      "title": "Elden Ring Fextralife Wiki and Map",
+      "layer": "links",
+      "body": "Comprehensive item locations, NPC questlines, and interactive game maps."
+    },
+    {
+      "title": "Grand Lift of Dectus Medallion Halves",
+      "layer": "puzzle",
+      "body": "Reconstruct the Dectus Medallion by retrieving the Left half from the chest at Fort Haight (East Limgrave) and the Right half from Fort Faroth (Dragonbarrow, Caelid). Raise medallion at lift base to access Altus Plateau."
+    },
+    {
+      "title": "Grand Lift of Dectus — Two Medallion Halves",
+      "layer": "puzzle",
+      "body": ""
+    },
+    {
+      "title": "Stance Break Poise Damage Multipliers",
+      "layer": "tactics",
+      "body": "Heavy jump attacks, charged R2s, and specific Ashes of War (Lion's Claw, Cragblade) deal massive stance poise damage (30-40 poise). Triggering a stance break allows a critical riposte."
+    },
+    {
+      "title": "Malenia Waterfowl Dance Dodge Spacing",
+      "layer": "tactics",
+      "body": "When Malenia hovers for Waterfowl Dance: sprint away for the first flurry, roll forward into the second flurry at 0.5s, then walk forward and roll backward for the third flurry."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in ELDEN RING?",
+      "layer": "controls",
+      "body": "Stamina-based melee combat with stance-breaking charged heavies, guard counters, and jump attacks; Ashes of War weapon skills and Affinity scaling (Heavy, Keen, Quality, Bleed, Frost, Occult); Spirit Ash summons, Flask of Wondrous Physick tears, and Great Rune activations; Shadow of the Erdtree Scadutree Blessing scaling system for DLC progression"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in ELDEN RING?",
+      "layer": "controls",
+      "body": "Limgrave, Liurnia of the Lakes, Caelid, Altus Plateau & Leyndell, Mountaintops of the Giants, Realm of Shadow (Shadow of the Erdtree)"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in ELDEN RING?",
+      "layer": "controls",
+      "body": "Arcane Bleed meta (Rivers of Blood, Bloodfiend's Arm, or dual Bandit's Curved Swords with Seppuku and Lord of Blood's Exultation) for percentage-based boss shredding | Strength Stance-Break meta (Star Fist, Giant-Crusher, or Greatsword with Lion's Claw/Cragblade) to chain critical ripostes | Blasphemous Blade Faith build combining Taker's Flames ranged knockdown, fire buff stacking, and passive HP sustain | Buff-stacking sequence: Golden Vow (aura) + Flame, Grant Me Strength (body) + Wondrous Physick + weapon buff without overwriting buff slots"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in ELDEN RING?",
+      "layer": "controls",
+      "body": "Prioritize leveling Vigor to 40 early and 60 by endgame—weapon upgrades provide far more damage than offensive stats until mid-to-late game | Keep your Equip Load at or below 69.9% for Medium Roll invincibility frames; heavy fat-rolling makes late-game boss combos drastically harder | In Shadow of the Erdtree, prioritize collecting Scadutree Fragments over Rune levels—Blessing levels provide huge multiplicative attack and defense boosts | Roll into most large bosses' sweeping attacks rather than away to stay inside punishable recovery windows"
+    },
+    {
+      "title": "ColoradoClimbr/gideons-ledger",
+      "layer": "controls",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Tiny offline Elden Ring trainer: runes, add any item, max HP/FP, no equip weight, smart drops, duplicate cleanup, progress reader (Python + tkinter)"
+    },
+    {
+      "title": "What are the core skills and mechanics to master in ELDEN RING NIGHTREIGN?",
+      "layer": "controls",
+      "body": "3-Day Expedition survival loop in shifting Limveld maps as the closing Night's Tide forces boss encounters each night; 8 unique playable Nightfarers (Wylder, Guardian, Ironeye, Duchess, Recluse, Raider, Revenant, Executor) with Passive, Character Skill, and Ultimate Art kits; Relic Rite meta-progression equipping permanent Relics at the Roundtable Hold to customize starting affinities and passives; High-speed traversal (wall-jumping, zero fall damage, Spirit Streams) and attack-to-revive downed teammate gauges"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in ELDEN RING NIGHTREIGN?",
+      "layer": "controls",
+      "body": "Limveld, Roundtable Hold, Spirit Shelter, Shifting Earth: The Crater, Shifting Earth: Mountaintop, Shifting Earth: Noklateo, the Shrouded City"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in ELDEN RING NIGHTREIGN?",
+      "layer": "controls",
+      "body": "Nightlord Elemental Weakness Targeting: checking the target Nightlord's scripted elemental weakness before drop-in and prioritizing Ruins/Camps that drop matching affinity weapons (e.g., Lightning to interrupt Maris) | Day 1 Church & Camp Tempo: hitting nearby Churches for extra Flask charges and clearing fast Camps to reach Level 5–7 before Day 1 Night Boss instead of wasting time on red-eyed Field Bosses at Level 1 | Day 2 Castle & Shifting Earth Full Clear: tackling the central Castle basement/rooftop and active Shifting Earth zone on Day 2 to hit Level 12–15 with Legendary armaments before the Day 3 Nightlord | Deep of Night Rating Climb: stacking defensive damage-negation passives and Wending Graces to survive hidden Nightlords and Everdark Sovereigns at high Depths"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in ELDEN RING NIGHTREIGN?",
+      "layer": "controls",
+      "body": "When playing Solo Expeditions, always buy the Wending Grace from both the Limveld Merchant and the Spirit Shelter Merchant to gain extra self-revives against the Day 3 Nightlord | Do not blindly follow a teammate's map pin if it is across the map or targets an overleveled Field Boss on Day 1—counter-ping the nearest elemental Ruin or Church | Revive downed teammates with rapid multi-hit attacks, bows (Ironeye), or Ultimate Arts rather than slow heavy swings to empty their 1-to-3-bar revival ring faster | Drop weapons with useful passives for your teammates and ping them directly (Left Stick + Y / equivalent) to scale the whole squad's power"
+    },
+    {
+      "title": "Can you play Elden Ring Nightreign solo?",
+      "layer": "controls",
+      "body": "Yes, you can select Single Player under Expedition Type in the Roundtable Hold matchmaking settings; enemy HP scales down and merchants sell Wending Graces for solo revives."
+    },
+    {
+      "title": "What is Deep of Night mode in Nightreign?",
+      "layer": "controls",
+      "body": "Deep of Night is an endgame high-difficulty ranked mode unlocked after defeating the Night Aspect Nightlord, featuring escalating Depths, hidden map markers, and Everdark Sovereign bosses."
+    },
+    {
+      "title": "Elden-Ring-Nightreign-CheatPanel/.github",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Elden Ring Nightreign Cheat Panel is a Windows trainer for the co-op roguelike Elden Ring Nightreign. It bundles god mode, infinite runes and murk, instant skill cooldown, damage m"
+    },
+    {
+      "title": "hajahajora1999/Lands-Between-Overlord",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Elden Ring Nightreign Trainer 2026: All DLC & Shadow of the Erdtree Cheats"
+    },
+    {
+      "title": "BowSinceEnt/resocket-elden-ring-cheat-2026-trainer-mod-menu-tools",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Elden Ring Cheat 2026 — Single-player modding and gameplay toolkit concept featuring character build optimization, rune planning, weapon upgrades, boss strategies, save management"
+    },
+    {
+      "title": "digital-dev/Apprentice",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Free, open-source Windows game trainer & memory editor — Cheat Engine alternative with code-patch injection, Mono/IL2CPP support, and .CT import/export. Includes Valheim   and Elde"
+    },
+    {
+      "title": "CycleController/Elden-Ring-Max-Cheats-Hacks-Trainers",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): 💀💎 Elden Ring Trainer 2026 - Complete hack suite for Windows."
+    },
+    {
+      "title": "BoulevardMinister/Elden-Ring-Shadow-Of-The-Erdtree-Edition-Cheats-Hacks-Trainers",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): 🤖🧙 explore Elden Ring Shadow Of The Erdtree with no limits — fly, teleport, and unlock everything with our powerful toolset."
+    },
+    {
+      "title": "CEOHarvey242/cheat-engine-7.5",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): cheat engine 7.5  github  tables download pc windows 11 cheat tables forza horizon 6  elden ring  ct file memory scanner speedhack trainer maker"
+    },
+    {
+      "title": "anyxei23/Elden-Ring-Best-Trainer-2025",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Elden Ring Trainer 2025 v12.10 | Rune Farm x999999 One Hit Kill God Mode Infinite Stamina Item Spawner Fly Teleport Unlock All | Elden Ring Cheat PC Undetected EAC Bypass December"
+    },
+    {
+      "title": "berucat/nightreign-eldenring-enhanced-menu",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Elden Ring Nightreign Cheat Menu Unlocker 🗡️ Powerful Trainer Mod for Enhanced Gameplay"
+    },
+    {
+      "title": "SACSZA97/elden-ring-nightreign-tactical-toolkit",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): ELDEN RING NIGHTREIGN Cheats and Hacks Guide 🌙 Ultimate Trainer Tips 🗡️"
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in ELDEN RING?",
+      "layer": "glitch",
+      "body": "Zip Glitch / Megazip: performing a frame-precise guard + forward input sequence on 60 FPS to teleport long distances across the map and skip legacy dungeons in Any% Unrestricted speedruns | Wrong Warp: quitting out during a teleport loading screen (such as from the Four Belfries to Crumbling Farum Azula) to spawn at a region's default entrance early | Crouch-Poke & Reverse Backstep: crouching briefly to trigger ultra-fast poking attacks on colossal weapons, or turning backward mid-input to backstep through attacks"
+    },
+    {
+      "title": "ericpetrovengx8/elden-ring-cheat-trainer",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): ELDEN RING external-overlay, Trainer & External ESP Overlay (Windows 10/11 x64): native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead"
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in ELDEN RING NIGHTREIGN?",
+      "layer": "glitch",
+      "body": "Passive Weapon Stacking: keeping unequipped weapons in all 6 inventory slots purely for their passive effects (damage negation, crit boost, stamina recovery), which remain active even when holstered | Spirit Stream Night's Tide Escape: chaining Spirit Streams perpendicular to the shrinking Night's Tide ring to outrun the storm and save lost Rune levels | Duchess Restage Burst Stacking: triggering Duchess's Restage immediately after an ally's Ultimate Art or Bleed/Frostbite proc to replay the massive burst damage a second time"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Leyndell, Royal Capital",
+      "layer": "maps",
+      "body": "Sprawling golden metropolis with multi-tiered rooftops, underground sewers, and grand avenues leading to the Erdtree sanctuary."
+    },
+    {
+      "title": "Caelid & Radahn's Festival",
+      "layer": "maps",
+      "body": "Scarlet Rot wasteland housing sellia sorcery town, dragonbarrow high-damage region, and the Redmane Castle festival arena."
+    },
+    {
+      "title": "Stormveil Castle & Limgrave",
+      "layer": "maps",
+      "body": "Intricate legacy dungeon with cliffside secret routes, ballista choke points, and rooftop nesting grounds for warhawks."
+    },
+    {
+      "title": "Sacred Tear and Golden Seed Early Route",
+      "layer": "maps",
+      "body": "Sprint through Weeping Peninsula churches (Fourth Church, Church of Pilgrimage, Callu Baptismal Church) without fighting bosses to upgrade Flask healing potency to +4 within 20 minutes."
+    },
+    {
+      "title": "Leyndell Royal Capital Subterranean Shunning Grounds",
+      "layer": "maps",
+      "body": "Descend the deep well near Avenue Balcony to access the subterranean sewer maze leading to Mohg the Omen and the Frenzied Flame proscription."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I avoid Malenia's Waterfowl Dance attack?",
+      "layer": "qa",
+      "body": "When she hovers in the air: sprint backward immediately to out-range wave 1; roll forward through wave 2; unlock camera and walk forward-right under wave 3."
+    },
+    {
+      "title": "What is the best way to level up attributes efficiently?",
+      "layer": "qa",
+      "body": "Prioritize Vigor first (aim for 40 Vigor by mid-game, 60 Vigor by endgame). Weapon damage scaling primarily comes from weapon upgrade smithing stones early on, not raw stat points."
+    },
+    {
+      "title": "What Vigor threshold is mandatory for late-game DLC zones?",
+      "layer": "qa",
+      "body": "Soft caps for Vigor occur at 40 and 60. Leveling Vigor to 60 gives 1900 HP, which is necessary to survive combo hits from endgame and Shadow of the Erdtree bosses."
+    },
+    {
+      "title": "چطوری بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات بیلد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات بیلد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بیلد برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — برای مبتدی"
+    },
+    {
+      "title": "بیلد حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — حرفه‌ای"
+    },
+    {
+      "title": "بیلد سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — سریع"
+    },
+    {
+      "title": "بیلد تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — تو رند آخر"
+    },
+    {
+      "title": "بیلد بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — بعد از پچ"
+    },
+    {
+      "title": "بیلد با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — با تیم"
+    },
+    {
+      "title": "بیلد تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — تو کول‌داون"
+    },
+    {
+      "title": "بیلد بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیلد — بدون کمریسک"
+    },
+    {
+      "title": "چطوری باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "باکس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — برای مبتدی"
+    },
+    {
+      "title": "باکس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — حرفه‌ای"
+    },
+    {
+      "title": "باکس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — سریع"
+    },
+    {
+      "title": "باکس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — تو رند آخر"
+    },
+    {
+      "title": "باکس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — بعد از پچ"
+    },
+    {
+      "title": "باکس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — با تیم"
+    },
+    {
+      "title": "باکس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — تو کول‌داون"
+    },
+    {
+      "title": "باکس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باکس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات استمینا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات استمینا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "استمینا برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — برای مبتدی"
+    },
+    {
+      "title": "استمینا حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — حرفه‌ای"
+    },
+    {
+      "title": "استمینا سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — سریع"
+    },
+    {
+      "title": "استمینا تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — تو رند آخر"
+    },
+    {
+      "title": "استمینا بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — بعد از پچ"
+    },
+    {
+      "title": "استمینا با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — با تیم"
+    },
+    {
+      "title": "استمینا تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — تو کول‌داون"
+    },
+    {
+      "title": "استمینا بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استمینا — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پری؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پری — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پری برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — برای مبتدی"
+    },
+    {
+      "title": "پری حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — حرفه‌ای"
+    },
+    {
+      "title": "پری سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — سریع"
+    },
+    {
+      "title": "پری تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — تو رند آخر"
+    },
+    {
+      "title": "پری بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — بعد از پچ"
+    },
+    {
+      "title": "پری با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — با تیم"
+    },
+    {
+      "title": "پری تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — تو کول‌داون"
+    },
+    {
+      "title": "پری بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پری — بدون کمریسک"
+    },
+    {
+      "title": "چطوری رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات رول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات رول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "رول برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — برای مبتدی"
+    },
+    {
+      "title": "رول حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — حرفه‌ای"
+    },
+    {
+      "title": "رول سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — سریع"
+    },
+    {
+      "title": "رول تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — تو رند آخر"
+    },
+    {
+      "title": "رول بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — بعد از پچ"
+    },
+    {
+      "title": "رول با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — با تیم"
+    },
+    {
+      "title": "رول تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — تو کول‌داون"
+    },
+    {
+      "title": "رول بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رول — بدون کمریسک"
+    },
+    {
+      "title": "چطوری باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات باک‌لول؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات باک‌لول — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "باک‌لول برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — برای مبتدی"
+    },
+    {
+      "title": "باک‌لول حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — حرفه‌ای"
+    },
+    {
+      "title": "باک‌لول سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — سریع"
+    },
+    {
+      "title": "باک‌لول تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — تو رند آخر"
+    },
+    {
+      "title": "باک‌لول بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — بعد از پچ"
+    },
+    {
+      "title": "باک‌لول با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — با تیم"
+    },
+    {
+      "title": "باک‌لول تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — تو کول‌داون"
+    },
+    {
+      "title": "باک‌لول بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: باک‌لول — بدون کمریسک"
+    },
+    {
+      "title": "چطوری استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات استور؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات استور — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "استور برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — برای مبتدی"
+    },
+    {
+      "title": "استور حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — حرفه‌ای"
+    },
+    {
+      "title": "استور سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — سریع"
+    },
+    {
+      "title": "استور تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — تو رند آخر"
+    },
+    {
+      "title": "استور بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — بعد از پچ"
+    },
+    {
+      "title": "استور با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — با تیم"
+    },
+    {
+      "title": "استور تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — تو کول‌داون"
+    },
+    {
+      "title": "استور بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: استور — بدون کمریسک"
+    },
+    {
+      "title": "چطوری سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات سامون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات سامون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "سامون برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — برای مبتدی"
+    },
+    {
+      "title": "سامون حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — حرفه‌ای"
+    },
+    {
+      "title": "سامون سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — سریع"
+    },
+    {
+      "title": "سامون تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — تو رند آخر"
+    },
+    {
+      "title": "سامون بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — بعد از پچ"
+    },
+    {
+      "title": "سامون با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — با تیم"
+    },
+    {
+      "title": "سامون تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — تو کول‌داون"
+    },
+    {
+      "title": "سامون بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سامون — بدون کمریسک"
+    },
+    {
+      "title": "چطوری سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات سب‌باکس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات سب‌باکس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "سب‌باکس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — برای مبتدی"
+    },
+    {
+      "title": "سب‌باکس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — حرفه‌ای"
+    },
+    {
+      "title": "سب‌باکس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — سریع"
+    },
+    {
+      "title": "سب‌باکس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — تو رند آخر"
+    },
+    {
+      "title": "سب‌باکس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — بعد از پچ"
+    },
+    {
+      "title": "سب‌باکس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — با تیم"
+    },
+    {
+      "title": "سب‌باکس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — تو کول‌داون"
+    },
+    {
+      "title": "سب‌باکس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: سب‌باکس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات رایند؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات رایند — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "رایند برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — برای مبتدی"
+    },
+    {
+      "title": "رایند حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — حرفه‌ای"
+    },
+    {
+      "title": "رایند سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — سریع"
+    },
+    {
+      "title": "رایند تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — تو رند آخر"
+    },
+    {
+      "title": "رایند بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — بعد از پچ"
+    },
+    {
+      "title": "رایند با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — با تیم"
+    },
+    {
+      "title": "رایند تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — تو کول‌داون"
+    },
+    {
+      "title": "رایند بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رایند — بدون کمریسک"
+    },
+    {
+      "title": "How do I access the Shadow of the Erdtree DLC?",
+      "layer": "qa",
+      "body": "Defeat both Starscourge Radahn in Caelid and Mohg, Lord of Blood in Mohgwyn Palace, then interact with Miquella's withered arm in Mohg's arena."
+    },
+    {
+      "title": "What are the main stat soft caps in Elden Ring?",
+      "layer": "qa",
+      "body": "Vigor soft caps at 40 and 60; Endurance stamina at 50; Strength/Dexterity/Intelligence/Faith/Arcane weapon scaling generally soft cap at 55 and 80."
+    },
+    {
+      "title": "Can I respec my character stats?",
+      "layer": "qa",
+      "body": "Yes, after defeating Rennala, Queen of the Full Moon in Raya Lucaria Academy, you can exchange Larval Tears with her to reallocate stats."
+    },
+    {
+      "title": "Do you need to own the original Elden Ring to play Nightreign?",
+      "layer": "qa",
+      "body": "No, Elden Ring Nightreign is a standalone co-op roguelike spin-off set in a parallel world and does not require owning Elden Ring."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "game_id": "starcraft",
+  "game_name": "StarCraft II",
+  "realm": "strategy",
+  "genre": "strategy",
+  "buttons": [
+    {
+      "button_id": "1",
+      "platform": "pc",
+      "label_en": "Control Group 1 (Main Army)",
+      "normal_action_en": "Selects bound primary army units",
+      "trial_behavior_en": "Trainer measures hotkey switching APM (actions per minute)",
+      "combo_context_en": "Select group 1 -> reposition front line",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "2",
+      "platform": "pc",
+      "label_en": "Control Group 2 (Spellcasters)",
+      "normal_action_en": "Selects high-value casters (High Templar, Infestor, Ghost)",
+      "trial_behavior_en": "Trainer tests EMP, Storm, and Fungal Growth micro execution",
+      "combo_context_en": "Select group 2 -> Storm enemy clump -> group 1 pull back",
+      "timing_ms": 65
+    },
+    {
+      "button_id": "4",
+      "platform": "pc",
+      "label_en": "Control Group 4 (Production)",
+      "normal_action_en": "Selects all Town Halls / Barracks / Gateways / Hatcheries",
+      "trial_behavior_en": "Trainer measures macro production cycle cadence without looking away from combat",
+      "combo_context_en": "Tap 4 -> queue workers/army -> back to fight",
+      "timing_ms": 55
+    },
+    {
+      "button_id": "a",
+      "platform": "pc",
+      "label_en": "Attack Move",
+      "normal_action_en": "Orders selected army units to attack all hostile targets along path",
+      "trial_behavior_en": "Trainer monitors concaves and stutter-step kiting frequency",
+      "combo_context_en": "Move backwards -> A-click ground -> move backwards",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "h",
+      "platform": "pc",
+      "label_en": "Hold Position",
+      "normal_action_en": "Prevents units from pursuing retreating enemies out of formation",
+      "trial_behavior_en": "Trainer evaluates choke-point wall hold discipline",
+      "combo_context_en": "Zealot hold position in wall gap",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "s",
+      "platform": "pc",
+      "label_en": "Stop Command",
+      "normal_action_en": "Halts unit movement and locks firing on nearest target",
+      "trial_behavior_en": "Trainer checks siege tank and lurker positioning holds",
+      "combo_context_en": "Hold position against incoming banelings",
+      "timing_ms": 60
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Camera Location Hotkeys Setup",
+      "layer": "controls",
+      "body": "Bind Camera Hotkeys (F1-F5) to Base 1, Base 2, Base 3, Base 4, and Rally point; this allows instantaneous base management without touching the minimap."
+    },
+    {
+      "title": "Rapid Fire Keybind Configuration",
+      "layer": "controls",
+      "body": "Configure hotkeys in SC2 settings to enable Rapid Fire on abilities like Ravager Corrosive Bile or High Templar Storm for instant multi-cast."
+    },
+    {
+      "title": "StarCraft II Official Balance Updates",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for STARCRAFT: StarCraft II Official Balance Updates"
+    },
+    {
+      "title": "Macro Production Cycle & Worker Saturation",
+      "layer": "mechanic",
+      "body": "Keep Town Halls producing workers continuously until reaching 66-70 workers (3 fully saturated bases: 16 on minerals, 6 on gas per base); avoid supply blocks by building pylons/depots/overlords ahead of cap."
+    },
+    {
+      "title": "Stutter-Step Kiting (Bio & Stalkers)",
+      "layer": "mechanic",
+      "body": "Issue an attack-move command, wait for unit attack animation to fire, then immediately right-click backward, repeating the cycle to kite slower melee units indefinitely."
+    },
+    {
+      "title": "Creep Spread & Chronoboost Timings",
+      "layer": "mechanic",
+      "body": "Zerg queens must connect tumor lines to provide 30% bonus movement speed across the map; Protoss chronoboosts must cycle between research upgrades and worker production."
+    },
+    {
+      "title": "Terran Bio-Mine vs Zerg Ling-Bane",
+      "layer": "tactics",
+      "body": "Pre-split marine squads into concave semicircles before engaging; burrow widow mines along retreat paths to detonate chasing baneling packs."
+    },
+    {
+      "title": "Protoss Warp Prism Harassment",
+      "layer": "tactics",
+      "body": "Fly a Warp Prism into the rear of enemy main base; warp in 4 zealots or high templar to storm worker lines while attacking the natural expansion simultaneously."
+    },
+    {
+      "title": "Camera Hotkeys and Control Group Setup",
+      "layer": "controls",
+      "body": "Assign base camera hotkeys (F1-F4) to mineral lines for instant worker injections and defense. Group main production facilities on Hotkey 4/5 and primary army on 1-3."
+    },
+    {
+      "title": "Rapid Fire Keybinding Configuration",
+      "layer": "controls",
+      "body": "Configure secondary keybinding for Target Choose in hotkeys file to duplicate skill hotkey (e.g. Creep Tumor C, Ravager Bile C, Snipe R). Hold key down to fire abilities instantly."
+    },
+    {
+      "title": "Worker Mineral Walk Pathing Clipper",
+      "layer": "glitch",
+      "body": "Issuing a harvest command on a visible mineral patch causes workers to ignore unit collision entirely, allowing them to phase through enemy army blockades."
+    },
+    {
+      "title": "TeamLiquid SC2 Strategy and Match Hub",
+      "layer": "links",
+      "body": "Comprehensive build orders, Liquipedia tournament archives, and pro replay databases."
+    },
+    {
+      "title": "Supply Deposition Pacing and Macro Mechanics",
+      "layer": "tactics",
+      "body": "Never get supply blocked. Terran builds Supply Depot at 14 and continuous depoting; Protoss keeps Pylon chronoboost active; Zerg times Overlords per Queen injection cycle."
+    },
+    {
+      "title": "Timing Attacks and Expansion Defenses",
+      "layer": "tactics",
+      "body": "Hit opponent base precisely when key combat upgrade finishes (+1 Attack, Stimpack, Warp Gate). Expanding behind a timing attack guarantees economic advantage."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Alcyone & Post-Youth (Standard Ladder)",
+      "layer": "maps",
+      "body": "Symmetrical competitive 2-player ladder maps featuring standard ramp naturals, destructible rock chokes, and clear third base expansion angles."
+    },
+    {
+      "title": "Equilibrium & Oceanborn",
+      "layer": "maps",
+      "body": "Expansive macro maps with wide open center corridors, favoring high-mobility ling-bane or blink stalker harass before committing to base sieges."
+    },
+    {
+      "title": "Ramp Choke Points and High-Ground Vision",
+      "layer": "maps",
+      "body": "Wall off natural ramps with Supply Depots and Barracks or Pylon and Gateways to block early Zergling or Reaper rushes. High ground gives 100% fog-of-war vision advantage."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I defend early Zergling or Zealot rushes?",
+      "layer": "qa",
+      "body": "Wall off your natural choke with Supply Depots / Gateways; keep a repair SCV ready or hold the wall gap with a Zealot on Hold Position."
+    },
+    {
+      "title": "What does 'APM' mean and how much do I need?",
+      "layer": "qa",
+      "body": "Actions Per Minute (APM) measures input speed. Competitive Grandmasters average 250-350 APM, but clean decision-making and macro cycles matter far more than spam clicks."
+    },
+    {
+      "title": "What is the optimal worker count per base?",
+      "layer": "qa",
+      "body": "Ideal saturation is 16 workers on minerals (2 per patch across 8 patches) plus 6 workers on geysers (3 per gas refinery), totaling 22 workers per base."
+    }
+  ]
+}

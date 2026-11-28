@@ -1,0 +1,84 @@
+{
+  "game_id": "wz-mobile",
+  "game_name": "Warzone Mobile",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "ads_button",
+      "platform": "mobile",
+      "label_en": "ADS Optic",
+      "normal_action_en": "Engages weapon optic",
+      "trial_behavior_en": "Trainer verifies center-point alignment before touch",
+      "combo_context_en": "Pre-aim target -> press ADS",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "crouch_button",
+      "platform": "mobile",
+      "label_en": "Slide Cancel Touch",
+      "normal_action_en": "Initiates slide and cancels for speed boost",
+      "trial_behavior_en": "Trainer tracks touch screen slide cancel cadence",
+      "combo_context_en": "Slide icon -> jump icon in 200ms",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "plate_button",
+      "platform": "mobile",
+      "label_en": "Armor Plate Touch",
+      "normal_action_en": "Inserts body armor plates",
+      "trial_behavior_en": "Trainer checks tactical plate replenishment timing",
+      "combo_context_en": "Hold armor icon while navigating cover",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "tap_fire",
+      "platform": "mobile",
+      "label_en": "Manual Fire",
+      "normal_action_en": "Triggers firearm burst",
+      "trial_behavior_en": "Trainer measures touch screen firing stability",
+      "combo_context_en": "Tap fire burst on mid-range targets",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "virtual_joystick",
+      "platform": "mobile",
+      "label_en": "Tactical Sprint Stick",
+      "normal_action_en": "360-degree tactical sprint movement",
+      "trial_behavior_en": "Trainer evaluates tac-sprint double push cadence",
+      "combo_context_en": "Double push forward for tactical sprint",
+      "timing_ms": 50
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Touchscreen Gyroscope Aiming Calibration",
+      "layer": "controls",
+      "body": "Enable Gyroscope ADS-only mode at 80-100% sensitivity for vertical recoil micro-adjustments while using thumbs for macro target tracking."
+    },
+    {
+      "title": "Warzone Mobile Official Portal",
+      "layer": "links",
+      "body": "Official cross-progression details, graphical settings optimizations, and patch logs."
+    },
+    {
+      "title": "Verdansk Mobile Drop Timing and Economy Pacing",
+      "layer": "tactics",
+      "body": "Drop at Superstore or TV Station for high cash concentration. Purchase UAV and primary loadout within first 90 seconds to wipe adjacent squads before circle collapse."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Verdansk Dam and Quarry Sniper Perimeters",
+      "layer": "maps",
+      "body": "Secure the top edge of Dam or Quarry ledges to hold incoming squads rotating from Military Base. Guard zipline exits with claymores."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Can Warzone Mobile share cross-progression with PC and console?",
+      "layer": "qa",
+      "body": "Yes, weapon levels, battle pass progression, and unlocked operators sync seamlessly via your Activision account."
+    }
+  ]
+}

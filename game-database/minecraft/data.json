@@ -1,0 +1,192 @@
+{
+  "game_id": "minecraft",
+  "game_name": "Minecraft",
+  "realm": "story",
+  "genre": "sandbox",
+  "buttons": [
+    {
+      "button_id": "ctrl",
+      "platform": "pc",
+      "label_en": "Sprint",
+      "normal_action_en": "Initiates sprint with increased hunger drain",
+      "trial_behavior_en": "Trainer measures sprint-jump momentum pacing for 3-block and 4-block parkour",
+      "combo_context_en": "Sprint -> jump at block edge",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "e",
+      "platform": "pc",
+      "label_en": "Inventory",
+      "normal_action_en": "Opens 36-slot player inventory and crafting grid",
+      "trial_behavior_en": "Trainer measures hotbar organization and quick-crafting speed",
+      "combo_context_en": "Shift-click to quick-transfer stacks",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "f",
+      "platform": "pc",
+      "label_en": "Swap Off-Hand",
+      "normal_action_en": "Swaps item between main hand and off-hand slot (e.g. Shield, Totem, Torches)",
+      "trial_behavior_en": "Trainer monitors Totem of Undying off-hand readiness in hardcore combat",
+      "combo_context_en": "Keep Totem or Shield in off-hand",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "mouse1",
+      "platform": "pc",
+      "label_en": "Mine / Attack",
+      "normal_action_en": "Breaks blocks or strikes hostile mobs with weapon",
+      "trial_behavior_en": "Trainer measures 1.9 combat cooldown sweep cadence for maximum DPS",
+      "combo_context_en": "Wait for sweep meter charge (0.6s) -> strike",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "mouse2",
+      "platform": "pc",
+      "label_en": "Place / Use Item / Shield",
+      "normal_action_en": "Places held block, consumes food, or raises shield",
+      "trial_behavior_en": "Trainer tests shield raise reaction against skeleton arrows and creeper blasts",
+      "combo_context_en": "Raise shield before arrow impact",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "shift",
+      "platform": "pc",
+      "label_en": "Sneak / Safe Walk",
+      "normal_action_en": "Prevents falling off block edges and hides player nametag",
+      "trial_behavior_en": "Trainer checks edge-placement bridge speed while toggling sneak",
+      "combo_context_en": "Hold shift -> place block on outer edge -> release",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Jump / Critical Hit",
+      "normal_action_en": "Jumps terrain or time falling attack for 150% critical damage",
+      "trial_behavior_en": "Trainer measures jump apex descent attack window for critical strikes",
+      "combo_context_en": "Jump -> strike enemy while descending",
+      "timing_ms": 100
+    }
+  ],
+  "tricks": [
+    {
+      "title": "F3 Debug Screen Master Coordinates",
+      "layer": "controls",
+      "body": "Press F3 to inspect exact X Y Z coordinates, targeted block type, local biome, light levels (keep above 0 to prevent mob spawns), and entity count radar."
+    },
+    {
+      "title": "Hotbar Keybind Accessibility",
+      "layer": "controls",
+      "body": "Bind hotbar slots 1-5 to standard numbers, slot 6 to Q, slot 7 to F, slot 8 to mouse thumb 1, slot 9 (Water/Totem) to mouse thumb 2 for instant panic access."
+    },
+    {
+      "title": "Minecraft Official Technical Wiki",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for MINECRAFT: Minecraft Official Technical Wiki"
+    },
+    {
+      "title": "Minecraft Java Snapshot Changelog",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for MINECRAFT: Minecraft Java Snapshot Changelog"
+    },
+    {
+      "title": "1.9+ Weapon Sweep & Critical Timing",
+      "layer": "mechanic",
+      "body": "Swords feature an attack recharge meter; striking before full recharge drastically reduces damage and disables sweep attacks. Axes deal massive single-target damage and disable raised shields for 5 seconds."
+    },
+    {
+      "title": "Redstone Quasi-Connectivity & Tick Delays",
+      "layer": "mechanic",
+      "body": "In Java edition, pistons can be powered indirectly by blocks diagonally above them (quasi-connectivity), enabling compact flying machines, item sorters, and high-speed automated farms."
+    },
+    {
+      "title": "Water Bucket MLG & Fall Damage Negation",
+      "layer": "mechanic",
+      "body": "Placing a water source block on the exact block you land on within 1 tick completely negates all kinetic fall damage from any height, including 256-block Nether roof drops."
+    },
+    {
+      "title": "Nether Portal Linking Geometry",
+      "layer": "mechanic",
+      "body": "1 block in the Nether equals 8 blocks in the Overworld horizontally. Coordinates must be divided by 8 (X and Z) when building paired portal travel hubs to prevent accidental link crossover."
+    },
+    {
+      "title": "Hardcore Survival Base Protocol",
+      "layer": "tactics",
+      "body": "Encase villager trading halls in stone bricks; maintain automated iron farms and villager breeder; keep backup Totems of Undying in hotbar slot 9 and off-hand slot at all times."
+    },
+    {
+      "title": "Ender Dragon Speedrun One-Cycle",
+      "layer": "tactics",
+      "body": "Place explosive beds on top of obsidian bedrock pillar while the dragon perches; place a single block between you and the bed to absorb blast damage while dealing 25% dragon HP per bed explosion."
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Minecraft?",
+      "layer": "controls",
+      "body": "Build a Villager Trading Hall with cured librarians to secure Mending, Unbreaking III, and Protection IV books early | Construct a Nether Roof Ice Boat highway (1:8 coordinate ratio) for rapid long-distance Overworld travel | Use Bastion Remnant Piglin bartering to acquire Ender Pearls, Fire Resistance potions, and Obsidian rapidly | Establish an Enderman XP farm in the End to repair Mending gear and enchant tools efficiently"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Minecraft?",
+      "layer": "controls",
+      "body": "Keep a Water Bucket on a dedicated hotbar slot for MLG fall-damage saves and lava traversal | Mine for Diamonds around Y=-58 to Y=-59 and Ancient Debris in the Nether at Y=15 using beds or TNT | Wear at least one piece of Gold armor in the Nether to keep Piglins neutral while exploring | Press F3+G on Java Edition to display chunk borders when building Redstone contraptions or slime farms"
+    },
+    {
+      "title": "What is the difference between Java Edition and Bedrock Edition?",
+      "layer": "controls",
+      "body": "Java Edition runs on PC/Mac/Linux with extensive modding and distinct Redstone mechanics, while Bedrock Edition supports cross-play across consoles, mobile, and Windows."
+    },
+    {
+      "title": "How do you reach the End dimension?",
+      "layer": "controls",
+      "body": "Craft Eyes of Ender from Blaze Powder and Ender Pearls, follow them to an underground Stronghold, and fill all 12 End Portal frames."
+    },
+    {
+      "title": "What is the best enchantment to prevent tools from breaking?",
+      "layer": "controls",
+      "body": "Mending repairs items automatically using collected XP orbs, especially when paired with Unbreaking III."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Minecraft?",
+      "layer": "glitch",
+      "body": "Bedrock Breaking (Java Edition): using a piston, TNT, obsidian, and trapdoor setup to punch through the Nether ceiling | TNT Duplication: exploiting coral fans and detector rails on slime-block flying machines for automated perimeter quarries | Pie-Ray / E-Ray Navigation: using the Java Edition F3 debug pie chart and entity counter to locate Bastions, Fortresses, and Buried Treasure in speedruns"
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Nether Fortress & Bastion Remnants",
+      "layer": "maps",
+      "body": "Hostile structures in the Nether containing Blaze spawners, Nether Wart, and Piglin Brutes. Critical for brewing stands, speedrunning pearls, and Netherite upgrade smithing templates."
+    },
+    {
+      "title": "Stronghold & The End Realm",
+      "layer": "maps",
+      "body": "Subterranean stone brick maze located via Eyes of Ender; leads to the End Portal, Ender Dragon boss arena, and outer End Cities housing Elytra wings and Shulker boxes."
+    },
+    {
+      "title": "Ancient City (Deep Dark)",
+      "layer": "maps",
+      "body": "Deep subterranean biome (-52 Y level) infested with Sculk Shriekers and the Warden. Contains Swift Sneak enchantments, Silence armor trims, and Echo Shards."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I avoid summoning the Warden in Ancient Cities?",
+      "layer": "qa",
+      "body": "Walk only while holding shift (sneaking); never trigger 4 Sculk Shriekers; throw snowballs or shoot arrows in opposite directions to divert Warden acoustic tracking."
+    },
+    {
+      "title": "What is the best way to get infinite Mending enchantment books?",
+      "layer": "qa",
+      "body": "Trap a zombie and a villager with a lectern workstation; repeatedly break and place the lectern until Mending appears as the level 1 trade; cure zombie villager for 1-emerald discount."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Minecraft?",
+      "layer": "qa",
+      "body": "Voxel-based resource gathering, crafting, enchanting, and potion brewing; Redstone logic circuits, observer clocks, and automated mob/crop farm engineering; Cross-dimensional progression from the Overworld through the Nether to the End; Combat timing with attack cooldowns, shields, Mace smash attacks, and Elytra aerial mobility"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Minecraft?",
+      "layer": "qa",
+      "body": "Overworld, The Nether, The End, Ancient City (Deep Dark), Trial Chambers, Woodland Mansion"
+    }
+  ]
+}

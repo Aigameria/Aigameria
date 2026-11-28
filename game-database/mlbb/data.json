@@ -1,0 +1,98 @@
+{
+  "game_id": "mlbb",
+  "game_name": "Mobile Legends: Bang Bang",
+  "realm": "strategy",
+  "genre": "moba",
+  "buttons": [
+    {
+      "button_id": "basic_attack",
+      "platform": "mobile",
+      "label_en": "Basic Attack / Target Lock",
+      "normal_action_en": "Fires primary attack with minion/turret targeting options",
+      "trial_behavior_en": "Trainer evaluates priority target lock on enemy carry/mage",
+      "combo_context_en": "Tap hero icon to lock primary carry",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "battle_spell",
+      "platform": "mobile",
+      "label_en": "Battle Spell (Flicker/Retribution)",
+      "normal_action_en": "Flicker teleport or Retribution jungle smite",
+      "trial_behavior_en": "Trainer measures Retribution smite timing on Lord/Turtle HP thresholds",
+      "combo_context_en": "Smite Lord at exact remaining HP threshold",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "skill_1",
+      "platform": "mobile",
+      "label_en": "Skill 1 (Primary Spell)",
+      "normal_action_en": "Casts primary ability with directional drag aim",
+      "trial_behavior_en": "Trainer calculates skillshot trajectory lead prediction",
+      "combo_context_en": "Drag skill indicator ahead of enemy movement vector",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "skill_2",
+      "platform": "mobile",
+      "label_en": "Skill 2 (Mobility/CC)",
+      "normal_action_en": "Casts crowd control or escape ability",
+      "trial_behavior_en": "Trainer tests reaction flash/escape timing against ganks",
+      "combo_context_en": "Cast dash over jungle terrain wall",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "ultimate",
+      "platform": "mobile",
+      "label_en": "Ultimate Skill",
+      "normal_action_en": "Unleashes hero signature teamfight ultimate",
+      "trial_behavior_en": "Trainer tracks ultimate combo synergy and cooldown management",
+      "combo_context_en": "Wait for tank CC -> unleash ultimate burst",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "virtual_joystick",
+      "platform": "mobile",
+      "label_en": "Movement Wheel",
+      "normal_action_en": "Controls hero position and pathing across lanes",
+      "trial_behavior_en": "Trainer measures stutter-step kiting movement between auto-attacks",
+      "combo_context_en": "Move -> attack -> move immediately to cancel backswing",
+      "timing_ms": 60
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Hero Lock Mode and Advanced Targeting Setup",
+      "layer": "controls",
+      "body": "Enable Advanced Aim (separating Minion and Turret attack buttons) and Hero Lock mode. This prevents tapping nearby tanks or creeps during high-priority marksman or mage assassinations."
+    },
+    {
+      "title": "Flicker Combo Cancels (Chou, Franco, Tigreal)",
+      "layer": "controls",
+      "body": "Trigger CC ultimate, then immediately tap Flicker towards your teammates to drag caught opponents under friendly turrets before CC duration expires."
+    },
+    {
+      "title": "Mobile Legends Official Esports Hub",
+      "layer": "links",
+      "body": "Official MPL championship schedules, hero tier rankings, and balance patches."
+    },
+    {
+      "title": "Turtle Rotation and Retribution Spell Timing",
+      "layer": "tactics",
+      "body": "Mid laner and Roamer must rotate to Turtle lane at 2:00 mark. Jungler holds Retribution until Turtle health bar aligns with the Retribution true damage indicator badge."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Land of Dawn Bush Camping and Lord Pushes",
+      "layer": "maps",
+      "body": "Enhanced Lord spawns at 12:00. Clear all three lanes before capturing Lord so enhanced minion waves crash simultaneously across all three lanes."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What emblem talents give junglers fastest camp clears?",
+      "layer": "qa",
+      "body": "Custom Assassin Emblem with Thrill (adaptive attack), Seasoned Hunter (monster damage), and War Cry (consecutive attack bonus) delivers peak clear speed."
+    }
+  ]
+}

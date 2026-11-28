@@ -1,0 +1,84 @@
+{
+  "game_id": "pubg-mobile",
+  "game_name": "PUBG Mobile",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "peek_left",
+      "platform": "mobile",
+      "label_en": "Lean Left Button",
+      "normal_action_en": "Leans operator left from behind trees or rocks",
+      "trial_behavior_en": "Trainer monitors head-only exposure duration during sniper peeks",
+      "combo_context_en": "Tap lean left -> fire -> tap again to unpeek",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "peek_right",
+      "platform": "mobile",
+      "label_en": "Lean Right Button",
+      "normal_action_en": "Leans operator right from cover",
+      "trial_behavior_en": "Trainer evaluates lean-fire reaction time",
+      "combo_context_en": "Tap lean right -> instant ADS burst",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "scope_button",
+      "platform": "mobile",
+      "label_en": "Scope Toggle",
+      "normal_action_en": "Opens 3x/4x/6x optic",
+      "trial_behavior_en": "Trainer checks scope adjust slider calibration",
+      "combo_context_en": "Tap scope -> adjust 6x down to 3x for spray",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "tap_fire",
+      "platform": "mobile",
+      "label_en": "Left Fire Button",
+      "normal_action_en": "Dedicated claw index finger fire button",
+      "trial_behavior_en": "Trainer measures 4-finger claw grip stability during spray",
+      "combo_context_en": "Hold left fire with index finger; aim with right thumb",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "virtual_joystick",
+      "platform": "mobile",
+      "label_en": "Sprint Joystick",
+      "normal_action_en": "Player locomotive control",
+      "trial_behavior_en": "Trainer checks sprint lock engagement speed",
+      "combo_context_en": "Swipe forward into lock zone",
+      "timing_ms": 50
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Full Gyroscope Recoil Compensation Setup",
+      "layer": "controls",
+      "body": "Set Gyroscope sensitivity for Red Dot and 3x/4x scopes between 280-320%. Tilt device physically downward during sprays to achieve laser-beam recoil without touching the screen."
+    },
+    {
+      "title": "PUBG Mobile Esports and Updates Hub",
+      "layer": "links",
+      "body": "Official PMGC tournament brackets, seasonal weapon tiers, and competitive patches."
+    },
+    {
+      "title": "Zone Boundary Camping and Flare Gun Baiting",
+      "layer": "tactics",
+      "body": "Never fire Flare Guns in open plains. Fire inside 2-story buildings and camp stairs with DP-28 or shotgun to ambush squads attracted to the air drop beacon."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Livik Hot-Drop Protocol at Midtstein",
+      "layer": "maps",
+      "body": "Drop on the central rooftop for immediate Uzi or Vector spawns. Maintain high ground to clean out surrounding compounds within 60 seconds."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What is the peak graphics setting for high FPS in tournaments?",
+      "layer": "qa",
+      "body": "Select Smooth graphics with 90 FPS or Extreme FPS (120 FPS on supported devices). Disable Anti-aliasing and Auto-adjust graphics to eliminate thermal frame drops."
+    }
+  ]
+}

@@ -1,0 +1,2443 @@
+{
+  "game_id": "fc27",
+  "game_name": "EA Sports FC 27",
+  "realm": "sports",
+  "genre": "sports",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Shoot / Standing Tackle",
+      "normal_action_en": "Charges shot power gauge on attack; executes standing tackle on defense.",
+      "trial_behavior_en": "Green-timed finishing challenge: tap second time right at ball contact.",
+      "combo_context_en": "Hold L1 + Circle for chip shot over rushing goalkeeper.",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Ground Pass / Contain",
+      "normal_action_en": "Delivers direct grounded pass to feet; in defense holds jockey contain.",
+      "trial_behavior_en": "Evaluates pass accuracy and release angle within 220ms window.",
+      "combo_context_en": "Tap L1 + Cross for 1-2 give-and-go pass with forward sprint trigger.",
+      "timing_ms": 220
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Shield Ball / Jockey Defense",
+      "normal_action_en": "Puts physical body between opponent and ball; defensive jockey stance.",
+      "trial_behavior_en": "Tests defensive lane interception reaction time without overcommitting.",
+      "combo_context_en": "Hold L2 + R2 for fast running jockey along lateral wingers.",
+      "timing_ms": 190
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Controlled Sprint / Second Man Press",
+      "normal_action_en": "High-agility close control dribble; calls AI teammate to pressure ball carrier.",
+      "trial_behavior_en": "Tests tight space navigation through slalom obstacle cones.",
+      "combo_context_en": "Hold R1 + Circle for precision finesse curl shot into upper 90.",
+      "timing_ms": 210
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Lob Pass / Slide Tackle",
+      "normal_action_en": "Lofted aerial cross or clearance; executes sliding challenge on defense.",
+      "trial_behavior_en": "Measures crossing height and box placement timing.",
+      "combo_context_en": "Hold L1 + Square for early whipped cross into the corridor of uncertainty.",
+      "timing_ms": 240
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Through Ball / Goalkeeper Rush",
+      "normal_action_en": "Threaded pass into open space ahead of runner; commands keeper off line.",
+      "trial_behavior_en": "Tests weight of pass matching the acceleration curve of attacker.",
+      "combo_context_en": "Hold L1 + Triangle for lofted through ball over center-backs.",
+      "timing_ms": 230
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Precision Timed Finishing and Trivela Shots",
+      "layer": "controls",
+      "body": "Activate Timed Finishing in controller settings. Tap Shoot once to charge power bar (2.5 - 3 bars), then tap Shoot a second time right as player foot makes contact with the ball for green-timing speed boost."
+    },
+    {
+      "title": "Controlled Sprint (R1/RB) and Ball Roll Chaining",
+      "layer": "controls",
+      "body": "Hold R1/RB while jogging with high-dribble agility players. Chain Right Stick sideways for 0.5s to ball-roll around outstretched center-back challenges before slipping through balls."
+    },
+    {
+      "title": "Right-Stick Skill Combo Chains",
+      "layer": "controls",
+      "body": "FC 27 right-stick skill moves chain fluidly: flick RIGHT-STICK twice (down-up) for the Elastico, then immediately hold L1/LB while flicking for the La Croqueta meta variant. Chain window is ~200ms after the first animation ends. On defense, the same stick + L2/LT (contain) closes dribble angles. Xbox: RS double flick, LB modifier. Keyboard/Mouse Pad: skill moves map to numpad diagonals in settings."
+    },
+    {
+      "title": "Timed Finishing Combo (Shoot + Tap)",
+      "layer": "controls",
+      "body": "Press SHOOT (Circle/B) and tap SHOOT again exactly when the strike animation loads to trigger Timed Finishing — green window ≈ the moment the boot plants. Perfect timing = +35% accuracy boost and reduced keeper reaction. Combo with L1/LB for a chip (dink) over rushing keepers inside the box."
+    },
+    {
+      "title": "Combo Button — Player Lock & Trigger Runs",
+      "layer": "controls",
+      "body": "Hold L1/LB to trigger a teammate run, then double-tap L1/LB and flick the RIGHT-STICK toward the runner to LOCK onto them (Player Lock). While locked, the AI controls your former player. Release lock with L3/LS click. This is the core of FC 27 combo passing: trigger run → lock → through-ball (Triangle/Y) with L1/LB modifier for the lofted through."
+    },
+    {
+      "title": "Defensive Combo: Slide + Secondary Press",
+      "layer": "controls",
+      "body": "SQUARE/X = slide tackle (commit), L2/LT + R2/RT held = teammate secondary press. Combo pattern for a clean turnover: jockey (L2/LT) → secondary press (LB+RB double-tap on older configs) → poke (STAND tackle, no button, just run into ball) → only slide as last-resort from behind-side angles. Sliding from straight behind = penalty risk."
+    },
+    {
+      "title": "Set-Piece Combo: Corner Near-Post Routine",
+      "layer": "controls",
+      "body": "Corner meta: aim the marker at the near-post edge (2 bars left of default), call a short option with L1/LB, then cross with 2.5 bars power + R1/RB modifier for the flat near-post delivery. Your tallest CB attacks it with a header toward the far post. Add a second runner instruction (AI teammate) for the rebound zone at the penalty spot."
+    },
+    {
+      "title": "Free-Kick Curve Combo",
+      "layer": "controls",
+      "body": "Direct free kicks inside 25m: use L2/LT (Xbox LT) to set the curve wall-side, then 3 bars power with upward aim on the posts' inner edge. Knuckleball (no curve, pure R1/RB hold) works over walls at 22-24m in dry conditions. Moved free kicks: fake runner with RS flick, real runner curls the near post."
+    },
+    {
+      "title": "Goalkeeper Rush Combo",
+      "layer": "controls",
+      "body": "Rush the keeper manually: press Triangle/Y (call keeper out) ONLY on through-balls your CBs cannot cut. Combo with the sweeper-keeper tactic (Keeper Comes Out on the custom tactics screen) for offside-trap counters. Manual charge with keeper after a parry = highest rebound-concession risk — stay patient and clear with SQUARE/X."
+    },
+    {
+      "title": "Rivals Rewards Ladder — Division Targets",
+      "layer": "controls",
+      "body": "Division Rivals rewards: weekly packs scale with rank (Rank I-III per division). Stay in Div 4-5 for stable coin income if win rate < 50%; rushing to Div 1 with a weak squad = worse weekly coins than solid Div 3 play. Wins needed for Rank I: ~7 wins of 10 matches. Checkpoints save you from demotion — play checkpoint matches first when tired."
+    },
+    {
+      "title": "Weekend League (Champions) Prep",
+      "layer": "controls",
+      "body": "Champs weekend: 15 matches, rewards by wins. Prep: queue with your strongest 3-chem squad, avoid Red Player Picks, save 2 squad fitness via consumables. Meta kickoff strategy: warm up in Rivals (not friendly) 30 minutes before. Win targets: 7 wins = solid return, 11+ = elite pack tier. Stop playing after 2 straight losses — tilt costs more wins than squad quality saves."
+    },
+    {
+      "title": "Squad Battles & Friendlies Grind",
+      "layer": "controls",
+      "body": "Squad Battles: play 20-25 matches max per week on Professional difficulty with a full untradeable squad — the Legendary difficulty time-per-win doesn't pay off below Rank II. Friendlies (House Rules) earn Evo objectives: use no-keeper/no-rules modes to complete tricky objective chains safely without hurting your record."
+    },
+    {
+      "title": "Draft — EV Check",
+      "layer": "controls",
+      "body": "FUT Draft costs 15k coins (or 300 points) and pays tradeable packs based on wins: breakeven ≈ 4 wins. Draft only when: (a) your draft-pick skills are strong (pick meta playstyles over rating), (b) you're bored of your main squad — it doubles as practice. Never draft for coins with sub-4-win expectations; squad battles grinds safer income."
+    },
+    {
+      "title": "FUT Menu Fitness & Consumables Management",
+      "layer": "controls",
+      "body": "Auto-apply contracts/fitness: set squad fitness cards to auto-apply and keep 30+ gold fitness in club. Bulk-buy contracts/fitness during crashes (prices bottom out with the market). Position modifiers (M→LW etc.) are cheap buys at 200-400 — buy 10 whenever they dip; you always need them for SBC compliance."
+    },
+    {
+      "title": "Driven German Cross Overload Routine",
+      "layer": "glitch",
+      "body": "Trigger an L1 run on your central midfielder, hold the ball near midfield sideline, then perform an L1 + Cross lob toward the far post for an unmarkable running header over the opposing fullback."
+    },
+    {
+      "title": "EA SPORTS FC Official Pitch Notes",
+      "layer": "links",
+      "body": "Official live tuning updates, gameplay patch notes, and esports championship guidelines."
+    },
+    {
+      "title": "Official FC 27 Control Reference",
+      "layer": "links",
+      "body": "Complete button mapping and combo-move list: https://www.ea.com/games/ea-sports-fc/fc-27/gameplay-controls"
+    },
+    {
+      "title": "4-2-3-1 Compact Mid-Block with Double CDM Cover",
+      "layer": "tactics",
+      "body": "Set both defensive midfielders to 'Cut Passing Lanes' and 'Cover Center'. Fullbacks set to 'Stay Back While Attacking'. This shields against counter-attacks while letting CAM orchestrate attacks."
+    },
+    {
+      "title": "Half-Space Overload and Cutback Execution",
+      "layer": "tactics",
+      "body": "Advance down the flank, hold Controlled Sprint into the penalty box byline, and execute a driven cutback pass to an oncoming midfielder on the edge of the box."
+    },
+    {
+      "title": "Meta Formation 4-2-3-1 Narrow",
+      "layer": "tactics",
+      "body": "The 4-2-3-1 (narrow) remains the FC 27 meta base: two CDMs shield passing lanes, CAM plays between lines, wingers stay wide for cutback crosses. Custom tactics: Pressure 45/Chance Creation 55, players in box 4 on crosses, full-backs on Balanced Attack. Counter to 4-1-2-1-2 (narrow) opponents by keeping CDMs central and forcing play wide."
+    },
+    {
+      "title": "4-3-3 Attack vs Low Blocks",
+      "layer": "tactics",
+      "body": "Against parked buses use 4-3-3 (attack) with one CDM on Stay Back, both CMs on Get Forward. Fullbacks on Overlap. Instruction combo: striker Get in Behind + wingers Cut Inside. Break the block with: 1) quick one-twos (L1/LB pass modifier), 2) cutback crosses to the penalty spot, 3) outside-the-box finesse (R1/RB + shoot) with a high-composure mid."
+    },
+    {
+      "title": "The 71' Collapse — Fix Your Late-Game Tactics",
+      "layer": "tactics",
+      "body": "Most 71'+ goals conceded come from stamina collapse + Deep Line tactics. At the 65th minute: switch to a 5-3-2 or 4-1-4-1, drop Pressure After Possession Loss to 30, set fullbacks to Stay Back, and sub your CDM pair (stamina < 60). Interactive game plan: defend the 70-85' window ultra-conservative, then push in the last 5 with Instruction overload if trailing."
+    },
+    {
+      "title": "Pressing Trigger System",
+      "layer": "tactics",
+      "body": "FC 27 pressing: L1/LB (Xbox LB) double-tap = teammate contains ball-carrier. Set Pressing custom tactic to 'Pressure on Heavy Touch' — the CPU pressures exactly when the opponent's first touch bounces. Press in the opponent's own half only when your shape is 4-4-2 or 4-2-3-1 compact; pressing out of a stretched 4-3-3 attack shape leaves direct-ball channels open."
+    },
+    {
+      "title": "Manager Career — Squad Rotation Economy",
+      "layer": "tactics",
+      "body": "Manager mode: rotate so no outfielder exceeds 5 consecutive full 90s — sharpness drops and injury chance spikes after match fatigue crosses the red stamina line twice in a row. Youth academy: promote 2-3 players per season max; loan the rest for growth. Financial: sell on the LAST year of contract (buy price drops 40% for final-year players you buy)."
+    },
+    {
+      "title": "Manager — Board Objectives Strategy",
+      "layer": "tactics",
+      "body": "Board expectations tiers: Domestic Success / Continental / Youth Development / Financial. NEVER promise 'Play Tiki-Taka' unless your squad has 4+ high-vision midfielders — failing brand objectives = sacked even with good results. Negotiate budget split 70/30 wage/transfer in season 1, shift to 50/50 by season 3 as youth products replace wage-heavy veterans."
+    },
+    {
+      "title": "Counter-Attack Blueprint",
+      "layer": "tactics",
+      "body": "Defensive third win → first pass must break a line (through the CDM screen), not sideways. Run the 2-touch counter: fullback carries 3 steps, switches with the far winger (RS direction switch), striker makes the diagonal in-behind. Custom tactic: 65% pressure after loss only when leading by 1; trailing = 80% constant press with 4-2-4 overload."
+    },
+    {
+      "title": "Volta & Street Grounds",
+      "layer": "tactics",
+      "body": "Volta grounds (rooftops/courts) shrink pitch space ~60%: skill combos (Elastico, La Croqueta, Drag-back) become primary rather than finishing. Walls keep the ball live — use them for give-and-gos. 4v4 squads favor one bulky wall-pass target + one trickster."
+    },
+    {
+      "title": "Ultimate Team Starter — First 10 Days Plan",
+      "layer": "tactics",
+      "body": "FUT start order: 1) complete Foundations objectives (fast 15k coins + 3 packs), 2) play Squad Battles on Semi-Pro for the first squad-battles rewards tier while learning mechanics, 3) run Division Rivals placement matches early (better weekly rewards), 4) do every starter SBC (Upgrade/League SBCs) instead of opening untradeable bronze/silver packs. Target by day 10: 45k coins + an 82-rated meta squad without spending FIFA Points."
+    },
+    {
+      "title": "SBC Solving — Cheat-Sheet Method",
+      "layer": "tactics",
+      "body": "SBC (Squad Building Challenge) rules: always check Challenge Requirements FIRST (min squad rating, same league count, same nation count, min chemistry). Solve cheaply: use the rating-combination method — e.g. for an 84-rated squad: 5x84 + 6x83 works out cheaper than eleven 84s. Never submit untradeable meta cards; check FUTBIN 'cheapest solution' or the in-game squad rating calculator. Duplicate cards: always choose Quick Sell only for pure duplicates you can't use in another SBC."
+    },
+    {
+      "title": "SBC Value Rules — When To Do It",
+      "layer": "tactics",
+      "body": "Do an SBC only if: (a) the pack reward is tradeable AND expected value > cost, or (b) the SBC unlocks a permanent upgrade (icon/hero/evo token). Skip every 'Upgrade SBC' that costs more than the pack's odds value (~1.5k avg for standard upgrade). Rule of thumb: an 81+ Double Upgrade costs ~20k and returns ~14k EV — negative EV, only for club collectors."
+    },
+    {
+      "title": "Chemistry System — 3-Pointer Build",
+      "layer": "tactics",
+      "body": "FC 27 chemistry: each player gets 0-3 chem from same-league/same-nation/same-club links (club 2pts, nation 2pts, league 1pt per shared link, max 3). 3-chem unlocks full attribute boosts. Meta squad pattern: 2 league cores + 2 nation bridges. Icons give -1 league requirement (act as wildcards). Zero-chem players lose positioning and passing accuracy visibly at 0 chem — never field more than 2 zero-chem cards."
+    },
+    {
+      "title": "Transfer Market — Trading Basics & Tax",
+      "layer": "tactics",
+      "body": "EA market tax is 5% on every sale. Profitable methods: (1) Bronze-Pack Method (BPM) — open 400-coin bronze packs, sell rare bronzes 200-500 each + squad-filler value; (2) 59th-minute sniping — filter underpriced listings seconds before expiry on meta cards; (3) Invest-and-hold before big promos (TOTW/TOTS) — prices rise 10-25%. Always list at 1-hour auction cycles and re-list fast; dead inventory loses value daily."
+    },
+    {
+      "title": "Market Crash Calendar",
+      "layer": "tactics",
+      "body": "Price cycles: Black Friday (biggest crash — buy meta then), TOTY (January — everything non-TOTY drops 20-40%), TOTS (June). Buy your core squad DURING crashes, sell surplus cards 2-3 days before promos. Invest in 83-84 rated fodder 48h before guaranteed-icon SBCs — fodder demand spikes 30-60%. Never invest in cards you can't sell above your break-even after the 5% tax."
+    },
+    {
+      "title": "Meta Card Archetypes",
+      "layer": "tactics",
+      "body": "FC 27 meta player archetypes: (1) lengthy+quick-step strikers with 92+ pace, (5* weak foot preferred), (2) box-to-box CMs with 85+ defending & stamina 90+, (3) CDMs with Intercept+ playstyle, (4) quick fullbacks with Jockey+ playstyle, (5) keepers with Far Reach/Footwork+ playstyles. PlayStyles+ (gold PS+) matter more than 2 OVR rating difference — a 86-rated PS+ card outperforms an 88 without it."
+    },
+    {
+      "title": "Evolutions (Evo) System Guide",
+      "layer": "tactics",
+      "body": "Evolutions upgrade eligible cards through objective chains: choose evo slots that match your squad's league/nation to keep chemistry intact. Priority evo order: 1) pace+shooting striker evo, 2) defending CM evo, 3) CB playstyle evo. Check expiry timers — unclaimed evo progress is lost. Tradeable card → untradeable evo is permanent: only evo cards you actually start."
+    },
+    {
+      "title": "Icons & Heroes — When They Pay Off",
+      "layer": "tactics",
+      "body": "Icons get full chemistry wildcards (nation/league flexibility) — best used as the glue in hybrid squads. Heroes give league-wildcard chemistry. Meta icon picks: midfield icons with Baggio/Zidane-type playstyles hold value; defensive icons depreciate. In SBC form, mid-tier icon SBCs (75-86 rated squads) are the best value unlocks of the year — always complete mid-icon SBCs under 150k cost."
+    },
+    {
+      "title": "Red Player Picks & Player Picks EV",
+      "layer": "tactics",
+      "body": "FUT Champions Red Picks (future stars of promo) and SBC Player Picks: evaluate by playstyles, not overall. A Player Pick with 3 cards under 84-rated but one PS+ meta = keep the PS+ card. Red picks tie to Champs performance — max 3 red picks per weekend cycle, choose league-matched ones for your squad core."
+    },
+    {
+      "title": "FUT Moments & Season Progress",
+      "layer": "tactics",
+      "body": "Moments (short skill scenarios) give season XP + stars: spend stars on tradeable pack choices, NOT cosmetic kits. Season ladder: prioritize tradeable reward nodes at levels 10/20/30. Season pass expiring unclaimed = lost coins — claim everything in the final 48h."
+    },
+    {
+      "title": "Club Evolution Token Economy",
+      "layer": "tactics",
+      "body": "Evo tokens accumulate across objectives but most chains are account-limited (one active evo per player, some exclusive). Plan token spend around your weakest starter links, not your best cards — a 78-rated evo'd to 84 with PS+ beats buying an 84 for 30k. Exclusive chain tokens reset each promo cycle — never bank more than one cycle's worth."
+    },
+    {
+      "title": "Formation (song)",
+      "layer": "controls",
+      "body": "&quot;Formation&quot; is a song by American singer and songwriter Beyoncé from her sixth studio album, Lemonade (2016). Beyoncé wrote and produced the song with"
+    },
+    {
+      "title": "Lemonade (album)",
+      "layer": "controls",
+      "body": "Video of the Year, Best Pop Video, Best Direction, Best Editing, and Best Cinematography for &quot;Formation&quot;, Best Female Video and Best Art Direction for"
+    },
+    {
+      "title": "What are the core skills and mechanics to master in EA SPORTS FC 27 (and EA SPORTS FC 26)?",
+      "layer": "controls",
+      "body": "Dual Gameplay Presets: Competitive Gameplay (faster, responsive tuning for Ultimate Team/Clubs) vs. Authentic Gameplay (realistic tempo for Career Mode); FC IQ tactical system featuring Player Roles (+ and ++), shareable EA Tactic Codes, and dynamic build-up styles; PlayStyles and PlayStyles+ (Finesse Shot, Quick Step, Bruiser, Precision Header, Deflector) dictating animation speed and ball physics; Archetypes class customization in Clubs and Player Career alongside Football Ultimate Team Live Events, Rivals, Champs, and Evolutions"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in EA SPORTS FC 27 (and EA SPORTS FC 26)?",
+      "layer": "controls",
+      "body": "Santiago Bernabéu, Anfield, Signal Iduna Park, Parc des Princes, Wembley Stadium, Allianz Arena"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in EA SPORTS FC 27 (and EA SPORTS FC 26)?",
+      "layer": "controls",
+      "body": "Post-Patch 4-2-3-1 & 4-4-1-1 Custom Tactics: running dual CDMs on Holding/Deep-Lying Playmaker roles with Balanced build-up and 60 line height to lock down central passing lanes | Role++ Alignment in Ultimate Team: prioritizing players with Role++ familiarity over raw OVR stats so AI off-ball runs and defensive tracking trigger reliably | PlayStyle+ Stacking: building attackers around Finesse Shot+, Quick Step+, and Rapid+, and defenders around Anticipate+, Intercept+, and Bruiser+ | 5-2-1-2 Anti-Meta Counter: utilizing overlapping Wingbacks and dual Strikers to punish narrow central-press formations on the transition"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in EA SPORTS FC 27 (and EA SPORTS FC 26)?",
+      "layer": "controls",
+      "body": "Use Second Man Press (R1/RB) to pressure the ball carrier while you manually control a CDM to cut the most dangerous forward passing lane—never pull your Center Backs out of shape | Check FUTBIN or FUT.GG for daily Squad Building Challenge (SBC) solutions and Evolution chains before spending coins on tradeable cards | Master L1/LB triggered runs and R1/RB call-short commands to break down low-block defenses without relying on risky through balls | Use Low Driven or Precision Finesse shots across the goalkeeper's body when entering the box at a 45-degree angle"
+    },
+    {
+      "title": "What is the difference between Competitive and Authentic gameplay presets in EA FC 26?",
+      "layer": "controls",
+      "body": "Competitive Gameplay is tuned for sharper responsiveness and higher player control in online modes like Ultimate Team and Clubs, while Authentic Gameplay slows tempo for realism in Career Mode."
+    },
+    {
+      "title": "Are Traits still in EA Sports FC 26?",
+      "layer": "controls",
+      "body": "No, the older Traits system has been fully replaced by PlayStyles and PlayStyles+."
+    },
+    {
+      "title": "Does EA Sports FC 26 support crossplay?",
+      "layer": "controls",
+      "body": "Yes, crossplay is supported across same-generation platforms (PC, PS5, and Xbox Series X/S play together, while PS4 and Xbox One share a separate pool)."
+    },
+    {
+      "title": "When did EA SPORTS FC 27 release and on which platforms?",
+      "layer": "controls",
+      "body": "EA SPORTS FC 27 launched globally on September 25, 2026 across PC (EA App, Steam, Epic), PlayStation, Xbox, and Nintendo Switch 2."
+    },
+    {
+      "title": "What are the header and set-piece techniques in EA SPORTS FC 27?",
+      "layer": "controls",
+      "body": "Headers: hold the B/Circle shot pin until the green timing window — early jumps miss. Position BEHIND the defender in the half-space, not directly under the ball; pick players with 85+ Heading Accuracy. Corners: do not aim straight at the 6-yard box — the keeper dominates it; use short-corner or near-post flick-on, or the driven cross to the penalty spot."
+    },
+    {
+      "title": "Who are the fastest players in EA SPORTS FC 27?",
+      "layer": "controls",
+      "body": "Mbappé 97 pace (best in game), Adama Traoré 96 with elite acceleration, Vinícius Jr. 95, Jeremie Frimpong 94 (fastest defender), Balde 91. Acceleration matters more than Sprint Speed for the first 3 meters."
+    },
+    {
+      "title": "What are the best shooting techniques in EA SPORTS FC 27?",
+      "layer": "controls",
+      "body": "Finesse shot: 45° angle inside the box with green timing = best conversion. Power: 2-3 bars is enough; full power sends the ball wild. Timed finishing (green window) multiplies accuracy."
+    },
+    {
+      "title": "What are the best defensive settings in EA SPORTS FC 27?",
+      "layer": "controls",
+      "body": "Defensive depth 45-55 for ranked; press after sideways passes, not everywhere. Second Man Press (R1/RB) to trap the carrier. Never slide-tackle inside the box."
+    },
+    {
+      "title": "Which formation is the FC 27 meta for Ultimate Team?",
+      "layer": "controls",
+      "body": "4-2-3-1 with two CDMs is the safest ranked formation. 4-3-3(2) for high press. Tactics: def width 40, line height 55-60, press after sideways pass."
+    },
+    {
+      "title": "yiguanyu1997/FIFA-19---Cheat-Table-and-Trainers",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): FIFA19的修改器和一些资源"
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in EA SPORTS FC 27 (and EA SPORTS FC 26)?",
+      "layer": "glitch",
+      "body": "Player Lock (L3 + R3) Manual Runs: locking onto an off-ball attacker while AI holds possession to curve diagonal runs behind high defensive lines | Skill Move & Shot Canceling (L2 + R2): canceling a winding-up shot or skill animation mid-frame to freeze manual defenders and open an easy angle | Goalkeeper Movement Mindgames (Right Stick Click): manually shifting your goalkeeper toward the far post right before a Finesse Shot+ to bait near-post misses"
+    },
+    {
+      "title": "List of best-selling game consoles",
+      "layer": "tactics",
+      "body": "Zackariasson, Peter; Wilson, Timothy (eds.). The Video Game Industry: Formation, Present State, and Future. Routledge. p. 158. ISBN 9781136258244. Archived"
+    },
+    {
+      "title": "Three Sisters (Australia)",
+      "layer": "tactics",
+      "body": "Mountains&#039; best known sites, towering above the Jamison Valley. Their names are Meehni (922 m), Wimlah (918 m), and Gunnedoo (906 m). The formation receives"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Pitch Geometry: Channel Runs and Half-Spaces",
+      "layer": "maps",
+      "body": "Divide attacking third into 5 vertical lanes. In 4-3-3 systems, underlapping central midfielders occupy the half-spaces between opposing fullbacks and center-backs to create 3v2 box overloads."
+    },
+    {
+      "title": "Stadium & Ground Guide",
+      "layer": "maps",
+      "body": "All 700+ licensed grounds return with real dimensions: pitch width varies from 68m (tight English grounds) to 72m+ (Continental bowls). Tight pitches favor narrow formations and cutback spam; wide pitches favor 4-3-3 with overlapping fullbacks. Create-a-club grounds let you set pitch pattern (stripes/checker/half-and-half), mowing direction, and net style. Fog/night conditions slightly reduce long-shot keeper reactions — favor long shots away at night."
+    },
+    {
+      "title": "Pitch Surface & Weather Effects",
+      "layer": "maps",
+      "body": "Heavy rain = slick ball physics: ground passes travel ~8% faster, keepers parry harder toward the penalty spot — position your CAM there for rebounds. Dry turf in La Liga-style grounds increases ball roll on through-balls. Injury risk rises on waterlogged pitch slide tackles."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What PlayStyles+ grant the highest meta advantage?",
+      "layer": "qa",
+      "body": "Anticipate+ on defenders guarantees clean standing tackles without fouls. Quick Step+ and Finesse Shot+ remain premier meta perks for wide attackers and central playmakers."
+    },
+    {
+      "title": "Why do my through-balls always overhit?",
+      "layer": "qa",
+      "body": "Through-ball weight follows the receiver's momentum and the pass power bar. Fix: use the lofted through (L1/LB + Triangle/Y) at 2 bars max, release Triangle a touch earlier when the runner is already at full sprint, and check that the pitch isn't dry-fast (ground passes overtravel on fast turf)."
+    },
+    {
+      "title": "Best club to rebuild in Manager Mode?",
+      "layer": "qa",
+      "body": "Meta rebuilds: a mid-table Premier League club (strong finances, easy brand objectives) for beginners; a 2nd-division Spanish club for the full youth-academy challenge. Both give 3-5 season arcs where the 4-2-3-1 narrow base grows into a pressing 4-3-3 as you recruit high-stamina mids."
+    },
+    {
+      "title": "Combo moves not coming out?",
+      "layer": "qa",
+      "body": "Skill combos need the analog stick released to neutral between flicks — holding the stick past the chain window cancels the second move. Check the Semi/Assisted skill-move setting: set it to Assisted for chaining, Manual only for free-style flair. Xbox pads: increase right-stick dead-zone to 12% for cleaner double-flicks."
+    },
+    {
+      "title": "Best starter SBC order for a new account?",
+      "layer": "qa",
+      "body": "Order: 1) Foundations (all), 2) League SBCs with clubs you already own players from, 3) Marquee Matchups only if cost < 18k with EV > cost, 4) Upgrade chain only during promo weekends when pack weight improves. Keep ALL 82+ duplicate fodder in the club until a guaranteed-reward SBC drops."
+    },
+    {
+      "title": "Why is my team chemistry 0 in FUT?",
+      "layer": "qa",
+      "body": "Check: players out of position (CB at striker = chem penalty), wrong formation links (LWB needs a linked LLM/LB side), and manager league mismatch (manager must match your league core to boost players). Fix by: repositioning to natural spots, adding a league-matching manager card, and swapping 1-2 nation bridges. Chemistry displays per-player 0-3 and team total 0-100."
+    },
+    {
+      "title": "Are FUT packs rigged? Actual pack odds",
+      "layer": "qa",
+      "body": "EA publishes odds: rare player pack ~880 coins EV ≈ 5.5k return (negative). Standard gold pack EV ≈ -4k. Pack EV is always negative long-term — packs are for fun/objectives, never for squad-building income. Guaranteed promo packs (TOTW/TOTY) during heavy promos are the only positive-EV windows, and only when market prices for that promo are inflated."
+    },
+    {
+      "title": "How do I make 50k coins fast?",
+      "layer": "qa",
+      "body": "Fastest legit methods: 1) Rivals weekly Rank rewards + objectives (~15-25k), 2) Squad Battles Rank II weekly (~10k+), 3) BPM bronze pack method during low-activity hours (~5-10k/day with 1h work), 4) complete daily silver SBCs → gold upgrade chain, 5) snipe meta 82-84 cards at -15% and relist. Avoid coin-buying sites — account bans are permanent."
+    },
+    {
+      "title": "SBC squads too expensive — how to cut cost?",
+      "layer": "qa",
+      "body": "Use the FUTBIN solution preview, but cross-check in-game prices (FUTBIN lags 10-20%). Untradeable-club-first rule: fill SBCs with untradeable duplicates you can't sell anyway. Buy fodder at odd hours (3-6 AM local — low demand). Never buy inform/fodder during your own league's promo hype window."
+    },
+    {
+      "title": "Division Rivals skill rating explained",
+      "layer": "qa",
+      "body": "Rivals placement is your skill-rating anchor: win early placement matches (up to 10) for a high Div start. Skill rating moves ±25-40 per match vs similar-rated opponents; disconnected losses count full. Division checkpoints (3 per division) prevent demotion — the meta strategy is bank 2 checkpoints, then push Rank I for weekly rewards with zero relegation risk."
+    },
+    {
+      "title": "Ultimate Team vs Career Mode — which pays the coach data?",
+      "layer": "qa",
+      "body": "AIGAMERIA covers both: FUT economics (this pack) and Career/Manager mode live in the tactics+manager layers. For FUT questions ask about SBCs, market, meta; for career mode ask rotations, finances, youth academy — the coach routes to the right layer by keywords."
+    },
+    {
+      "title": "When do promo events start each week?",
+      "layer": "qa",
+      "body": "Weekly rhythm: TOTW squad drops Wednesday ~6PM UTC; weekend promos (Face of the League/TOTY/TOTS) start Friday 6PM UTC with SBC waves each morning. Invest Tuesday-Wednesday, sell into Friday-evening hype. Marquee Matchups SBC drops midday Friday — pre-buy the listed fixtures' clubs Tuesday for 10-20% gains."
+    },
+    {
+      "title": "FUT Web App & Companion tips",
+      "layer": "qa",
+      "body": "Use the FUT Web App (start-of-season, before console login) for: market sniping (faster listing refresh), SBC solving with the rating calculator, and objectives tracking. The app market works while your console is offline — the only 24/7 trading window. Login requires an active Ultimate Team club from a previous title or early access."
+    },
+    {
+      "title": "How to stop rage-tilt in Champs?",
+      "layer": "qa",
+      "body": "Tilt protocol: after 2 straight losses, take a 10-minute break and switch to Squad Battles or skill games. Champs losses compound when you chase kickoff glitches. Sleep between the Friday and Sunday sessions — win rates drop measurably after 11 PM sessions. Review the 2 worst losses in replay for ONE fixable pattern (usually defensive-line height), not ten."
+    },
+    {
+      "title": "Is Ultimate Team pay-to-win?",
+      "layer": "qa",
+      "body": "FC 27 FUT is pay-for-speed, not pay-for-win: money buys better cards faster, but the skill gap (defense jockey timing, timed finishing, player-lock offense) dominates below Div 2. A free-to-play player grinding Rivals+Battles+SBC value can build an 86-rated meta squad by week 4-6. Smart SBC + market play replaces FIFA Points entirely."
+    },
+    {
+      "title": "What are playstyles and which matter most?",
+      "layer": "qa",
+      "body": "PlayStyles (silver/gold/PS+): the FC 27 trait system replacing 'special stats'. Top-tier offensive: Finesse Shot+, Quick Step+, First Touch+. Top defensive: Intercept+, Anticipate+, Jockey+. Physical: Relentless+ (stamina) for box-to-box. Filter market searches by playstyle, not just rating — 2 gold playstyles on an 83 beats none on an 86 for meta squads."
+    },
+    {
+      "title": "Best squads format: 4-2-3-1 or 4-4-2 in FUT?",
+      "layer": "qa",
+      "body": "FUT-specific answer: 4-2-3-1 narrow for Div 1-3 defensive stability with the CAM as a second striker on half-position; 4-4-2 for counter meta with 2 strikers on Get in Behind. Squad-building answer: build around ONE formation for chemistry (3-chem everywhere), then use a second squad with the same players repositioned for in-game switch."
+    },
+    {
+      "title": "How do transfer-listing limits work?",
+      "layer": "qa",
+      "body": "Listing limits scale with level: start 30 transfer slots, up to 100 by level 100+ via objectives. Trade-pile cap is 100 — clear sold items daily or new sales queue up. Max list price follows the market max of that card type; underpricing by 250-500 coins ensures fast rotation and compounding profit."
+    },
+    {
+      "title": "چطوری فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات فرماسیون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات فرماسیون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "فرماسیون برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — برای مبتدی"
+    },
+    {
+      "title": "فرماسیون حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — حرفه‌ای"
+    },
+    {
+      "title": "فرماسیون سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — سریع"
+    },
+    {
+      "title": "فرماسیون تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — تو رند آخر"
+    },
+    {
+      "title": "فرماسیون بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — بعد از پچ"
+    },
+    {
+      "title": "فرماسیون با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — با تیم"
+    },
+    {
+      "title": "فرماسیون تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — تو کول‌داون"
+    },
+    {
+      "title": "فرماسیون بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فرماسیون — بدون کمریسک"
+    },
+    {
+      "title": "چطوری شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات شوت فینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات شوت فینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "شوت فینس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — برای مبتدی"
+    },
+    {
+      "title": "شوت فینس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — حرفه‌ای"
+    },
+    {
+      "title": "شوت فینس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — سریع"
+    },
+    {
+      "title": "شوت فینس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — تو رند آخر"
+    },
+    {
+      "title": "شوت فینس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — بعد از پچ"
+    },
+    {
+      "title": "شوت فینس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — با تیم"
+    },
+    {
+      "title": "شوت فینس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — تو کول‌داون"
+    },
+    {
+      "title": "شوت فینس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: شوت فینس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات ضرب آزاد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات ضرب آزاد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "ضرب آزاد برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — برای مبتدی"
+    },
+    {
+      "title": "ضرب آزاد حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — حرفه‌ای"
+    },
+    {
+      "title": "ضرب آزاد سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — سریع"
+    },
+    {
+      "title": "ضرب آزاد تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — تو رند آخر"
+    },
+    {
+      "title": "ضرب آزاد بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — بعد از پچ"
+    },
+    {
+      "title": "ضرب آزاد با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — با تیم"
+    },
+    {
+      "title": "ضرب آزاد تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — تو کول‌داون"
+    },
+    {
+      "title": "ضرب آزاد بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ضرب آزاد — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پنالتی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پنالتی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پنالتی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — برای مبتدی"
+    },
+    {
+      "title": "پنالتی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — حرفه‌ای"
+    },
+    {
+      "title": "پنالتی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — سریع"
+    },
+    {
+      "title": "پنالتی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — تو رند آخر"
+    },
+    {
+      "title": "پنالتی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — بعد از پچ"
+    },
+    {
+      "title": "پنالتی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — با تیم"
+    },
+    {
+      "title": "پنالتی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — تو کول‌داون"
+    },
+    {
+      "title": "پنالتی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پنالتی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات کرنر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات کرنر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کرنر برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — برای مبتدی"
+    },
+    {
+      "title": "کرنر حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — حرفه‌ای"
+    },
+    {
+      "title": "کرنر سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — سریع"
+    },
+    {
+      "title": "کرنر تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — تو رند آخر"
+    },
+    {
+      "title": "کرنر بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — بعد از پچ"
+    },
+    {
+      "title": "کرنر با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — با تیم"
+    },
+    {
+      "title": "کرنر تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — تو کول‌داون"
+    },
+    {
+      "title": "کرنر بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کرنر — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پاس عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پاس عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پاس عمقی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — برای مبتدی"
+    },
+    {
+      "title": "پاس عمقی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — حرفه‌ای"
+    },
+    {
+      "title": "پاس عمقی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — سریع"
+    },
+    {
+      "title": "پاس عمقی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — تو رند آخر"
+    },
+    {
+      "title": "پاس عمقی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — بعد از پچ"
+    },
+    {
+      "title": "پاس عمقی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — با تیم"
+    },
+    {
+      "title": "پاس عمقی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — تو کول‌داون"
+    },
+    {
+      "title": "پاس عمقی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پاس عمقی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات دیبل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات دیبل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "دیبل برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — برای مبتدی"
+    },
+    {
+      "title": "دیبل حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — حرفه‌ای"
+    },
+    {
+      "title": "دیبل سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — سریع"
+    },
+    {
+      "title": "دیبل تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — تو رند آخر"
+    },
+    {
+      "title": "دیبل بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — بعد از پچ"
+    },
+    {
+      "title": "دیبل با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — با تیم"
+    },
+    {
+      "title": "دیبل تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — تو کول‌داون"
+    },
+    {
+      "title": "دیبل بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دیبل — بدون کمریسک"
+    },
+    {
+      "title": "چطوری SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات SBC؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات SBC — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "SBC برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — برای مبتدی"
+    },
+    {
+      "title": "SBC حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — حرفه‌ای"
+    },
+    {
+      "title": "SBC سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — سریع"
+    },
+    {
+      "title": "SBC تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — تو رند آخر"
+    },
+    {
+      "title": "SBC بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — بعد از پچ"
+    },
+    {
+      "title": "SBC با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — با تیم"
+    },
+    {
+      "title": "SBC تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — تو کول‌داون"
+    },
+    {
+      "title": "SBC بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: SBC — بدون کمریسک"
+    },
+    {
+      "title": "چطوری مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات مارکت انتقالات؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات مارکت انتقالات — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "مارکت انتقالات برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — برای مبتدی"
+    },
+    {
+      "title": "مارکت انتقالات حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — حرفه‌ای"
+    },
+    {
+      "title": "مارکت انتقالات سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — سریع"
+    },
+    {
+      "title": "مارکت انتقالات تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — تو رند آخر"
+    },
+    {
+      "title": "مارکت انتقالات بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — بعد از پچ"
+    },
+    {
+      "title": "مارکت انتقالات با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — با تیم"
+    },
+    {
+      "title": "مارکت انتقالات تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — تو کول‌داون"
+    },
+    {
+      "title": "مارکت انتقالات بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مارکت انتقالات — بدون کمریسک"
+    },
+    {
+      "title": "چطوری دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات دفاع عمقی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات دفاع عمقی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "دفاع عمقی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — برای مبتدی"
+    },
+    {
+      "title": "دفاع عمقی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — حرفه‌ای"
+    },
+    {
+      "title": "دفاع عمقی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — سریع"
+    },
+    {
+      "title": "دفاع عمقی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — تو رند آخر"
+    },
+    {
+      "title": "دفاع عمقی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — بعد از پچ"
+    },
+    {
+      "title": "دفاع عمقی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — با تیم"
+    },
+    {
+      "title": "دفاع عمقی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — تو کول‌داون"
+    },
+    {
+      "title": "دفاع عمقی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: دفاع عمقی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات فشار بالا؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات فشار بالا — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "فشار بالا برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — برای مبتدی"
+    },
+    {
+      "title": "فشار بالا حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — حرفه‌ای"
+    },
+    {
+      "title": "فشار بالا سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — سریع"
+    },
+    {
+      "title": "فشار بالا تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — تو رند آخر"
+    },
+    {
+      "title": "فشار بالا بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — بعد از پچ"
+    },
+    {
+      "title": "فشار بالا با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — با تیم"
+    },
+    {
+      "title": "فشار بالا تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — تو کول‌داون"
+    },
+    {
+      "title": "فشار بالا بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فشار بالا — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پرس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — برای مبتدی"
+    },
+    {
+      "title": "پرس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — حرفه‌ای"
+    },
+    {
+      "title": "پرس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — سریع"
+    },
+    {
+      "title": "پرس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — تو رند آخر"
+    },
+    {
+      "title": "پرس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — بعد از پچ"
+    },
+    {
+      "title": "پرس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — با تیم"
+    },
+    {
+      "title": "پرس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — تو کول‌داون"
+    },
+    {
+      "title": "پرس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات درِوازه‌بان؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات درِوازه‌بان — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "درِوازه‌بان برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — برای مبتدی"
+    },
+    {
+      "title": "درِوازه‌بان حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — حرفه‌ای"
+    },
+    {
+      "title": "درِوازه‌بان سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — سریع"
+    },
+    {
+      "title": "درِوازه‌بان تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — تو رند آخر"
+    },
+    {
+      "title": "درِوازه‌بان بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — بعد از پچ"
+    },
+    {
+      "title": "درِوازه‌بان با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — با تیم"
+    },
+    {
+      "title": "درِوازه‌بان تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — تو کول‌داون"
+    },
+    {
+      "title": "درِوازه‌بان بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: درِوازه‌بان — بدون کمریسک"
+    },
+    {
+      "title": "چطوری مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات مهاجم نوک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات مهاجم نوک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "مهاجم نوک برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — برای مبتدی"
+    },
+    {
+      "title": "مهاجم نوک حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — حرفه‌ای"
+    },
+    {
+      "title": "مهاجم نوک سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — سریع"
+    },
+    {
+      "title": "مهاجم نوک تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — تو رند آخر"
+    },
+    {
+      "title": "مهاجم نوک بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — بعد از پچ"
+    },
+    {
+      "title": "مهاجم نوک با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — با تیم"
+    },
+    {
+      "title": "مهاجم نوک تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — تو کول‌داون"
+    },
+    {
+      "title": "مهاجم نوک بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مهاجم نوک — بدون کمریسک"
+    },
+    {
+      "title": "چطوری وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات وینگر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات وینگر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "وینگر برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — برای مبتدی"
+    },
+    {
+      "title": "وینگر حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — حرفه‌ای"
+    },
+    {
+      "title": "وینگر سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — سریع"
+    },
+    {
+      "title": "وینگر تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — تو رند آخر"
+    },
+    {
+      "title": "وینگر بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — بعد از پچ"
+    },
+    {
+      "title": "وینگر با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — با تیم"
+    },
+    {
+      "title": "وینگر تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — تو کول‌داون"
+    },
+    {
+      "title": "وینگر بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وینگر — بدون کمریسک"
+    },
+    {
+      "title": "چطوری هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات هافبک دفاعی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات هافبک دفاعی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "هافبک دفاعی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — برای مبتدی"
+    },
+    {
+      "title": "هافبک دفاعی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — حرفه‌ای"
+    },
+    {
+      "title": "هافبک دفاعی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — سریع"
+    },
+    {
+      "title": "هافبک دفاعی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — تو رند آخر"
+    },
+    {
+      "title": "هافبک دفاعی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — بعد از پچ"
+    },
+    {
+      "title": "هافبک دفاعی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — با تیم"
+    },
+    {
+      "title": "هافبک دفاعی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — تو کول‌داون"
+    },
+    {
+      "title": "هافبک دفاعی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هافبک دفاعی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پلیر مترایال؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پلیر مترایال — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پلیر مترایال برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — برای مبتدی"
+    },
+    {
+      "title": "پلیر مترایال حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — حرفه‌ای"
+    },
+    {
+      "title": "پلیر مترایال سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — سریع"
+    },
+    {
+      "title": "پلیر مترایال تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — تو رند آخر"
+    },
+    {
+      "title": "پلیر مترایال بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — بعد از پچ"
+    },
+    {
+      "title": "پلیر مترایال با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — با تیم"
+    },
+    {
+      "title": "پلیر مترایال تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — تو کول‌داون"
+    },
+    {
+      "title": "پلیر مترایال بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پلیر مترایال — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پک برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — برای مبتدی"
+    },
+    {
+      "title": "پک حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — حرفه‌ای"
+    },
+    {
+      "title": "پک سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — سریع"
+    },
+    {
+      "title": "پک تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — تو رند آخر"
+    },
+    {
+      "title": "پک بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — بعد از پچ"
+    },
+    {
+      "title": "پک با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — با تیم"
+    },
+    {
+      "title": "پک تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — تو کول‌داون"
+    },
+    {
+      "title": "پک بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پک — بدون کمریسک"
+    },
+    {
+      "title": "چطوری چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات چمیون شپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات چمیون شپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چمیون شپ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — برای مبتدی"
+    },
+    {
+      "title": "چمیون شپ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — حرفه‌ای"
+    },
+    {
+      "title": "چمیون شپ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — سریع"
+    },
+    {
+      "title": "چمیون شپ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — تو رند آخر"
+    },
+    {
+      "title": "چمیون شپ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — بعد از پچ"
+    },
+    {
+      "title": "چمیون شپ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — با تیم"
+    },
+    {
+      "title": "چمیون شپ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — تو کول‌داون"
+    },
+    {
+      "title": "چمیون شپ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: چمیون شپ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات فینال چهار؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات فینال چهار — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "فینال چهار برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — برای مبتدی"
+    },
+    {
+      "title": "فینال چهار حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — حرفه‌ای"
+    },
+    {
+      "title": "فینال چهار سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — سریع"
+    },
+    {
+      "title": "فینال چهار تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — تو رند آخر"
+    },
+    {
+      "title": "فینال چهار بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — بعد از پچ"
+    },
+    {
+      "title": "فینال چهار با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — با تیم"
+    },
+    {
+      "title": "فینال چهار تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — تو کول‌داون"
+    },
+    {
+      "title": "فینال چهار بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فینال چهار — بدون کمریسک"
+    },
+    {
+      "title": "چطوری تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات تیم پرس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات تیم پرس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "تیم پرس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — برای مبتدی"
+    },
+    {
+      "title": "تیم پرس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — حرفه‌ای"
+    },
+    {
+      "title": "تیم پرس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — سریع"
+    },
+    {
+      "title": "تیم پرس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — تو رند آخر"
+    },
+    {
+      "title": "تیم پرس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — بعد از پچ"
+    },
+    {
+      "title": "تیم پرس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — با تیم"
+    },
+    {
+      "title": "تیم پرس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — تو کول‌داون"
+    },
+    {
+      "title": "تیم پرس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تیم پرس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات کول‌داون؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات کول‌داون — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کول‌داون برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — برای مبتدی"
+    },
+    {
+      "title": "کول‌داون حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — حرفه‌ای"
+    },
+    {
+      "title": "کول‌داون سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — سریع"
+    },
+    {
+      "title": "کول‌داون تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — تو رند آخر"
+    },
+    {
+      "title": "کول‌داون بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — بعد از پچ"
+    },
+    {
+      "title": "کول‌داون با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — با تیم"
+    },
+    {
+      "title": "کول‌داون تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — تو کول‌داون"
+    },
+    {
+      "title": "کول‌داون بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کول‌داون — بدون کمریسک"
+    }
+  ]
+}

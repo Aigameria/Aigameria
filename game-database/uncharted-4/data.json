@@ -1,0 +1,143 @@
+{
+  "game_id": "uncharted-4",
+  "game_name": "Uncharted 4",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Roll / Take Cover",
+      "normal_action_en": "Snaps to low/high cover or rolls away from grenades",
+      "trial_behavior_en": "Trainer evaluates cover transition timing under heavy sniper fire",
+      "combo_context_en": "Roll from cover to cover",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Grappling Hook",
+      "normal_action_en": "Throws grappling hook to swing across ravines or drop on enemies",
+      "trial_behavior_en": "Trainer measures swing momentum and mid-air takedown trajectory",
+      "combo_context_en": "L1 swing -> time release at peak -> drop takedown",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Weapon",
+      "normal_action_en": "Precision crosshair zoom",
+      "trial_behavior_en": "Trainer checks recoil stability while moving",
+      "combo_context_en": "Snap aim to target",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire / Blind Fire",
+      "normal_action_en": "Fires weapon from shoulder or blind-fires from cover without exposing head",
+      "trial_behavior_en": "Trainer tests blind fire suppression against rushing shotgunners",
+      "combo_context_en": "Stay behind wall -> hold R2 blind fire",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Melee Strike",
+      "normal_action_en": "Hand-to-hand combat punch combo",
+      "trial_behavior_en": "Trainer evaluates dynamic environmental melee takedowns",
+      "combo_context_en": "Punch enemy near wall for environmental smash",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Roll / Take Cover",
+      "normal_action_en": "Snaps to low/high cover or rolls away from grenades",
+      "trial_behavior_en": "Trainer evaluates cover transition timing under heavy sniper fire",
+      "combo_context_en": "Roll from cover to cover",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Grappling Hook",
+      "normal_action_en": "Throws grappling hook to swing across ravines or drop on enemies",
+      "trial_behavior_en": "Trainer measures swing momentum and mid-air takedown trajectory",
+      "combo_context_en": "L1 swing -> time release at peak -> drop takedown",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Weapon",
+      "normal_action_en": "Precision crosshair zoom",
+      "trial_behavior_en": "Trainer checks recoil stability while moving",
+      "combo_context_en": "Snap aim to target",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire / Blind Fire",
+      "normal_action_en": "Fires weapon from shoulder or blind-fires from cover without exposing head",
+      "trial_behavior_en": "Trainer tests blind fire suppression against rushing shotgunners",
+      "combo_context_en": "Stay behind wall -> hold R2 blind fire",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Melee Strike",
+      "normal_action_en": "Hand-to-hand combat punch combo",
+      "trial_behavior_en": "Trainer evaluates dynamic environmental melee takedowns",
+      "combo_context_en": "Punch enemy near wall for environmental smash",
+      "timing_ms": 95
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Grapple Hook Aerial Takedowns and Blind Fire",
+      "layer": "controls",
+      "body": "Press L1 at grapple anchor points to swing. While swinging over guards, press Square when crosshair highlights red to execute an instant aerial knockout. Use R2 without L2 for blind-fire from cover."
+    },
+    {
+      "title": "Uncharted 4 Official Naughty Dog Archive",
+      "layer": "links",
+      "body": "Naughty Dog official production archives, patch history, and speedrun notes."
+    },
+    {
+      "title": "Cathedral Orion Constellation Beam Puzzle",
+      "layer": "puzzle",
+      "body": "In Chapter 8, rotate light dials behind church wall so light beams project onto corresponding star markings on wall to form the Orion constellation."
+    },
+    {
+      "title": "Founders Wheel Alignment Mechanism",
+      "layer": "puzzle",
+      "body": "In Chapter 11, line up geometric symbols on rotating pirate founder panels to match the pirate sketches in Nathan Drake's journal."
+    },
+    {
+      "title": "Cathedral Crosses — Orion Beam Puzzle",
+      "layer": "puzzle",
+      "body": ""
+    },
+    {
+      "title": "Avery's Grave Star Door",
+      "layer": "puzzle",
+      "body": ""
+    },
+    {
+      "title": "Crushing Difficulty Stealth Routes and Markings",
+      "layer": "tactics",
+      "body": "On Crushing difficulty, enemies spot Nathan quickly. Hide in tall grass, tag guards using L2 + L3, and eliminate patrols on perimeter flanks before advancing."
+    }
+  ],
+  "maps": [],
+  "qa": [
+    {
+      "title": "How many treasures and journal entries exist in Uncharted 4?",
+      "layer": "qa",
+      "body": "There are 109 collectible treasures, 25 journal entries, 23 journal notes, and 36 optional conversations across all chapters."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "game_id": "god-of-war",
+  "game_name": "God of War",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Interact / Stun Grab",
+      "normal_action_en": "Performs brutal R3/Circle finisher on fully stunned enemies",
+      "trial_behavior_en": "Trainer monitors enemy stun bar fill rate",
+      "combo_context_en": "Fill stun bar -> press circle for instant kill",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Dodge / Roll",
+      "normal_action_en": "Quick step on tap; double tap for evasive roll",
+      "trial_behavior_en": "Trainer checks red-ring attack dodge timing (unblockable strikes)",
+      "combo_context_en": "Double tap cross to roll clear of red-ring slam",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Block / Shield Parry",
+      "normal_action_en": "Raises Guardian Shield; tap before impact for perfect parry",
+      "trial_behavior_en": "Trainer evaluates 120ms parry window against yellow-ring attacks",
+      "combo_context_en": "Tap L1 right before strike impacts shield",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Axe Throw",
+      "normal_action_en": "Aims Leviathan Axe for ranged throw at weak points or realm bells",
+      "trial_behavior_en": "Trainer checks reticle tracking on blue Nornir bell targets",
+      "combo_context_en": "Aim L2 -> throw R1/R2 -> press triangle to recall",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l3_r3",
+      "platform": "ps5",
+      "label_en": "Spartan Rage",
+      "normal_action_en": "Activates invincible Spartan Rage mode with health regeneration",
+      "trial_behavior_en": "Trainer tests Spartan Rage pop as an emergency interrupt when hit",
+      "combo_context_en": "Press L3+R3 immediately upon taking heavy stagger",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Light Attack",
+      "normal_action_en": "Fast Leviathan Axe or Blades of Chaos sweep",
+      "trial_behavior_en": "Trainer checks combo string timing and stun bar accumulation",
+      "combo_context_en": "R1 -> R1 -> R1 combo",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Heavy Attack / Cleave",
+      "normal_action_en": "High stagger overhead cleave or crowd-clearing smash",
+      "trial_behavior_en": "Trainer measures charge cleave windup against enemy hyper-armor",
+      "combo_context_en": "Hold R2 for execution cleave",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Recall Axe / Weapon Element",
+      "normal_action_en": "Recalls thrown Leviathan Axe to Kratos's hand; catches hit enemies on return path",
+      "trial_behavior_en": "Trainer calculates axe return trajectory for back-hit damage",
+      "combo_context_en": "Position enemy between Kratos and lodged axe -> recall",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Dodge / Roll",
+      "normal_action_en": "Quick step on tap; double tap for evasive roll",
+      "trial_behavior_en": "Trainer checks red-ring attack dodge timing (unblockable strikes)",
+      "combo_context_en": "Double tap cross to roll clear of red-ring slam",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Interact / Stun Grab",
+      "normal_action_en": "Performs brutal R3/Circle finisher on fully stunned enemies",
+      "trial_behavior_en": "Trainer monitors enemy stun bar fill rate",
+      "combo_context_en": "Fill stun bar -> press circle for instant kill",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "l3_r3",
+      "platform": "xbox",
+      "label_en": "Spartan Rage",
+      "normal_action_en": "Activates invincible Spartan Rage mode with health regeneration",
+      "trial_behavior_en": "Trainer tests Spartan Rage pop as an emergency interrupt when hit",
+      "combo_context_en": "Press L3+R3 immediately upon taking heavy stagger",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Block / Shield Parry",
+      "normal_action_en": "Raises Guardian Shield; tap before impact for perfect parry",
+      "trial_behavior_en": "Trainer evaluates 120ms parry window against yellow-ring attacks",
+      "combo_context_en": "Tap L1 right before strike impacts shield",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Axe Throw",
+      "normal_action_en": "Aims Leviathan Axe for ranged throw at weak points or realm bells",
+      "trial_behavior_en": "Trainer checks reticle tracking on blue Nornir bell targets",
+      "combo_context_en": "Aim L2 -> throw R1/R2 -> press triangle to recall",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Light Attack",
+      "normal_action_en": "Fast Leviathan Axe or Blades of Chaos sweep",
+      "trial_behavior_en": "Trainer checks combo string timing and stun bar accumulation",
+      "combo_context_en": "R1 -> R1 -> R1 combo",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Heavy Attack / Cleave",
+      "normal_action_en": "High stagger overhead cleave or crowd-clearing smash",
+      "trial_behavior_en": "Trainer measures charge cleave windup against enemy hyper-armor",
+      "combo_context_en": "Hold R2 for execution cleave",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Recall Axe / Weapon Element",
+      "normal_action_en": "Recalls thrown Leviathan Axe to Kratos's hand; catches hit enemies on return path",
+      "trial_behavior_en": "Trainer calculates axe return trajectory for back-hit damage",
+      "combo_context_en": "Position enemy between Kratos and lodged axe -> recall",
+      "timing_ms": 85
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Classic vs Default Keybinds",
+      "layer": "controls",
+      "body": "Switch to Classic controls (Square/Triangle for light/heavy attacks) if preferred for traditional hack-and-slash feel, or keep R1/R2 for dedicated thumbstick camera aiming during throws."
+    },
+    {
+      "title": "Atreus Arrow Command Quick-Fire",
+      "layer": "controls",
+      "body": "Tap Square repeatedly while attacking to direct Atreus to fire arrows into your targeted enemy, maintaining continuous stagger lock."
+    },
+    {
+      "title": "PlayStation God of War Official Guide",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for GOD-OF-WAR: PlayStation God of War Official Guide"
+    },
+    {
+      "title": "Shield Parry Counter & Realm Shift",
+      "layer": "mechanic",
+      "body": "Tap L1 right before an enemy yellow-ring attack lands to execute a perfect shield parry; equipping the Talisman of Kvasir creates a Realm Shift that slows time for 3 seconds on last-second dodges."
+    },
+    {
+      "title": "Axe Frost vs Blade Burn Synergy",
+      "layer": "mechanic",
+      "body": "Frost debuffs freeze enemy movement and amplify subsequent physical impacts; follow up with Blades of Chaos fire attacks to trigger Vaporize elemental bursts."
+    },
+    {
+      "title": "Runic Attack Cooldown Cycling",
+      "layer": "mechanic",
+      "body": "Equip fast Light Runic attacks (e.g. Wrath of the Frost Ancient, Hel's Touch) for rapid interrupts and heavy Runic attacks for massive invulnerable crowd clearance."
+    },
+    {
+      "title": "Valkyrie Sigrun Mastery Loop",
+      "layer": "tactics",
+      "body": "Memorize unblockable red-ring attacks: roll immediately when she takes to the air for a diving scythe strike; throw the axe when she hovers for an aerial flash attack."
+    },
+    {
+      "title": "Stun Finisher Crowd Control",
+      "layer": "tactics",
+      "body": "Utilize bare-handed combat and Atreus light arrows to fill enemy stun meters rapidly, triggering cinematic instant-kill grabs that grant full invulnerability frames."
+    },
+    {
+      "title": "Leviathan Axe Recall Stun and Combo Chaining",
+      "layer": "controls",
+      "body": "Throw Leviathan Axe with L2 + R2 to freeze distant enemies. Fight bare-handed with R1 combos to rapidly fill enemy Stun meters, then press Triangle to recall axe through the target for back damage."
+    },
+    {
+      "title": "God of War Official PlayStation Guide",
+      "layer": "links",
+      "body": "PlayStation official trophy guide, runic ability lists, and Valkyrie strategies."
+    },
+    {
+      "title": "Nornir Rune Seal Chest Unlock Guide",
+      "layer": "puzzle",
+      "body": "Locate 3 rune seals matching symbols on locked Nornir chest. Ring spinning bells quickly before timer resets, or shatter hidden rune jars with axe throws to earn Idunn Apples and Blood Mead Horns."
+    },
+    {
+      "title": "Nornir Chest Rune Seals",
+      "layer": "puzzle",
+      "body": ""
+    },
+    {
+      "title": "Valkyrie Sigrun Attack Counter Patterns",
+      "layer": "tactics",
+      "body": "When Sigrun jumps into the air to blind the arena, turn Kratos around instantly using Quick Turn (Down on D-Pad). When she flies with staff aloft, throw axe immediately to stagger her out of the attack."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Realm of Midgard & Lake of Nine",
+      "layer": "maps",
+      "body": "Expansive central hub connecting to ancient barrows, Valkyrie council seats, and dwarven smithies."
+    },
+    {
+      "title": "Alfheim (Light & Dark Elf Sanctuary)",
+      "layer": "maps",
+      "body": "Ethereal realm featuring light crystal bridges, hive roots that require multi-target axe throws, and elven temple sanctums."
+    },
+    {
+      "title": "Niflheim & Muspelheim (Challenge Arenas)",
+      "layer": "maps",
+      "body": "Deadly mist maze with survival timers and trial chambers testing endurance combat against high-tier Draugr and Valkyries."
+    },
+    {
+      "title": "Niflheim Mist Realm Maze Farming Route",
+      "layer": "maps",
+      "body": "Move in a continuous clockwise circle through Ivaldi's Workshop. Open every chest in perimeter rooms before returning to center to accumulate Anchor of Fog items."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I open Nornir Rune Chests with bells?",
+      "layer": "qa",
+      "body": "Identify all 3 rune bells in the environment; position Kratos with a clear line of sight to all three; throw the axe in rapid succession so all three bells chime within 5 seconds."
+    },
+    {
+      "title": "What is the best armor set for endgame combat?",
+      "layer": "qa",
+      "body": "The Valkyrie Armor set or Deadly Mist set from Niflheim offers the highest total stat spread, rapid cooldown reduction, and passive health regeneration."
+    },
+    {
+      "title": "Which armor set offers highest cooldown and strength in endgame?",
+      "layer": "qa",
+      "body": "The Valkyrie Armor Set (looted from defeating Valkyries) provides elite stats across Strength, Defense, Runic, and massive Cooldown reduction for runic attacks."
+    }
+  ]
+}

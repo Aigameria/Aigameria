@@ -1,0 +1,1202 @@
+{
+  "game_id": "gta-v",
+  "game_name": "Grand Theft Auto V",
+  "realm": "story",
+  "genre": "sandbox",
+  "buttons": [
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Sprint / Accelerate / Climb",
+      "normal_action_en": "Tap repeatedly for full sprint; climb ledges and fences.",
+      "trial_behavior_en": "Sprint cadence trainer: rhythm tap at 180bpm without burning full stamina.",
+      "combo_context_en": "While aiming (L2), press Cross while tilting stick to execute combat roll.",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Down Sight / Vehicle Reverse",
+      "normal_action_en": "Enters precision targeting lock; vehicle brake and reverse.",
+      "trial_behavior_en": "Snap-aim calibration: snap reticle from target to target within 200ms.",
+      "combo_context_en": "Hold L2 + click L3+R3 for Michael bullet-time slow motion.",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "l3_r3",
+      "platform": "ps5",
+      "label_en": "Special Ability Trigger",
+      "normal_action_en": "Franklin driving slow-mo, Michael marksman focus, Trevor rampage.",
+      "trial_behavior_en": "Special gauge management: maximize duration across high-speed obstacles.",
+      "combo_context_en": "Trigger during high-speed police spikes to steer precisely between gaps.",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Take Cover",
+      "normal_action_en": "Snaps against walls, barriers, and low vehicle panels for cover.",
+      "trial_behavior_en": "Cover transition test: swap between adjacent pillars without taking fire.",
+      "combo_context_en": "While in cover, press R2 without aiming for blind-fire suppression.",
+      "timing_ms": 170
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire Weapon / Vehicle Accelerate",
+      "normal_action_en": "Discharges active firearm; full throttle vehicle throttle.",
+      "trial_behavior_en": "Reaction time trigger: fire instant headshot upon visual pop-up target.",
+      "combo_context_en": "Drive-by: hold L1 to aim sidearm, press R2 to fire through car window.",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Jump / Dive / Handbrake",
+      "normal_action_en": "Leaps forward; vehicle handbrake for sharp drifting turns.",
+      "trial_behavior_en": "Drift line trial: initiate 90-degree corner slide at 80mph.",
+      "combo_context_en": "Sprint (Cross) + Jump (Square) triggers forward ragdoll dive.",
+      "timing_ms": 190
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Sprint / Climb / Roll",
+      "normal_action_en": "Rapid sprint and vault over barriers.",
+      "trial_behavior_en": "Combat obstacle course: vault, roll, and sprint timing.",
+      "combo_context_en": "Aim (LT) + Direction + A triggers evasive roll.",
+      "timing_ms": 180
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Special Ability Usage (Franklin, Michael, Trevor)",
+      "layer": "controls",
+      "body": "Click L3 + R3 to activate character abilities: Franklin slows time while driving for sharp 100mph turns; Michael enters slow-motion bullet time; Trevor takes 50% reduced damage while dealing double."
+    },
+    {
+      "title": "Character Switch Wanted Level Reset",
+      "layer": "glitch",
+      "body": "In Story Mode, when pursued by 5-star police, switch to an alternate character briefly, then switch back to clear police line of sight immediately."
+    },
+    {
+      "title": "Combat Roll Reticle Reset Cancel",
+      "layer": "glitch",
+      "body": "While aiming down sights, tapping jump + direction rolls your character and breaks enemy auto-aim locks on controller. Tapping swap weapon immediately at roll conclusion resets first-shot accuracy."
+    },
+    {
+      "title": "Subway Tunnel 5-Star Police Evasion Route",
+      "layer": "glitch",
+      "body": "Drive directly into the subterranean subway tunnel entrance near the Los Santos Storm Drain. Police AI cannot path underground, allowing a 5-star wanted level to dissipate safely within 60 seconds."
+    },
+    {
+      "title": "Grand Theft Auto V Official Guide",
+      "layer": "links",
+      "body": "Rockstar Games official guide, Social Club leaderboards, and GTA Online patch logs."
+    },
+    {
+      "title": "Rockstar Games Social Club & Heist Hub",
+      "layer": "links",
+      "body": "Official Rockstar Games community tracker, crew leaderboards, and weekly GTA Online bonuses."
+    },
+    {
+      "title": "Stock Market Lester Assassination Mission Guide",
+      "layer": "tactics",
+      "body": "Save Lester Assassination missions until after the Final Heist ($30M per character). Invest team funds into targeted stocks (Betta Pharmaceuticals, Debonaire, Fruit) before and after missions to reach $2.1B max cash."
+    },
+    {
+      "title": "Cayo Perico Solo Infiltration Drainage Pipe Route",
+      "layer": "tactics",
+      "body": "Choose Kosatka submarine approach and Drainage Tunnel infiltration point. Equip Cutting Torch and Conspirators weapon loadout. Infiltrate El Rubio compound, loot primary objective, and swim south off the cliff to escape in under 11 minutes for Elite Challenge."
+    },
+    {
+      "title": "Lester Stock Market Assassination Portfolio Schedule",
+      "layer": "tactics",
+      "body": "Hotel Assassination: Betta Pharmaceuticals (sell at +80%). Multi-Target: Debonaire (sell at +80%, then invest in Redwood and sell at +300%). Vice: Fruit (sell at +50%). Bus: Vapid (buy after drop, sell at +100%). Invest all $30M from final heist to hit $2.1B max cash."
+    },
+    {
+      "title": "CEO Vehicle Cargo Top Range Sourcing Trick",
+      "layer": "tactics",
+      "body": "Store 10 standard range and 10 mid range vehicles in your vehicle warehouse without selling them. The game algorithm will then guarantee 100% top range sports car sourcing missions (T20, Osiris, Reaper) for maximum $80K export profit per car."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Grand Theft Auto V?",
+      "layer": "controls",
+      "body": "Three-protagonist switching (Michael, Franklin, Trevor) with unique special abilities (bullet time, driving slow-mo, rage); GTA Online criminal enterprise management (CEO, MC Club, Nightclub, Acid Lab, Kosatka); Heist planning, stealth routing, and multi-stage finale execution; Vehicle handling physics, Hao's Special Works (HSW) performance upgrades in the Enhanced edition, and aerial combat; Roleplay (FiveM) and custom community server economies on PC"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Grand Theft Auto V?",
+      "layer": "controls",
+      "body": "Los Santos, Blaine County, Mount Chiliad, Paleto Bay, Fort Zancudo, Cayo Perico"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Grand Theft Auto V?",
+      "layer": "controls",
+      "body": "Solo Cayo Perico Heist grinding using the Kosatka submarine and Drainage Tunnel stealth entry for consistent high hourly cash | Passive income stacking by linking Nightclub Warehouse technicians to MC Businesses, Bunker, and Cargo while running Acid Lab deliveries | Story Mode stock market manipulation by saving Lester's Assassination missions until after The Big Score to maximize LCN/BAWSAQ returns | Running Invite-Only sessions in GTA Online to complete sell missions and heist preps without public lobby griefing"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Grand Theft Auto V?",
+      "layer": "controls",
+      "body": "Keep snacks and Super Heavy Armor stocked and eat snacks from cover or via the weapon wheel shortcut to skip the eating animation | Purchase the Armored Kuruma early in GTA Online to make NPC combat missions and heist setups nearly risk-free | Register as a CEO or MC President only right before starting business work to avoid daily property upkeep fees and raid timers | In Story Mode, invest all three protagonists' money into the target stocks before and after each of Lester's Assassination contracts"
+    },
+    {
+      "title": "Do Enhanced and Legacy PC players share Online lobbies?",
+      "layer": "controls",
+      "body": "No, GTA V Enhanced and GTA V Legacy use separate multiplayer pools, though Legacy characters can migrate once to Enhanced."
+    },
+    {
+      "title": "v7upSln/Apartments-Trade-In-Exploit",
+      "layer": "glitch",
+      "body": "An automation for a glitch in gta 5 online. Works on enhanced"
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Grand Theft Auto V?",
+      "layer": "glitch",
+      "body": "Curb boosting (driving over uneven curbs, bumps, or rumble strips to trigger suspension compression speed boosts) | Brake boosting (tapping brake/handbrake while passing over small terrain bumps to accelerate past normal top speeds) | Double-clutching / mid-drive speed boost (tapping handbrake and throttle during the 2nd-to-3rd gear shift in RWD cars for instant acceleration)"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Military Base Fort Zancudo Jet Infiltration",
+      "layer": "maps",
+      "body": "Approach Fort Zancudo from the northern mountain cliff in a fast sports car, leap over perimeter fence, sprint to open hangar, jump into P-996 Lazer jet, and fly low across ocean to evade homing missiles."
+    },
+    {
+      "title": "Fort Zancudo Military Airbase Layout & Jet Hangars",
+      "layer": "maps",
+      "body": "Fort Zancudo is located on the western coast of San Andreas. Enter via the northern cliff jump or south gate. The P-996 Lazer jet sits inside the primary open hangar adjacent to the runway control tower."
+    },
+    {
+      "title": "Diamond Casino and Resort Vault Floorplan",
+      "layer": "maps",
+      "body": "Located off Vinewood Park Drive. Access points include Staff Lobby, Waste Disposal, and Roof Helipad. Maintenance staff disguise allows zero-heat transit to the lower security vault level."
+    },
+    {
+      "title": "Mount Chiliad Mural & Peak Cable Car Station",
+      "layer": "maps",
+      "body": "The tallest peak in San Andreas. The cable car station at the summit houses the famous Chiliad UFO mural. At 3:00 AM during stormy weather, a holographic UFO appears directly above the wooden viewing platform."
+    },
+    {
+      "title": "Cayo Perico Island Compound & Airfield Loot Sheds",
+      "layer": "maps",
+      "body": "Secondary loot targets (cocaine, gold, paintings) spawn across the North Dock, Main Dock, and Airport hangars. Scope the airfield lockup cameras during prep to plan optimal solo bag filling."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Which crew members provide the best value on heists?",
+      "layer": "qa",
+      "body": "Select cheap crew members who gain stats without asking for higher cuts (e.g. Rickie Lukens hacker for 4%, Packie McReary gunman for 8%). Maximizes final payout."
+    },
+    {
+      "title": "What is the fastest land vehicle in GTA Online?",
+      "layer": "qa",
+      "body": "The BF Weevil Custom with HSW (Hao's Special Works) performance upgrades reaches a top speed of 137.5 mph, making it the fastest land car in straight-line acceleration."
+    },
+    {
+      "title": "How to unlock the Packie McReary gunman for heists in GTA V?",
+      "layer": "qa",
+      "body": "Encounter the random event outside the Dollar Pills pharmacy in Strawberry. Help Packie and his accomplice escape police in a getaway car to recruit him as a high-skill, low-cut heist crew member."
+    },
+    {
+      "title": "چطوری هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات هیست کاسینو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات هیست کاسینو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "هیست کاسینو برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — برای مبتدی"
+    },
+    {
+      "title": "هیست کاسینو حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — حرفه‌ای"
+    },
+    {
+      "title": "هیست کاسینو سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — سریع"
+    },
+    {
+      "title": "هیست کاسینو تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — تو رند آخر"
+    },
+    {
+      "title": "هیست کاسینو بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — بعد از پچ"
+    },
+    {
+      "title": "هیست کاسینو با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — با تیم"
+    },
+    {
+      "title": "هیست کاسینو تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — تو کول‌داون"
+    },
+    {
+      "title": "هیست کاسینو بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست کاسینو — بدون کمریسک"
+    },
+    {
+      "title": "چطوری هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات هیست پاسیفیک؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات هیست پاسیفیک — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "هیست پاسیفیک برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — برای مبتدی"
+    },
+    {
+      "title": "هیست پاسیفیک حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — حرفه‌ای"
+    },
+    {
+      "title": "هیست پاسیفیک سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — سریع"
+    },
+    {
+      "title": "هیست پاسیفیک تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — تو رند آخر"
+    },
+    {
+      "title": "هیست پاسیفیک بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — بعد از پچ"
+    },
+    {
+      "title": "هیست پاسیفیک با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — با تیم"
+    },
+    {
+      "title": "هیست پاسیفیک تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — تو کول‌داون"
+    },
+    {
+      "title": "هیست پاسیفیک بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیست پاسیفیک — بدون کمریسک"
+    },
+    {
+      "title": "چطوری VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات VIP مأموریت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات VIP مأموریت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "VIP مأموریت برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — برای مبتدی"
+    },
+    {
+      "title": "VIP مأموریت حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — حرفه‌ای"
+    },
+    {
+      "title": "VIP مأموریت سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — سریع"
+    },
+    {
+      "title": "VIP مأموریت تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — تو رند آخر"
+    },
+    {
+      "title": "VIP مأموریت بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — بعد از پچ"
+    },
+    {
+      "title": "VIP مأموریت با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — با تیم"
+    },
+    {
+      "title": "VIP مأموریت تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — تو کول‌داون"
+    },
+    {
+      "title": "VIP مأموریت بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: VIP مأموریت — بدون کمریسک"
+    },
+    {
+      "title": "چطوری بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات بیزینس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات بیزینس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بیزینس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — برای مبتدی"
+    },
+    {
+      "title": "بیزینس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — حرفه‌ای"
+    },
+    {
+      "title": "بیزینس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — سریع"
+    },
+    {
+      "title": "بیزینس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — تو رند آخر"
+    },
+    {
+      "title": "بیزینس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — بعد از پچ"
+    },
+    {
+      "title": "بیزینس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — با تیم"
+    },
+    {
+      "title": "بیزینس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — تو کول‌داون"
+    },
+    {
+      "title": "بیزینس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بیزینس — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پول سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پول سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پول سریع برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — برای مبتدی"
+    },
+    {
+      "title": "پول سریع حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — حرفه‌ای"
+    },
+    {
+      "title": "پول سریع سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — سریع"
+    },
+    {
+      "title": "پول سریع تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — تو رند آخر"
+    },
+    {
+      "title": "پول سریع بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — بعد از پچ"
+    },
+    {
+      "title": "پول سریع با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — با تیم"
+    },
+    {
+      "title": "پول سریع تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — تو کول‌داون"
+    },
+    {
+      "title": "پول سریع بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پول سریع — بدون کمریسک"
+    },
+    {
+      "title": "چطوری بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات بهترین ماشین؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات بهترین ماشین — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ماشین برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — برای مبتدی"
+    },
+    {
+      "title": "بهترین ماشین حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — حرفه‌ای"
+    },
+    {
+      "title": "بهترین ماشین سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — سریع"
+    },
+    {
+      "title": "بهترین ماشین تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — تو رند آخر"
+    },
+    {
+      "title": "بهترین ماشین بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — بعد از پچ"
+    },
+    {
+      "title": "بهترین ماشین با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — با تیم"
+    },
+    {
+      "title": "بهترین ماشین تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — تو کول‌داون"
+    },
+    {
+      "title": "بهترین ماشین بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: بهترین ماشین — بدون کمریسک"
+    },
+    {
+      "title": "چطوری تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات تعقیب؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات تعقیب — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "تعقیب برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — برای مبتدی"
+    },
+    {
+      "title": "تعقیب حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — حرفه‌ای"
+    },
+    {
+      "title": "تعقیب سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — سریع"
+    },
+    {
+      "title": "تعقیب تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — تو رند آخر"
+    },
+    {
+      "title": "تعقیب بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — بعد از پچ"
+    },
+    {
+      "title": "تعقیب با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — با تیم"
+    },
+    {
+      "title": "تعقیب تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — تو کول‌داون"
+    },
+    {
+      "title": "تعقیب بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: تعقیب — بدون کمریسک"
+    },
+    {
+      "title": "چطوری ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات ۵ ستاره؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات ۵ ستاره — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "۵ ستاره برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — برای مبتدی"
+    },
+    {
+      "title": "۵ ستاره حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — حرفه‌ای"
+    },
+    {
+      "title": "۵ ستاره سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — سریع"
+    },
+    {
+      "title": "۵ ستاره تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — تو رند آخر"
+    },
+    {
+      "title": "۵ ستاره بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — بعد از پچ"
+    },
+    {
+      "title": "۵ ستاره با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — با تیم"
+    },
+    {
+      "title": "۵ ستاره تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — تو کول‌داون"
+    },
+    {
+      "title": "۵ ستاره بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ۵ ستاره — بدون کمریسک"
+    },
+    {
+      "title": "چطوری رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات رانندگی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات رانندگی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "رانندگی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — برای مبتدی"
+    },
+    {
+      "title": "رانندگی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — حرفه‌ای"
+    },
+    {
+      "title": "رانندگی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — سریع"
+    },
+    {
+      "title": "رانندگی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — تو رند آخر"
+    },
+    {
+      "title": "رانندگی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — بعد از پچ"
+    },
+    {
+      "title": "رانندگی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — با تیم"
+    },
+    {
+      "title": "رانندگی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — تو کول‌داون"
+    },
+    {
+      "title": "رانندگی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رانندگی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات کشتن سریع؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات کشتن سریع — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کشتن سریع برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — برای مبتدی"
+    },
+    {
+      "title": "کشتن سریع حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — حرفه‌ای"
+    },
+    {
+      "title": "کشتن سریع سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — سریع"
+    },
+    {
+      "title": "کشتن سریع تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — تو رند آخر"
+    },
+    {
+      "title": "کشتن سریع بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — بعد از پچ"
+    },
+    {
+      "title": "کشتن سریع با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — با تیم"
+    },
+    {
+      "title": "کشتن سریع تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — تو کول‌داون"
+    },
+    {
+      "title": "کشتن سریع بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کشتن سریع — بدون کمریسک"
+    },
+    {
+      "title": "چطوری هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات هیلی‌کوپتر؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات هیلی‌کوپتر — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "هیلی‌کوپتر برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — برای مبتدی"
+    },
+    {
+      "title": "هیلی‌کوپتر حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — حرفه‌ای"
+    },
+    {
+      "title": "هیلی‌کوپتر سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — سریع"
+    },
+    {
+      "title": "هیلی‌کوپتر تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — تو رند آخر"
+    },
+    {
+      "title": "هیلی‌کوپتر بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — بعد از پچ"
+    },
+    {
+      "title": "هیلی‌کوپتر با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — با تیم"
+    },
+    {
+      "title": "هیلی‌کوپتر تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — تو کول‌داون"
+    },
+    {
+      "title": "هیلی‌کوپتر بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: هیلی‌کوپتر — بدون کمریسک"
+    },
+    {
+      "title": "What is the difference between GTA V Enhanced and GTA V Legacy on PC?",
+      "layer": "qa",
+      "body": "GTA V Enhanced (released on PC in March 2025) adds ray-tracing, Hao's Special Works (HSW) vehicles, Wildlife Photography, and Career Progress, while GTA V Legacy retains the original PC build and FiveM compatibility."
+    },
+    {
+      "title": "Can I play GTA Online businesses solo?",
+      "layer": "qa",
+      "body": "Yes, Rockstar enabled all major business sell missions, heists like Cayo Perico, and Nightclub sales in private Invite-Only sessions."
+    }
+  ]
+}

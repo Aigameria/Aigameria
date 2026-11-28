@@ -1,0 +1,170 @@
+{
+  "game_id": "rainbow-six-siege",
+  "game_name": "Rainbow Six Siege",
+  "realm": "shooter",
+  "genre": "tactical_shooter",
+  "buttons": [
+    {
+      "button_id": "5",
+      "platform": "pc",
+      "label_en": "Observation Drone / Cameras",
+      "normal_action_en": "Enters drone control or camera feed",
+      "trial_behavior_en": "Trainer measures drone info gathering speed before operator push",
+      "combo_context_en": "Drone check -> exit -> push",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "c",
+      "platform": "pc",
+      "label_en": "Crouch",
+      "normal_action_en": "Toggles crouch stance for low angle clearing",
+      "trial_behavior_en": "Trainer tests crouch-walking audio discipline on reinforced floors",
+      "combo_context_en": "Slow crouch clearance",
+      "timing_ms": 130
+    },
+    {
+      "button_id": "e",
+      "platform": "pc",
+      "label_en": "Lean Right",
+      "normal_action_en": "Tilts operator torso and head right around cover",
+      "trial_behavior_en": "Trainer evaluates right-hand peek advantage geometry",
+      "combo_context_en": "E peek -> pre-fire -> reset",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "g",
+      "platform": "pc",
+      "label_en": "Secondary Gadget",
+      "normal_action_en": "Deploys frag grenade, flash, smoke, or breach charge",
+      "trial_behavior_en": "Trainer checks grenade cook timing (3s) before room clearance",
+      "combo_context_en": "Cook grenade -> toss through drone hole",
+      "timing_ms": 180
+    },
+    {
+      "button_id": "middle_mouse",
+      "platform": "pc",
+      "label_en": "Unique Operator Gadget",
+      "normal_action_en": "Activates hard breach, EMP, stim pistol, or gadget scanner",
+      "trial_behavior_en": "Trainer evaluates gadget placement on soft vs reinforced walls",
+      "combo_context_en": "Deploy hard breach on reinforcement",
+      "timing_ms": 200
+    },
+    {
+      "button_id": "mouse1",
+      "platform": "pc",
+      "label_en": "Primary Fire",
+      "normal_action_en": "Fires weapon in semi, burst, or full-auto",
+      "trial_behavior_en": "Trainer measures first-shot recoil kick compensation on 1x/2.5x optics",
+      "combo_context_en": "Snap to head height -> burst",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "mouse2",
+      "platform": "pc",
+      "label_en": "Aim Down Sights (ADS)",
+      "normal_action_en": "Raises weapon optic for pinpoint precision",
+      "trial_behavior_en": "Trainer tests quick-ADS transition while leaning around barricades",
+      "combo_context_en": "Lean -> ADS -> peek",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "q",
+      "platform": "pc",
+      "label_en": "Lean Left",
+      "normal_action_en": "Tilts operator torso and head left around cover",
+      "trial_behavior_en": "Trainer detects quick-lean peek timing (Q-E jiggle) without exposing torso",
+      "combo_context_en": "Q peek -> fire -> un-lean",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Vault / Rappel",
+      "normal_action_en": "Vaults window frames, deployable shields, or scales exterior walls",
+      "trial_behavior_en": "Trainer checks inverted rappel entry angles",
+      "combo_context_en": "Rappel swing breach",
+      "timing_ms": 150
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Lean Without Aiming Setup",
+      "layer": "controls",
+      "body": "Configure PC lean keys to Q and E or swap to mouse thumb buttons; on console ensure sensitivity curve is set to Updated with lower deadzones (5%) for micro-recoil control."
+    },
+    {
+      "title": "Aspect Ratio & FOV Advantage",
+      "layer": "controls",
+      "body": "Most competitive pros utilize 4:3 or 16:10 aspect ratio with 84-90 FOV; this widens character models horizontally, making distant pixel heads significantly easier to hit."
+    },
+    {
+      "title": "Ubisoft R6 Siege Designer Notes & Balancing",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for RAINBOW-SIX-SIEGE: Ubisoft R6 Siege Designer Notes & Balancing"
+    },
+    {
+      "title": "R6 Siege Operator Counter Index",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for RAINBOW-SIX-SIEGE: R6 Siege Operator Counter Index"
+    },
+    {
+      "title": "Soft Wall Destruction & Vertical Play",
+      "layer": "mechanic",
+      "body": "Floors and ceilings above bomb sites are mostly destructible. Sledge, Buck, and Ram can open ceiling beams from above, forcing defenders out of anchor positions behind reinforced shields."
+    },
+    {
+      "title": "Pixel Peeks & Crosshair Placement",
+      "layer": "mechanic",
+      "body": "Angle your sightline through a 1-inch bullet hole or door barricade crack. Keep reticle permanently locked at crouch-head height (1.2 meters) when holding angles against common push routes."
+    },
+    {
+      "title": "Drone Economy & Pre-Placement",
+      "layer": "mechanic",
+      "body": "Never throw away your prep-phase drone into the objective room. Park drones in common defender flank routes (e.g. Red Stairs, Skylight) to act as static security cameras during execute."
+    },
+    {
+      "title": "Sound Cues & Footstep Triangulation",
+      "layer": "mechanic",
+      "body": "Sound travels through the shortest physical opening in Siege. Punch a single hole in barricades or soft walls to allow sound waves to travel directly, alerting you to silent-crouch flankers."
+    },
+    {
+      "title": "Hard Breach Coordination Protocol",
+      "layer": "tactics",
+      "body": "Thermite/Ace + Thatcher/Impact EMP + soft breacher. Disable anti-breach batteries (Bandit/Mute), breach exterior reinforced wall, smoke plant line, and plant defuser behind monty shield."
+    },
+    {
+      "title": "Roamer Delay & Wasted Time Meta",
+      "layer": "tactics",
+      "body": "Roamers (Jager, Vigil, Solis) must not prioritize getting 3 kills; their primary job is burning 2 minutes off the attack clock by forcing attackers to drone every corner before reaching site."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Clubhouse (Competitive Classic)",
+      "layer": "maps",
+      "body": "CCTV / Cash site defense relies on holding Garage rafters and Red Stairs. Attackers require Maverick or Thermite to breach the exterior Cash wall while clearing rafters with frag grenades."
+    },
+    {
+      "title": "Oregon (Anchor Essential)",
+      "layer": "maps",
+      "body": "Laundry / Supply closet basement defense demands Mira window placements and an active Kaid / Bandit trick on the main Hatch to deny fast vertical drops."
+    },
+    {
+      "title": "Bank (Long Sightlines)",
+      "layer": "maps",
+      "body": "Lobby and Skylight present long sniper angles; basement Lockers require hard breach coordination across Blue Stairs, Server Room, and Elevator shaft."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I effectively Bandit Trick reinforced walls?",
+      "layer": "qa",
+      "body": "Listen closely to Thermite charge attachment sound (hissing spark). Place shock battery right as the audio cue starts; do not wait for the explosion animation."
+    },
+    {
+      "title": "How do I counter Clash shields without dying?",
+      "layer": "qa",
+      "body": "Coordinate a crossfire. One player baits Clash's taser while a flanker shoots her exposed legs; or use Capitao fire bolts, Kali sniper lance, or impact EMPs to stagger her shield."
+    }
+  ]
+}

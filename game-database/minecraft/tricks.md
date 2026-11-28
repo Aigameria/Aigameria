@@ -1,0 +1,22 @@
+# Minecraft — Tricks, Tactics & Mechanics
+
+Master tactics, mechanical exploits, and execution combos for **Minecraft** (`minecraft`).
+
+| Title | Layer | Details |
+| :--- | :--- | :--- |
+| **F3 Debug Screen Master Coordinates** | `controls` | Press F3 to inspect exact X Y Z coordinates, targeted block type, local biome, light levels (keep above 0 to prevent mob spawns), and entity count radar. |
+| **Hotbar Keybind Accessibility** | `controls` | Bind hotbar slots 1-5 to standard numbers, slot 6 to Q, slot 7 to F, slot 8 to mouse thumb 1, slot 9 (Water/Totem) to mouse thumb 2 for instant panic access. |
+| **Minecraft Official Technical Wiki** | `links` | Official verified reference link and meta resource for MINECRAFT: Minecraft Official Technical Wiki |
+| **Minecraft Java Snapshot Changelog** | `links` | Official verified reference link and meta resource for MINECRAFT: Minecraft Java Snapshot Changelog |
+| **1.9+ Weapon Sweep & Critical Timing** | `mechanic` | Swords feature an attack recharge meter; striking before full recharge drastically reduces damage and disables sweep attacks. Axes deal massive single-target damage and disable raised shields for 5 seconds. |
+| **Redstone Quasi-Connectivity & Tick Delays** | `mechanic` | In Java edition, pistons can be powered indirectly by blocks diagonally above them (quasi-connectivity), enabling compact flying machines, item sorters, and high-speed automated farms. |
+| **Water Bucket MLG & Fall Damage Negation** | `mechanic` | Placing a water source block on the exact block you land on within 1 tick completely negates all kinetic fall damage from any height, including 256-block Nether roof drops. |
+| **Nether Portal Linking Geometry** | `mechanic` | 1 block in the Nether equals 8 blocks in the Overworld horizontally. Coordinates must be divided by 8 (X and Z) when building paired portal travel hubs to prevent accidental link crossover. |
+| **Hardcore Survival Base Protocol** | `tactics` | Encase villager trading halls in stone bricks; maintain automated iron farms and villager breeder; keep backup Totems of Undying in hotbar slot 9 and off-hand slot at all times. |
+| **Ender Dragon Speedrun One-Cycle** | `tactics` | Place explosive beds on top of obsidian bedrock pillar while the dragon perches; place a single block between you and the bed to absorb blast damage while dealing 25% dragon HP per bed explosion. |
+| **What are the best meta strategies and progression approaches in Minecraft?** | `controls` | Build a Villager Trading Hall with cured librarians to secure Mending, Unbreaking III, and Protection IV books early \| Construct a Nether Roof Ice Boat highway (1:8 coordinate ratio) for rapid long-distance Overworld travel \| Use Bastion Remnant Piglin bartering to acquire Ender Pearls, Fire Resistance potions, and Obsidian rapidly \| Establish an Enderman XP farm in the End to repair Mending gear and enchant tools efficiently |
+| **What are the top pro tips and tricks for improving in Minecraft?** | `controls` | Keep a Water Bucket on a dedicated hotbar slot for MLG fall-damage saves and lava traversal \| Mine for Diamonds around Y=-58 to Y=-59 and Ancient Debris in the Nether at Y=15 using beds or TNT \| Wear at least one piece of Gold armor in the Nether to keep Piglins neutral while exploring \| Press F3+G on Java Edition to display chunk borders when building Redstone contraptions or slime farms |
+| **What is the difference between Java Edition and Bedrock Edition?** | `controls` | Java Edition runs on PC/Mac/Linux with extensive modding and distinct Redstone mechanics, while Bedrock Edition supports cross-play across consoles, mobile, and Windows. |
+| **How do you reach the End dimension?** | `controls` | Craft Eyes of Ender from Blaze Powder and Ender Pearls, follow them to an underground Stronghold, and fill all 12 End Portal frames. |
+| **What is the best enchantment to prevent tools from breaking?** | `controls` | Mending repairs items automatically using collected XP orbs, especially when paired with Unbreaking III. |
+| **What are the known glitches, exploits, animation cancels, or advanced tech in Minecraft?** | `glitch` | Bedrock Breaking (Java Edition): using a piston, TNT, obsidian, and trapdoor setup to punch through the Nether ceiling \| TNT Duplication: exploiting coral fans and detector rails on slime-block flying machines for automated perimeter quarries \| Pie-Ray / E-Ray Navigation: using the Java Edition F3 debug pie chart and entity counter to locate Bastions, Fortresses, and Buried Treasure in speedruns |

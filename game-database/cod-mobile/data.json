@@ -1,0 +1,107 @@
+{
+  "game_id": "cod-mobile",
+  "game_name": "Call of Duty: Mobile",
+  "realm": "shooter",
+  "genre": "mobile_competitive",
+  "buttons": [
+    {
+      "button_id": "ads_button",
+      "platform": "mobile",
+      "label_en": "One-Tap ADS / Scope",
+      "normal_action_en": "Opens weapon scope instantly or fires upon ADS completion",
+      "trial_behavior_en": "Trainer checks quick-scope transition latency on sniper rifles",
+      "combo_context_en": "Tap ADS -> align crosshair -> release to fire",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "crouch_button",
+      "platform": "mobile",
+      "label_en": "Slide / Crouch Button",
+      "normal_action_en": "Initiates high-speed slide when pressed while moving",
+      "trial_behavior_en": "Trainer measures slide-to-jump touch sequence latency",
+      "combo_context_en": "Tap slide -> tap jump within 150ms for momentum hop",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "gyroscope",
+      "platform": "mobile",
+      "label_en": "Gyroscope Sensor Aim",
+      "normal_action_en": "Uses physical device tilt for micro-aim adjustments",
+      "trial_behavior_en": "Trainer measures degrees/second angular tilt precision on long range targets",
+      "combo_context_en": "Tilt device gently downward during burst fire",
+      "timing_ms": 20
+    },
+    {
+      "button_id": "jump_button",
+      "platform": "mobile",
+      "label_en": "Jump Button",
+      "normal_action_en": "Jumps or climbs over low cover",
+      "trial_behavior_en": "Trainer tests jump peek elevation around choke points",
+      "combo_context_en": "Jump while sliding past doorway",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "reload_button",
+      "platform": "mobile",
+      "label_en": "Reload Button",
+      "normal_action_en": "Reloads current weapon clip",
+      "trial_behavior_en": "Trainer monitors reload initiation during tactical retreats",
+      "combo_context_en": "Swipe to cover -> tap reload",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "tap_fire",
+      "platform": "mobile",
+      "label_en": "Right Fire Button",
+      "normal_action_en": "Fires weapon while allowing right thumb aim adjustment",
+      "trial_behavior_en": "Trainer evaluates touch aim tracking while holding fire button",
+      "combo_context_en": "Press and swipe down to control recoil pattern",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "virtual_joystick",
+      "platform": "mobile",
+      "label_en": "Movement Joystick",
+      "normal_action_en": "Controls 360 degree player movement on touch glass",
+      "trial_behavior_en": "Trainer detects joystick deadzone and sprint lock boundary",
+      "combo_context_en": "Drag joystick past outer threshold for auto-sprint",
+      "timing_ms": 50
+    }
+  ],
+  "tricks": [
+    {
+      "title": "4-Finger Claw HUD Configuration",
+      "layer": "controls",
+      "body": "Place Shoot and ADS buttons on top left and top right corners for index fingers. Reserve thumbs for movement joystick and camera aiming. This enables jumping and sliding while tracking targets."
+    },
+    {
+      "title": "Slide Jump Peeking on Mobile Touchscreens",
+      "layer": "glitch",
+      "body": "Chaining slide into jump while angling swipe 15 degrees downward resets hit registration tracking for mobile auto-fire aim assists."
+    },
+    {
+      "title": "Call of Duty Mobile Official Community Portal",
+      "layer": "links",
+      "body": "Official seasonal patch updates, weapon balance lists, and championship guidelines."
+    },
+    {
+      "title": "Search and Destroy Bomb Site Defense",
+      "layer": "tactics",
+      "body": "In Ranked S&D, deploy Trip Mines at secondary climb-ups and maintain sniper overwatch on long corridors (e.g. Crossfire or Crash). Rotate upon confirmed bomb carrier death."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Crash A-Site High Ground Defense",
+      "layer": "maps",
+      "body": "Hold the 3-story roof with an assault rifle to oversee A-Site bomb plant and Middle Alley. Use Trophy System to deflect cluster strikes and predator missiles."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Fixed Speed vs Speed Acceleration sensitivity: which is best?",
+      "layer": "qa",
+      "body": "Fixed Speed provides 1:1 muscle memory consistency. Speed Acceleration can compensate for smaller phone screens but requires extensive muscle memory tuning."
+    }
+  ]
+}

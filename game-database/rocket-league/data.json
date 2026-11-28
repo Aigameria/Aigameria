@@ -1,0 +1,272 @@
+{
+  "game_id": "rocket-league",
+  "game_name": "Rocket League",
+  "realm": "sports_court",
+  "genre": "racing",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Boost",
+      "normal_action_en": "Expends boost meter for explosive acceleration and aerial flight",
+      "trial_behavior_en": "Trainer monitors supersonic speed transition (2200 uu/s) and feathering efficiency",
+      "combo_context_en": "Feather boost in short taps to maintain supersonic speed",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Jump / Dodge / Flip",
+      "normal_action_en": "Jumps off surface; double tap with direction stick for directional dodge",
+      "trial_behavior_en": "Trainer measures speedflip 45-degree cancel latency (within 50ms)",
+      "combo_context_en": "Diagonal flip -> pull stick opposite to cancel flip",
+      "timing_ms": 45
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Directional Air Roll Left",
+      "normal_action_en": "Dedicated left rotation roll around car longitudinal axis",
+      "trial_behavior_en": "Trainer measures tornado spin adjustments for aerial double touches",
+      "combo_context_en": "Jump -> boost -> hold L1 for aerial vector control",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Directional Air Roll Right",
+      "normal_action_en": "Dedicated right rotation roll around car longitudinal axis",
+      "trial_behavior_en": "Trainer tests directional air roll recovery and ceiling shots",
+      "combo_context_en": "Ceiling drop -> Air Roll Right -> flip reset",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Powerslide / Air Roll",
+      "normal_action_en": "Enables sharp handbrake ground turns and free air orientation",
+      "trial_behavior_en": "Trainer evaluates landing recovery on all 4 wheels for momentum conservation",
+      "combo_context_en": "Hold powerslide when landing sideways",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Ball Cam Toggle",
+      "normal_action_en": "Toggles camera lock between ball trajectory and car front",
+      "trial_behavior_en": "Trainer tracks ball cam flick timing during boost pad pickups",
+      "combo_context_en": "Flick off ball cam for 0.5s to align boost pad -> flick back",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Jump / Dodge / Flip",
+      "normal_action_en": "Jumps off surface; double tap with direction stick for directional dodge",
+      "trial_behavior_en": "Trainer measures speedflip 45-degree cancel latency (within 50ms)",
+      "combo_context_en": "Diagonal flip -> pull stick opposite to cancel flip",
+      "timing_ms": 45
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Boost",
+      "normal_action_en": "Expends boost meter for explosive acceleration and aerial flight",
+      "trial_behavior_en": "Trainer monitors supersonic speed transition (2200 uu/s) and feathering efficiency",
+      "combo_context_en": "Feather boost in short taps to maintain supersonic speed",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Directional Air Roll Left",
+      "normal_action_en": "Dedicated left rotation roll around car longitudinal axis",
+      "trial_behavior_en": "Trainer measures tornado spin adjustments for aerial double touches",
+      "combo_context_en": "Jump -> boost -> hold L1 for aerial vector control",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Directional Air Roll Right",
+      "normal_action_en": "Dedicated right rotation roll around car longitudinal axis",
+      "trial_behavior_en": "Trainer tests directional air roll recovery and ceiling shots",
+      "combo_context_en": "Ceiling drop -> Air Roll Right -> flip reset",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Powerslide / Air Roll",
+      "normal_action_en": "Enables sharp handbrake ground turns and free air orientation",
+      "trial_behavior_en": "Trainer evaluates landing recovery on all 4 wheels for momentum conservation",
+      "combo_context_en": "Hold powerslide when landing sideways",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Ball Cam Toggle",
+      "normal_action_en": "Toggles camera lock between ball trajectory and car front",
+      "trial_behavior_en": "Trainer tracks ball cam flick timing during boost pad pickups",
+      "combo_context_en": "Flick off ball cam for 0.5s to align boost pad -> flick back",
+      "timing_ms": 40
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Controller Binding Recommendations",
+      "layer": "controls",
+      "body": "Move Powerslide and Air Roll to L1/LB; move Boost to R1/RB; bind Directional Air Roll Left to Square/X and Right to Circle/B; keep Jump on Cross/A."
+    },
+    {
+      "title": "Camera Settings Standards",
+      "layer": "controls",
+      "body": "FOV: 110, Distance: 260-280, Height: 90-110, Angle: -3.0 to -5.0, Stiffness: 0.40-0.50, Swivel Speed: 4.5-6.0. Turn off Camera Shake permanently."
+    },
+    {
+      "title": "Rocket League Official Esports & Patch Updates",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for ROCKET-LEAGUE: Rocket League Official Esports & Patch Updates"
+    },
+    {
+      "title": "RLCS Championship Tour & VOD Analysis",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for ROCKET-LEAGUE: RLCS Championship Tour & VOD Analysis"
+    },
+    {
+      "title": "Speedflip Kickoff Technique",
+      "layer": "mechanic",
+      "body": "Diagonal flip immediately canceled backward while holding directional air roll; produces fastest possible kickoff acceleration while boosting continuously through the flip."
+    },
+    {
+      "title": "Half-Flip Ground Recovery",
+      "layer": "mechanic",
+      "body": "Backflip -> push left stick straight up to cancel flip -> tap air roll; instantly turns car 180 degrees backwards while maintaining full reverse momentum."
+    },
+    {
+      "title": "Wave-Dashing for Speed Preservation",
+      "layer": "mechanic",
+      "body": "Jump low, tilt car back, let rear wheels touch the ground first, then front flip; pushes car forward with instant dodge speed without expending any boost meter."
+    },
+    {
+      "title": "Ceiling Shots & Flip Resets",
+      "layer": "mechanic",
+      "body": "Driving onto the ceiling and falling off preserves your car's dodge timer indefinitely; touching all 4 wheels to the underside of the ball resets your flip in mid-air."
+    },
+    {
+      "title": "Backpost Defensive Rotation",
+      "layer": "tactics",
+      "body": "Always enter your goal line from the post furthest away from the ball (the back post). This gives you a forward-facing camera angle covering the entire goalmouth with zero blind spots."
+    },
+    {
+      "title": "Shadow Defense & Delaying Attacks",
+      "layer": "tactics",
+      "body": "When caught as the last defender, do not dive in blindly. Drive backward at the same speed as the attacker (shadowing) to force them into an awkward shot before challenging."
+    },
+    {
+      "title": "Half-Flip 180-Degree Directional Recovery",
+      "layer": "controls",
+      "body": "Execute backflip (Pull back + double jump), immediately cancel the flip by pushing Left Stick directly forward, then hold Directional Air Roll (Left or Right) to land wheels facing backward."
+    },
+    {
+      "title": "Fast Aerial and Double Jump Launch Technique",
+      "layer": "controls",
+      "body": "Hold jump and tilt car back 45 degrees, release jump while boosting, then tap jump second time while boosting to reach ceiling heights in half the time of standard single-jump aerials."
+    },
+    {
+      "title": "Flip Reset Underneath Ball Physics",
+      "layer": "glitch",
+      "body": "Make contact with all 4 wheels simultaneously on the bottom surface of the airborne ball. The game engine treats this as landing on a flat surface, granting an infinite-duration second flip."
+    },
+    {
+      "title": "Rocket League RLCS Esports Hub",
+      "layer": "links",
+      "body": "Official tournament broadcasts, competitive rank distribution tables, and patch logs."
+    },
+    {
+      "title": "3v3 Rotational Back-Post Positioning",
+      "layer": "tactics",
+      "body": "When rotating defensively, enter goal via the back post (post furthest from the ball). This provides a 180-degree view of incoming shots and clears without awkward reverse saves."
+    },
+    {
+      "title": "Boost Pad Management and Shadow Defense",
+      "layer": "tactics",
+      "body": "Do not chase 100-boost corner orbs when under pressure. Path along small boost pad lanes (each pad grants 12 boost; 3 pads = 36 boost, enough for any aerial ceiling save). Match attacker speed."
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Rocket League?",
+      "layer": "controls",
+      "body": "Turn off Camera Shake immediately and widen Field of View (FOV) to 110 for maximum spatial awareness. | Rebind Air Roll and Powerslide to a shoulder button (L1/LB) so you can boost and adjust car orientation simultaneously. | Keep ball cam enabled for roughly 90% of the match, toggling car cam briefly only for ground dribbles or checking boost pads. | Review replays via Ballchasing or in-game match history from your teammates' perspective to spot bad spacing."
+    },
+    {
+      "title": "Why do so many players still use the Octane or Fennec?",
+      "layer": "controls",
+      "body": "Both share the Octane hitbox, whose tall, balanced proportions closely match the visual model for consistent 50/50 challenges and flicks."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Rocket League?",
+      "layer": "glitch",
+      "body": "Flip Reset: Landing all four wheels on the underside of the ball mid-air to refresh your dodge timer indefinitely. | Speedflip: Diagonal flip-cancel combined with boost and air roll to reach supersonic speed faster than standard boosting on kickoffs. | Zap Dash: Landing front-wheels-first after a flip to pop the nose up and chain an instant forward wavedash."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Champions Field (Standard Arena)",
+      "layer": "maps",
+      "body": "Standard regulation competitive stadium with flat floor, rounded corner curves, and standardized 100-boost pad layouts."
+    },
+    {
+      "title": "DFH Stadium (Day/Night)",
+      "layer": "maps",
+      "body": "Iconic competitive arena with distinct ceiling beam markings aiding aerial depth perception and wall read angles."
+    },
+    {
+      "title": "Mannfield & Utopia Coliseum",
+      "layer": "maps",
+      "body": "High contrast turf markings; grid lines on the grass help players gauge ball bounce trajectories and distance from opponent goal line."
+    },
+    {
+      "title": "Arena Geometry: Wall Curves and Backboard Clears",
+      "layer": "maps",
+      "body": "The transition curve between floor and wall creates awkward bounces. Challenge balls before they hit the curve or wait on the backboard to clear rebounds away from front-net danger."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Why do I constantly run out of boost in matches?",
+      "layer": "qa",
+      "body": "Stop burning full 100-boost on straightaways. Learn the 'small pad highway' pathing: driving over 3-4 small pads grants 48 boost without leaving defensive rotation."
+    },
+    {
+      "title": "How do I hit accurate power shots on net?",
+      "layer": "qa",
+      "body": "Hit the ball immediately after it bounces off the ground (half-volley), striking it with the nose corner of your car while flipping directly through the ball's center mass."
+    },
+    {
+      "title": "Octane vs Fennec: What are the differences?",
+      "layer": "qa",
+      "body": "Both cars share the identical Octane hitbox. The Fennec model matches the rectangular visual bounds of the hitbox more closely, making corner touches feel more visually intuitive for many pros."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Rocket League?",
+      "layer": "qa",
+      "body": "Fast Aerials and Boost Feathering; Shadow Defense and Back-Post Rotations; Ball Dribbles, Flicks, and Bounce Dribbles; Half-Flips and Recovery Wavedashes; Directional Air Roll and Flip Resets"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Rocket League?",
+      "layer": "qa",
+      "body": "DFH Stadium, Mannfield, Champions Field, Beckwith Park, Neo Tokyo, Wasteland"
+    },
+    {
+      "title": "Is Rocket League free to play and cross-platform?",
+      "layer": "qa",
+      "body": "Yes, it is free to play on Epic Games Store and all major consoles with full cross-platform play and cross-progression via an Epic account."
+    },
+    {
+      "title": "Do different car bodies have different stats?",
+      "layer": "qa",
+      "body": "Speed and acceleration are identical across all cars, but vehicles belong to six standardized hitbox classes (Octane, Dominus, Plank, Breakout, Hybrid, and Merc)."
+    }
+  ]
+}

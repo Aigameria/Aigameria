@@ -1,0 +1,80 @@
+{
+  "game_id": "free-fire",
+  "game_name": "Free Fire",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "crouch_button",
+      "platform": "mobile",
+      "label_en": "Crouch Shot",
+      "normal_action_en": "Lowers player stance",
+      "trial_behavior_en": "Trainer evaluates crouch-headshot combo timing",
+      "combo_context_en": "Crouch -> drag shot -> stand up",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "gloo_wall",
+      "platform": "mobile",
+      "label_en": "Gloo Wall Button",
+      "normal_action_en": "Instantly drops protective ice barrier in front of player",
+      "trial_behavior_en": "Trainer evaluates Gloo Wall reaction speed when taking unexpected fire (<180ms)",
+      "combo_context_en": "Take hit -> instant Gloo Wall tap -> crouch",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "tap_fire",
+      "platform": "mobile",
+      "label_en": "One-Tap Headshot Drag",
+      "normal_action_en": "Fires weapon with auto-aim drag feature",
+      "trial_behavior_en": "Trainer measures upward thumb swipe velocity for one-tap headshots",
+      "combo_context_en": "Swipe fire button rapidly upward toward enemy head",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "virtual_joystick",
+      "platform": "mobile",
+      "label_en": "Movement Pad",
+      "normal_action_en": "Controls character movement and sprint",
+      "trial_behavior_en": "Trainer tests quick rotation transitions",
+      "combo_context_en": "Drag pad for instant 180 retreat",
+      "timing_ms": 60
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Drag-Headshot Touchscreen Sensitivity Calibration",
+      "layer": "controls",
+      "body": "When pressing the Fire button, flick thumb sharply upward in the direction of the enemy head. Set General Sensitivity to 95-100% and Red Dot to 90% for instant auto-lock headshots."
+    },
+    {
+      "title": "Fast Gloo Wall Deployment Sequence",
+      "layer": "controls",
+      "body": "Configure Quick Gloo Wall button. Sequence: Fire -> Tap Gloo Wall -> Drag aim to ground -> Tap Crouch -> Deploy. This shields incoming sniper rounds in under 0.2 seconds."
+    },
+    {
+      "title": "Garena Free Fire Official Portal",
+      "layer": "links",
+      "body": "Official FFWS tournament rules, character balance updates, and weapon tier lists."
+    },
+    {
+      "title": "Character Skill Combinations (Alok, Kelly, Hayato, Moco)",
+      "layer": "tactics",
+      "body": "Combine Alok Drop the Beat (healing + movement speed) with Kelly Dash, Hayato Bushido (armor penetration upon taking damage), and Moco Hacker's Eye to track targets through walls."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Bermuda Peak and Clock Tower Control Protocol",
+      "layer": "maps",
+      "body": "Peak houses offer 360-degree overwatch over central plains. Use Landmines behind doorway entrances and hold roof balconies with long-range marksman rifles."
+    }
+  ],
+  "qa": [
+    {
+      "title": "Which weapon class delivers fastest TTK in Clash Squad?",
+      "layer": "qa",
+      "body": "Shotguns like M1887 (Double Barrel) and SMGs like MP40 dominate close quarters with lethal 2-shot burst damage against level 3 vests."
+    }
+  ]
+}

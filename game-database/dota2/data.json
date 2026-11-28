@@ -1,0 +1,1154 @@
+{
+  "game_id": "dota2",
+  "game_name": "Dota 2",
+  "realm": "strategy",
+  "genre": "moba",
+  "buttons": [
+    {
+      "button_id": "1",
+      "platform": "pc",
+      "label_en": "Item Slot 1 / Blink Dagger",
+      "normal_action_en": "Activates primary utility item or instant Blink Dagger",
+      "trial_behavior_en": "Trainer verifies blink escape reaction time (<120ms) upon taking damage",
+      "combo_context_en": "Blink out within 3s damage disable window",
+      "timing_ms": 40
+    },
+    {
+      "button_id": "2",
+      "platform": "pc",
+      "label_en": "Item Slot 2 / BKB",
+      "normal_action_en": "Activates Black King Bar spell immunity",
+      "trial_behavior_en": "Trainer checks pre-emptive BKB pop before enemy disables land",
+      "combo_context_en": "Pop BKB -> initiate team fight",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "a",
+      "platform": "pc",
+      "label_en": "Attack Move / Deny",
+      "normal_action_en": "Attack moves to point or denies allied creep below 50% HP",
+      "trial_behavior_en": "Trainer measures last-hit and deny damage thresholds (±15 HP)",
+      "combo_context_en": "Time attack animation to hit exactly as allied creep enters deny range",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "e",
+      "platform": "pc",
+      "label_en": "Ability 3 / Passive/Active",
+      "normal_action_en": "Casts third skill or activates passive steroid",
+      "trial_behavior_en": "Trainer checks uptime efficiency during engagements",
+      "combo_context_en": "Activate before committing to trade",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "q",
+      "platform": "pc",
+      "label_en": "Ability 1 / Spell Q",
+      "normal_action_en": "Casts hero first ability",
+      "trial_behavior_en": "Trainer evaluates cast range boundary and target acquisition speed",
+      "combo_context_en": "Cast Q -> target hero -> queue next command",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "r",
+      "platform": "pc",
+      "label_en": "Ultimate Ability",
+      "normal_action_en": "Unleashes ultimate team-fight spell",
+      "trial_behavior_en": "Trainer monitors cooldown alignment and BKB (Black King Bar) piercing",
+      "combo_context_en": "Wait out enemy spell immunity -> cast R",
+      "timing_ms": 220
+    },
+    {
+      "button_id": "s",
+      "platform": "pc",
+      "label_en": "Stop / Cancel Animation",
+      "normal_action_en": "Instantly halts current action or cancels spell wind-up",
+      "trial_behavior_en": "Trainer evaluates fake-cast animation baiting (cancel spell before cast point)",
+      "combo_context_en": "Begin cast -> tap S to bait enemy BKB or blink",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Select Hero / Center",
+      "normal_action_en": "Centers camera view directly over hero",
+      "trial_behavior_en": "Trainer evaluates map-awareness camera panning vs snap-back hero center",
+      "combo_context_en": "Pan across map -> tap space twice to recenter",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "tab",
+      "platform": "pc",
+      "label_en": "Cycle Controlled Units",
+      "normal_action_en": "Cycles selection through summoned units, illusions, or creeps",
+      "trial_behavior_en": "Trainer measures micro-management rotation across micro units",
+      "combo_context_en": "Tab -> cast creep stun -> tab -> main hero",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "w",
+      "platform": "pc",
+      "label_en": "Ability 2 / Spell W",
+      "normal_action_en": "Casts hero second ability",
+      "trial_behavior_en": "Trainer tracks crowd control chaining duration with teammates",
+      "combo_context_en": "Chain stun immediately as previous CC ends",
+      "timing_ms": 130
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Quickcast Settings & Camera Hotkeys",
+      "layer": "controls",
+      "body": "Enable Quickcast on key abilities and items (Blink, Hex) for instant cursor execution; bind camera hotkeys to Top Rune, Bottom Rune, and Roshan pit for 1-button vision checks."
+    },
+    {
+      "title": "Unified Unit Orders",
+      "layer": "controls",
+      "body": "Hold Ctrl while issuing a command to order all owned units (hero + illusions + summoned creeps) simultaneously without manual group selection."
+    },
+    {
+      "title": "Dota 2 Official Gameplay Updates",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for DOTA2: Dota 2 Official Gameplay Updates"
+    },
+    {
+      "title": "DotaBuff Meta & Hero Win Rates",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for DOTA2: DotaBuff Meta & Hero Win Rates"
+    },
+    {
+      "title": "Creep Equilibrium & Lane Manipulation",
+      "layer": "mechanic",
+      "body": "Block allied creep wave off spawn to pull battle line near your tower. Aggro enemy creeps by right-clicking enemy hero, dragging melee creeps onto your ranged creep for safe farm."
+    },
+    {
+      "title": "Jungle Camp Stacking & Pull Timing",
+      "layer": "mechanic",
+      "body": "Strike neutral jungle creeps at xx:53 to xx:55 and walk away; this pulls creeps outside the spawn box right as the minute mark ticks, doubling or tripling camp gold value."
+    },
+    {
+      "title": "Roshan Pit & Tormentor Timers",
+      "layer": "mechanic",
+      "body": "First Roshan spawns Aegis of the Immortal; subsequent deaths grant Cheese, Aghanim's Scepter, and Refresher Shard. Tormentors spawn at 20:00, granting free Aghanim's Shard to lowest net-worth support."
+    },
+    {
+      "title": "Tread Switching & Mana Optimization",
+      "layer": "mechanic",
+      "body": "Switch Power Treads to Intelligence before casting spells (giving bonus mana pool); switch to Agility when using bottle/salve (increasing effective recovery %); switch to Strength in combat."
+    },
+    {
+      "title": "Smoke of Deceit Wrap & Roshan Bait",
+      "layer": "tactics",
+      "body": "Pop Smoke of Deceit to conceal entire team from enemy wards; path through enemy jungle high ground to catch core heroes isolated before contesting major objectives."
+    },
+    {
+      "title": "Split Push & Wave Pressure (Macro)",
+      "layer": "tactics",
+      "body": "Force enemy team to answer collapsing sidelanes before they can 5-man push high ground. Teleport Boots on elusive cores creates infinite map delay."
+    },
+    {
+      "title": "Creep Aggro Pull and Animation Canceling",
+      "layer": "controls",
+      "body": "Issue an attack command (Right-click or A-click) on an enemy hero anywhere on the map while within 500 units of enemy lane creeps. The creeps immediately re-target onto your hero, pulling them to your high ground."
+    },
+    {
+      "title": "Quickcast and Directional Move Keybindings",
+      "layer": "controls",
+      "body": "Enable Quickcast on key spells (Blink Dagger, Hex, Eul's). Bind Directional Move to bypass pathfinding algorithms for precise Slark Pounces, Shadow Fiend Razes, and Force Staff angles."
+    },
+    {
+      "title": "Manta Style Projectile Evasion Invulnerability",
+      "layer": "glitch",
+      "body": "Activating Manta Style grants 0.1 seconds of invulnerability (disjoint window). Time activation the instant targeted projectile spells (Stun, Finger of Death) hit to disjoint damage entirely."
+    },
+    {
+      "title": "Dota 2 Official Patch Notes and Liquipedia",
+      "layer": "links",
+      "body": "Valve official hero balance notes, item change logs, and The International brackets."
+    },
+    {
+      "title": "Smoke of Deceit and Roshan Timing Windows",
+      "layer": "tactics",
+      "body": "Pop Smoke of Deceit on night cycles or immediately after enemy core shows on opposite side lane. Ward opponent jungle choke points, eliminate support pick-offs, and convert into Aegis of the Immortal."
+    },
+    {
+      "title": "Lane Equilibrium and Neutral Camp Stacking",
+      "layer": "tactics",
+      "body": "Stack neutral camps at :53-:55 second marks of every minute. Support pulling small neutral camp at :15/:45 seconds denies entire allied creep wave experience from opposing offlaner."
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Dota 2?",
+      "layer": "controls",
+      "body": "Secure Healing Lotuses every 3 minutes and Wisdom Runes every 7 minutes to build lane and support XP advantages | Stack neutral camps at :53-:55 seconds for flash-farming cores to accelerate early BKB and Blink timings | Convert teamfight wins into Roshan Aegis before attempting uphill Tier 3 high-ground sieges | Use Smoke of Deceit under enemy Observer Wards to pick off isolated cores and force buybacks"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Dota 2?",
+      "layer": "controls",
+      "body": "Always carry a Town Portal Scroll to counter-initiate enemy tower dives on sidelanes | Use Quick-Buy and Sticky-Buy hotkeys to spend Unreliable Gold right before dying so you minimize death gold loss | Buy Black King Bar (BKB) earlier rather than later on core heroes against heavy disable lineups | Review match IMP scores, ward heatmaps, and pro hero builds on STRATZ to spot laning and farming inefficiencies"
+    },
+    {
+      "title": "What are the five farm-priority positions in Dota 2?",
+      "layer": "controls",
+      "body": "Position 1 (Carry), Position 2 (Midlaner), Position 3 (Offlaner), Position 4 (Soft Support), and Position 5 (Hard Support)."
+    },
+    {
+      "title": "What does Roshan drop when defeated?",
+      "layer": "controls",
+      "body": "Roshan always drops the Aegis of the Immortal (one respawn), plus Cheese, Refresher Shard, Aghanim's Blessing, or Roshan's Banner on subsequent kills."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Dota 2?",
+      "layer": "glitch",
+      "body": "Creep Aggro Manipulation: issuing an attack command on an enemy hero anywhere on the map within 500 units of lane creeps to pull the wave safely toward your ranged creep | Tread Switching & Backpack Drop Efficiency: switching Power Treads to Intelligence before casting spells (or Strength when taking damage) and dropping stat items before using Mana Boots/Bottle to maximize percentage regen | Manta Dodge: activating Manta Style during its 0.1-second invulnerability window to completely dodge projectiles, stuns, and AoE nukes"
+    }
+  ],
+  "maps": [
+    {
+      "title": "New Frontiers Expanded Map",
+      "layer": "maps",
+      "body": "Expanded 40% larger terrain featuring Twin Gates (instant corner-to-corner teleportation), Lotus Pools (health/mana consumables), and Watchtowers for team vision control."
+    },
+    {
+      "title": "Roshan Pit Relocation (Radiant/Dire Corners)",
+      "layer": "maps",
+      "body": "Roshan walks between the Northwest (Night) and Southeast (Day) pits using Twin Gates; fighting around pits requires pre-warding the surrounding high-ground pillars."
+    },
+    {
+      "title": "Mid Lane & River Rune Spawns",
+      "layer": "maps",
+      "body": "Water Runes spawn at 2:00 and 4:00; Power Runes (Double Damage, Haste, Invisibility, Arcane, Shield) spawn every 2 minutes starting at 6:00, dictating mid rotation ganks."
+    },
+    {
+      "title": "Tormentor and Outpost Map Vision Priorities",
+      "layer": "maps",
+      "body": "Capture Outposts before contesting Tormentors at the 20-minute mark. Vision over river runes at 6, 8, and 10 minutes dictates mid tempo and gank vulnerability."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Dota 2?",
+      "layer": "maps",
+      "body": "Radiant Side (Top, Mid, Safe Lanes & Jungle), Dire Side (Top, Mid, Safe Lanes & Jungle), Roshan Pits (Corner & River Objectives), Twin Gates & Lotus Pools"
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I deal with heavy magic burst teams?",
+      "layer": "qa",
+      "body": "Build Black King Bar (BKB) on cores and Pipe of Insight on offlaners. Glimmer Cape and Mage Slayer apply significant spell damage reduction."
+    },
+    {
+      "title": "When should supports pull the small neutral camp?",
+      "layer": "qa",
+      "body": "Pull the small camp at xx:17 or xx:47 when the creep wave has pushed beyond the river; this resets the wave right outside your safe lane carry's tower."
+    },
+    {
+      "title": "چطوری لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات لست‌هیت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات لست‌هیت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "لست‌هیت برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — برای مبتدی"
+    },
+    {
+      "title": "لست‌هیت حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — حرفه‌ای"
+    },
+    {
+      "title": "لست‌هیت سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — سریع"
+    },
+    {
+      "title": "لست‌هیت تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — تو رند آخر"
+    },
+    {
+      "title": "لست‌هیت بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — بعد از پچ"
+    },
+    {
+      "title": "لست‌هیت با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — با تیم"
+    },
+    {
+      "title": "لست‌هیت تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — تو کول‌داون"
+    },
+    {
+      "title": "لست‌هیت بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لست‌هیت — بدون کمریسک"
+    },
+    {
+      "title": "چطوری رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات رونینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات رونینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "رونینگ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — برای مبتدی"
+    },
+    {
+      "title": "رونینگ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — حرفه‌ای"
+    },
+    {
+      "title": "رونینگ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — سریع"
+    },
+    {
+      "title": "رونینگ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — تو رند آخر"
+    },
+    {
+      "title": "رونینگ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — بعد از پچ"
+    },
+    {
+      "title": "رونینگ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — با تیم"
+    },
+    {
+      "title": "رونینگ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — تو کول‌داون"
+    },
+    {
+      "title": "رونینگ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: رونینگ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات وارد؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات وارد — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "وارد برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — برای مبتدی"
+    },
+    {
+      "title": "وارد حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — حرفه‌ای"
+    },
+    {
+      "title": "وارد سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — سریع"
+    },
+    {
+      "title": "وارد تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — تو رند آخر"
+    },
+    {
+      "title": "وارد بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — بعد از پچ"
+    },
+    {
+      "title": "وارد با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — با تیم"
+    },
+    {
+      "title": "وارد تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — تو کول‌داون"
+    },
+    {
+      "title": "وارد بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: وارد — بدون کمریسک"
+    },
+    {
+      "title": "چطوری گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات گنکینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات گنکینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "گنکینگ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — برای مبتدی"
+    },
+    {
+      "title": "گنکینگ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — حرفه‌ای"
+    },
+    {
+      "title": "گنکینگ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — سریع"
+    },
+    {
+      "title": "گنکینگ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — تو رند آخر"
+    },
+    {
+      "title": "گنکینگ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — بعد از پچ"
+    },
+    {
+      "title": "گنکینگ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — با تیم"
+    },
+    {
+      "title": "گنکینگ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — تو کول‌داون"
+    },
+    {
+      "title": "گنکینگ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: گنکینگ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات آیتم تایمینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات آیتم تایمینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "آیتم تایمینگ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — برای مبتدی"
+    },
+    {
+      "title": "آیتم تایمینگ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — حرفه‌ای"
+    },
+    {
+      "title": "آیتم تایمینگ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — سریع"
+    },
+    {
+      "title": "آیتم تایمینگ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — تو رند آخر"
+    },
+    {
+      "title": "آیتم تایمینگ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — بعد از پچ"
+    },
+    {
+      "title": "آیتم تایمینگ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — با تیم"
+    },
+    {
+      "title": "آیتم تایمینگ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — تو کول‌داون"
+    },
+    {
+      "title": "آیتم تایمینگ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: آیتم تایمینگ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پوش؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پوش — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پوش برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — برای مبتدی"
+    },
+    {
+      "title": "پوش حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — حرفه‌ای"
+    },
+    {
+      "title": "پوش سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — سریع"
+    },
+    {
+      "title": "پوش تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — تو رند آخر"
+    },
+    {
+      "title": "پوش بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — بعد از پچ"
+    },
+    {
+      "title": "پوش با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — با تیم"
+    },
+    {
+      "title": "پوش تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — تو کول‌داون"
+    },
+    {
+      "title": "پوش بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش — بدون کمریسک"
+    },
+    {
+      "title": "چطوری فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات فارم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات فارم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "فارم برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — برای مبتدی"
+    },
+    {
+      "title": "فارم حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — حرفه‌ای"
+    },
+    {
+      "title": "فارم سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — سریع"
+    },
+    {
+      "title": "فارم تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — تو رند آخر"
+    },
+    {
+      "title": "فارم بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — بعد از پچ"
+    },
+    {
+      "title": "فارم با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — با تیم"
+    },
+    {
+      "title": "فارم تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — تو کول‌داون"
+    },
+    {
+      "title": "فارم بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فارم — بدون کمریسک"
+    },
+    {
+      "title": "چطوری مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات مچ‌آپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات مچ‌آپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "مچ‌آپ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — برای مبتدی"
+    },
+    {
+      "title": "مچ‌آپ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — حرفه‌ای"
+    },
+    {
+      "title": "مچ‌آپ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — سریع"
+    },
+    {
+      "title": "مچ‌آپ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — تو رند آخر"
+    },
+    {
+      "title": "مچ‌آپ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — بعد از پچ"
+    },
+    {
+      "title": "مچ‌آپ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — با تیم"
+    },
+    {
+      "title": "مچ‌آپ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — تو کول‌داون"
+    },
+    {
+      "title": "مچ‌آپ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: مچ‌آپ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات Roshan؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات Roshan — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "Roshan برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — برای مبتدی"
+    },
+    {
+      "title": "Roshan حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — حرفه‌ای"
+    },
+    {
+      "title": "Roshan سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — سریع"
+    },
+    {
+      "title": "Roshan تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — تو رند آخر"
+    },
+    {
+      "title": "Roshan بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — بعد از پچ"
+    },
+    {
+      "title": "Roshan با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — با تیم"
+    },
+    {
+      "title": "Roshan تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — تو کول‌داون"
+    },
+    {
+      "title": "Roshan بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: Roshan — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پوش دیفنس؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پوش دیفنس — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پوش دیفنس برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — برای مبتدی"
+    },
+    {
+      "title": "پوش دیفنس حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — حرفه‌ای"
+    },
+    {
+      "title": "پوش دیفنس سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — سریع"
+    },
+    {
+      "title": "پوش دیفنس تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — تو رند آخر"
+    },
+    {
+      "title": "پوش دیفنس بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — بعد از پچ"
+    },
+    {
+      "title": "پوش دیفنس با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — با تیم"
+    },
+    {
+      "title": "پوش دیفنس تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — تو کول‌داون"
+    },
+    {
+      "title": "پوش دیفنس بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پوش دیفنس — بدون کمریسک"
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Dota 2?",
+      "layer": "qa",
+      "body": "Creep last-hitting, denying friendly creeps, and lane equilibrium pulling/stacking; Hero Facets, Innate Abilities, Talents, Aghanim's Scepter/Shard, and active itemization (BKB, Blink Dagger); Day/night vision cycles, Smoke of Deceit ganks, Twin Gate rotations, and high-ground siege discipline; Roshan pit control (shifting between Radiant and Dire pits by day/night) and Tormentor timings"
+    },
+    {
+      "title": "Are all heroes free in Dota 2?",
+      "layer": "qa",
+      "body": "Yes, every single hero in Dota 2 is completely free and unlocked from your very first match."
+    }
+  ]
+}

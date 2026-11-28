@@ -1,0 +1,293 @@
+{
+  "game_id": "genshin",
+  "game_name": "Genshin Impact",
+  "realm": "story",
+  "genre": "rpg",
+  "buttons": [
+    {
+      "button_id": "dpad_down",
+      "platform": "ps5",
+      "label_en": "Party Switch 3",
+      "normal_action_en": "Instant rotation swap to party member 3",
+      "trial_behavior_en": "Trainer verifies battery energy particle absorption by main DPS",
+      "combo_context_en": "Generate particles -> switch to carry to catch energy",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_left",
+      "platform": "ps5",
+      "label_en": "Party Switch 4",
+      "normal_action_en": "Instant rotation swap to party member 4",
+      "trial_behavior_en": "Trainer measures full 4-character burst rotation loop duration",
+      "combo_context_en": "Cycle all 4 bursts inside 15-second DPS window",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_right",
+      "platform": "ps5",
+      "label_en": "Party Switch 2",
+      "normal_action_en": "Instant rotation swap to party member 2",
+      "trial_behavior_en": "Trainer checks buff snapshotting window on swap",
+      "combo_context_en": "Buff field active -> switch to main DPS",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_up",
+      "platform": "ps5",
+      "label_en": "Party Switch 1",
+      "normal_action_en": "Instant rotation swap to party member 1",
+      "trial_behavior_en": "Trainer measures team rotation cycling cadence (under 1.5s per character)",
+      "combo_context_en": "Skill -> switch -> Skill -> switch -> Burst",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Sprint / Dash I-Frame",
+      "normal_action_en": "Consumes stamina for fast burst sprint with 200ms invulnerability window",
+      "trial_behavior_en": "Trainer measures double-dash dodge cadence",
+      "combo_context_en": "Dash through incoming projectile wave",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Elemental Skill (E)",
+      "normal_action_en": "Unleashes character signature elemental attack or buff",
+      "trial_behavior_en": "Trainer evaluates Elemental Reaction application (Vaporize, Melt, Quicken)",
+      "combo_context_en": "Apply Hydro -> switch -> Pyro skill for 2x Vaporize",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Normal / Charged Attack",
+      "normal_action_en": "Delivers 5-hit sword string or holds for charged stamina attack",
+      "trial_behavior_en": "Trainer measures animation-cancel sprint dash on final attack string",
+      "combo_context_en": "3 normal attacks -> jump/dash cancel backswing",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Elemental Burst (Q)",
+      "normal_action_en": "Triggers cinematic elemental burst with invulnerability frames (i-frames)",
+      "trial_behavior_en": "Trainer tests burst i-frame dodging through lethal boss sweeps",
+      "combo_context_en": "Time Elemental Burst during boss ground slam to take zero damage",
+      "timing_ms": 150
+    },
+    {
+      "button_id": "dpad_down",
+      "platform": "xbox",
+      "label_en": "Party Switch 3",
+      "normal_action_en": "Instant rotation swap to party member 3",
+      "trial_behavior_en": "Trainer verifies battery energy particle absorption by main DPS",
+      "combo_context_en": "Generate particles -> switch to carry to catch energy",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_left",
+      "platform": "xbox",
+      "label_en": "Party Switch 4",
+      "normal_action_en": "Instant rotation swap to party member 4",
+      "trial_behavior_en": "Trainer measures full 4-character burst rotation loop duration",
+      "combo_context_en": "Cycle all 4 bursts inside 15-second DPS window",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_right",
+      "platform": "xbox",
+      "label_en": "Party Switch 2",
+      "normal_action_en": "Instant rotation swap to party member 2",
+      "trial_behavior_en": "Trainer checks buff snapshotting window on swap",
+      "combo_context_en": "Buff field active -> switch to main DPS",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "dpad_up",
+      "platform": "xbox",
+      "label_en": "Party Switch 1",
+      "normal_action_en": "Instant rotation swap to party member 1",
+      "trial_behavior_en": "Trainer measures team rotation cycling cadence (under 1.5s per character)",
+      "combo_context_en": "Skill -> switch -> Skill -> switch -> Burst",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Sprint / Dash I-Frame",
+      "normal_action_en": "Consumes stamina for fast burst sprint with 200ms invulnerability window",
+      "trial_behavior_en": "Trainer measures double-dash dodge cadence",
+      "combo_context_en": "Dash through incoming projectile wave",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Elemental Skill (E)",
+      "normal_action_en": "Unleashes character signature elemental attack or buff",
+      "trial_behavior_en": "Trainer evaluates Elemental Reaction application (Vaporize, Melt, Quicken)",
+      "combo_context_en": "Apply Hydro -> switch -> Pyro skill for 2x Vaporize",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Normal / Charged Attack",
+      "normal_action_en": "Delivers 5-hit sword string or holds for charged stamina attack",
+      "trial_behavior_en": "Trainer measures animation-cancel sprint dash on final attack string",
+      "combo_context_en": "3 normal attacks -> jump/dash cancel backswing",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Elemental Burst (Q)",
+      "normal_action_en": "Triggers cinematic elemental burst with invulnerability frames (i-frames)",
+      "trial_behavior_en": "Trainer tests burst i-frame dodging through lethal boss sweeps",
+      "combo_context_en": "Time Elemental Burst during boss ground slam to take zero damage",
+      "timing_ms": 150
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Party Switching Shortcuts",
+      "layer": "controls",
+      "body": "On PC, press Alt + 1/2/3/4 to instantly switch character and cast their Elemental Burst in a single input."
+    },
+    {
+      "title": "Dragonstrike Plunge Technique",
+      "layer": "controls",
+      "body": "Hit an enemy shield or heavy hitbox to induce hitlag, jump immediately, and dash-plunge for free high-damage plunging attacks with claymore characters."
+    },
+    {
+      "title": "HoYoverse Genshin Impact Official",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for GENSHIN: HoYoverse Genshin Impact Official"
+    },
+    {
+      "title": "Elemental Reaction Gauge Theory",
+      "layer": "mechanic",
+      "body": "Elements apply units of aura (1U, 2U). Triggering reactions consumes gauge: Forward reactions (Hydro on Pyro for Vaporize, Pyro on Cryo for Melt) consume 2x gauge; Reverse reactions consume 0.5x gauge."
+    },
+    {
+      "title": "Internal Cooldown (ICD) & Three-Hit Rule",
+      "layer": "mechanic",
+      "body": "Standard ICD applies elemental status once every 2.5 seconds or once every 3 normal attacks; characters with zero ICD (e.g. Xiangling burst) trigger reactions on every single hit."
+    },
+    {
+      "title": "Energy Recharge & Battery Particle Funneling",
+      "layer": "mechanic",
+      "body": "Generate elemental particles with a battery support (e.g. Bennett, Favonius weapons), then immediately switch to your main DPS character to catch the particles, maximizing energy gain."
+    },
+    {
+      "title": "National Team Rotation Loop",
+      "layer": "tactics",
+      "body": "Bennett Burst -> Xiangling Burst & Skill -> Xingqiu Burst & Skill -> on-field driver normal attacks; triggers continuous Vaporize damage every second."
+    },
+    {
+      "title": "Hyperbloom Floral Core Trigger",
+      "layer": "tactics",
+      "body": "Apply Hydro and Dendro to produce Dendro Cores on the ground; hit cores with high Elemental Mastery Electro attacks (Kuki Shinobu, Raiden) to launch homing Hyperbloom missiles."
+    },
+    {
+      "title": "Elemental Burst I-Frame Dodging and Animation Cancels",
+      "layer": "controls",
+      "body": "Triggering Elemental Bursts (Q) gives complete invulnerability (i-frames) for 1-2 seconds, negating lethal boss attacks. Dash-canceling (Right Click / Shift) after normal attack combos resets attack strings."
+    },
+    {
+      "title": "Genshin Impact Official Teyvat Interactive Map",
+      "layer": "links",
+      "body": "Official Hoyoverse interactive map with chest locations, Oculus coordinates, and material respawns."
+    },
+    {
+      "title": "Inazuma Cube Relay Puzzle Alignment",
+      "layer": "puzzle",
+      "body": "Hit rotating mechanical cubes with normal attacks. Each hit rotates the targeted cube and adjacent linked cubes. Align all glowing petals on all cubes to face the same cardinal direction."
+    },
+    {
+      "title": "Elemental Reactions: Vaporize, Melt, Hyperbloom",
+      "layer": "tactics",
+      "body": "Apply Hydro and Dendro to produce Dendro Cores, then hit with Electro to trigger Hyperbloom (deals massive AoE damage scaling purely with Electro trigger's Elemental Mastery)."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Genshin Impact?",
+      "layer": "controls",
+      "body": "Seven-element reaction system (Vaporize, Melt, Hyperbloom, Aggravate, Freeze, Swirl); Four-character quick-swap rotation timing and Energy Recharge funneling; Internal Cooldown (ICD) and Elemental Gauge Theory management; Artifact substat optimization, talent leveling, and Spiral Abyss / Imaginarium Theater teambuilding"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Genshin Impact?",
+      "layer": "controls",
+      "body": "Build high-floor Dendro reaction teams (such as Hyperbloom) early because they scale primarily off Character Level and Elemental Mastery | Funnel Elemental Particles by casting a battery's skill and immediately swapping to the energy-hungry DPS to catch them on-field | Farm versatile Artifact domains (such as Emblem of Severed Fate or Marechaussee Hunter) and recycle bad 5-star pieces in the Strongbox | Save Primogems for high-value off-field supports and Archons that elevate multiple team archetypes"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Genshin Impact?",
+      "layer": "controls",
+      "body": "Wait until Adventure Rank 45 before spending Fragile Resin on Artifact domains to guarantee a 5-star artifact per run | Level weapons and core Talents before grinding for marginal artifact upgrades, as they provide guaranteed damage gains | Use Interactive Maps to mark off Oculus collectibles as you find them so you do not miss the final few | Convert Original Resin into Condensed Resin whenever you are short on time to double domain rewards efficiently"
+    },
+    {
+      "title": "How does the 5-star gacha pity system work?",
+      "layer": "controls",
+      "body": "Character Event Wishes have soft pity starting around 74 pulls and hard pity at 90 pulls, with a 50/50 chance on the first 5-star and a guarantee on the next if lost."
+    },
+    {
+      "title": "Does Genshin Impact support co-op multiplayer?",
+      "layer": "controls",
+      "body": "Yes, up to 4 players can join each other's worlds after reaching Adventure Rank 16 to fight bosses and clear domains together."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Genshin Impact?",
+      "layer": "glitch",
+      "body": "Dash & Jump Canceling: interrupting long normal/charged attack recovery animations (e.g., Hu Tao N1CJ/N1CD) to maximize DPS | Dragonstrike: using hitlag frames plus movement speed buffs to trigger a mid-combat plunge attack off flat ground | Book Trick (Adventurer Handbook Pause): opening the handbook in Spiral Abyss to pause timers while particles finish traveling or enemies spawn"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Mondstadt & Dragonspine Peak",
+      "layer": "maps",
+      "body": "Windy plains, the city of freedom, and the sub-zero freezing mountain peak testing Sheer Cold survival mechanics."
+    },
+    {
+      "title": "Liyue Harbor & The Chasm",
+      "layer": "maps",
+      "body": "Harbor of contracts with towering geo cliffs, stone forests, and the mysterious subterranean Chasm mining shafts."
+    },
+    {
+      "title": "Inazuma, Sumeru & Fontaine",
+      "layer": "maps",
+      "body": "Electro islands with thunder barriers, rainforest and desert biomes with dendro grapples, and Fontaine underwater diving zones."
+    },
+    {
+      "title": "Spiral Abyss Floor 12 Chamber Positioning",
+      "layer": "maps",
+      "body": "Group spread-out enemies using Anemo crowd control (Kazuha / Venti). Position yourself near room edges so ranged enemies naturally walk into your AoE burst fields."
+    }
+  ],
+  "qa": [
+    {
+      "title": "What artifacts should I prioritize farming first?",
+      "layer": "qa",
+      "body": "The Emblem of Severed Fate domain in Inazuma is the most resin-efficient domain, providing optimal 4-piece sets for sub-DPS supports (Xiangling, Xingqiu, Yelan, Raiden)."
+    },
+    {
+      "title": "What is the difference between ATK% and Elemental DMG Bonus?",
+      "layer": "qa",
+      "body": "Elemental DMG Bonus calculates as a multiplier on total damage at the end of the formula, making an Elemental DMG goblet almost universally superior to an ATK% goblet."
+    },
+    {
+      "title": "What is the pity system count for character banners?",
+      "layer": "qa",
+      "body": "Hard pity is at 90 wishes (soft pity begins at wish 74 with escalating 5-star rates). If the first 5-star is not the featured character, the next 5-star is 100% guaranteed featured."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Genshin Impact?",
+      "layer": "qa",
+      "body": "Mondstadt, Liyue, Inazuma, Sumeru, Fontaine, Natlan"
+    },
+    {
+      "title": "Can Genshin Impact be cleared completely free-to-play?",
+      "layer": "qa",
+      "body": "Yes, all story content, exploration, and endgame modes like Spiral Abyss can be cleared with 4-star characters and free Primogem income."
+    }
+  ]
+}

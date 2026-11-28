@@ -1,0 +1,268 @@
+{
+  "game_id": "street-fighter-6",
+  "game_name": "Street Fighter 6",
+  "realm": "sports_court",
+  "genre": "fighting",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Medium Kick (MK)",
+      "normal_action_en": "Low forward poke for footsies control",
+      "trial_behavior_en": "Trainer measures footsies whiff punishment at max tip range",
+      "combo_context_en": "Whiff punish enemy poke with Crouch MK",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Light Kick (LK)",
+      "normal_action_en": "Fast low check to open standing opponents",
+      "trial_behavior_en": "Trainer measures tick throw setups from Light Kick",
+      "combo_context_en": "Light Kick -> forward throw mixup",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Drive Impact (HP+HK)",
+      "normal_action_en": "Absorbs up to 2 hits with hyper-armor and wallsplats on hit/block",
+      "trial_behavior_en": "Trainer evaluates counter-Drive Impact reaction window (under 26 frames)",
+      "combo_context_en": "See enemy green glow -> instant Drive Impact reaction",
+      "timing_ms": 430
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Drive Parry (MP+MK)",
+      "normal_action_en": "Parries incoming high, low, and cross-up attacks; restores Drive Gauge",
+      "trial_behavior_en": "Trainer tests Perfect Parry 2-frame window on wake-up",
+      "combo_context_en": "Tap Drive Parry exactly 2 frames before impact",
+      "timing_ms": 33
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Heavy Punch (HP)",
+      "normal_action_en": "High-damage combo ender and crush counter",
+      "trial_behavior_en": "Trainer checks anti-air Heavy Punch timing on jump-ins",
+      "combo_context_en": "Anti-air HP on opponent jump-in arc",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Heavy Kick (HK)",
+      "normal_action_en": "Maximum damage sweep or launcher",
+      "trial_behavior_en": "Trainer tracks knockdown advantage and safe-jump setups",
+      "combo_context_en": "Hard knockdown HK -> safe jump",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Light Punch (LP)",
+      "normal_action_en": "4-frame defensive jab",
+      "trial_behavior_en": "Trainer measures mash interrupt on enemy pressure gaps",
+      "combo_context_en": "Crouch LP -> crouch LP -> special cancel",
+      "timing_ms": 65
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Medium Punch (MP)",
+      "normal_action_en": "Core neutral poke and drive rush buffer button",
+      "trial_behavior_en": "Trainer measures Drive Rush cancel buffer input window",
+      "combo_context_en": "Crouch MP -> tap forward+forward into Drive Rush",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Light Kick (LK)",
+      "normal_action_en": "Fast low check to open standing opponents",
+      "trial_behavior_en": "Trainer measures tick throw setups from Light Kick",
+      "combo_context_en": "Light Kick -> forward throw mixup",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Medium Kick (MK)",
+      "normal_action_en": "Low forward poke for footsies control",
+      "trial_behavior_en": "Trainer measures footsies whiff punishment at max tip range",
+      "combo_context_en": "Whiff punish enemy poke with Crouch MK",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Drive Impact (HP+HK)",
+      "normal_action_en": "Absorbs up to 2 hits with hyper-armor and wallsplats on hit/block",
+      "trial_behavior_en": "Trainer evaluates counter-Drive Impact reaction window (under 26 frames)",
+      "combo_context_en": "See enemy green glow -> instant Drive Impact reaction",
+      "timing_ms": 430
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Drive Parry (MP+MK)",
+      "normal_action_en": "Parries incoming high, low, and cross-up attacks; restores Drive Gauge",
+      "trial_behavior_en": "Trainer tests Perfect Parry 2-frame window on wake-up",
+      "combo_context_en": "Tap Drive Parry exactly 2 frames before impact",
+      "timing_ms": 33
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Heavy Punch (HP)",
+      "normal_action_en": "High-damage combo ender and crush counter",
+      "trial_behavior_en": "Trainer checks anti-air Heavy Punch timing on jump-ins",
+      "combo_context_en": "Anti-air HP on opponent jump-in arc",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Heavy Kick (HK)",
+      "normal_action_en": "Maximum damage sweep or launcher",
+      "trial_behavior_en": "Trainer tracks knockdown advantage and safe-jump setups",
+      "combo_context_en": "Hard knockdown HK -> safe jump",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Light Punch (LP)",
+      "normal_action_en": "4-frame defensive jab",
+      "trial_behavior_en": "Trainer measures mash interrupt on enemy pressure gaps",
+      "combo_context_en": "Crouch LP -> crouch LP -> special cancel",
+      "timing_ms": 65
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Medium Punch (MP)",
+      "normal_action_en": "Core neutral poke and drive rush buffer button",
+      "trial_behavior_en": "Trainer measures Drive Rush cancel buffer input window",
+      "combo_context_en": "Crouch MP -> tap forward+forward into Drive Rush",
+      "timing_ms": 80
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Input Shortcuts for Dragon Punch (DP)",
+      "layer": "controls",
+      "body": "Input forward, down, down-forward (623) or while crouching input down-forward, down, down-forward (323) for instant anti-air Shoryuken without standing up."
+    },
+    {
+      "title": "Capcom SF6 Buckler's Boot Camp Frame Data",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for STREET-FIGHTER-6: Capcom SF6 Buckler's Boot Camp Frame Data"
+    },
+    {
+      "title": "SuperCombo Street Fighter 6 Wiki",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for STREET-FIGHTER-6: SuperCombo Street Fighter 6 Wiki"
+    },
+    {
+      "title": "Drive Gauge & Burnout State",
+      "layer": "mechanic",
+      "body": "6 green Drive bars manage all advanced mechanics. Depleting the gauge induces Burnout: character suffers chip damage, reduced movement, 4 extra frames of blockstun, and wall stun stun state."
+    },
+    {
+      "title": "Drive Rush Neutral Extension",
+      "layer": "mechanic",
+      "body": "Tapping forward twice from parry (Raw Drive Rush) or canceling a special-cancelable normal attack into forward-forward gives +4 frames of advantage and massive forward momentum."
+    },
+    {
+      "title": "Drive Impact Armor & Reaction",
+      "layer": "mechanic",
+      "body": "Absorbs 2 hits and crumples opponents on hit or wall-splats them on block. React within 26 frames with your own Drive Impact to punish with a full counter-crumple combo."
+    },
+    {
+      "title": "Perfect Parry 2-Frame Window",
+      "layer": "mechanic",
+      "body": "Parrying on frame 1 or 2 triggers a screen freeze with 50% damage scaling, completely negating enemy plus-frame pressure and allowing an immediate turn steal."
+    },
+    {
+      "title": "Corner Pressure & Burnout Loop",
+      "layer": "tactics",
+      "body": "Trap opponent in corner while in Burnout. Alternate between plus-on-block heavy normals and unblockable Drive Impact wall-splats to secure guaranteed stun damage."
+    },
+    {
+      "title": "Footsies Buffering Strategy",
+      "layer": "tactics",
+      "body": "Walk back and forth at tip range of crouching medium kick. Input the normal and immediately buffer fireball or Drive Rush; if the normal whiffs, nothing comes out; if it touches, combo triggers."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Street Fighter 6?",
+      "layer": "controls",
+      "body": "Six-bar Drive Gauge governing Drive Impact (armored crush), Drive Parry/Perfect Parry, Drive Rush, Drive Reversal, and Overdrive (OD) specials; Burnout state when Drive Gauge empties—granting opponents +4 extra frames on block, chip damage, and wall-splat stun vulnerability; Classic (6-button motion inputs) vs. Modern (one-button specials/supers with 80% damage scaling) competitive control schemes; Punish Counter system extending hitstun for high-damage whiff-punish combos and Drive Gauge drain"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Street Fighter 6?",
+      "layer": "controls",
+      "body": "Crouching Medium Kick (2MK) into Drive Rush Cancel (DRC) hit-confirming to convert neutral pokes into full corner-carry combos | Corner Throw Loop & Shimmy offense: forcing opponents to guess between throw tech, delayed buttons, and walking back to whiff-punish their throw attempt | Drive Gauge Economy management: ending combos in Super Art Level 3 (SA3) to regenerate your own Drive Gauge while draining two bars of the opponent's meter | Modern Control one-button anti-air and Super reaction gameplan to shut down jump-ins and raw Drive Rush approaches"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Street Fighter 6?",
+      "layer": "controls",
+      "body": "Never spend your last bar of Drive Gauge on an unsafe Drive Rush Cancel unless the combo is guaranteed to kill—entering Burnout in the corner is often round-losing | Practice reacting to Drive Impact audio/visual cues in Training Mode; countering an opponent's DI with your own DI guarantees a massive Punish Counter combo | Use Drive Reversal (Forward + HP + HK during blockstun or wakeup) to escape suffocating corner pressure for 2 Drive bars | Turn on the Frame Meter in Training Mode to visualize startup, active, recovery, and plus/minus advantage frames on every button"
+    },
+    {
+      "title": "How does Perfect Parry work?",
+      "layer": "controls",
+      "body": "Activating Drive Parry within a 2-frame window before an attack connects triggers a slow-motion Perfect Parry with reduced recovery for a guaranteed punish (with 50% combo scaling)."
+    },
+    {
+      "title": "Does Street Fighter 6 support crossplay?",
+      "layer": "controls",
+      "body": "Yes, SF6 features full cross-platform matchmaking and rollback netcode across PC, PlayStation, and Xbox."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Street Fighter 6?",
+      "layer": "glitch",
+      "body": "Delay Tech (Option Select): inputting Throw slightly late during wakeup/blockstrings so you automatically block meaty strikes while still teching throws (countered by shimmies) | Drive Rush Input-Eat OS & Instant Parry Rush: tapping Parry + forward-forward (66) from neutral or canceling a 1-frame Parry into raw Drive Rush for fast neutral skips | Safejump Setups: timing specific knockdown follow-ups (+42 frame knockdowns) so your jumping attack hits meaty while landing in time to block invincible OD reversals"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Metro City Downtown (Urban Stage)",
+      "layer": "maps",
+      "body": "Standard competitive spacing arena with distinct wall boundaries; essential for practicing corner wall-splat setups and Drive Impact wall bounces."
+    },
+    {
+      "title": "Genbu Temple (Traditional Shrine)",
+      "layer": "maps",
+      "body": "Clear ground markings provide visual indicators for max-range crouching medium kick pokes and fireball trap ranges."
+    },
+    {
+      "title": "Carrier Byron Taylor (Aircraft Deck)",
+      "layer": "maps",
+      "body": "Dynamic industrial backdrop with level horizontal plane, ideal for high-precision footsies spacing and anti-air jump tracking."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I avoid burning out my Drive Gauge too fast?",
+      "layer": "qa",
+      "body": "Stop raw Drive Rushing in neutral without hit confirmation; rely on normal parries to absorb multi-hit fireballs and recover meter; pace your OD specials."
+    },
+    {
+      "title": "How do I beat players who spam Drive Impact?",
+      "layer": "qa",
+      "body": "Keep your pokes cancelable (use light attacks or cancelable medium kicks). Never commit to heavy non-cancelable normals in neutral unless baiting."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Street Fighter 6?",
+      "layer": "qa",
+      "body": "Metro City (World Tour), Battle Hub, Training Room, Genbu Temple, Suval'hal Arena, Barmaley Steelworks"
+    },
+    {
+      "title": "Are Modern Controls allowed in Street Fighter 6 tournaments?",
+      "layer": "qa",
+      "body": "Yes, both Classic and Modern Controls are fully legal in Capcom Pro Tour and EVO tournaments; only Dynamic Controls are banned from online ranked and competitive play."
+    }
+  ]
+}

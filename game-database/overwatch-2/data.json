@@ -1,0 +1,201 @@
+{
+  "game_id": "overwatch-2",
+  "game_name": "Overwatch 2",
+  "realm": "shooter",
+  "genre": "hero_shooter",
+  "buttons": [
+    {
+      "button_id": "e",
+      "platform": "pc",
+      "label_en": "Tactical Ability / Cooldown 2",
+      "normal_action_en": "Deploys hero utility, projectile deflect, grenade, or heal",
+      "trial_behavior_en": "Trainer measures cooldown efficiency and enemy ability interception",
+      "combo_context_en": "Deflect incoming ultimate burst",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "mouse1",
+      "platform": "pc",
+      "label_en": "Primary Fire",
+      "normal_action_en": "Fires hero primary weapon or projectile stream",
+      "trial_behavior_en": "Trainer measures tracking smoothness and projectile lead prediction",
+      "combo_context_en": "Crosshair tracking compensation",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "mouse2",
+      "platform": "pc",
+      "label_en": "Secondary Fire / Alt Mode",
+      "normal_action_en": "Fires alternate weapon mode, charge shot, or barrier",
+      "trial_behavior_en": "Trainer evaluates charge release timing for maximum burst damage",
+      "combo_context_en": "Charge up -> snap release",
+      "timing_ms": 120
+    },
+    {
+      "button_id": "q",
+      "platform": "pc",
+      "label_en": "Ultimate Ability",
+      "normal_action_en": "Triggers game-altering team fight ultimate",
+      "trial_behavior_en": "Trainer tracks ultimate charge economy and combo synergy with teammates",
+      "combo_context_en": "Track enemy defensive cooldowns before Q",
+      "timing_ms": 250
+    },
+    {
+      "button_id": "r",
+      "platform": "pc",
+      "label_en": "Reload",
+      "normal_action_en": "Reloads weapon battery or clip",
+      "trial_behavior_en": "Trainer monitors reload safety window behind tank shields",
+      "combo_context_en": "Reload behind cover",
+      "timing_ms": 160
+    },
+    {
+      "button_id": "shift",
+      "platform": "pc",
+      "label_en": "Movement Ability / Cooldown 1",
+      "normal_action_en": "Dashes, teleports, grapples, or activates speed boost",
+      "trial_behavior_en": "Trainer tracks escape path geometry and engagement reset",
+      "combo_context_en": "Engage -> burst -> shift escape",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "space",
+      "platform": "pc",
+      "label_en": "Jump / Glide / Wall Climb",
+      "normal_action_en": "Jumps or initiates vertical hero passives",
+      "trial_behavior_en": "Trainer verifies vertical pathing and high-ground retake paths",
+      "combo_context_en": "Wall climb -> drop attack",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "v",
+      "platform": "pc",
+      "label_en": "Quick Melee",
+      "normal_action_en": "Delivers 30-40 damage instant melee strike",
+      "trial_behavior_en": "Trainer tests animation canceling last shot into quick melee finisher",
+      "combo_context_en": "Shoot -> V instant cancel",
+      "timing_ms": 60
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Hero-Specific Keybind Customization",
+      "layer": "controls",
+      "body": "Set Lucio Jump to Right Click or Mousewheel Down for fluid wall-riding; enable Allied Health Bars on all heroes; configure Tracer Blink to Right Click for uninterrupted thumb aim."
+    },
+    {
+      "title": "Sensitivity & Crosshair Optimization",
+      "layer": "controls",
+      "body": "Hitscan DPS benefit from lower DPI (800 DPI, 4.0-5.0 in-game sensitivity) for micro-corrections, while tracking and melee tanks (Winston, Rein) benefit from higher sensitivity for 360-degree sweeps."
+    },
+    {
+      "title": "Overwatch 2 Competitive Patch Notes Archive",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for OVERWATCH-2: Overwatch 2 Competitive Patch Notes Archive"
+    },
+    {
+      "title": "Overwatch League Pro VOD Analysis Vault",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for OVERWATCH-2: Overwatch League Pro VOD Analysis Vault"
+    },
+    {
+      "title": "High-Ground Positioning & Crossfire Angles",
+      "layer": "mechanic",
+      "body": "Controlling vertical high ground gives hitscan heroes (Soldier: 76, Ashe, Cassidy) natural headshot angles and provides automatic partial-cover by simply stepping back from the ledge."
+    },
+    {
+      "title": "Ultimate Economy & Combo Synergy",
+      "layer": "mechanic",
+      "body": "Never invest more than 2 ultimates into a won fight. Track enemy support defensive cooldowns (Lucio Beat, Zenyatta Transcendence, Kiriko Suzu) before committing offensive ultimates like Graviton Surge or Nanoblade."
+    },
+    {
+      "title": "Tank Space Creation & Corner Brawling",
+      "layer": "mechanic",
+      "body": "Tanks dictate the engagement line. Use natural map geometry and corners rather than burning all defensive barriers in the open. When your tank claims a corner, DPS must immediately push into the newly created sightlines."
+    },
+    {
+      "title": "Support Peel & Anti-Dive Protocol",
+      "layer": "mechanic",
+      "body": "When enemy flankers (Tracer, Genji, Sombra) dive your backline support duo, maintain 15-meter proximity so supports can heal each other. Utilize displacement abilities to break flanker momentum."
+    },
+    {
+      "title": "Dive Composition Execution",
+      "layer": "tactics",
+      "body": "Winston or D.Va initiates by leaping directly onto isolated targets, followed synchronously by Tracer/Genji. Target discorded or debuffed heroes and exit using defensive mobility before enemy counter-rotates."
+    },
+    {
+      "title": "Brawl & Rush Speed Envelopment",
+      "layer": "tactics",
+      "body": "Reinhardt, Mei, Reaper with Lucio speed boost. Break through enemy choke points at maximum velocity to force close-quarters brawls where high-damage shotguns and hammers out-DPS ranged heroes."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Overwatch 2?",
+      "layer": "controls",
+      "body": "5v5 Role Queue structure (1 Tank, 2 Damage, 2 Support) with separate role ranks; In-match Hero Perks progression system (minor and major perks unlocked during a match); Ultimate economy, cooldown tracking, and space-control tempo; Stadium mode round-based economy and build-crafting (introduced in Season 16); High-ground control, off-angling, and counter-swapping discipline"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Overwatch 2?",
+      "layer": "controls",
+      "body": "Composition archetypes: Dive (Winston/D.Va/Hazard + Tracer/Genji), Brawl/Rush (Reinhardt/Ramattra/Junker Queen + Lúcio), and Poke (Sigma + Ashe/Sojourn) | Choosing Hero Perks dynamically mid-match to patch team weaknesses or counter the enemy Tank's win condition | Dry-pushing (fighting without spending ultimates) to force enemy defensive ults before committing your own combo on the next fight | Taking off-angles as Damage heroes to split enemy attention and force Support cooldowns like Ana's Biotic Grenade or Kiriko's Suzu"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Overwatch 2?",
+      "layer": "controls",
+      "body": "Play around natural hard cover even when your Tank has a barrier—barriers break quickly in 5v5 and are meant for taking space, not standing in the open | Never trickle into a lost fight; regroup as 5 outside spawn so you do not stagger your team's respawn timers | Remember that swapping heroes resets a large portion of your Ultimate charge and Perk momentum, so counter-swap deliberately rather than every death | Keep an eye on the kill feed and scoreboard to track which enemies likely have their Ultimate ready before engaging"
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Overwatch 2?",
+      "layer": "glitch",
+      "body": "Mercy Superjump & Slingshot: canceling Guardian Angel with Crouch or Jump to launch vertically or backward out of dive range | Doomfist Diag Punch & Bounce Tech: colliding Rocket Punch into sloped geometry to launch vertically onto inaccessible high ground | Wrecking Ball Wall-Jump & Double-Boop: jumping off vertical walls mid-roll to trigger Piledriver without needing high ground"
+    }
+  ],
+  "maps": [
+    {
+      "title": "King's Row (Hybrid)",
+      "layer": "maps",
+      "body": "Streets phase choke point requires Reinhardt/Sigma shield rotation around the pub corner; flank routes through the hotel allow Tracer/Reaper to split defensive focus."
+    },
+    {
+      "title": "Esperança (Push)",
+      "layer": "maps",
+      "body": "The winding center hill offers extensive high-ground bridges; controlling the bridge overlook secures complete sightline dominance over the robot payload path."
+    },
+    {
+      "title": "Circuit Royal (Escort)",
+      "layer": "maps",
+      "body": "Uphill first checkpoint rewards long-range snipers (Widowmaker, Hanzo, Sigma); attackers must utilize the interior museum corridors to clear high ground without taking open road fire."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I counter a dominant enemy Pharah-Mercy combo?",
+      "layer": "qa",
+      "body": "Switch to dual hitscan (Ashe + Cassidy or Soldier: 76) with D.Va or Baptiste. Focus the Mercy first to cut off healing and damage boosts; without Mercy, Pharah cannot maintain aggressive airspace."
+    },
+    {
+      "title": "What is the best way to deal with enemy Sombra hack and EMP?",
+      "layer": "qa",
+      "body": "Stay spaced 12+ meters apart to prevent multi-man EMPs. Kiriko Protection Suzu cleanses hack and virus effects; deploy spy-checking sprays into choke points to reveal stealth."
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Overwatch 2?",
+      "layer": "qa",
+      "body": "King's Row, Ilios, Route 66, Colosseo, New Junk City, Runasapi"
+    },
+    {
+      "title": "Are all heroes free in Overwatch 2?",
+      "layer": "qa",
+      "body": "Yes, all heroes are free and unlocked for players, and Overwatch 2 (rebranded simply as Overwatch in 2026's Reign of Talon update) remains free-to-play."
+    },
+    {
+      "title": "What is the Hero Perks system?",
+      "layer": "qa",
+      "body": "Introduced in Season 15, Perks let every hero earn two tiers of in-match upgrades (Minor and Major) that customize abilities as the match progresses."
+    },
+    {
+      "title": "What is Stadium mode?",
+      "layer": "qa",
+      "body": "Stadium is a round-based mode (available in Quick Play and Competitive) where players earn cash between rounds to buy items and powers for their hero."
+    }
+  ]
+}

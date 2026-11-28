@@ -1,0 +1,308 @@
+{
+  "game_id": "fortnite",
+  "game_name": "Fortnite",
+  "realm": "shooter",
+  "genre": "battle_royale",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Switch Mode / Edit",
+      "normal_action_en": "Enters building blueprint mode or edits placed piece",
+      "trial_behavior_en": "Trainer measures single-tile and double-tile edit confirmation latency",
+      "combo_context_en": "Hold circle -> select tiles -> release to confirm",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Jump",
+      "normal_action_en": "Jumps or deploys glider from launchpads",
+      "trial_behavior_en": "Trainer evaluates jump fatigue reset timing and side-jump landing",
+      "combo_context_en": "Sprint -> side jump around wall -> catch on floor",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Prev Weapon / Place Roof (Cone)",
+      "normal_action_en": "Cycles inventory left or places pyramidal roof cone",
+      "trial_behavior_en": "Trainer evaluates cone piece-control traps over enemy ramps",
+      "combo_context_en": "Place cone over opponent to block high ground",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Target / Place Stairs",
+      "normal_action_en": "Aims weapon or builds wooden/brick/metal ramp",
+      "trial_behavior_en": "Trainer evaluates ramp rush piece order (Ramp + Floor + Wall)",
+      "combo_context_en": "Place ramp -> look down -> floor -> wall",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "l3",
+      "platform": "ps5",
+      "label_en": "Sprint / Tactical Sprint",
+      "normal_action_en": "Initiates maximum speed sprint with weapon lowered",
+      "trial_behavior_en": "Trainer monitors stamina bar conservation during zone rotation",
+      "combo_context_en": "Tac-sprint -> slide -> jump conservation",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Next Weapon / Place Floor",
+      "normal_action_en": "Cycles inventory right or places horizontal floor tile",
+      "trial_behavior_en": "Trainer tests double-edit floor + cone sequencing",
+      "combo_context_en": "Floor R1 -> Cone L1 -> double edit",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Attack / Place Build Piece",
+      "normal_action_en": "Fires weapon or places targeted building piece (Wall)",
+      "trial_behavior_en": "Trainer measures turbo-build placement response time (0.05s)",
+      "combo_context_en": "Select wall -> hold R2 -> spin 360",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Reload / Trap / Interact",
+      "normal_action_en": "Reloads weapon, loots chests, or places defensive trap",
+      "trial_behavior_en": "Trainer monitors reload safety inside fully boxed cover",
+      "combo_context_en": "Box in -> reload all weapons",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Jump",
+      "normal_action_en": "Jumps or deploys glider from launchpads",
+      "trial_behavior_en": "Trainer evaluates jump fatigue reset timing and side-jump landing",
+      "combo_context_en": "Sprint -> side jump around wall -> catch on floor",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Switch Mode / Edit",
+      "normal_action_en": "Enters building blueprint mode or edits placed piece",
+      "trial_behavior_en": "Trainer measures single-tile and double-tile edit confirmation latency",
+      "combo_context_en": "Hold circle -> select tiles -> release to confirm",
+      "timing_ms": 75
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Prev Weapon / Place Roof (Cone)",
+      "normal_action_en": "Cycles inventory left or places pyramidal roof cone",
+      "trial_behavior_en": "Trainer evaluates cone piece-control traps over enemy ramps",
+      "combo_context_en": "Place cone over opponent to block high ground",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "ls",
+      "platform": "xbox",
+      "label_en": "Sprint / Tactical Sprint",
+      "normal_action_en": "Initiates maximum speed sprint with weapon lowered",
+      "trial_behavior_en": "Trainer monitors stamina bar conservation during zone rotation",
+      "combo_context_en": "Tac-sprint -> slide -> jump conservation",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Target / Place Stairs",
+      "normal_action_en": "Aims weapon or builds wooden/brick/metal ramp",
+      "trial_behavior_en": "Trainer evaluates ramp rush piece order (Ramp + Floor + Wall)",
+      "combo_context_en": "Place ramp -> look down -> floor -> wall",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Next Weapon / Place Floor",
+      "normal_action_en": "Cycles inventory right or places horizontal floor tile",
+      "trial_behavior_en": "Trainer tests double-edit floor + cone sequencing",
+      "combo_context_en": "Floor R1 -> Cone L1 -> double edit",
+      "timing_ms": 60
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Attack / Place Build Piece",
+      "normal_action_en": "Fires weapon or places targeted building piece (Wall)",
+      "trial_behavior_en": "Trainer measures turbo-build placement response time (0.05s)",
+      "combo_context_en": "Select wall -> hold R2 -> spin 360",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Reload / Trap / Interact",
+      "normal_action_en": "Reloads weapon, loots chests, or places defensive trap",
+      "trial_behavior_en": "Trainer monitors reload safety inside fully boxed cover",
+      "combo_context_en": "Box in -> reload all weapons",
+      "timing_ms": 140
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Edit on Release Calibration",
+      "layer": "controls",
+      "body": "Enable 'Confirm Edit on Release' in game settings to automatically confirm edits upon letting go of left click, drastically reducing input latency on fast edits."
+    },
+    {
+      "title": "Optimal Keybind Layout",
+      "layer": "controls",
+      "body": "Wall on Mouse Thumb 1, Ramp on Mouse Thumb 2, Floor on C or V, Cone on Left Shift. This keeps your WASD movement fingers completely free while building."
+    },
+    {
+      "title": "Epic Games Fortnite Competitive Hub",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for FORTNITE: Epic Games Fortnite Competitive Hub"
+    },
+    {
+      "title": "Fortnite Tracker Event Leaderboards",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for FORTNITE: Fortnite Tracker Event Leaderboards"
+    },
+    {
+      "title": "Piece Control Fundamentals",
+      "layer": "mechanic",
+      "body": "Claiming walls, cones, and floors around an opponent before they react. Placing a cone inside an enemy box prevents them from building ramps, trapping them for an easy pump shot."
+    },
+    {
+      "title": "Double Edit & Triple Edit Sequencing",
+      "layer": "mechanic",
+      "body": "Editing through floor and cone in rapid succession while running up a ramp; triple editing adds a vertical wall to protect head angle before swinging onto high ground."
+    },
+    {
+      "title": "Right-Hand Peek Advantage",
+      "layer": "mechanic",
+      "body": "Because third-person camera sits over your right shoulder, editing a top-right triangle or window allows you to shoot an enemy while your body remains 90% concealed behind the wall."
+    },
+    {
+      "title": "Tarping in Moving Storm Surges",
+      "layer": "mechanic",
+      "body": "Constructing connected metal/hardwood tunnels while sprinting forward in late-game moving zones to rotate without taking laser tags from surrounding high-ground towers."
+    },
+    {
+      "title": "Box Fighting & Mongraal Classic",
+      "layer": "tactics",
+      "body": "Break enemy wall -> replace with your own wall -> edit window or arch -> place cone inside box -> reset wall -> edit right-hand peek -> fire shotgun."
+    },
+    {
+      "title": "Storm Surge & Tag Preservation",
+      "layer": "tactics",
+      "body": "In competitive lobbies with 60+ players in zone 4, proactively tap distant players with assault rifles to maintain damage above the Storm Surge damage cutoff line."
+    },
+    {
+      "title": "90s Building Sequence and Piece Control Grids",
+      "layer": "controls",
+      "body": "Execute 90s: Ramp -> Wall in front -> Wall to side -> Wall below -> Floor -> Ramp jump. Keep crosshairs centered on grid intersections to prevent accidental wall misplacements."
+    },
+    {
+      "title": "Right-Hand Edit Peeks and Mongraal Classic",
+      "layer": "controls",
+      "body": "Take opponent wall, edit top-left triangle or window, place cone inside opponent box, reset wall, then execute right-hand peanut-butter peek for zero-damage trades."
+    },
+    {
+      "title": "Cone Phase Exploit for Box Breaches",
+      "layer": "glitch",
+      "body": "Place a ramp or inverted cone behind your character, jump while pickaxing opponent wall; the ramp phases your model directly through the turbo-built wall."
+    },
+    {
+      "title": "Fortnite Competitive FNCS Portal",
+      "layer": "links",
+      "body": "Official FNCS tournament rules, scoring brackets, and competitive patch notes."
+    },
+    {
+      "title": "Endgame Tarps and Layer Management",
+      "layer": "tactics",
+      "body": "In moving storm circles, secure second-height or ultimate low ground. Tarp forward using Wood or Hard Mats (Metal) with floor-and-cone ceilings to block vertical laser fire."
+    },
+    {
+      "title": "What are the core skills and mechanics to master in Fortnite?",
+      "layer": "controls",
+      "body": "Rapid structure building, editing, and piece control in Battle Royale Build mode; Tactical positioning, overshield management, and mobility-item rotation in Zero Build; Third-person right-hand peek angling and weapon-swap burst combos; Storm circle prediction, material farming, and late-game tarping"
+    },
+    {
+      "title": "What are the main maps, worlds, or regions in Fortnite?",
+      "layer": "controls",
+      "body": "Battle Royale Island, Fortnite OG Island, Fortnite Reload Map, LEGO Fortnite Worlds, Rocket Racing Tracks, Fortnite Festival Main Stage"
+    },
+    {
+      "title": "What are the best meta strategies and progression approaches in Fortnite?",
+      "layer": "controls",
+      "body": "Carry a balanced loadout: shotgun, mid-range rifle/SMG, mobility item, and two healing/shield slots | Claim high ground early in moving endgame zones to conserve materials and force opponents to burn mobility | Rotate on the dead side (thin side) of the Storm circle to minimize third-party engagements | Use bunker/cover items and vehicle positioning in Zero Build to cross open terrain safely"
+    },
+    {
+      "title": "What are the top pro tips and tricks for improving in Fortnite?",
+      "layer": "controls",
+      "body": "Enable 'Confirm Edit on Release' and 'Sprint by Default' in settings to reduce keypress overhead | Always peek from the right side of cover to take advantage of Fortnite's over-the-right-shoulder camera | Turn on 'Visualize Sound Effects' to spot nearby footsteps, chests, gunfire, and healing cues | Pre-farm brick and metal during mid-game rotations so you save hard materials for endgame tunnels"
+    },
+    {
+      "title": "Does Fortnite support cross-progression across platforms?",
+      "layer": "controls",
+      "body": "Yes, linking your Epic Games account syncs your skins, Battle Pass progress, and locker across PC, consoles, and mobile."
+    },
+    {
+      "title": "Can you play Fortnite modes other than Battle Royale?",
+      "layer": "controls",
+      "body": "Yes, Fortnite includes Fortnite Reload, Fortnite OG, LEGO Fortnite, Rocket Racing, Fortnite Festival, and thousands of UEFN creator islands."
+    },
+    {
+      "title": "What are the known glitches, exploits, animation cancels, or advanced tech in Fortnite?",
+      "layer": "glitch",
+      "body": "Scroll Wheel Reset: binding Building Edit and Reset Building Edit to mouse scroll wheel for instant one-flick wall resets | Mongraal Classic / Phase Exploit: placing a stair or cone inside an opponent's box while breaking their wall to prevent defensive edits | Ramp Phase Jump: jumping into the underside of your own ramp while breaking a wall to force yourself through a turbo-built structure"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Battle Royale Island (Chapter 5+)",
+      "layer": "maps",
+      "body": "Diverse POIs with underground weapon mod benches, train networks, and capture points providing instant gold and mythic boss medallions."
+    },
+    {
+      "title": "Pleasant Piazza & Restored Reels",
+      "layer": "maps",
+      "body": "Dense urban stone architecture offering abundant early chest spawns, shotgun dueling angles, and rooftop mobility."
+    },
+    {
+      "title": "Fencing Fields & Mount Olympus",
+      "layer": "maps",
+      "body": "High-tier mythic boss locations granting health/shield siphon medallions and mobility items like Icarus Wings or Shockwave Grenades."
+    },
+    {
+      "title": "High Ground Power Positions on Chapter Islands",
+      "layer": "maps",
+      "body": "Capture Weather Stations and forecast towers to reveal future storm circle locations before opponent squads begin rotating."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I stop players from phasing through my wall when replacing it?",
+      "layer": "qa",
+      "body": "Place a ramp or cone between you and the wall. If an opponent attempts to spray-phase through, your ramp blocks their bullet path and traps them inside your edit angle."
+    },
+    {
+      "title": "What is the best weapon loadout balance in competitive?",
+      "layer": "qa",
+      "body": "1 Shotgun (Pump/Gatekeeper) + 1 Assault Rifle/DMR (Red Dot optic) + 1 Mobility item (Shockwaves/Fizz) + 2 Heal stacks (Big Pots + Medkits/Floppers)."
+    },
+    {
+      "title": "Zero Build vs Battle Royale: What weapon priorities differ?",
+      "layer": "qa",
+      "body": "Zero Build demands high-accuracy scoped rifles, port-a-bunkers, and shockwave grenades for emergency positioning, whereas Battle Royale emphasizes shotgun burst damage and piece control."
+    },
+    {
+      "title": "What is the difference between Battle Royale and Zero Build?",
+      "layer": "qa",
+      "body": "Battle Royale allows resource harvesting and structure building, whereas Zero Build disables building and grants players a recharging 50-point Overshield."
+    }
+  ]
+}

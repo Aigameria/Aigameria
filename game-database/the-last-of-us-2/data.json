@@ -1,0 +1,217 @@
+{
+  "game_id": "the-last-of-us-2",
+  "game_name": "The Last of Us Part II",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Crouch / Prone",
+      "normal_action_en": "Crouches on tap; holds to go fully prone in tall grass",
+      "trial_behavior_en": "Trainer checks visibility indicator against enemy search lights and dogs",
+      "combo_context_en": "Hold circle in grass -> crawl out of patrol cone",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Dodge",
+      "normal_action_en": "Dodges melee swings, infected lunges, and clicker grabs",
+      "trial_behavior_en": "Trainer measures dodge timing against sequential 3-hit melee combos",
+      "combo_context_en": "Watch swing wind-up -> tap L1 -> counter strike",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Weapon",
+      "normal_action_en": "Draws bow, pistol, or shotgun with weapon sway physics",
+      "trial_behavior_en": "Trainer evaluates sway stabilization before releasing arrow",
+      "combo_context_en": "Hold L2 -> steady aim -> release",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "r1",
+      "platform": "ps5",
+      "label_en": "Listen Mode",
+      "normal_action_en": "Activates heightened acoustic perception revealing enemy outlines through walls",
+      "trial_behavior_en": "Trainer monitors listen mode scent trail tracking against guard dogs",
+      "combo_context_en": "Hold R1 to scan room patrol paths",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire / Melee Strike",
+      "normal_action_en": "Fires weapon or swings upgraded melee weapon",
+      "trial_behavior_en": "Trainer tests brick/bottle stun combo into one-hit melee takedown",
+      "combo_context_en": "Throw bottle -> stun -> sprint in with R2 melee",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Stealth Takedown / Interact",
+      "normal_action_en": "Grabs unaware human or infected for silent takedown",
+      "trial_behavior_en": "Trainer evaluates approach angle behind enemy without making noise",
+      "combo_context_en": "Approach from behind -> grab triangle -> square shiv",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Crouch / Prone",
+      "normal_action_en": "Crouches on tap; holds to go fully prone in tall grass",
+      "trial_behavior_en": "Trainer checks visibility indicator against enemy search lights and dogs",
+      "combo_context_en": "Hold circle in grass -> crawl out of patrol cone",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Dodge",
+      "normal_action_en": "Dodges melee swings, infected lunges, and clicker grabs",
+      "trial_behavior_en": "Trainer measures dodge timing against sequential 3-hit melee combos",
+      "combo_context_en": "Watch swing wind-up -> tap L1 -> counter strike",
+      "timing_ms": 95
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Weapon",
+      "normal_action_en": "Draws bow, pistol, or shotgun with weapon sway physics",
+      "trial_behavior_en": "Trainer evaluates sway stabilization before releasing arrow",
+      "combo_context_en": "Hold L2 -> steady aim -> release",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "rb",
+      "platform": "xbox",
+      "label_en": "Listen Mode",
+      "normal_action_en": "Activates heightened acoustic perception revealing enemy outlines through walls",
+      "trial_behavior_en": "Trainer monitors listen mode scent trail tracking against guard dogs",
+      "combo_context_en": "Hold R1 to scan room patrol paths",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire / Melee Strike",
+      "normal_action_en": "Fires weapon or swings upgraded melee weapon",
+      "trial_behavior_en": "Trainer tests brick/bottle stun combo into one-hit melee takedown",
+      "combo_context_en": "Throw bottle -> stun -> sprint in with R2 melee",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Stealth Takedown / Interact",
+      "normal_action_en": "Grabs unaware human or infected for silent takedown",
+      "trial_behavior_en": "Trainer evaluates approach angle behind enemy without making noise",
+      "combo_context_en": "Approach from behind -> grab triangle -> square shiv",
+      "timing_ms": 90
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Accessibility Combat Customization",
+      "layer": "controls",
+      "body": "Configure alternate button toggles for sprint and listen mode; enable high-contrast display mode for visibility during dense night encounters."
+    },
+    {
+      "title": "Fast Weapon Holster Switch",
+      "layer": "controls",
+      "body": "Tap Left or Right on the D-Pad to swap instantly between long guns and sidearms without opening full weapon wheels."
+    },
+    {
+      "title": "Naughty Dog The Last of Us Part II Official",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for THE-LAST-OF-US-2: Naughty Dog The Last of Us Part II Official"
+    },
+    {
+      "title": "Prone Concealment & Grass Mechanics",
+      "layer": "mechanic",
+      "body": "Going fully prone in tall grass drastically reduces enemy visual detection cones; watch the detection meter and crawl backward if a searcher steps too close."
+    },
+    {
+      "title": "Dodge Counter Window",
+      "layer": "mechanic",
+      "body": "Press L1 right as an enemy melee weapon swings; Ellie will duck under the blow, granting a 1-second opening for a 3-hit knife counter-attack."
+    },
+    {
+      "title": "Scent Trails & Guard Dog Evasion",
+      "layer": "mechanic",
+      "body": "Guard dogs trace Ellie's physical scent path; throw bottles or smoke bombs along your previous path to confuse the dog's acoustic and olfactory tracking."
+    },
+    {
+      "title": "Human vs Infected Luring Protocol",
+      "layer": "tactics",
+      "body": "Throw bottles into rooms where WLF soldiers and Clickers are both present; the noise prompts Clickers to attack the human guards, wiping both factions without expending your ammo."
+    },
+    {
+      "title": "Trap Mine Ambush Setups",
+      "layer": "tactics",
+      "body": "Place explosive trap mines along narrow corridor corners behind you when being chased, completely eliminating pursuit squads."
+    },
+    {
+      "title": "Dodge Mechanics and Prone Grass Infiltration",
+      "layer": "controls",
+      "body": "Tap L1 right as an enemy melee strike swings to perform a flawless evade, opening a 2-second stagger window. Hold Circle to drop into full prone in tall grass to break enemy line of sight."
+    },
+    {
+      "title": "The Last of Us Part II Official Guide",
+      "layer": "links",
+      "body": "Official Naughty Dog collectible trackers, Grounded mode walkthroughs, and accessibility settings."
+    },
+    {
+      "title": "Safe Combination Audio Clues and Notes",
+      "layer": "puzzle",
+      "body": "Safe combinations are hidden in nearby environmental notes, calendars, or audio tumblers. Listening closely to dial rotations reveals a louder click sound at the correct number."
+    },
+    {
+      "title": "Clicker Stealth and Brick/Bottle Distractions",
+      "layer": "tactics",
+      "body": "Clickers are blind but possess lethal echolocation. Crouch-walk at minimum stick tilt; throw bricks to cluster infected together, then eliminate with Molotov cocktails or shotgun blasts."
+    }
+  ],
+  "maps": [
+    {
+      "title": "Downtown Seattle (Day 1 Open World)",
+      "layer": "maps",
+      "body": "Sprawling flooded city center featuring the Courthouse, Bank vault shotgun, and music shop."
+    },
+    {
+      "title": "Hillcrest (Suburban Warfare)",
+      "layer": "maps",
+      "body": "Multi-level residential streets with backyards, fence hops, and houses packed with WLF patrols and attack dogs."
+    },
+    {
+      "title": "The Hospital Basement (Ground Zero)",
+      "layer": "maps",
+      "body": "Claustrophobic quarantine wing filled with stalking infected, culminative in the Rat King multi-phase boss encounter."
+    },
+    {
+      "title": "Seattle Day 1 Downtown Exploration Hub",
+      "layer": "maps",
+      "body": "Use the map to visit the Courthouse, Bank of Downtown (looting Shotgun from vault), and Music Store to gather weapon parts and supplements early."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I kill Clickers silently without using shivs?",
+      "layer": "qa",
+      "body": "Ellie possesses an unbreakable switchblade and can stealth-grab Clickers from behind by crouching and moving at the slowest possible speed."
+    },
+    {
+      "title": "How do I beat the Rat King boss safely?",
+      "layer": "qa",
+      "body": "Keep sprinting around the circular medical pillars; use the flamethrower to deal damage over time while firing pipe bombs and hunting rifle rounds into its core."
+    },
+    {
+      "title": "What player upgrades should you unlock first on Grounded difficulty?",
+      "layer": "qa",
+      "body": "Prioritize Endure (survive lethal hits with 1 HP), Craft Silencers, and Listen Mode Movement Speed (when listen mode is available)."
+    }
+  ]
+}

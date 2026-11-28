@@ -1,0 +1,240 @@
+{
+  "game_id": "resident-evil-4",
+  "game_name": "Resident Evil 4",
+  "realm": "story",
+  "genre": "story",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Crouch / Dodge Grab",
+      "normal_action_en": "Ducks under thrown weapons or evades boss sweeping arms",
+      "trial_behavior_en": "Trainer monitors prompt reaction speed (<200ms) on sweep attacks",
+      "combo_context_en": "Dodge prompt appears -> press circle instantly",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Action / Melee Kick",
+      "normal_action_en": "Delivers devastating roundhouse kick or suplex on staggered targets",
+      "trial_behavior_en": "Trainer evaluates crowd-clearing collision radius of melee kick",
+      "combo_context_en": "Shoot knee -> sprint in -> press cross for roundhouse kick",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "l1",
+      "platform": "ps5",
+      "label_en": "Knife Parry",
+      "normal_action_en": "Raises combat knife to deflect incoming chainsaw, axe, or grab attacks",
+      "trial_behavior_en": "Trainer measures perfect parry window (100ms) to preserve knife durability",
+      "combo_context_en": "Tap L1 when attack swing begins -> counter stagger",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Firearm",
+      "normal_action_en": "Aims handgun, shotgun, or rifle laser/crosshair",
+      "trial_behavior_en": "Trainer evaluates laser reticle bloom convergence for maximum critical hit chance",
+      "combo_context_en": "Wait for reticle to focus -> fire for 3x crit rate",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire / Slash",
+      "normal_action_en": "Fires aimed firearm or executes quick knife slash",
+      "trial_behavior_en": "Trainer tests headshot/kneecap stagger consistency",
+      "combo_context_en": "Aim for head -> stagger enemy",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "r3",
+      "platform": "ps5",
+      "label_en": "Quick Turn 180",
+      "normal_action_en": "Flicks camera and Leon's body 180 degrees backward",
+      "trial_behavior_en": "Trainer measures rapid repositioning when surrounded by Ganados",
+      "combo_context_en": "Pull back on left stick + tap R1/R3 for instant turn",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Reload",
+      "normal_action_en": "Reloads weapon with authentic manual animation",
+      "trial_behavior_en": "Trainer checks ammo capacity before entering high-density encounters",
+      "combo_context_en": "Reload inside safe room or behind barrier",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Action / Melee Kick",
+      "normal_action_en": "Delivers devastating roundhouse kick or suplex on staggered targets",
+      "trial_behavior_en": "Trainer evaluates crowd-clearing collision radius of melee kick",
+      "combo_context_en": "Shoot knee -> sprint in -> press cross for roundhouse kick",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Crouch / Dodge Grab",
+      "normal_action_en": "Ducks under thrown weapons or evades boss sweeping arms",
+      "trial_behavior_en": "Trainer monitors prompt reaction speed (<200ms) on sweep attacks",
+      "combo_context_en": "Dodge prompt appears -> press circle instantly",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "lb",
+      "platform": "xbox",
+      "label_en": "Knife Parry",
+      "normal_action_en": "Raises combat knife to deflect incoming chainsaw, axe, or grab attacks",
+      "trial_behavior_en": "Trainer measures perfect parry window (100ms) to preserve knife durability",
+      "combo_context_en": "Tap L1 when attack swing begins -> counter stagger",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Firearm",
+      "normal_action_en": "Aims handgun, shotgun, or rifle laser/crosshair",
+      "trial_behavior_en": "Trainer evaluates laser reticle bloom convergence for maximum critical hit chance",
+      "combo_context_en": "Wait for reticle to focus -> fire for 3x crit rate",
+      "timing_ms": 110
+    },
+    {
+      "button_id": "r3",
+      "platform": "xbox",
+      "label_en": "Quick Turn 180",
+      "normal_action_en": "Flicks camera and Leon's body 180 degrees backward",
+      "trial_behavior_en": "Trainer measures rapid repositioning when surrounded by Ganados",
+      "combo_context_en": "Pull back on left stick + tap R1/R3 for instant turn",
+      "timing_ms": 50
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire / Slash",
+      "normal_action_en": "Fires aimed firearm or executes quick knife slash",
+      "trial_behavior_en": "Trainer tests headshot/kneecap stagger consistency",
+      "combo_context_en": "Aim for head -> stagger enemy",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Reload",
+      "normal_action_en": "Reloads weapon with authentic manual animation",
+      "trial_behavior_en": "Trainer checks ammo capacity before entering high-density encounters",
+      "combo_context_en": "Reload inside safe room or behind barrier",
+      "timing_ms": 140
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Laser Sight vs Reticle Settings",
+      "layer": "controls",
+      "body": "Equip the Laser Sight accessory on compatible handguns (SG-09 R, Punisher) to remove weapon bloom entirely, ensuring 100% pinpoint accuracy even while moving."
+    },
+    {
+      "title": "Quick-Turn 180 Recovery",
+      "layer": "controls",
+      "body": "Pull back on the movement stick and tap the sprint button to instantly rotate 180 degrees, allowing quick retreats when enemies flank your rear."
+    },
+    {
+      "title": "Capcom Resident Evil 4 Official Community",
+      "layer": "links",
+      "body": "Official verified reference link and meta resource for RESIDENT-EVIL-4: Capcom Resident Evil 4 Official Community"
+    },
+    {
+      "title": "Combat Knife Durability & Parry Timings",
+      "layer": "mechanic",
+      "body": "Combat knife can parry any physical strike including chainsaw blades, but drains durability. Repair knives at the Merchant and prioritize upgrading knife durability first."
+    },
+    {
+      "title": "Knee Stagger to Suplex / Melee Kick",
+      "layer": "mechanic",
+      "body": "Shoot oncoming Ganados in the knee or head to trigger a momentary stagger animation, then sprint forward and press Action to perform a roundhouse kick or suplex that knocks down surrounding enemies."
+    },
+    {
+      "title": "Attache Case Spatial Inventory Optimization",
+      "layer": "mechanic",
+      "body": "Rotate items with L1/R1 to pack herbs, ammo, and weapons tightly; buy case size expansions from the Merchant immediately upon entering new chapters."
+    },
+    {
+      "title": "Regenerador Biosensor Thermal Protocol",
+      "layer": "tactics",
+      "body": "Equip the Biosensor Thermal Scope on the stingray rifle to reveal parasite clusters inside Regeneradors' bodies; shoot each glowing parasite to destroy them without wasting dozens of shotgun shells."
+    },
+    {
+      "title": "Crowd Funneling & Flash Grenade Clear",
+      "layer": "tactics",
+      "body": "Funnel dense mobs through narrow doorways; throw a Flash Grenade when plagas sprout from enemies' necks to instantly kill all exposed parasites in a 10-meter radius."
+    },
+    {
+      "title": "Combat Knife Parry and Melee Kick Follow-Ups",
+      "layer": "controls",
+      "body": "Tap L1 the instant an enemy weapon swing or thrown axe approaches to perform a knife parry. Shooting enemy knees staggers them into prompt-based Roundhouse or Suplex kicks (Square/X)."
+    },
+    {
+      "title": "Resident Evil 4 Official Capcom Guide",
+      "layer": "links",
+      "body": "Official Capcom patch details, Professional S+ rank requirements, and merchant spinels guide."
+    },
+    {
+      "title": "Church Stained Glass Dial Puzzle",
+      "layer": "puzzle",
+      "body": "Rotate the three colored stained glass dials (Red, Green, Blue) so colored shards fit seamlessly around the central Los Illuminados insignia without overlap."
+    },
+    {
+      "title": "Attache Case Inventory Space Management",
+      "layer": "tactics",
+      "body": "Organize weapons, ammo boxes, and herbs horizontally/vertically. Combine Green + Red + Yellow herbs for maximum health boost and full healing. Sell completed treasures with matching gemstone colors."
+    }
+  ],
+  "maps": [
+    {
+      "title": "The Village (El Pueblo)",
+      "layer": "maps",
+      "body": "Dense rural settlement featuring the iconic Village Square chainsaw ambush, Church graveyard, and lakeside cabin defense."
+    },
+    {
+      "title": "The Castle (Salazar's Domain)",
+      "layer": "maps",
+      "body": "Massive gothic stronghold with hedge mazes, water rooms, Grand Hall catapults, and subterranean dungeons."
+    },
+    {
+      "title": "The Island (Military Complex)",
+      "layer": "maps",
+      "body": "Heavily fortified base with Regenerador laboratory cryo-chambers, laser turret defenses, and industrial cargo yards."
+    },
+    {
+      "title": "Village Center and Castle Catapult Navigation",
+      "layer": "maps",
+      "body": "In the opening Village fight, barricade the two-story house, push cabinet in front of window, grab W-870 Shotgun from upstairs wall, and survive until church bells toll."
+    },
+    {
+      "title": "Castle Water Room Two-Tier Defense Strategy",
+      "layer": "maps",
+      "body": "In the Water Room (Hall of Water), snipe crossbow zealots on the upper balcony first with the rifle before turning crank handles with Ashley."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How do I defeat the Chainsaw Sisters easily?",
+      "layer": "qa",
+      "body": "Throw a heavy grenade into the doorway as they approach, followed by a flash grenade to trigger a melee prompt, and finish with shotgun blasts while they are grounded."
+    },
+    {
+      "title": "Which handgun is best to fully upgrade (Exclusive)?",
+      "layer": "qa",
+      "body": "The default SG-09 R or Silver Ghost features a 5x critical hit rate exclusive upgrade, making 1 out of every 3 headshots an instant kill."
+    },
+    {
+      "title": "How to defeat the Garrador without taking damage?",
+      "layer": "qa",
+      "body": "Garradors are blind and rely entirely on sound. Walk slowly, throw bells or shoot distant walls with silenced weapons to make noise, then shoot the exposed Plaga parasite on their back with a high-powered rifle."
+    }
+  ]
+}

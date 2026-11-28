@@ -1,0 +1,1282 @@
+{
+  "game_id": "cod",
+  "game_name": "Call of Duty",
+  "realm": "shooter",
+  "genre": "shooter",
+  "buttons": [
+    {
+      "button_id": "circle",
+      "platform": "ps5",
+      "label_en": "Drop Shot / Crouch",
+      "normal_action_en": "Goes prone during gunfights to disrupt opponent headshot line",
+      "trial_behavior_en": "Trainer measures prone transition latency while maintaining fire",
+      "combo_context_en": "Shoot R2 + hold Circle simultaneously",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "cross",
+      "platform": "ps5",
+      "label_en": "Jump Shot",
+      "normal_action_en": "Jumps laterally across corners to challenge held angles",
+      "trial_behavior_en": "Trainer evaluates jump-shot peek velocity and camera advantage",
+      "combo_context_en": "Sprint -> jump around corner -> ADS mid-air",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "l2",
+      "platform": "ps5",
+      "label_en": "Aim Down Sights",
+      "normal_action_en": "Precision weapon zoom",
+      "trial_behavior_en": "Trainer tracks snap-to-target acquisition from sprint",
+      "combo_context_en": "Snap ADS from sprint",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "r2",
+      "platform": "ps5",
+      "label_en": "Fire Weapon",
+      "normal_action_en": "Standard firing mechanism",
+      "trial_behavior_en": "Trainer evaluates first 3-shot precision accuracy",
+      "combo_context_en": "Trigger pull with recoil counter",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "square",
+      "platform": "ps5",
+      "label_en": "Reload",
+      "normal_action_en": "Reloads magazine",
+      "trial_behavior_en": "Trainer checks tactical reload cadence",
+      "combo_context_en": "Reload behind hardcover",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "triangle",
+      "platform": "ps5",
+      "label_en": "Weapon Swap",
+      "normal_action_en": "Swaps between primary and secondary",
+      "trial_behavior_en": "Trainer evaluates quick-draw pistol transition speed",
+      "combo_context_en": "Primary dry -> tap triangle -> pistol finish",
+      "timing_ms": 70
+    },
+    {
+      "button_id": "a",
+      "platform": "xbox",
+      "label_en": "Jump Shot",
+      "normal_action_en": "Jumps laterally across corners to challenge held angles",
+      "trial_behavior_en": "Trainer evaluates jump-shot peek velocity and camera advantage",
+      "combo_context_en": "Sprint -> jump around corner -> ADS mid-air",
+      "timing_ms": 85
+    },
+    {
+      "button_id": "b",
+      "platform": "xbox",
+      "label_en": "Drop Shot / Crouch",
+      "normal_action_en": "Goes prone during gunfights to disrupt opponent headshot line",
+      "trial_behavior_en": "Trainer measures prone transition latency while maintaining fire",
+      "combo_context_en": "Shoot R2 + hold Circle simultaneously",
+      "timing_ms": 100
+    },
+    {
+      "button_id": "lt",
+      "platform": "xbox",
+      "label_en": "Aim Down Sights",
+      "normal_action_en": "Precision weapon zoom",
+      "trial_behavior_en": "Trainer tracks snap-to-target acquisition from sprint",
+      "combo_context_en": "Snap ADS from sprint",
+      "timing_ms": 90
+    },
+    {
+      "button_id": "rt",
+      "platform": "xbox",
+      "label_en": "Fire Weapon",
+      "normal_action_en": "Standard firing mechanism",
+      "trial_behavior_en": "Trainer evaluates first 3-shot precision accuracy",
+      "combo_context_en": "Trigger pull with recoil counter",
+      "timing_ms": 80
+    },
+    {
+      "button_id": "x",
+      "platform": "xbox",
+      "label_en": "Reload",
+      "normal_action_en": "Reloads magazine",
+      "trial_behavior_en": "Trainer checks tactical reload cadence",
+      "combo_context_en": "Reload behind hardcover",
+      "timing_ms": 140
+    },
+    {
+      "button_id": "y",
+      "platform": "xbox",
+      "label_en": "Weapon Swap",
+      "normal_action_en": "Swaps between primary and secondary",
+      "trial_behavior_en": "Trainer evaluates quick-draw pistol transition speed",
+      "combo_context_en": "Primary dry -> tap triangle -> pistol finish",
+      "timing_ms": 70
+    }
+  ],
+  "tricks": [
+    {
+      "title": "Centering and Pre-Aiming Lanes",
+      "layer": "controls",
+      "body": "Keep crosshairs at chest/head level even when sprinting. Never point at the floor. When turning corners, snap crosshairs to anticipated head-glitch cover spots."
+    },
+    {
+      "title": "Tactical Reload Cancel Timing",
+      "layer": "glitch",
+      "body": "Double-tap weapon swap (Y/Triangle) as soon as the ammo counter updates to cancel the trailing weapon chambering animation, shaving 0.4 seconds off reload time."
+    },
+    {
+      "title": "Call of Duty Competitive Hub",
+      "layer": "links",
+      "body": "Official CDL rules, weapon restrictions, and map pool updates."
+    },
+    {
+      "title": "Hardpoint Anchor and Hill Rotation Timing",
+      "layer": "tactics",
+      "body": "Rotate to the next Hardpoint hill with 20 seconds remaining on current hill timer. One player must hold the back-spawn anchor to prevent enemies from flipping spawns across the map."
+    },
+    {
+      "title": "rayumusic/bo6-glitch",
+      "layer": "glitch",
+      "body": "BO6 Glitch Guide 2025: Latest Call of Duty Black Ops 6 Glitch Fixes, Updates & Exploits on GitHub"
+    },
+    {
+      "title": "braydon911/bo6-glitch",
+      "layer": "glitch",
+      "body": "BO6 Glitch Guide 2025: Latest Bugs, Fixes, and Exploits for Call of Duty Black Ops 6 Players on GitHub"
+    },
+    {
+      "title": "Robin-qwerty/warzone2-dmz-underbarrel-glitch-exploit",
+      "layer": "glitch",
+      "body": "Call of Duty: Warzone Underbarrel Glitch Exploit allowing the user to have a really fast shooting under barrel with infenite ammo"
+    },
+    {
+      "title": "Call-of-Duty-Modern-Warfare4-CheatPanel/.github",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Call of Duty: Modern Warfare 4 Cheat Panel is the definitive collection of DMA cheats, campaign mod menus, and trainers for MW4. Featuring Direct DMA COD, Fecurity, Encrypted's Cam"
+    },
+    {
+      "title": "Call-of-Duty-Modern-Warfare-4-Hacks/.github",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Call of Duty: Modern Warfare 4 Hacks is your complete guide to the MW4 cheat landscape. From DMA-powered aimbots and ESP to campaign mod menus and trainers, it maps every major too"
+    },
+    {
+      "title": "Call-of-Duty-Modern-Warfare4-CheatsHack/.github",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Call of Duty: Modern Warfare 4 Cheats is a fully loaded collection of trainers, DMA software, and campaign mod menus for MW4. Packing aimbot, ESP, triggerbot, and a 64-option train"
+    },
+    {
+      "title": "KingfisherStay/black-ops-7-trainer",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): Collection of open-source tools for Call of Duty Black Ops 7 — ESP, wallhack, and cheat notes. For educational and single-player use only."
+    },
+    {
+      "title": "WiiZARDD/CallOfDuty-WWII-Trainer-Steam",
+      "layer": "glitch",
+      "body": "آگاهی از تقلب (استفاده آموزش نمی‌شود — ریسک بن دائمی): The official Call of Duty 14 - WWII Off-Host Trainer for Steam (UNDETECTABLE) Includes Valve Anti-Cheat Bypass."
+    },
+    {
+      "title": "alisanjooui9-lang/-Ghost-Academy-Betas",
+      "layer": "tactics",
+      "body": "یک سایت آموزشی رایگان برای کالاف دیوتی موبایل شامل آموزش‌ها، نکات حرفه‌ای و راهنمای تمرین بازیکنان.A free Call of Duty Mobile academy website with professional tips, tutorials, and training guides for players."
+    },
+    {
+      "title": "Sfedfcv/redesigned-pancake",
+      "layer": "tactics",
+      "body": "Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Security Insights Merge branch 'main' into 1862-Add-Travis-CI-migration-table  1862-Add-Travis-CI-migration-table (#1869, Iixix"
+    }
+  ],
+  "maps": [
+    {
+      "title": "Terminal and Skidrow Spawn Trap Geometries",
+      "layer": "maps",
+      "body": "On Terminal, avoid pushing into Burger Town or Security spawn too deeply to prevent spawn flips. Maintain crossfire between Plane and Hallway to trap opposing team in back terminal."
+    }
+  ],
+  "qa": [
+    {
+      "title": "How does rotational aim assist trigger on controller?",
+      "layer": "qa",
+      "body": "Rotational aim assist engages when the left analog stick (movement stick) is displaced by at least 5%. Always strafe slightly during gunfights to keep rotational tracking active."
+    },
+    {
+      "title": "چطوری لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات لوداوت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات لوداوت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "لوداوت برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — برای مبتدی"
+    },
+    {
+      "title": "لوداوت حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — حرفه‌ای"
+    },
+    {
+      "title": "لوداوت سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — سریع"
+    },
+    {
+      "title": "لوداوت تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — تو رند آخر"
+    },
+    {
+      "title": "لوداوت بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — بعد از پچ"
+    },
+    {
+      "title": "لوداوت با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — با تیم"
+    },
+    {
+      "title": "لوداوت تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — تو کول‌داون"
+    },
+    {
+      "title": "لوداوت بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: لوداوت — بدون کمریسک"
+    },
+    {
+      "title": "چطوری اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات اتچمنت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات اتچمنت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "اتچمنت برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — برای مبتدی"
+    },
+    {
+      "title": "اتچمنت حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — حرفه‌ای"
+    },
+    {
+      "title": "اتچمنت سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — سریع"
+    },
+    {
+      "title": "اتچمنت تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — تو رند آخر"
+    },
+    {
+      "title": "اتچمنت بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — بعد از پچ"
+    },
+    {
+      "title": "اتچمنت با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — با تیم"
+    },
+    {
+      "title": "اتچمنت تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — تو کول‌داون"
+    },
+    {
+      "title": "اتچمنت بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اتچمنت — بدون کمریسک"
+    },
+    {
+      "title": "چطوری ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات ایم؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات ایم — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "ایم برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — برای مبتدی"
+    },
+    {
+      "title": "ایم حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — حرفه‌ای"
+    },
+    {
+      "title": "ایم سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — سریع"
+    },
+    {
+      "title": "ایم تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — تو رند آخر"
+    },
+    {
+      "title": "ایم بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — بعد از پچ"
+    },
+    {
+      "title": "ایم با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — با تیم"
+    },
+    {
+      "title": "ایم تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — تو کول‌داون"
+    },
+    {
+      "title": "ایم بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ایم — بدون کمریسک"
+    },
+    {
+      "title": "چطوری اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات اسنایپ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات اسنایپ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "اسنایپ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — برای مبتدی"
+    },
+    {
+      "title": "اسنایپ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — حرفه‌ای"
+    },
+    {
+      "title": "اسنایپ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — سریع"
+    },
+    {
+      "title": "اسنایپ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — تو رند آخر"
+    },
+    {
+      "title": "اسنایپ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — بعد از پچ"
+    },
+    {
+      "title": "اسنایپ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — با تیم"
+    },
+    {
+      "title": "اسنایپ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — تو کول‌داون"
+    },
+    {
+      "title": "اسنایپ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اسنایپ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات نinja؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات نinja — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "نinja برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — برای مبتدی"
+    },
+    {
+      "title": "نinja حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — حرفه‌ای"
+    },
+    {
+      "title": "نinja سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — سریع"
+    },
+    {
+      "title": "نinja تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — تو رند آخر"
+    },
+    {
+      "title": "نinja بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — بعد از پچ"
+    },
+    {
+      "title": "نinja با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — با تیم"
+    },
+    {
+      "title": "نinja تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — تو کول‌داون"
+    },
+    {
+      "title": "نinja بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: نinja — بدون کمریسک"
+    },
+    {
+      "title": "چطوری کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات کامو؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات کامو — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کامو برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — برای مبتدی"
+    },
+    {
+      "title": "کامو حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — حرفه‌ای"
+    },
+    {
+      "title": "کامو سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — سریع"
+    },
+    {
+      "title": "کامو تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — تو رند آخر"
+    },
+    {
+      "title": "کامو بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — بعد از پچ"
+    },
+    {
+      "title": "کامو با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — با تیم"
+    },
+    {
+      "title": "کامو تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — تو کول‌داون"
+    },
+    {
+      "title": "کامو بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کامو — بدون کمریسک"
+    },
+    {
+      "title": "چطوری اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات اکونومی؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات اکونومی — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "اکونومی برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — برای مبتدی"
+    },
+    {
+      "title": "اکونومی حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — حرفه‌ای"
+    },
+    {
+      "title": "اکونومی سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — سریع"
+    },
+    {
+      "title": "اکونومی تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — تو رند آخر"
+    },
+    {
+      "title": "اکونومی بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — بعد از پچ"
+    },
+    {
+      "title": "اکونومی با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — با تیم"
+    },
+    {
+      "title": "اکونومی تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — تو کول‌داون"
+    },
+    {
+      "title": "اکونومی بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: اکونومی — بدون کمریسک"
+    },
+    {
+      "title": "چطوری فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات فایف سایت؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات فایف سایت — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "فایف سایت برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — برای مبتدی"
+    },
+    {
+      "title": "فایف سایت حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — حرفه‌ای"
+    },
+    {
+      "title": "فایف سایت سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — سریع"
+    },
+    {
+      "title": "فایف سایت تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — تو رند آخر"
+    },
+    {
+      "title": "فایف سایت بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — بعد از پچ"
+    },
+    {
+      "title": "فایف سایت با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — با تیم"
+    },
+    {
+      "title": "فایف سایت تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — تو کول‌داون"
+    },
+    {
+      "title": "فایف سایت بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: فایف سایت — بدون کمریسک"
+    },
+    {
+      "title": "چطوری ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات ترسینگ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات ترسینگ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "ترسینگ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — برای مبتدی"
+    },
+    {
+      "title": "ترسینگ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — حرفه‌ای"
+    },
+    {
+      "title": "ترسینگ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — سریع"
+    },
+    {
+      "title": "ترسینگ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — تو رند آخر"
+    },
+    {
+      "title": "ترسینگ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — بعد از پچ"
+    },
+    {
+      "title": "ترسینگ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — با تیم"
+    },
+    {
+      "title": "ترسینگ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — تو کول‌داون"
+    },
+    {
+      "title": "ترسینگ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: ترسینگ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات کلانچ؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات کلانچ — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کلانچ برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — برای مبتدی"
+    },
+    {
+      "title": "کلانچ حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — حرفه‌ای"
+    },
+    {
+      "title": "کلانچ سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — سریع"
+    },
+    {
+      "title": "کلانچ تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — تو رند آخر"
+    },
+    {
+      "title": "کلانچ بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — بعد از پچ"
+    },
+    {
+      "title": "کلانچ با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — با تیم"
+    },
+    {
+      "title": "کلانچ تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — تو کول‌داون"
+    },
+    {
+      "title": "کلانچ بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: کلانچ — بدون کمریسک"
+    },
+    {
+      "title": "چطوری پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات پرکن؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات پرکن — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "پرکن برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — برای مبتدی"
+    },
+    {
+      "title": "پرکن حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — حرفه‌ای"
+    },
+    {
+      "title": "پرکن سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — سریع"
+    },
+    {
+      "title": "پرکن تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — تو رند آخر"
+    },
+    {
+      "title": "پرکن بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — بعد از پچ"
+    },
+    {
+      "title": "پرکن با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — با تیم"
+    },
+    {
+      "title": "پرکن تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — تو کول‌داون"
+    },
+    {
+      "title": "پرکن بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: پرکن — بدون کمریسک"
+    },
+    {
+      "title": "چطوری زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطوری زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین روش زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین روش زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کی زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: کی زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "کجا زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: کجا زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چرا زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چرا زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تایمینگ زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تایمینگ زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین ترفند زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین ترفند زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین کامبو زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین کامبو زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "چطور پیشرفت کنم زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: چطور پیشرفت کنم زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "بهترین تنظیمات زون کنترل؟",
+      "layer": "qa",
+      "body": "سوال مربی: بهترین تنظیمات زون کنترل — پاسخ از جلسه ۵-ماژوله مربی + منابع زنده."
+    },
+    {
+      "title": "زون کنترل برای مبتدی چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — برای مبتدی"
+    },
+    {
+      "title": "زون کنترل حرفه‌ای چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — حرفه‌ای"
+    },
+    {
+      "title": "زون کنترل سریع چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — سریع"
+    },
+    {
+      "title": "زون کنترل تو رند آخر چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — تو رند آخر"
+    },
+    {
+      "title": "زون کنترل بعد از پچ چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — بعد از پچ"
+    },
+    {
+      "title": "زون کنترل با تیم چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — با تیم"
+    },
+    {
+      "title": "زون کنترل تو کول‌داون چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — تو کول‌داون"
+    },
+    {
+      "title": "زون کنترل بدون کمریسک چیکار کنم؟",
+      "layer": "qa",
+      "body": "سناریوی واقعی: زون کنترل — بدون کمریسک"
+    }
+  ]
+}

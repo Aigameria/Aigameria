@@ -1,0 +1,18 @@
+# Valorant — Tricks, Tactics & Mechanics
+
+Master tactics, mechanical exploits, and execution combos for **Valorant** (`valorant`).
+
+| Title | Layer | Details |
+| :--- | :--- | :--- |
+| **Dead-Zoning and Movement Error Mastery** | `controls` | Valorant allows full accuracy when velocity falls below 30% of max speed. Dead-zoning involves counter-pressing the opposing directional key and releasing at the apex of movement to fire 1-2 accurate bullets without halting momentum. |
+| **Jett Dash and Updraft Quick Input Chaining** | `controls` | Activate Tailwind directionally using directional keys (W/A/S/D) rather than crosshair facing. Chain Jump + Updraft + Glide instantly for elevation peeks over Sage walls or Viper smokes. |
+| **Raze Satchel Momentum Bunny-Hop Extension** | `glitch` | Detonate first blast pack behind you at ground level, jump at ignition, then detonate second satchel mid-air while strafe-turning to bypass deceleration and maintain 800+ velocity. |
+| **Valorant Official Esports and Patch Portal** | `links` | Official Riot Games patch notes, agent balance adjustments, and VCT tournament data. |
+| **Initiator Recon and Entry Synchronization** | `tactics` | Never enter site dry. Sova Recon Dart or Fade Haunt must reveal back-site corners 1 second prior to Duelist dash or satchel entry. Smoke controllers must deploy line-of-sight blockers simultaneously. |
+| **Ultimate Economy and Orb Control Routines** | `tactics` | Funnel Ultimate Orbs to round-deciding ultimates (Killjoy Lockdown, Sova Hunter's Fury, Viper's Pit). Fast orb capture on eco rounds accelerates comeback rounds before full buy cycles. |
+| **Lotus 3-Site Defensive Rotation Pacing** | `tactics` | On 3-site maps like Lotus, leave 1 player anchor on C, 1 in A-Rubble, and rotate 3 mid defenders via the rotating doors to contest Tree room control. |
+| **What are the main maps, worlds, or regions in VALORANT?** | `controls` | Abyss, Bind, Corrode, Haven, Lotus, Sunset |
+| **What are the best meta strategies and progression approaches in VALORANT?** | `controls` | Execute coordinated site hits by layering Initiator recon/flashes with Controller smokes and Duelist entry \| Play defaults at round start to bait defensive utility and gather map control before committing to a site \| Sync team economy so everyone saves together on eco rounds and full-buys rifles and shields on the same round \| Set up crossfires and double-peeks in post-plant situations rather than taking isolated 1v1 duels |
+| **What are the top pro tips and tricks for improving in VALORANT?** | `controls` | Keep your eDPI in a controllable range (typically 200-400 eDPI) for consistent micro-adjustments \| Avoid crouching immediately in every gunfight, as it commits you to a spray and lowers your head into body-level crosshairs \| Tap the Spike briefly on retake to force defenders out of hiding, then hold the angle instead of sticking the defuse \| Review match heatmaps and KAST/ACS stats on Tracker.gg to identify weak maps and first-death habits |
+| **How many rounds are needed to win a standard Competitive match?** | `controls` | First team to 13 rounds wins, with win-by-two overtime triggered if the score reaches 12-12. |
+| **What are the known glitches, exploits, animation cancels, or advanced tech in VALORANT?** | `glitch` | Deadzoning: firing a single accurate bullet at the exact millisecond velocity hits zero between A and D strafes \| Jump Spotting: strafe-jumping past a corner and air-strafing back to gather enemy intel without exposing a full hitbox \| Silent Drop / Rope Canceling: hugging edges or tapping interact on ascenders/ropes to drop with minimal or no landing audio |
