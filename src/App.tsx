@@ -378,24 +378,30 @@ export function App() {
     };
   }, [lobbySearchQuery]);
 
-  // Zero Dead-End Guarantee: If local filtering returns 0 (e.g. 0/31), use live backend items
+  // Zero Dead-End Guarantee: Prioritize live backend 141-game results over stale local subsets
   const filteredLobbySkills = useMemo(() => {
     if (!lobbySearchQuery.trim()) {
       return filterLobbySkills(lobbyGameId, lobbyCategoryId, '');
     }
 
-    const localMatches = filterLobbySkills(lobbyGameId, lobbyCategoryId, lobbySearchQuery);
-    if (localMatches.length > 0) {
-      const seen = new Set(localMatches.map((m) => m.titleFa.toLowerCase()));
-      const extra = liveSearchResults.filter((l) => !seen.has(l.titleFa.toLowerCase()));
-      return [...localMatches, ...extra];
-    }
-
+    // 1. Live Backend Search Results from /api/v1/search (Canonical Multi-Game Source)
     if (liveSearchResults.length > 0) {
+      if (lobbyCategoryId && lobbyCategoryId !== 'all') {
+        const catFiltered = liveSearchResults.filter(
+          (s) => s.categoryId === lobbyCategoryId || s.topicId === lobbyCategoryId
+        );
+        if (catFiltered.length > 0) return catFiltered;
+      }
       return liveSearchResults;
     }
 
-    // Fallback recommendation so user NEVER faces an empty 0-hit wall
+    // 2. Local Fallback Matches
+    const localMatches = filterLobbySkills(lobbyGameId, lobbyCategoryId, lobbySearchQuery);
+    if (localMatches.length > 0) {
+      return localMatches;
+    }
+
+    // 3. Fallback recommendation so user NEVER faces an empty 0-hit wall
     return LOBBY_SKILLS_BY_GAME.fc27.map((item, idx) => ({
       ...item,
       badge: 'Recommended',
@@ -1258,16 +1264,14 @@ export function App() {
                 isListeningVoice={isListeningSearchVoice}
                 onToggleVoiceSearch={handleToggleLobbyVoiceSearch}
                 onMatchedGamesChange={(gameIds) => {
-                  if (gameIds.length > 0) {
-                    const chips: MatchingGameChip[] = gameIds.slice(0, 5).map((gid) => {
+                  if (!gameIds || gameIds.length === 0) {
+                    setMatchedGameChips([]);
+                  } else {
+                    const chips: MatchingGameChip[] = gameIds.slice(0, 6).map((gid) => {
                       const found = findCatalogGameById(gid);
                       return {
                         id: gid,
-                        label: found
-                          ? found.name.length > 12
-                            ? `${found.name.slice(0, 11)}…`
-                            : found.name
-                          : gid.toUpperCase().slice(0, 10),
+                        label: found ? (found.shortLabel || found.name) : gid,
                         realm: found?.realm,
                       };
                     });

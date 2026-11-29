@@ -1,4 +1,5 @@
 import type { RealmId } from '../types/spatial';
+import { findMasterGame } from '../utils/masterGameCatalog';
 
 export interface CatalogGameEntry {
   id: string;
@@ -678,10 +679,29 @@ export function getGamesByRealm(realm: RealmId): CatalogGameEntry[] {
 }
 
 export function findCatalogGameById(gameId: string): CatalogGameEntry | undefined {
+  if (!gameId) return undefined;
   const norm = gameId.trim().toLowerCase();
-  return PC_GAME_CATALOG.find(
+  const pcHit = PC_GAME_CATALOG.find(
     (g) => g.id === norm || g.shortLabel.toLowerCase() === norm || g.name.toLowerCase() === norm
   );
+  if (pcHit) return pcHit;
+
+  const master = findMasterGame(norm);
+  if (master) {
+    const realm = (master.realm === 'sports_court' ? 'sports' : master.realm) as RealmId;
+    const template = getGamesByRealm(realm)[0] ?? PC_GAME_CATALOG[0];
+    return {
+      ...template,
+      id: master.id,
+      name: master.name,
+      shortLabel: master.shortLabel,
+      realm,
+      patchVersion: 'Live Meta',
+      patchSummaryFa: `تحلیل هوشمند متای روز و تایمینگ‌های کلیدی ${master.name}`,
+    };
+  }
+
+  return undefined;
 }
 
 export function inferRealmFromGameTitle(title: string, fallbackRealm: RealmId = 'story'): RealmId {

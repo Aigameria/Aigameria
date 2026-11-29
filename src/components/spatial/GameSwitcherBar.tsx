@@ -94,52 +94,50 @@ export const GameSwitcherBar: React.FC<GameSwitcherBarProps> = ({
         data-testid="game-switcher-bar"
         className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5"
       >
-        {/* Dynamic Matched Game Chips from Search / Suggestions (Elevated to Front) */}
-        {matchingGames.map((mGame) => {
-          const isActive = mGame.id.toLowerCase() === activeGameId.toLowerCase();
-          return (
-            <button
-              key={`match-${mGame.id}`}
-              type="button"
-              data-testid={`game-pill-${mGame.id}`}
-              aria-pressed={isActive}
-              onClick={() => onSelectGame(mGame.id)}
-              className={`shrink-0 whitespace-nowrap min-h-[36px] px-3 rounded-full text-[12px] font-extrabold tracking-wide backdrop-blur-xl transition-all duration-200 cursor-pointer border flex items-center gap-1 ${
-                isActive
-                  ? 'border-emerald-400/90 bg-emerald-500/25 text-white shadow-[0_0_16px_rgba(16,185,129,0.4)]'
-                  : 'border-cyan-400/50 bg-cyan-950/40 text-cyan-200 hover:bg-cyan-900/60 hover:text-white'
-              }`}
-            >
-              <Sparkles className="w-3 h-3 text-cyan-300 animate-pulse" />
-              <span>{mGame.label}</span>
-            </button>
-          );
-        })}
-
-        {/* Standard Lobby Game Tabs (Filtered / Prioritized) */}
-        {sortedStandardTabs.map((tab) => {
-          // If already in matching games, don't duplicate
-          if (matchingGames.some((m) => m.id.toLowerCase() === tab.id.toLowerCase())) {
-            return null;
-          }
-          const isActive = tab.id === activeGameId;
-          return (
-            <button
-              key={tab.id}
-              type="button"
-              data-testid={`game-pill-${tab.id}`}
-              aria-pressed={isActive}
-              onClick={() => onSelectGame(tab.id)}
-              className={`shrink-0 whitespace-nowrap min-h-[36px] px-2.5 sm:px-3 rounded-full text-[12px] font-bold tracking-wide backdrop-blur-xl transition-all duration-200 cursor-pointer border ${
-                isActive
-                  ? 'border-emerald-400/70 bg-emerald-500/20 text-white shadow-[0_0_16px_rgba(16,185,129,0.3)]'
-                  : 'border-white/15 bg-slate-950/45 text-white/80 hover:bg-slate-900/65 hover:text-white'
-              }`}
-            >
-              {tab.label}
-            </button>
-          );
-        })}
+        {/* Dynamic Matched Game Chips from Search / Suggestions (Narrowed List) */}
+        {matchingGames.length > 0 ? (
+          matchingGames.map((mGame) => {
+            const isActive = mGame.id.toLowerCase() === activeGameId.toLowerCase();
+            return (
+              <button
+                key={`match-${mGame.id}`}
+                type="button"
+                data-testid={`game-pill-${mGame.id}`}
+                aria-pressed={isActive}
+                onClick={() => onSelectGame(mGame.id)}
+                className={`shrink-0 whitespace-nowrap min-h-[36px] px-3 rounded-full text-[12px] font-extrabold tracking-wide backdrop-blur-xl transition-all duration-200 cursor-pointer border flex items-center gap-1.5 ${
+                  isActive
+                    ? 'border-emerald-400/90 bg-emerald-500/25 text-white shadow-[0_0_16px_rgba(16,185,129,0.4)]'
+                    : 'border-cyan-400/50 bg-cyan-950/40 text-cyan-200 hover:bg-cyan-900/60 hover:text-white'
+                }`}
+              >
+                <Sparkles className="w-3 h-3 text-cyan-300 animate-pulse" />
+                <span>{mGame.label}</span>
+              </button>
+            );
+          })
+        ) : (
+          /* Standard Lobby Game Tabs (Filtered / Prioritized by User Behavior) */
+          sortedStandardTabs.map((tab) => {
+            const isActive = tab.id === activeGameId;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                data-testid={`game-pill-${tab.id}`}
+                aria-pressed={isActive}
+                onClick={() => onSelectGame(tab.id)}
+                className={`shrink-0 whitespace-nowrap min-h-[36px] px-2.5 sm:px-3 rounded-full text-[12px] font-bold tracking-wide backdrop-blur-xl transition-all duration-200 cursor-pointer border ${
+                  isActive
+                    ? 'border-emerald-400/70 bg-emerald-500/20 text-white shadow-[0_0_16px_rgba(16,185,129,0.3)]'
+                    : 'border-white/15 bg-slate-950/45 text-white/80 hover:bg-slate-900/65 hover:text-white'
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })
+        )}
 
         {onOpenIdentityProfile && (
           <button

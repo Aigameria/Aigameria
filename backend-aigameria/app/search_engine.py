@@ -191,11 +191,11 @@ def score_candidate(
     match_type = "closest"
 
     # 1. Exact Match
-    if q_norm == title_norm or q_norm == gid_norm:
+    if q_norm and (q_norm == title_norm or q_norm == gid_norm):
         score = 100.0
         match_type = "exact"
     # 2. Prefix Match
-    elif title_norm.startswith(q_norm) or gid_norm.startswith(q_norm):
+    elif q_norm and (title_norm.startswith(q_norm) or gid_norm.startswith(q_norm)):
         score = 80.0
         match_type = "prefix"
     # 3. Multi-Token Match
@@ -203,9 +203,9 @@ def score_candidate(
         score = 65.0
         match_type = "multi_token"
     # 4. Partial / Fuzzy Token Match
-    else:
+    elif query_tokens:
         matched_tokens = sum(1 for tok in query_tokens if tok in title_norm or tok in body_norm)
-        if query_tokens and matched_tokens > 0:
+        if matched_tokens > 0:
             score = 35.0 + (30.0 * (matched_tokens / len(query_tokens)))
             match_type = "fuzzy"
         else:
@@ -217,6 +217,9 @@ def score_candidate(
             else:
                 score = 10.0
                 match_type = "closest"
+    else:
+        score = 10.0
+        match_type = "closest"
 
     # Behavioral Affinity Boost
     if preferred_games:
@@ -249,6 +252,8 @@ def suggest_search_candidates(
     norm_query, query_tokens = normalize_query_text(raw_query)
 
     preferred_games = [g.strip() for g in preferred_games_raw.split(",") if g.strip()]
+    if not preferred_games:
+        preferred_games = ["fc27", "gta-v", "cs2", "valorant"]
 
     # Resolve target game if passed or aliased
     target_game_id = game_id.lower().strip() if game_id else ""
@@ -413,9 +418,42 @@ def suggest_search_candidates(
             item["badge"] = "Closest Match"
             final_suggestions.append(item)
 
+    # Collect unique matched games in ranked order
+    matched_game_ids: List[str] = []
+    seen_gids = set()
+
+    if raw_query:
+        for s in final_suggestions:
+            gid = s.get("game_id")
+            if gid and gid not in seen_gids:
+                seen_gids.add(gid)
+                matched_game_ids.append(gid)
+
+        # Also search directly in 141 games table for matching game names / IDs
+        for g in game_rows:
+            gid = g["game_id"]
+            name = (g.get("name_en") or "").lower()
+            if gid not in seen_gids and (raw_query.lower() in gid.lower() or raw_query.lower() in name):
+                seen_gids.add(gid)
+                matched_game_ids.append(gid)
+
+        # If user preferred games match the active query, elevate them
+        if preferred_games:
+            elevated = [g for g in matched_game_ids if g in preferred_games]
+            rest = [g for g in matched_game_ids if g not in preferred_games]
+            matched_game_ids = elevated + rest
+    else:
+        # No query: default to user's preferred / flagship games
+        matched_game_ids = [g for g in preferred_games if any(r["game_id"] == g for r in game_rows)]
+
     # Active Filter Suggestions based on top candidate
     suggested_game = final_suggestions[0]["game_id"] if final_suggestions else (preferred_games[0] if preferred_games else "fc27")
     suggested_layer = final_suggestions[0]["type"] if final_suggestions else "tactics"
+
+    # Matched categories
+    matched_categories = list(dict.fromkeys([s.get("type") for s in final_suggestions if s.get("type") in ("tactics", "controls", "maps", "qa")]))
+    if not matched_categories:
+        matched_categories = ["tactics", "controls", "maps", "qa"]
 
     return {
         "query": raw_query,
@@ -425,6 +463,8 @@ def suggest_search_candidates(
             "suggested_game_id": suggested_game,
             "suggested_layer": suggested_layer,
             "suggested_platform": platform or "ps5",
+            "matched_games": matched_game_ids[:12],
+            "categories": matched_categories,
         },
         "suggestions": final_suggestions,
         "funnel": {

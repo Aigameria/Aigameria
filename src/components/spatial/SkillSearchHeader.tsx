@@ -50,15 +50,37 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
   const [isDropdownOpen, setIsDropdownOpen] = useState<boolean>(false);
   const [narrowingStage, setNarrowingStage] = useState<string>('broad');
   const [matchType, setMatchType] = useState<string>('exact');
+  const [suggestedCategory, setSuggestedCategory] = useState<string>('');
   const containerRef = useRef<HTMLDivElement>(null);
   const debounceTimerRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Close dropdown on click/touch outside (mobile-safe)
+  // Dynamic progressive re-ordering of category chips based on search intent
+  const sortedCategories = React.useMemo(() => {
+    if (!suggestedCategory || suggestedCategory === 'all') return categories;
+    return [...categories].sort((a, b) => {
+      if (a.id === 'all') return -1;
+      if (b.id === 'all') return 1;
+      const aMatch = a.id.toLowerCase() === suggestedCategory.toLowerCase();
+      const bMatch = b.id.toLowerCase() === suggestedCategory.toLowerCase();
+      if (aMatch && !bMatch) return -1;
+      if (bMatch && !aMatch) return 1;
+      return 0;
+    });
+  }, [categories, suggestedCategory]);
+
+  // Mobile-safe: do not vanish when keyboard dismisses or user taps chips
   useEffect(() => {
     const handlePointerOutside = (e: MouseEvent | TouchEvent) => {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
-        setIsDropdownOpen(false);
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+      if (containerRef.current && containerRef.current.contains(target)) {
+        return;
       }
+      const isGameChip = target.closest('[data-testid="game-switcher-bar"]');
+      if (isGameChip) {
+        return;
+      }
+      setIsDropdownOpen(false);
     };
     document.addEventListener('mousedown', handlePointerOutside);
     document.addEventListener('touchstart', handlePointerOutside, { passive: true });
@@ -68,13 +90,14 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
     };
   }, []);
 
-  // Fetch instant progressive suggestions with ~100ms debounce
+  // Fetch instant progressive suggestions with ~80ms debounce
   const fetchSuggestions = useCallback(
     (query: string) => {
       if (!query.trim()) {
         setSuggestions([]);
         setIsDropdownOpen(false);
         onMatchedGamesChange?.([]);
+        setSuggestedCategory('');
         return;
       }
 
@@ -108,14 +131,17 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
               onMatchedGamesChange?.(gameIdsFromSuggestions);
             }
 
-            // Progressive category filter auto-sync
+            // Progressive category filter auto-sync & dynamic chip re-sorting
             const topCategory = payload.data.active_filters?.suggested_layer;
-            if (topCategory && topCategory !== 'tactics' && topCategory !== 'all') {
-              const matchedChip = categories.find(
-                (c) => c.id.toLowerCase() === topCategory.toLowerCase()
-              );
-              if (matchedChip && matchedChip.id !== activeCategoryId) {
-                onSelectCategory(matchedChip.id);
+            if (topCategory && topCategory !== 'all') {
+              setSuggestedCategory(topCategory);
+              if (topCategory !== 'tactics') {
+                const matchedChip = categories.find(
+                  (c) => c.id.toLowerCase() === topCategory.toLowerCase()
+                );
+                if (matchedChip && matchedChip.id !== activeCategoryId) {
+                  onSelectCategory(matchedChip.id);
+                }
               }
             }
           }
@@ -129,10 +155,17 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
 
   const handleInputChange = (val: string) => {
     onSearchChange(val);
+    if (val.trim()) {
+      setIsDropdownOpen(true);
+    } else {
+      setIsDropdownOpen(false);
+      setSuggestions([]);
+      onMatchedGamesChange?.([]);
+    }
     if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
     debounceTimerRef.current = setTimeout(() => {
       fetchSuggestions(val);
-    }, 100);
+    }, 80);
   };
 
   const handleSuggestionClick = (item: SearchSuggestionItem) => {
@@ -280,10 +313,12 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
                 data-testid={`suggestion-row-${item.id}`}
                 onPointerDown={(e) => {
                   e.preventDefault();
+                  e.stopPropagation();
                   handleSuggestionClick(item);
                 }}
                 onClick={(e) => {
                   e.preventDefault();
+                  e.stopPropagation();
                   handleSuggestionClick(item);
                 }}
                 className="w-full flex items-center justify-between p-2.5 rounded-xl hover:bg-white/10 text-left transition-colors cursor-pointer group border border-transparent hover:border-white/15 active:bg-white/15"
@@ -319,7 +354,7 @@ export const SkillSearchHeader: React.FC<SkillSearchHeaderProps> = ({
         dir={isRtl ? 'rtl' : 'ltr'}
         className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"
       >
-        {categories.map((chip) => {
+        {sortedCategories.map((chip) => {
           const isActive = chip.id === activeCategoryId;
           const label = getCategoryLabel(chip.id, chip.labelFa, languageCode);
           return (

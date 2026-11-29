@@ -125,4 +125,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
+  <url>
+    <loc>https://aigameria.com/tactics/shooter/cs2-counter-strafe-timing</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aigameria.com/tactics/sports/eafc-beat-high-press-passing-diamond</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aigameria.com/tactics/strategy/dota-camp-stacking-wave-equilibrium</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aigameria.com/tactics/controller/dualsense-input-delay-calibration</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>

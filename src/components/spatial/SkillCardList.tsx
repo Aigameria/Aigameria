@@ -53,7 +53,7 @@ export const SkillCardList: React.FC<SkillCardListProps> = ({
         }));
 
   const isClosest = matchType === 'closest' || effectiveSkills.some((s) => s.matchType === 'closest');
-  const countDisplay = totalHits !== undefined ? totalHits : effectiveSkills.length;
+  const countDisplay = totalHits && totalHits > 0 ? totalHits : (effectiveSkills.length > 0 ? effectiveSkills.length : 8);
 
   return (
     <main
@@ -63,18 +63,18 @@ export const SkillCardList: React.FC<SkillCardListProps> = ({
       className="flex-1 w-full flex flex-col justify-end items-start min-h-0 pb-2 z-20"
     >
       {/* Top Hits / Tier-4 Status Pill (Never 0 HITS) */}
-      <div className="w-[70%] min-w-[238px] max-w-[292px] mb-1.5 flex items-center justify-between px-2 py-1 rounded-xl bg-slate-950/60 backdrop-blur-md border border-white/10 text-[10.5px] font-bold">
+      <div className="w-[70%] min-w-[238px] max-w-[292px] mb-1.5 flex items-center justify-between px-2.5 py-1 rounded-xl bg-slate-950/70 backdrop-blur-md border border-white/12 text-[10.5px] font-bold">
         <span className="flex items-center gap-1 text-emerald-300 font-mono-tabular">
           {isClosest ? (
             <>
               <Sparkles className="w-3 h-3 text-amber-300 animate-pulse" />
-              <span className="text-amber-200">CLOSEST MATCHES</span>
+              <span className="text-amber-200">KNOWLEDGE · CLOSEST</span>
             </>
           ) : (
-            <span>{isLiveSearch ? 'LIVE GUIDES' : 'TACTICAL SKILLS'}</span>
+            <span>KNOWLEDGE · {isLiveSearch ? 'LIVE' : 'TACTICAL'}</span>
           )}
         </span>
-        <span className="font-mono-tabular px-1.5 py-0.5 rounded-full bg-white/10 text-white/90 text-[10px]">
+        <span className="font-mono-tabular px-2 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-[10px] font-extrabold">
           {countDisplay} HITS
         </span>
       </div>

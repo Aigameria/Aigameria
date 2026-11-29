@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { MARKETING_CONFIG } from '../config/marketingConfig';
+import { KEYWORD_CLUSTERS } from './keywordStrategy';
 
 export interface ProgrammaticPage {
   path: string;
@@ -42,6 +43,18 @@ export function generateSitemapAndRobots(): { sitemapXml: string; robotsTxt: str
     }
   }
 
+  // Programmatic High-Intent SEO Keyword Landing Pages
+  for (const cluster of KEYWORD_CLUSTERS) {
+    if (!pages.some(p => p.path === cluster.targetLandingPage)) {
+      pages.push({
+        path: cluster.targetLandingPage,
+        title: `${cluster.primaryKeyword} | Free AI Coach & Pro Tactics — AIGAMERIA`,
+        changefreq: 'weekly',
+        priority: 0.80,
+      });
+    }
+  }
+
   const sitemapXml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -61,6 +74,7 @@ export function generateSitemapAndRobots(): { sitemapXml: string; robotsTxt: str
 
   // Write directly to public/
   const publicDir = path.resolve(process.cwd(), 'public');
+  fs.mkdirSync(publicDir, { recursive: true });
   fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXml, 'utf-8');
   fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf-8');
 

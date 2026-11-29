@@ -1,0 +1,848 @@
+[
+  {
+    "id": "fc27",
+    "name": "EA Sports FC 27",
+    "realm": "sports",
+    "genre": "sports"
+  },
+  {
+    "id": "fifa",
+    "name": "FIFA",
+    "realm": "sports",
+    "genre": "sports"
+  },
+  {
+    "id": "gta-v",
+    "name": "Grand Theft Auto V",
+    "realm": "story",
+    "genre": "sandbox"
+  },
+  {
+    "id": "cs2",
+    "name": "Counter-Strike 2",
+    "realm": "shooter",
+    "genre": "shooter"
+  },
+  {
+    "id": "valorant",
+    "name": "Valorant",
+    "realm": "shooter",
+    "genre": "shooter"
+  },
+  {
+    "id": "warzone",
+    "name": "Call of Duty: Warzone",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "cod",
+    "name": "Call of Duty",
+    "realm": "shooter",
+    "genre": "shooter"
+  },
+  {
+    "id": "elden-ring",
+    "name": "Elden Ring",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "red-dead",
+    "name": "Red Dead Redemption 2",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk 2077",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "dota2",
+    "name": "Dota 2",
+    "realm": "strategy",
+    "genre": "moba"
+  },
+  {
+    "id": "lol",
+    "name": "League of Legends",
+    "realm": "strategy",
+    "genre": "moba"
+  },
+  {
+    "id": "fortnite",
+    "name": "Fortnite",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "apex",
+    "name": "Apex Legends",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "pubg",
+    "name": "PUBG: Battlegrounds",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "rocket-league",
+    "name": "Rocket League",
+    "realm": "sports_court",
+    "genre": "racing"
+  },
+  {
+    "id": "nba2k",
+    "name": "NBA 2K",
+    "realm": "sports_court",
+    "genre": "sports_court"
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "realm": "story",
+    "genre": "sandbox"
+  },
+  {
+    "id": "tekken-8",
+    "name": "Tekken 8",
+    "realm": "sports_court",
+    "genre": "fighting"
+  },
+  {
+    "id": "street-fighter-6",
+    "name": "Street Fighter 6",
+    "realm": "sports_court",
+    "genre": "fighting"
+  },
+  {
+    "id": "overwatch-2",
+    "name": "Overwatch 2",
+    "realm": "shooter",
+    "genre": "hero_shooter"
+  },
+  {
+    "id": "rainbow-six-siege",
+    "name": "Rainbow Six Siege",
+    "realm": "shooter",
+    "genre": "tactical_shooter"
+  },
+  {
+    "id": "god-of-war",
+    "name": "God of War",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "resident-evil-4",
+    "name": "Resident Evil 4",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "the-last-of-us-2",
+    "name": "The Last of Us Part II",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "uncharted-4",
+    "name": "Uncharted 4",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "assassins-creed",
+    "name": "Assassin's Creed",
+    "realm": "story",
+    "genre": "story"
+  },
+  {
+    "id": "genshin",
+    "name": "Genshin Impact",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "starcraft",
+    "name": "StarCraft II",
+    "realm": "strategy",
+    "genre": "strategy"
+  },
+  {
+    "id": "efootball",
+    "name": "eFootball",
+    "realm": "sports",
+    "genre": "sports"
+  },
+  {
+    "id": "cod-mobile",
+    "name": "Call of Duty: Mobile",
+    "realm": "shooter",
+    "genre": "mobile_competitive"
+  },
+  {
+    "id": "wz-mobile",
+    "name": "Warzone Mobile",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "pubg-mobile",
+    "name": "PUBG Mobile",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "free-fire",
+    "name": "Free Fire",
+    "realm": "shooter",
+    "genre": "battle_royale"
+  },
+  {
+    "id": "mlbb",
+    "name": "Mobile Legends: Bang Bang",
+    "realm": "strategy",
+    "genre": "moba"
+  },
+  {
+    "id": "gta-vi",
+    "name": "Grand Theft Auto VI",
+    "realm": "story",
+    "genre": "sandbox"
+  },
+  {
+    "id": "ea-fc-25",
+    "name": "EA Sports FC 25",
+    "realm": "sports",
+    "genre": "sports"
+  },
+  {
+    "id": "ea-fc-26",
+    "name": "EA Sports FC 26",
+    "realm": "sports",
+    "genre": "sports"
+  },
+  {
+    "id": "valorant-mobile",
+    "name": "Valorant Mobile",
+    "realm": "shooter",
+    "genre": "mobile_tactical"
+  },
+  {
+    "id": "helldivers-2",
+    "name": "Helldivers 2",
+    "realm": "shooter",
+    "genre": "coop_shooter"
+  },
+  {
+    "id": "black-myth-wukong",
+    "name": "Black Myth: Wukong",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "baldur-s-gate-3",
+    "name": "Baldur's Gate 3",
+    "realm": "story",
+    "genre": "crpg"
+  },
+  {
+    "id": "the-witcher-3",
+    "name": "The Witcher 3: Wild Hunt",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "sekiro",
+    "name": "Sekiro: Shadows Die Twice",
+    "realm": "story",
+    "genre": "action_adventure"
+  },
+  {
+    "id": "dark-souls-3",
+    "name": "Dark Souls III",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "hollow-knight",
+    "name": "Hollow Knight",
+    "realm": "story",
+    "genre": "metroidvania"
+  },
+  {
+    "id": "diablo-4",
+    "name": "Diablo IV",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "path-of-exile-2",
+    "name": "Path of Exile 2",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "destiny-2",
+    "name": "Destiny 2",
+    "realm": "shooter",
+    "genre": "looter_shooter"
+  },
+  {
+    "id": "battlefield-2042",
+    "name": "Battlefield 2042",
+    "realm": "shooter",
+    "genre": "fps"
+  },
+  {
+    "id": "escape-from-tarkov",
+    "name": "Escape from Tarkov",
+    "realm": "shooter",
+    "genre": "extraction_shooter"
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "realm": "story",
+    "genre": "survival"
+  },
+  {
+    "id": "dayz",
+    "name": "DayZ",
+    "realm": "story",
+    "genre": "survival"
+  },
+  {
+    "id": "palworld",
+    "name": "Palworld",
+    "realm": "story",
+    "genre": "survival_crafting"
+  },
+  {
+    "id": "ark",
+    "name": "ARK: Survival Ascended",
+    "realm": "story",
+    "genre": "survival"
+  },
+  {
+    "id": "dead-by-daylight",
+    "name": "Dead by Daylight",
+    "realm": "story",
+    "genre": "horror"
+  },
+  {
+    "id": "fall-guys",
+    "name": "Fall Guys",
+    "realm": "sports_court",
+    "genre": "party_royale"
+  },
+  {
+    "id": "among-us",
+    "name": "Among Us",
+    "realm": "strategy",
+    "genre": "social_deduction"
+  },
+  {
+    "id": "clash-royale",
+    "name": "Clash Royale",
+    "realm": "strategy",
+    "genre": "mobile_strategy"
+  },
+  {
+    "id": "brawl-stars",
+    "name": "Brawl Stars",
+    "realm": "shooter",
+    "genre": "mobile_action"
+  },
+  {
+    "id": "clash-of-clans",
+    "name": "Clash of Clans",
+    "realm": "strategy",
+    "genre": "mobile_strategy"
+  },
+  {
+    "id": "wild-rift",
+    "name": "League of Legends: Wild Rift",
+    "realm": "strategy",
+    "genre": "mobile_moba"
+  },
+  {
+    "id": "hearthstone",
+    "name": "Hearthstone",
+    "realm": "strategy",
+    "genre": "card_game"
+  },
+  {
+    "id": "chess",
+    "name": "Chess",
+    "realm": "strategy",
+    "genre": "classic_strategy"
+  },
+  {
+    "id": "gran-turismo-7",
+    "name": "Gran Turismo 7",
+    "realm": "sports_court",
+    "genre": "racing_sim"
+  },
+  {
+    "id": "forza-horizon-5",
+    "name": "Forza Horizon 5",
+    "realm": "sports_court",
+    "genre": "racing"
+  },
+  {
+    "id": "f1-24",
+    "name": "F1 24",
+    "realm": "sports_court",
+    "genre": "racing_sim"
+  },
+  {
+    "id": "mortal-kombat-1",
+    "name": "Mortal Kombat 1",
+    "realm": "sports_court",
+    "genre": "fighting"
+  },
+  {
+    "id": "smash-bros-ultimate",
+    "name": "Super Smash Bros. Ultimate",
+    "realm": "sports_court",
+    "genre": "platform_fighter"
+  },
+  {
+    "id": "monster-hunter-wilds",
+    "name": "Monster Hunter Wilds",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "final-fantasy-vii-rebirth",
+    "name": "Final Fantasy VII Rebirth",
+    "realm": "story",
+    "genre": "jrpg"
+  },
+  {
+    "id": "spider-man-2",
+    "name": "Marvel's Spider-Man 2",
+    "realm": "story",
+    "genre": "action_adventure"
+  },
+  {
+    "id": "ghost-of-tsushima",
+    "name": "Ghost of Tsushima",
+    "realm": "story",
+    "genre": "action_adventure"
+  },
+  {
+    "id": "horizon-forbidden-west",
+    "name": "Horizon Forbidden West",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "hogwarts-legacy",
+    "name": "Hogwarts Legacy",
+    "realm": "story",
+    "genre": "open_world_rpg"
+  },
+  {
+    "id": "starfield",
+    "name": "Starfield",
+    "realm": "story",
+    "genre": "sci_fi_rpg"
+  },
+  {
+    "id": "fallout-4",
+    "name": "Fallout 4",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "skyrim",
+    "name": "The Elder Scrolls V: Skyrim",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "dragon-ball-sparking-zero",
+    "name": "Dragon Ball: Sparking! ZERO",
+    "realm": "sports_court",
+    "genre": "arena_fighter"
+  },
+  {
+    "id": "guilty-gear-strive",
+    "name": "Guilty Gear: Strive",
+    "realm": "sports_court",
+    "genre": "fighting"
+  },
+  {
+    "id": "need-for-speed-unbound",
+    "name": "Need for Speed Unbound",
+    "realm": "sports_court",
+    "genre": "racing"
+  },
+  {
+    "id": "mario-kart-8",
+    "name": "Mario Kart 8 Deluxe",
+    "realm": "sports_court",
+    "genre": "kart_racing"
+  },
+  {
+    "id": "the-crew-motorfest",
+    "name": "The Crew Motorfest",
+    "realm": "sports_court",
+    "genre": "racing"
+  },
+  {
+    "id": "assetto-corsa",
+    "name": "Assetto Corsa Competizione",
+    "realm": "sports_court",
+    "genre": "racing_sim"
+  },
+  {
+    "id": "wwe-2k24",
+    "name": "WWE 2K24",
+    "realm": "sports_court",
+    "genre": "sports_wrestling"
+  },
+  {
+    "id": "madden-nfl-25",
+    "name": "Madden NFL 25",
+    "realm": "sports_court",
+    "genre": "sports_football_us"
+  },
+  {
+    "id": "nhl-25",
+    "name": "NHL 25",
+    "realm": "sports_court",
+    "genre": "sports_hockey"
+  },
+  {
+    "id": "pga-tour-2k23",
+    "name": "PGA Tour 2K23",
+    "realm": "sports_court",
+    "genre": "sports_golf"
+  },
+  {
+    "id": "team-fortress-2",
+    "name": "Team Fortress 2",
+    "realm": "shooter",
+    "genre": "hero_shooter"
+  },
+  {
+    "id": "left-4-dead-2",
+    "name": "Left 4 Dead 2",
+    "realm": "shooter",
+    "genre": "zombie_shooter"
+  },
+  {
+    "id": "the-finals",
+    "name": "The Finals",
+    "realm": "shooter",
+    "genre": "destruction_shooter"
+  },
+  {
+    "id": "hunt-showdown",
+    "name": "Hunt: Showdown 1896",
+    "realm": "shooter",
+    "genre": "extraction_shooter"
+  },
+  {
+    "id": "halo-infinite",
+    "name": "Halo Infinite",
+    "realm": "shooter",
+    "genre": "arena_fps"
+  },
+  {
+    "id": "payday-3",
+    "name": "Payday 3",
+    "realm": "shooter",
+    "genre": "coop_heist"
+  },
+  {
+    "id": "borderlands-3",
+    "name": "Borderlands 3",
+    "realm": "shooter",
+    "genre": "looter_shooter"
+  },
+  {
+    "id": "titanfall-2",
+    "name": "Titanfall 2",
+    "realm": "shooter",
+    "genre": "sci_fi_fps"
+  },
+  {
+    "id": "subnautica",
+    "name": "Subnautica",
+    "realm": "story",
+    "genre": "survival_adventure"
+  },
+  {
+    "id": "terraria",
+    "name": "Terraria",
+    "realm": "story",
+    "genre": "2d_sandbox"
+  },
+  {
+    "id": "valheim",
+    "name": "Valheim",
+    "realm": "story",
+    "genre": "viking_survival"
+  },
+  {
+    "id": "no-mans-sky",
+    "name": "No Man's Sky",
+    "realm": "story",
+    "genre": "space_exploration"
+  },
+  {
+    "id": "sea-of-thieves",
+    "name": "Sea of Thieves",
+    "realm": "story",
+    "genre": "pirate_adventure"
+  },
+  {
+    "id": "lethal-company",
+    "name": "Lethal Company",
+    "realm": "story",
+    "genre": "coop_horror"
+  },
+  {
+    "id": "phasmophobia",
+    "name": "Phasmophobia",
+    "realm": "story",
+    "genre": "psychological_horror"
+  },
+  {
+    "id": "silent-hill-2",
+    "name": "Silent Hill 2 Remake",
+    "realm": "story",
+    "genre": "survival_horror"
+  },
+  {
+    "id": "dead-space",
+    "name": "Dead Space Remake",
+    "realm": "story",
+    "genre": "sci_fi_horror"
+  },
+  {
+    "id": "alan-wake-2",
+    "name": "Alan Wake 2",
+    "realm": "story",
+    "genre": "survival_horror"
+  },
+  {
+    "id": "bloodborne",
+    "name": "Bloodborne",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "demons-souls",
+    "name": "Demon's Souls",
+    "realm": "story",
+    "genre": "action_rpg"
+  },
+  {
+    "id": "lies-of-p",
+    "name": "Lies of P",
+    "realm": "story",
+    "genre": "soulslike"
+  },
+  {
+    "id": "armored-core-6",
+    "name": "Armored Core VI: Fires of Rubicon",
+    "realm": "story",
+    "genre": "mecha_action"
+  },
+  {
+    "id": "kingdom-come-deliverance-2",
+    "name": "Kingdom Come: Deliverance II",
+    "realm": "story",
+    "genre": "medieval_rpg"
+  },
+  {
+    "id": "death-stranding",
+    "name": "Death Stranding Director's Cut",
+    "realm": "story",
+    "genre": "open_world"
+  },
+  {
+    "id": "sifu",
+    "name": "Sifu",
+    "realm": "sports_court",
+    "genre": "martial_arts"
+  },
+  {
+    "id": "hades-2",
+    "name": "Hades II",
+    "realm": "story",
+    "genre": "roguelike"
+  },
+  {
+    "id": "slay-the-spire",
+    "name": "Slay the Spire",
+    "realm": "strategy",
+    "genre": "deckbuilder"
+  },
+  {
+    "id": "balatro",
+    "name": "Balatro",
+    "realm": "strategy",
+    "genre": "poker_roguelike"
+  },
+  {
+    "id": "civilization-7",
+    "name": "Civilization VII",
+    "realm": "strategy",
+    "genre": "4x_strategy"
+  },
+  {
+    "id": "age-of-empires-4",
+    "name": "Age of Empires IV",
+    "realm": "strategy",
+    "genre": "rts"
+  },
+  {
+    "id": "total-war-warhammer-3",
+    "name": "Total War: Warhammer III",
+    "realm": "strategy",
+    "genre": "grand_strategy"
+  },
+  {
+    "id": "stellaris",
+    "name": "Stellaris",
+    "realm": "strategy",
+    "genre": "space_4x"
+  },
+  {
+    "id": "crusader-kings-3",
+    "name": "Crusader Kings III",
+    "realm": "strategy",
+    "genre": "grand_strategy"
+  },
+  {
+    "id": "hearts-of-iron-4",
+    "name": "Hearts of Iron IV",
+    "realm": "strategy",
+    "genre": "grand_strategy"
+  },
+  {
+    "id": "teamfight-tactics",
+    "name": "Teamfight Tactics",
+    "realm": "strategy",
+    "genre": "auto_battler"
+  },
+  {
+    "id": "magic-arena",
+    "name": "Magic: The Gathering Arena",
+    "realm": "strategy",
+    "genre": "card_game"
+  },
+  {
+    "id": "yu-gi-oh-master-duel",
+    "name": "Yu-Gi-Oh! Master Duel",
+    "realm": "strategy",
+    "genre": "card_game"
+  },
+  {
+    "id": "pokemon-unite",
+    "name": "Pok\u00e9mon UNITE",
+    "realm": "strategy",
+    "genre": "moba"
+  },
+  {
+    "id": "honor-of-kings",
+    "name": "Honor of Kings",
+    "realm": "strategy",
+    "genre": "moba"
+  },
+  {
+    "id": "arena-breakout-infinite",
+    "name": "Arena Breakout: Infinite",
+    "realm": "shooter",
+    "genre": "extraction_shooter"
+  },
+  {
+    "id": "standoff-2",
+    "name": "Standoff 2",
+    "realm": "shooter",
+    "genre": "mobile_tactical"
+  },
+  {
+    "id": "honkai-star-rail",
+    "name": "Honkai: Star Rail",
+    "realm": "story",
+    "genre": "turn_based_rpg"
+  },
+  {
+    "id": "zenless-zone-zero",
+    "name": "Zenless Zone Zero",
+    "realm": "story",
+    "genre": "urban_action_rpg"
+  },
+  {
+    "id": "wuthering-waves",
+    "name": "Wuthering Waves",
+    "realm": "story",
+    "genre": "open_world_arpg"
+  },
+  {
+    "id": "persona-3-reload",
+    "name": "Persona 3 Reload",
+    "realm": "story",
+    "genre": "jrpg"
+  },
+  {
+    "id": "metaphor-refantazio",
+    "name": "Metaphor: ReFantazio",
+    "realm": "story",
+    "genre": "jrpg"
+  },
+  {
+    "id": "like-a-dragon-infinite-wealth",
+    "name": "Like a Dragon: Infinite Wealth",
+    "realm": "story",
+    "genre": "jrpg"
+  },
+  {
+    "id": "dragon-age-the-veilguard",
+    "name": "Dragon Age: The Veilguard",
+    "realm": "story",
+    "genre": "rpg"
+  },
+  {
+    "id": "avowed",
+    "name": "Avowed",
+    "realm": "story",
+    "genre": "fantasy_rpg"
+  },
+  {
+    "id": "stalker-2",
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "realm": "shooter",
+    "genre": "survival_fps"
+  },
+  {
+    "id": "sims-4",
+    "name": "The Sims 4",
+    "realm": "story",
+    "genre": "life_sim"
+  },
+  {
+    "id": "cities-skylines-2",
+    "name": "Cities: Skylines II",
+    "realm": "strategy",
+    "genre": "city_builder"
+  },
+  {
+    "id": "roblox",
+    "name": "Roblox",
+    "realm": "story",
+    "genre": "metaverse_sandbox"
+  }
+]
